@@ -2,6 +2,12 @@
 
 All notable changes to mizan are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.1] - 2026-12-08
+
+### Fixed
+- mizan's band no longer disappears when another plugin's status file, mizan's own cache or its settings hold a value of the wrong type (a list, a word, NaN or Infinity where a number belongs); that part is left out and the rest of the band shows. (#394)
+- A status update that fails part way (a full disk, say) no longer leaves a temporary file behind in the shared status folder that mizan reads. (#411)
+
 ## [0.4.0] - 2026-10-11
 
 ### Changed

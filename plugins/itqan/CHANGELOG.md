@@ -2,6 +2,13 @@
 
 All notable changes to itqan are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.5.1] - 2026-12-08
+
+### Fixed
+- Two sessions saving the family settings (background calls) at the same moment both keep their change, and one bad byte in the background-call log no longer breaks its count. (#394)
+- itqan no longer stops learning or breaks /itqan:insights, /itqan:learn or /itqan:proof when one of its files is damaged (a stray non-UTF-8 character, a hand-edited value of the wrong kind): it skips the bad part and keeps working, and .itqan/rules.md keeps characters another editor wrote. A rule you approve is no longer lost when background learning saves at the same moment, and two projects making a proof at once both keep their latest proof in mizan. (#410)
+- A package.json script that is not a text command (null, a number, a list) is no longer run as a check: `checks` and the proof list it as not run and say why, and the other scripts still run. (#428)
+
 ## [0.5.0] - 2026-10-11
 
 ### Changed

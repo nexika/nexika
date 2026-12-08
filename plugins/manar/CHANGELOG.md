@@ -2,6 +2,16 @@
 
 All notable changes to manar are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-12-08
+
+### Changed
+- Shorter skill descriptions: manar's three skills add about 108 fewer characters (~27 tokens) to every session. Every phrase that starts a manar skill stays. (#441)
+
+### Fixed
+- A status file another session wrote with a bad time (a word or a list) now reads as nothing known instead of stopping the plugin. (#394)
+- manar no longer loses one project's audit score when two sessions audit at once, and a damaged or hand-edited file in .manar (an audit, panel.json or a cut-off line in visibility.jsonl) is skipped or reported instead of stopping manar or hiding all earlier measurements. (#411)
+- A panel.json field of the wrong type (or no "prompts") no longer stops `manar visibility run` with a generic error: the field is named, keeps its default, and the run goes on; a panel with no usable question says so. (#428)
+
 ## [0.3.0] - 2026-10-11
 
 ### Changed

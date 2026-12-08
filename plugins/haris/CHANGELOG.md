@@ -2,6 +2,21 @@
 
 All notable changes to haris are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.1] - 2026-12-08
+
+### Fixed
+- `python3 FILE` now asks when the script builds a delete or network command from parts and runs it (`os.system('rm -rf ' + path)`), or writes a shell profile, crontab or authorized_keys by a path it builds. Scripts that run other commands with computed arguments, such as pytest with the script's own arguments, still pass. (#382)
+- Python code that imports the project's own modules is judged with those modules: `PYTHONPATH=py python3 -c "import wipe"` and `python3 -m py.wipe` are refused like `python3 py/wipe.py`. PYTHONPATH, PYTHONSTARTUP, PYTHONHOME and PYTHONUSERBASE pointing at a temp folder now ask, and writing a .pth or sitecustomize.py into site-packages asks. `PYTHONPATH=src pytest` stays quiet. (#383)
+- A program haris trusts by name (git, python3, npm, make ...) is no longer trusted when it would run from the project or a temp folder instead of the usual place: `PATH=/tmp/bin git push`, `env -P /tmp/bin git status`, `export PATH=tools:$PATH; git status` and `/tmp/bin/git status` now ask. Virtual environments, node_modules/.bin, gradlew and mvnw, and your own tool folders (~/.local/bin, ~/.cargo/bin) stay quiet. (#384)
+- A file fed in with `< file` is now judged as the code that runs: `python3 < script.py` gets the same check as `python3 script.py`, and a heredoc followed by `< file` no longer hides the file (bash runs the last input it is given). (#385)
+- haris no longer refuses a Python script as sending a secret when the script only writes code that mentions a token and a network call; it is judged as a write. A script that really sends a secret is still refused. (#389)
+- haris keeps the prompt-injection caution when parallel tool calls finish at the same moment; before, saving one call's notes could erase the taint another call had just set. Approvals typed in two sessions at once are both kept, a bad entry in approvals.json no longer breaks /haris:allow --project, and one bad byte in the audit log no longer breaks /haris:audit. (#394)
+- Two more ways to run another program under a trusted name now ask: `hash -p tools/git git`, and a shell function named like the program that runs a copy from the project or a temp folder (`git() { tools/git "$@"; }`). A function that calls `command git` stays quiet. (#403)
+- Python settings that name a module are judged with that module: a warnings filter's category (`-W ignore::pkg.Warning`, PYTHONWARNINGS) and the PYTHONBREAKPOINT hook. `PYTHONWARNINGS=ignore::wipe.W python3 app.py` is refused like `import wipe`. Built-in categories such as DeprecationWarning stay quiet. (#404)
+- Code Python runs at every start from a project folder on PYTHONPATH (sitecustomize.py, usercustomize.py) is judged, for python and for tools such as pytest, and writing a file with either name asks. A project file named like a standard module (json.py) next to a script is judged when the script imports it. (#405)
+- Inline Python that writes a shell profile or another login file is refused like the same write from the shell, also when the path is joined from parts (`os.path.join(os.path.expanduser('~'), '.bashrc')`, `Path.home() / '.bashrc'`, `os.environ['HOME'] + '/.zshrc'`). Writing into a site-packages folder found at run time, and importing a module whose name is computed, now ask. (#406)
+- Importing from a large package such as sympy is no longer refused in unattended sessions: the 32-module limit counts the files haris reads, not the names imported, and now also covers a chain of imports (#436)
+
 ## [0.4.0] - 2026-10-11
 
 ### Added

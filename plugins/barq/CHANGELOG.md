@@ -2,6 +2,12 @@
 
 All notable changes to barq are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.1] - 2026-12-08
+
+### Fixed
+- A status file another session wrote with a bad time (a word or a list) now reads as nothing known instead of stopping the plugin. (#394)
+- A damaged seen-before cache or savings log no longer turns every read in the session or `barq stats` into an "internal error", two barq calls at the same moment no longer lose output or each other's reads, and a snapshot cut short is never used to send a wrong diff. (#411)
+
 ## [0.4.0] - 2026-10-11
 
 ### Changed

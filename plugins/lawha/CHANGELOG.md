@@ -2,6 +2,14 @@
 
 All notable changes to lawha are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.0] - 2026-12-08
+
+### Changed
+- Shorter skill descriptions: lawha's six skills add about 185 fewer characters (~45 tokens) to every session. Every phrase that starts a lawha skill stays, in English and Arabic. (#439)
+
+### Fixed
+- A damaged taste.json, history.json or Figma call log no longer crashes lawha or quietly wipes your saved picks: the file is set aside as <name>.broken-<time> so it can be recovered, and lawha's files are now replaced in one step so a crash never leaves half a file. Two projects' checks finishing at the same moment no longer lose one of them from the status file mizan and itqan read. (#394)
+
 ## [0.2.0] - 2026-10-11
 
 ### Changed

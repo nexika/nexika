@@ -2,6 +2,21 @@
 
 All notable changes to prof are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-12-08
+
+### Added
+- /prof:learn teaches from reviewed lessons in Nexika's courses (tool use, tokens, MCP, structured output and more), with their quiz and exercise, in English, Arabic or French. prof downloads the courses itself the first time and updates them weekly. (#442)
+
+### Changed
+- prof now stays quiet at session start unless a review is due, you're in a tutoring session, or it has a question for you. Teach me and /prof:learn still read your profile. (#429)
+- Shorter skill descriptions: prof's seven skills add about 410 fewer characters (~100 tokens) to every session. Every phrase that routes a request to a skill stays. (#438)
+
+### Fixed
+- Two sessions saving the family settings (role, background calls) at the same moment both keep their change; one bad byte in the background-call log, or a status file with a bad time, no longer stops prof. (#394)
+- A damaged character in a profile, report or topic file no longer hides your learning history at the start of a session, and a report saved from two sessions at once, or cut off by a crash, no longer loses concepts or review streaks. (#410)
+- A status update that fails part way (a full disk, say) no longer leaves a temporary file behind in the shared status folder. (#411)
+- An automatic session report is no longer skipped when the model's answer holds a byte that is not valid UTF-8; the bad byte is replaced and the report is written. (#426)
+
 ## [0.3.0] - 2026-10-11
 
 ### Changed
