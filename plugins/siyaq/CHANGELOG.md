@@ -2,6 +2,18 @@
 
 All notable changes to siyaq are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-12-08
+
+### Changed
+- siyaq no longer adds docs for your prompts by default: on 140 labelled prompts most of what it loaded didn't help. Docs still load when Claude reads or edits a file. Turn prompt matching back on with "prompts": true in .siyaq.json or SIYAQ_PROMPTS=on. (#455)
+
+### Fixed
+- Two sessions saving the family settings (role, background calls) at the same moment both keep their change. (#394)
+- siyaq now repairs its own saved files when one is damaged: a broken index is rebuilt, a broken session file no longer stops knowledge from being added for days, and a damaged usage log no longer makes `siyaq stats` fail. `siyaq index` now saves the index in one step, so a session reading it at the same moment never sees half a file. (#410)
+- Two sessions rotating the usage log at the same moment no longer lose about 1 MB of siyaq stats history. (#427)
+- A wrong value in .siyaq.json (for example "exclude" written as text instead of a list) no longer turns siyaq off: that value keeps its default, the rest of the file still counts, and the session note and `siyaq index` name it. (#428)
+- In a folder that isn't a git repo, such as your home folder, siyaq no longer indexes the docs of every repo below it. It now works in git repos only and adds nothing elsewhere. (#445)
+
 ## [0.3.0] - 2026-10-11
 
 ### Changed
