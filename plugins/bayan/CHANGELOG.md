@@ -2,6 +2,16 @@
 
 All notable changes to bayan are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-12-08
+
+### Changed
+- Each session now starts with bayan's short writing rules (about 190 tokens instead of 420). Claude reads the full guide before it writes prose for people. If your Nexika role is writer, you still get the whole rule list every session. (#429)
+
+### Fixed
+- Two sessions saving the family settings (role, background calls) at the same moment both keep their change. (#394)
+- A setting saved as text, such as `"auto_clean": "false"`, no longer counts as on; two sessions saving bayan's settings at once both keep their change, and a stray byte in Claude Code's environment file no longer hides bayan's session note. (#411)
+- bayan no longer treats includeCoAuthoredBy: "false" (a string) in Claude Code's settings as keeping the signature line; like Claude Code, it ignores a settings file with a non-boolean value there. (#423)
+
 ## [0.3.0] - 2026-10-11
 
 ### Changed

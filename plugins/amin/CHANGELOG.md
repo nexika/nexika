@@ -2,6 +2,13 @@
 
 All notable changes to amin are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.4.1] - 2026-12-08
+
+### Fixed
+- A status file another session wrote with a bad time (a word or a list) now reads as nothing known instead of stopping the plugin. (#394)
+- Two repositories running amin at the same moment now both stay marked ready to release, the startup note can no longer break a session, and a change note that is not UTF-8 text or a wrong .amin.json now gets a clear message instead of a crash. (#411)
+- amin check-fragment now says a change note that isn't UTF-8 is "not UTF-8 text" instead of calling it empty. (#423)
+
 ## [0.4.0] - 2026-10-11
 
 ### Changed

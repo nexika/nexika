@@ -2,6 +2,13 @@
 
 All notable changes to hafiz are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.3.1] - 2026-12-08
+
+### Fixed
+- Two sessions saving the family settings (background calls) at the same moment both keep their change, and one bad byte in the background-call log no longer breaks its count. (#394)
+- hafiz no longer stops remembering when one of its files is damaged (a stray non-UTF-8 character, a hand-edited line or a value of the wrong kind): it skips the bad part and keeps capturing, and the start card, recall, status and handoff keep working. A handoff note written with `/hafiz:handoff` is no longer lost when the session saves its own progress at the same moment. (#410)
+- Open tasks and problems expire by hafiz's own clock, so the tests can pin it; nothing changes for users. (#425)
+
 ## [0.3.0] - 2026-10-11
 
 ### Changed

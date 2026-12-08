@@ -2,6 +2,15 @@
 
 All notable changes to tabib are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.5.0] - 2026-12-08
+
+### Changed
+- tabib's session note now loads only in a repo with CI (GitHub Actions or GitLab CI); elsewhere it adds nothing. /tabib:diagnose still works everywhere. (#432)
+
+### Fixed
+- A status file another session wrote with a bad time (a word or a list) now reads as nothing known instead of stopping the plugin. (#394)
+- Two diagnoses saved at the same moment (mizan's background check and your own) now both stay listed, and a damaged saved diagnosis is ignored and replaced instead of making every later check fail. (#411)
+
 ## [0.4.0] - 2026-10-11
 
 ### Added
