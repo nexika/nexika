@@ -31,35 +31,59 @@ python3 benchmarks/tabib/bench.py --save-baseline  # after adding cases, or afte
 Each case runs `diagnosis.triage`, tabib's own code, with its GitHub calls answered from the stored case (see
 "What offline leaves out"). No code from the projects runs, nothing is fetched and no model is called.
 
-## Unseen projects (2026-12-29, tabib 0.5.0, #448)
+## Unseen projects (2026-12-29, tabib 0.5.0, #448; fixed in #463)
 
 tabib fails on projects it was never fixed against. #448 asked for at least 50 failed runs from such projects,
 labelled by hand before tabib ran on them, with a draft pass line of the right kind for at least 90% and no costly
-mistake.
+mistake. tabib 0.5.0 failed it. #463 then fixed tabib against these runs.
 
-| Unseen set, 50 runs | Result | 95% interval | Draft pass line |
-|---|---|---|---|
-| Right kind of failure | 12 = 24.0% | 14.3–37.4% | at least 90% |
-| Right failing test, file and line | 5/47 = 10.6% | 4.6–22.6% | |
-| Cause named, runs with a known fix | 0/11 | | |
-| Costly mistakes | 1 | | 0 |
+**These 50 runs are no longer unseen.** The "before" column is the honest estimate for a project tabib was never
+fixed against. The "after" column is how well tabib fits runs it was fixed against, like the trial set. An honest
+estimate again needs a fresh set of projects, collected with `collect.py`.
 
-| Project | Forge, language | Runs | Kind right | Failures right | What tabib misses |
+| Unseen set, 50 runs | Before: tabib 0.5.0 | 95% interval | After #463 | Draft pass line |
+|---|---|---|---|---|
+| Right kind of failure | 12 = 24.0% | 14.3–37.4% | 49 = 98.0% | at least 90% |
+| Right failing test, file and line | 5/47 = 10.6% | 4.6–22.6% | 36/47 = 76.6% | |
+| Cause named, runs with a known fix | 0/11 | | 6/11 | |
+| Costly mistakes | 1 | | 0 | 0 |
+
+| Project | Forge, language | Runs | Kind right, before → after | Failures right, before → after | What tabib reads since #463 |
 |---|---|---|---|---|---|
-| encode/httpx | GitHub, Python | 10 | 5 | 5/10 | `ruff format` diffs and coverage's `fail-under` give `unknown`; mypy is read |
-| prettier/prettier | GitHub, JS | 8 | 4 | 0/8 | vitest's failing snapshot tests and esbuild's error in `node_modules` |
-| tokio-rs/axum | GitHub, Rust | 10 | 1 | 0/10 | cargo, clippy, rustdoc and cargo-deny output: 9 runs `unknown` |
-| cli/cli | GitHub, Go | 2 | 0 | | a Copilot reviewer job's setup step: `unknown` |
-| fdroid/fdroidserver | GitLab, Python | 10 | 0 | 0/10 | unittest's `FAIL:` blocks; a test skipped for `No module named 'biplist'` is read as a missing dependency (8 runs) |
-| gitlab-org/cli | GitLab, Go | 10 | 2 | 0/9 | `go test`, golangci-lint and markdown lint: 7 runs `unknown` |
+| encode/httpx | GitHub, Python | 10 | 5 → 10 | 5/10 → 9/10 | `ruff format --diff`, coverage.py's `fail-under` with its table |
+| prettier/prettier | GitHub, JS | 8 | 4 → 8 | 0/8 → 4/8 | esbuild's errors; one inside `node_modules` on a renovate branch is `dependency` |
+| tokio-rs/axum | GitHub, Rust | 10 | 1 → 10 | 0/10 → 10/10 | rustc, clippy and rustdoc errors at their `-->` place, cargo-deny, `--locked`, cargo-sort, build scripts; a matrix value like `examples` is a part of the project, not a `matrix` failure |
+| cli/cli | GitHub, Go | 2 | 0 → 2 | | a Copilot job that fails with nothing else failing is `setup` |
+| fdroid/fdroidserver | GitLab, Python | 10 | 0 → 9 | 0/10 → 4/10 | GitLab's job traces, unittest's `FAIL:`/`ERROR:` blocks, pylint, pyflakes, black on GitLab's paths; a skipped test's `No module named` no longer counts |
+| gitlab-org/cli | GitLab, Go | 10 | 2 → 10 | 0/9 → 9/9 | gotestsum with the race detector's stack, Go panics, golangci-lint, rumdl, commitlint; a test that got an error from a live service is `flaky` (low confidence) |
 
-The costly mistake: gitlab-org/cli 3236531301, a commit-message lint (`type may not be empty`) on the change's own
-commit, which tabib calls `infra`.
+What is still missed, and why:
+- **fdroidserver 3145436503, kind `unknown`, failures missed.** The stored excerpt has the three tracebacks but
+  not their `ERROR: test_...` headers, so tabib finds no test. The whole log has them. `collect.py` dropped them
+  while shrinking: its "never drop" pattern expected `<TAB>ERROR: test_` and a GitLab trace has the time and the
+  stream in between. #463 fixes the pattern for the next set; the stored excerpts stay as they were.
+- **5 more fdroidserver runs, failures missed.** The labels give lines from the whole log
+  (`test_scanner.py:182`, `test_lint.py:839`, `test_verify_binary.py:67` and `:109`) whose traceback frames the
+  excerpts lost the same way, so tabib names the right tests with no line. Two labelled tests (`test_vendor`,
+  `test_fastlane`) lost their `ERROR:` header, so tabib does not name them.
+- **prettier, 4 runs, failures missed.** The label's second test, `import-phase.js > format[typescript]`, is not
+  in the stored excerpts.
+- **httpx 50620941518, failures missed.** The label names `tests/test_auth_core.py`, whose diff header is not in
+  the stored excerpt; tabib names the other file, `tests/test_auth_digest.py`.
 
-Most misses are `unknown` (27 of 38), which sends the person to read the log rather than the wrong way. The
-other 11 name a wrong kind: 8 fdroidserver runs called `dependency`, 2 prettier build runs broken by a
-dependency bump called `code`, and the `infra` above. The sample is small and grouped: prettier's 8 runs are one renovate pull request, seen
-twice after a force-push, and cli/cli had a log for only 2 of its 40 newest failed runs.
+None of these labels looks wrong: each matches the run as its label describes it. The stored excerpts are
+missing the lines, so these cases cannot be passed without changing the logs, which a fix must not do.
+
+The judgement calls in #463, for the maintainer to confirm:
+- **A test that got an error from a live service is `flaky`** (low confidence). gitlab-org/cli 3241985982's
+  integration test got `400 {message: Branch already exists}` from gitlab.com, and the same commit passed later.
+  A request to `localhost` or an IP address is not counted. A real bug in a request also gets an error, so the
+  evidence says a re-run tells.
+- **A Copilot job that fails with no test or check failing is `setup`** (low confidence), for cli/cli's 2 runs,
+  whose 4-line logs say nothing more. CodeQL's default setup also runs as a `dynamic` event, so the rule needs a
+  job named `copilot...`, and fastify's CodeQL run stays `unknown`.
+- **A matrix value must name an environment** (a version, a system, a toolchain or a runtime) to make a failure
+  `matrix`. axum's `check (examples)` and `cargo-deny check (advisories)` name a part of the project or a check.
 
 ## Results (2026-10-10, tabib 0.3.0 with #360, #361, #362 and #366)
 

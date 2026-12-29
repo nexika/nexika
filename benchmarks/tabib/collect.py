@@ -44,8 +44,8 @@ IMPORTANT = re.compile(
     r"cancel|refused|unable|cannot|could not|\bE\s{2,}|^\s*\d+\)\s", re.I)
 # a line that names a failure itself: shrink never drops it
 NAMES_FAILURE = re.compile(
-    r"FAILED|FAIL:|--- FAIL|^.*\tERROR: test_|Error:|error\[|error:|Traceback|panic:|AssertionError|✖|✘|"
-    r"would reformat|"
+    r"FAILED|FAIL:|--- FAIL|\bERROR: test_|Error:|error\[|error:|Traceback|panic:|AssertionError|✖|✘|"
+    r"would reformat|\bFile \"[^\"]+\", line \d+|"
     r"[\w/.-]+\.(?:py|pyi|js|mjs|cjs|ts|tsx|go|rs|rb|java|kt|c|cc|cpp|h|md|toml|ya?ml|json):\d+")
 TRIAGE_FIELDS = ("kind", "detail", "confidence", "failures", "evidence", "signals", "errors")
 

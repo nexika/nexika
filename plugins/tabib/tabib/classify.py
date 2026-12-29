@@ -55,6 +55,19 @@ def matrix_only(jobs: list[dict]) -> str:
     return ""
 
 
+# A matrix value that names where the code runs: a version, a system, a toolchain or a runtime. Not one that
+# names a part of the project ("examples", ".") or which checks a job runs ("advisories"): a failure there is
+# the code's, wherever it runs (#463).
+ENVIRONMENT = re.compile(r"(?i)\d|windows|ubuntu|linux|macos|darwin|"
+                         r"\b(?:win|mac|stable|beta|nightly|msrv|latest|lts|minimal|oldest|pypy|node|python|jdk|"
+                         r"java|ruby|php|deno|bun|go|rust|gcc|clang|msvc|musl|gnu)\b")
+
+
+def environment(value: str) -> bool:
+    """Whether a matrix value (or 'a, b') names where the code runs, not a part of it."""
+    return any(ENVIRONMENT.search(part) for part in value.split(", "))
+
+
 def one_matrix_job(jobs: list[dict]) -> bool:
     """Exactly one job of a matrix failed while its siblings passed: a weak sign either way."""
     groups = [g for g in _matrix_groups(jobs).values() if g["failed"]]
@@ -105,6 +118,24 @@ def crashed_in_dependency(failures: list[dict], raised: list[dict]) -> dict:
     if not raised or any(f.get("job") not in jobs for f in failures):
         return {}
     return raised[0]
+
+
+# The jobs GitHub runs for Copilot's code review and coding agent ("copilot-pull-request-reviewer").
+COPILOT_JOB = re.compile(r"(?i)^copilot\b")
+# A failure placed in a dependency's own files: "node_modules/@scope/name/dist/x.js:41" (#463).
+DEPENDENCY_FILE = re.compile(r"(?:^|/)(?:node_modules|site-packages|dist-packages)/((?:@[\w.-]+/)?[\w.-]+)/")
+
+
+def placed_in_dependency(failures: list[dict]) -> str:
+    """The dependency every failure is placed in (a build error in its file), else ''."""
+    found = [DEPENDENCY_FILE.search(f.get("file") or "") for f in failures]
+    return found[0].group(1) if found and all(found) else ""
+
+
+# A request to a live service that answered with an error: "POST https://gitlab.com/api/v4/...: 400" (#463).
+# Not a local server (localhost, an IP address): a test's own server is the code under test.
+LIVE_SERVICE = re.compile(r"\b(?:GET|POST|PUT|PATCH|DELETE) https?://(?!localhost\b)[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}"
+                          r"(?::\d+)?/\S*: [45]\d\d\b")
 
 
 MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
@@ -274,6 +305,15 @@ def classify(facts: dict) -> dict:
                         "renovate).")
         return {"kind": "dependency", "detail": {"package": crashed["package"]}, "confidence": "medium",
                 "evidence": evidence}
+    in_dependency = placed_in_dependency(failures)
+    if in_dependency and (facts.get("lock_changed") or dependency_branch):
+        evidence += [f"{f['file']}:{f['line']}: {f['message']}" for f in failures[:3]]
+        evidence.append(f"The error is in {in_dependency}'s own files, not in the project's.")
+        evidence.append("Dependency files changed since the last green run." if facts.get("lock_changed")
+                        else f"The branch {facts.get('branch')} only updates dependencies (dependabot or "
+                        "renovate).")
+        return {"kind": "dependency", "detail": {"package": in_dependency}, "confidence": "medium",
+                "evidence": evidence}
     missing = facts.get("missing_modules") or []   # modules the project itself does not have
     if "dependency" in signals or missing or (facts.get("lock_changed") and any(
             "No module named" in f["message"] or "Cannot find module" in f["message"] for f in failures)):
@@ -286,6 +326,12 @@ def classify(facts: dict) -> dict:
             evidence.append("Dependency files changed since the last green run.")
         return {"kind": "dependency", "detail": {"module": missing[0]} if missing else {},
                 "confidence": "medium", "evidence": evidence}
+    if failures and all(LIVE_SERVICE.search(f.get("message") or "") for f in failures):
+        evidence += [f"{f['test'] or f['file']}: {f['message']}" for f in failures[:3]]
+        evidence.append("Each failing test got an error from a live service, not from the code under test: "
+                        "the service's state (left by another run), its availability or the network can "
+                        "cause that. A re-run tells; if it fails the same way, read the request.")
+        return {"kind": "flaky", "detail": {"service": True}, "confidence": "low", "evidence": evidence}
     only = matrix_only(facts.get("jobs") or [])
     what = failures[0]["kind"] if failures else ""
     timed_out = bool(failures) and all(f.get("timeout") for f in failures)
@@ -309,7 +355,7 @@ def classify(facts: dict) -> dict:
                         "values. Likely a clock race: the test and the code read the clock a moment apart, "
                         "across a second boundary. A re-run tells.")
         return {"kind": "flaky", "detail": {"clock": True}, "confidence": "low", "evidence": evidence}
-    if only and failures:   # a matrix value names where a known failure happens, not a cause (#255)
+    if only and failures and environment(only):   # where a known failure happens, not a cause (#255)
         evidence.append(f"Only the jobs with {only} failed; the same job passed with other values.")
         return {"kind": "matrix", "detail": {"value": only, "count": len(failures), "what": what},
                 "confidence": "medium", "evidence": evidence}
@@ -340,5 +386,16 @@ def classify(facts: dict) -> dict:
     if infra:
         evidence += [f"{k}: {signals[k]}" for k in infra]
         return {"kind": "infra", "detail": {"signal": infra[0]}, "confidence": "low", "evidence": evidence}
+    copilot = [j["name"] for j in unhappy if COPILOT_JOB.match(j.get("name") or "")]
+    if facts.get("event") == "dynamic" and copilot and len(copilot) == len(unhappy):
+        # Copilot's code review and coding agent run in GitHub's dynamic workflows, with the default
+        # branch's copilot-setup-steps: they run no test of the project, so with nothing found, their setup
+        # broke (#463).
+        evidence.append(f"Only Copilot's job failed ({', '.join(copilot[:2])}), in a workflow GitHub runs "
+                        "for it, and no test or check of the project failed: its setup steps (the default "
+                        "branch's copilot-setup-steps) likely do not work for this branch. A re-run fails "
+                        "the same way.")
+        evidence += [e for e in facts.get("errors") or []][:2]
+        return {"kind": "setup", "detail": {}, "confidence": "low", "evidence": evidence}
     return {"kind": "unknown", "detail": {}, "confidence": "low",
             "evidence": [e for e in facts.get("errors") or []][:3]}
