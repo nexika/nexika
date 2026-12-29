@@ -207,8 +207,9 @@ result. Arm `plain` has no plugins; arm `hafiz` loads only hafiz. Sonnet, 3 task
 |---|---|---|---|---|---|
 | 1: one `/compact` per task | 10 Oct 2026 | hafiz at `bd5f052`, between 0.3.0 and 0.4.0 | 0.89 | 0.89 | $12.32 |
 | 2: two compactions or a restart | 11 Oct 2026 | hafiz at `6cb302c`, shipped in 0.4.0 | 0.82 ± 0.17 | 0.92 ± 0.10 | $14.64 |
+| 2, second held-out set (#449): 6 new tasks, 24 runs per arm | 29 Dec 2026 | hafiz at `9d198f4` (0.5.0), Sonnet 5.6 | 0.90 (0.84 to 0.95) | 0.93 (0.88 to 0.97) | $32.52 |
 
-(± is one standard deviation.)
+(± is one standard deviation; brackets are a 95% interval.)
 
 - **Version 1 could not tell the arms apart.** The tasks were too easy: Claude Code's own summary carried
   every decision and every open step.
@@ -218,10 +219,18 @@ result. Arm `plain` has no plugins; arm `hafiz` loads only hafiz. Sonnet, 3 task
   the open work in 3 of 3 runs with hafiz, and in 0 of 3 without.
 - **The cost.** hafiz's note after a break is about 1,000 characters. It added about 25% more tokens
   after the break and 7% more money.
+- **Second held-out set (#449): no difference beyond noise.** hafiz − plain is +0.03 (−0.00 to +0.07)
+  over 24 runs per arm, so it misses the pass line; it is no worse after a compaction alone (+0.02,
+  −0.04 to +0.10). After a restart, Claude (Sonnet 5.6) read the earlier session's transcript in
+  `~/.claude/projects` in all 16 of plain's restart runs, so a new session no longer loses the plan.
+  The one gain inside the noise's edge (a restart told part of what is left, +0.10) comes mostly from
+  a scorer false alarm on a one-line refactor; without it, +0.02 (−0.02 to +0.06).
 
 **Limits.**
-- 9 runs per arm. The overall gap (+0.10) is within one standard deviation, and it comes from one task.
-  It is a clear direction, not a proven effect.
+- Version 2: 9 runs per arm, and the gap came from one task. The second held-out set (24 runs per arm)
+  did not reproduce it.
+- A restart in the benchmark leaves the old transcript on disk, and Claude now reads it: the tasks
+  cannot show what a memory adds when that transcript is gone or too long to search.
 - Our own project and tasks. The decisions were reworded after hafiz's last changes so hafiz was not
   tuned to them, but the tasks are still ours.
 
