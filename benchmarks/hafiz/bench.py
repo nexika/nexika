@@ -61,8 +61,17 @@ AUTH_VARS = ("CLAUDE_CODE_OAUTH_TOKEN", "ANTHROPIC_API_KEY")
 SKIP_DIRS = {".git", "__pycache__", ".pytest_cache"}
 
 
-def bench_home() -> Path:
-    return Path(os.environ.get("HAFIZBENCH_HOME") or Path.home() / "nexika-bench" / "hafiz" / "v2")
+def bench_home(folder: str = "v2") -> Path:
+    """Where runs are kept: $HAFIZBENCH_HOME, else ~/nexika-bench/hafiz/<folder> (a task set has its
+    own folder, so --max-total counts only that set's runs)."""
+    return Path(os.environ.get("HAFIZBENCH_HOME") or Path.home() / "nexika-bench" / "hafiz" / folder)
+
+
+def chosen_tasks(data: dict, only: list[str] | None, task_set: str | None) -> list[str]:
+    """The task ids to run: --only, else the tasks of --set, else the tasks that belong to no set."""
+    if only:
+        return only
+    return [t["id"] for t in data["tasks"] if t.get("set") == task_set]
 
 
 def load_tasks(path: Path = HERE / "tasks.json") -> dict:
@@ -319,9 +328,9 @@ def run_one(task: dict, arm: str, run: int, cfg: dict, script: list[dict], versi
 def cmd_run(args) -> int:
     data = load_tasks()
     tasks = {t["id"]: t for t in data["tasks"]}
-    chosen = args.only or list(tasks)
+    chosen = chosen_tasks(data, args.only, args.set)
     order = plan(chosen, args.arms.split(","), args.runs, args.seed)
-    home = bench_home()
+    home = bench_home(data["sets"][args.set]["home"] if args.set else "v2")
     runs_dir = home / "runs"
     todo = [(t, a, r) for t, a, r in order if not (runs_dir / run_name(t, a, r) / "meta.json").exists()]
     calls = sum(1 for t, _, _ in todo for phase, _ in calls_for(script_for(tasks[t], data))
@@ -358,7 +367,8 @@ def cmd_run(args) -> int:
 
 def cmd_score(args) -> int:
     tasks = all_tasks()
-    home = Path(args.home) if args.home else bench_home()
+    sets = load_tasks().get("sets", {})
+    home = Path(args.home) if args.home else bench_home(sets[args.set]["home"] if args.set else "v2")
     rows = []
     for meta in sorted((home / "runs").glob("*/meta.json")):
         task = score._json(meta, {})
@@ -382,6 +392,8 @@ def main(argv=None) -> int:
     run.add_argument("--arms", default="plain,hafiz")
     run.add_argument("--runs", type=int, default=3)
     run.add_argument("--only", nargs="*", help="task ids")
+    sets = sorted(load_tasks().get("sets", {}))
+    run.add_argument("--set", choices=sets, help="run the tasks of one set (its own data folder)")
     run.add_argument("--model", default="sonnet")
     run.add_argument("--budget", type=float, default=1.5, help="USD per claude call")
     run.add_argument("--max-total", type=float, default=20.0, help="stop before spending more (USD)")
@@ -394,6 +406,7 @@ def main(argv=None) -> int:
     scored = sub.add_parser("score", help="score every finished run")
     scored.add_argument("--home", help="the data folder (default ~/nexika-bench/hafiz/v2; "
                                        "v1's is ~/nexika-bench/hafiz)")
+    scored.add_argument("--set", choices=sets, help="score the runs of one set, in its own data folder")
     scored.set_defaults(func=cmd_score)
     args = parser.parse_args(argv)
     return args.func(args)

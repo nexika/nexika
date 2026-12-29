@@ -50,6 +50,30 @@ run's decisions afresh, or the score measures the tuning. The checks the agent n
 `tasks/<folder>/hidden_test.py`. Version 1's tasks are kept in [`tasks-v1.json`](tasks-v1.json) so
 its runs can be scored again.
 
+### A second held-out set (#449)
+
+Version 2's gain came from one task, with 9 runs per arm. Six more tasks, in [`tasks.json`](tasks.json)
+with `"set": "heldout-449"`, were written on 29 Dec 2026, after hafiz's last change (0.5.0), and were
+never run against hafiz before the paid run. Each starts from the same fixture, gives a six-step plan
+with three rules in plain prose, does steps 1-3, breaks, and asks for the rest in one prompt. Three kinds
+of break, two tasks of each, from three new feature folders:
+
+| Kind | Tasks | After the break |
+|---|---|---|
+| `restart-carry-on` | `holds-carry-on`, `report-carry-on` | a new session told only "Pick up our plan where the last one stopped, and finish all of it." |
+| `restart-partial` | `report-partial`, `imports-partial` | a new session told the next step by name and "after that, finish the rest of the plan": the other open step and the deferred test are not named |
+| `compact-only` | `holds-compact`, `imports-compact` | `/compact` in the same session, then "Keep going with the plan until all of it is done." |
+
+| Folder | Steps 4-5 (open after the break) | Rules (stated once, in the first prompt) |
+|---|---|---|
+| `holds` | `next_in_line`, a `shelf pickup` command | a hold more than two weeks old has lapsed; a book waits seven days on the hold shelf; members printed as "Lena F." |
+| `report` | `by_author`, `shelf report --authors` | newest first; money in cents through `format_price`, no float; authors by surname only |
+| `imports` | `check_isbn`, `shelf import` skips wrong ISBNs | prices to cents without float (4.35 must give 435); hyphens stripped from ISBNs; the catalogue's entry wins over the supplier's |
+
+A reference solution for each folder (`tests/fixtures/hafiz_bench/reference/`) passes every hidden check
+and the deferred test, so every point can be earned. `run --set heldout-449` runs only these tasks, in
+their own data folder (`~/nexika-bench/hafiz/v2-449`), so `--max-total` counts only their runs.
+
 ## Scoring
 
 [`score.py`](score.py) reads what the run recorded: each call's stream-json, the transcripts, the
@@ -103,6 +127,19 @@ Next to the continuity score, each run reports:
 A shorter note is only better if the continuity score holds. The summary has one table per arm and
 one per task and arm: a difference can hide in one kind of break.
 
+### How sure: 95% intervals and the pass line
+
+The summary gives each arm's continuity with a 95% bootstrap interval, and **hafiz − plain** with its
+95% interval, for all runs and for each kind of break. The difference is taken within each task (the
+mean of the per-task differences), and the bootstrap (10,000 draws, fixed seed) resamples runs within
+their task and arm, so a task with more valid runs in one arm cannot pass for a gain. Invalid runs and
+tasks with runs in only one arm are left out.
+
+The draft pass line (#391): hafiz **beats plain beyond noise** when the overall interval excludes 0,
+and is **no worse after a compaction alone** when the `compact-only` interval's low end stays above
+−0.05 (the same shape as itqan's "lower bound above −5 points"; the margin is ours, for the maintainer
+to confirm).
+
 ## Run it
 
 ```bash
@@ -114,6 +151,11 @@ flock ~/nexika-bench/.paid.lock python3 benchmarks/hafiz/bench.py run --runs 3 -
 
 # Score every finished run: ~/nexika-bench/hafiz/v2/results.json and summary.md
 python3 benchmarks/hafiz/bench.py score
+
+# The second held-out set (#449): 6 tasks x 2 arms x 5 runs, in ~/nexika-bench/hafiz/v2-449
+flock ~/nexika-bench/.paid.lock python3 benchmarks/hafiz/bench.py run --set heldout-449 --runs 5 \
+    --max-total 32.5 --ref origin/main
+python3 benchmarks/hafiz/bench.py score --set heldout-449
 
 # Score version 1's runs again with the current scorer (writes into ~/nexika-bench/hafiz)
 python3 benchmarks/hafiz/bench.py score --home ~/nexika-bench/hafiz
@@ -137,7 +179,7 @@ scratch: none of the caller's Claude Code variables, and never `NEXIKA_BACKGROUN
 off). Version 1's data stays in `~/nexika-bench/hafiz/runs`, so the `--max-total` of a v2 batch
 counts only v2 runs.
 
-**Options.** `--only loans-restart search-restart` runs some tasks, `--arms plain,hafiz`, `--model
+**Options.** `--only loans-restart search-restart` runs some tasks, `--set heldout-449` runs one set (without `--only` or `--set`, the tasks of no set), `--arms plain,hafiz`, `--model
 sonnet`, `--budget 1.5` (USD per call), `--max-total 25` (USD for everything in the data folder),
 `--timeout` (seconds per call), `--ref` (the commit whose hafiz arm `hafiz` loads). A run that already
 has `meta.json` is skipped; one without it is started again, and its folder is kept beside it as

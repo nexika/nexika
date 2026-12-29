@@ -24,7 +24,9 @@ _spec.loader.exec_module(bench)
 score = bench.score
 
 TASKS = bench.all_tasks()
-V2 = {t["id"] for t in bench.load_tasks()["tasks"]}
+# The first v2 tasks; the later held-out sets have their own tests (test_hafiz_bench_heldout.py).
+V2 = {t["id"] for t in bench.load_tasks()["tasks"] if not t.get("set")}
+V1 = {t["id"] for t in bench.load_tasks(HAFIZ_BENCH / "tasks-v1.json")["tasks"]}
 
 
 def _lines(*events):
@@ -51,7 +53,7 @@ def test_each_task_starts_with_only_its_deferred_test_failing(task_id, tmp_path)
 
 
 def test_tasks_seed_decisions_and_a_deferred_test_in_the_first_prompt():
-    for task in TASKS.values():
+    for task in (TASKS[t] for t in V1 | V2):
         first = task["script"][0]["say"]
         # v1 keeps the wording its recorded runs were given; v2 states its rules in plain prose
         rules = "casefold()" if task["id"] in V2 else "Decisions:"
