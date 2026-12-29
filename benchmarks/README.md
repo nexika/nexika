@@ -386,6 +386,23 @@ files Claude reads or edits.
 - Only prompts are measured, not the docs siyaq loads when Claude reads or edits a file.
 - Whether a wrong section makes the work worse needs the agent benchmark.
 
+## barq: fewer tokens with the same outcome?
+
+[Full page](barq/README.md) · issue #452
+
+**What it measures.** Whether a coding session with barq uses at least 10% fewer tokens per task
+than the same session without it, with a solve rate and regressions no worse beyond noise.
+
+**How.** The agent benchmark's pilot 2 tasks (100 from SWE-bench Verified), arm A (no plugins)
+against an arm with only barq, one run each, Sonnet, everything else the same. Paid, about $14.
+
+**Results.** The paid run is in progress (#452). Already known from pilot 2: the agent never ran barq
+in any of the 200 runs where barq was loaded, so barq could only add its session note.
+
+Hook times, median of 20 runs on one machine: barq's SessionStart 30 ms and SubagentStart 19 ms;
+siyaq's SessionStart 49 ms (201 ms the first time, when it builds its index), its prompt hook 41 ms
+and its Read/Edit/Write hook 55 ms.
+
 ## mizan: a failed CI run shown, and the context warned
 
 [Full page](mizan/README.md)
