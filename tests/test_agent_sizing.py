@@ -103,3 +103,27 @@ def test_plan_table_prices_each_target(capsys):
     out = capsys.readouterr().out
     assert "| +5 pts | 343 | 305 | 362 |" in out
     assert "$70" in out
+
+
+def test_blind_observe_shows_the_discordant_share_but_not_who_won(tmp_path, capsys):
+    """The interim check (#395) re-sizes the run without seeing which arm is ahead."""
+    a = _csv(tmp_path / "a.csv", [("t1", "hard", "A", 1, False, False, 0.1),
+                                  ("t2", "hard", "A", 1, True, False, 0.1),
+                                  ("t3", "hard", "A", 1, True, False, 0.1),
+                                  ("t4", "hard", "A", 1, True, False, 0.1)])
+    b = _csv(tmp_path / "b.csv", [("t1", "hard", "N", 1, True, False, 0.2),
+                                  ("t2", "hard", "N", 1, True, False, 0.2),
+                                  ("t3", "hard", "N", 1, True, False, 0.2),
+                                  ("t4", "hard", "N", 1, True, False, 0.2),
+                                  ("t1", "hard", "I", 1, True, True, 0.3),
+                                  ("t2", "hard", "I", 1, False, False, 0.3),
+                                  ("t3", "hard", "I", 1, True, False, 0.3),
+                                  ("t4", "hard", "I", 1, True, False, 0.3)])
+    sizing.main(["observe", f"{a}:A", f"{b}:N", f"{b}:I", "--blind"])
+    out = capsys.readouterr().out
+    assert "only" not in out
+    assert "resolved: 4 pairs, discordant 0.250" in out          # N vs A
+    assert "resolved: 4 pairs, discordant 0.500" in out          # I vs A
+    assert "resolved, pooled: 8 pairs, discordant 0.375" in out
+    assert "regression, pooled: 8 pairs, discordant 0.125" in out
+    assert "$0.100" in out and "$0.200" in out and "$0.300" in out

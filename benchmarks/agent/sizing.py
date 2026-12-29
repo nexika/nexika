@@ -13,7 +13,7 @@ A second run of the same task is worth less than a new task when runs of one tas
 each other. `icc` (the intra-class correlation of the paired difference) measures that: r runs
 of one task count as r / (1 + (r - 1) * icc) pairs.
 
-    sizing.py observe A.csv:A B.csv:B [--skip "<15 min fix"]
+    sizing.py observe A.csv:A B.csv:B [I.csv:I ...] [--skip "<15 min fix"] [--blind]
     sizing.py plan --psi 0.11 --gain 3 --gain 5 --pool 305 --icc 0.2 --cost 0.069 --cost 0.125
 """
 
@@ -102,14 +102,26 @@ def _side(text):
 
 
 def cmd_observe(args):
-    (path_a, arm_a), (path_b, arm_b) = _side(args.a), _side(args.b)
-    rows_a, rows_b = load(path_a, arm_a, args.skip), load(path_b, arm_b, args.skip)
-    print(f"{arm_a} ${mean_cost(rows_a):.3f} per run, {arm_b} ${mean_cost(rows_b):.3f} per run")
-    for measure in ("resolved", "regression"):
-        c = discordance(rows_a, rows_b, measure)
-        share = (c["b_only"] + c["a_only"]) / c["pairs"]
-        print(f"{measure}: {c['pairs']} pairs, {arm_b} only {c['b_only']}, {arm_a} only {c['a_only']}, "
-              f"discordant {share:.3f}")
+    """Each other arm against the baseline. --blind prints only how often the arms disagree, never
+    which way, so an interim check can re-size a run without seeing who is ahead (#395)."""
+    path_a, arm_a = _side(args.a)
+    rows_a = load(path_a, arm_a, args.skip)
+    pooled = {m: [0, 0] for m in ("resolved", "regression")}
+    print(f"{arm_a} ${mean_cost(rows_a):.3f} per run")
+    for side in args.b:
+        path_b, arm_b = _side(side)
+        rows_b = load(path_b, arm_b, args.skip)
+        print(f"{arm_b} vs {arm_a}: {arm_b} ${mean_cost(rows_b):.3f} per run")
+        for measure in ("resolved", "regression"):
+            c = discordance(rows_a, rows_b, measure)
+            share = (c["b_only"] + c["a_only"]) / c["pairs"]
+            pooled[measure][0] += c["pairs"]
+            pooled[measure][1] += c["b_only"] + c["a_only"]
+            sides = "" if args.blind else f"{arm_b} only {c['b_only']}, {arm_a} only {c['a_only']}, "
+            print(f"  {measure}: {c['pairs']} pairs, {sides}discordant {share:.3f}")
+    if len(args.b) > 1:
+        for measure, (pairs, discordant) in pooled.items():
+            print(f"{measure}, pooled: {pairs} pairs, discordant {discordant / pairs:.3f}")
 
 
 def _plan_row(label, needed, args):
@@ -136,7 +148,8 @@ def main(argv=None):
     sub = parser.add_subparsers(dest="cmd", required=True)
     obs = sub.add_parser("observe", help="discordant pairs between two arms of results.csv files")
     obs.add_argument("a", help="PATH:ARM of the baseline")
-    obs.add_argument("b", help="PATH:ARM of the other arm")
+    obs.add_argument("b", nargs="+", help="PATH:ARM of each other arm")
+    obs.add_argument("--blind", action="store_true", help="only the discordant share, not who won")
     obs.add_argument("--skip", action="append", default=[], help="difficulty to leave out")
     obs.set_defaults(func=cmd_observe)
     plan = sub.add_parser("plan", help="tasks, runs and cost for each target")
