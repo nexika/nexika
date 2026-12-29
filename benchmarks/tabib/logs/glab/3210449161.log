@@ -1,0 +1,125 @@
+tests:unit	test	2026-12-17T00:08:57.259805Z 01O ✖  internal/commands/govern/setup (1.07s) (coverage: 87.9% of statements)
+tests:unit	test	2026-12-17T00:09:00.213798Z 01O ✓  internal/commands/govern/setupprompt/check (1.26s) (coverage: 90.3% of statements)
+tests:unit	test	2026-12-17T00:09:02.335171Z 01O ✓  internal/commands/govern/setupprompt (3.923s) (coverage: 85.2% of statements)
+tests:unit	test	2026-12-17T00:14:08.517116Z 01O === FAIL: internal/commands/govern/setup TestOnlyTheCommandTreeReachesSetup (0.15s)
+tests:unit	test	2026-12-17T00:14:08.517117Z 01O     consent_test.go:33: 
+tests:unit	test	2026-12-17T00:14:08.517118Z 01O         	Error Trace:	/builds/gitlab-org/cli/internal/commands/govern/setup/consent_test.go:33
+tests:unit	test	2026-12-17T00:14:08.517119Z 01O         	Error:      	elements differ
+tests:unit	test	2026-12-17T00:14:08.517120Z 01O         	            	
+tests:unit	test	2026-12-17T00:14:08.517120Z 01O         	            	extra elements in list A:
+tests:unit	test	2026-12-17T00:14:08.697098Z 00O+section_start:1797466448:upload_artifacts_on_failure
+tests:unit	test	[0K
+tests:unit	test	2026-12-17T00:14:08.697103Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+tests:unit	test	2026-12-17T00:14:08.950729Z 01O [32;1mUploading artifacts...[0;m
+tests:unit	test	2026-12-17T00:14:09.000054Z 01E coverage-unit.txt: found 1 matching artifact files and directories[0;m 
+tests:unit	test	2026-12-17T00:14:09.763661Z 01E Uploading artifacts as "archive" to coordinator... 201 Created[0;m  correlation_id[0;m=1eb8687fca06485e9809202392fc3d10 id[0;m=19060107892 status[0;m=201 token[0;m=76_hErHQ1
+tests:unit	test	2026-12-17T00:14:09.820366Z 01O [32;1mUploading artifacts...[0;m
+tests:unit	test	2026-12-17T00:14:09.869214Z 01E coverage-unit.xml: found 1 matching artifact files and directories[0;m 
+tests:unit	test	2026-12-17T00:14:10.216273Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=034510e1302649649d97db3399f7673d id[0;m=19060107892 status[0;m=201 token[0;m=76_hErHQ1
+tests:unit	test	2026-12-17T00:14:10.324154Z 00O section_end:1797466450:upload_artifacts_on_failure
+tests:unit	test	[0K
+tests:unit	test	2026-12-17T00:14:10.324626Z 00O+section_start:1797466450:cleanup_file_variables
+tests:unit	test	[0K
+tests:unit	test	2026-12-17T00:14:10.324632Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+tests:unit	test	2026-12-17T00:14:10.654546Z 00O section_end:1797466450:cleanup_file_variables
+tests:unit	test	[0K
+tests:unit	test	2026-12-17T00:14:10.663925Z 00O [31;1mERROR: Job failed: exit code 2[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.258093Z 00O [0KRunning with gitlab-runner 19.7.0~pre.327.gdf2a8651 (df2a8651)[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.258126Z 00O [0K  on k8s.saas-linux-medium-amd64.runners-manager.gitlab.com/default j8vTLRhES, system ID: r_UMUgShmK3I2v[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.258129Z 00O [0K  UUID: 01a01aa6-2f91-7d2c-b24d-7e2d2752ac58[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.258140Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.258182Z 00O [0K[36;1mResolving secrets[0;m[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.258445Z 00O section_start:1797465668:prepare_executor
+check_docs_update	documentation	[0K
+check_docs_update	documentation	2026-12-17T00:01:08.258450Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.367283Z 00O [0KUsing Docker executor with image gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 ...[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.367341Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:df2a8651  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.7.0 )[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.367351Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:df2a8651[0;m
+check_docs_update	documentation	2026-12-17T00:01:08.368246Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:df2a8651 ...[0;m
+check_docs_update	documentation	2026-12-17T00:01:09.471553Z 00O [0KUsing docker image sha256:136c4ffb13f2d8c4c28502fea7a1c65896afc3783c425381553cb6390b1bebad for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:df2a8651 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:eb5900b8cfdef67a3e623d8966e50228e05f50ab66f20e7a45f7dc5ab343d18f ...[0;m
+check_docs_update	documentation	2026-12-17T00:01:10.879904Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:df2a8651  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.7.0 )[0;m
+check_docs_update	documentation	2026-12-17T00:01:10.879923Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:df2a8651[0;m
+check_docs_update	documentation	2026-12-17T00:01:10.881096Z 00O [0KUsing docker image sha256:136c4ffb13f2d8c4c28502fea7a1c65896afc3783c425381553cb6390b1bebad for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:df2a8651 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:eb5900b8cfdef67a3e623d8966e50228e05f50ab66f20e7a45f7dc5ab343d18f ...[0;m
+check_docs_update	documentation	2026-12-17T00:01:10.881135Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5[0;m
+check_docs_update	documentation	2026-12-17T00:01:10.881852Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+check_docs_update	documentation	2026-12-17T00:01:10.881861Z 00O [0KPulling docker image gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 ...[0;m
+check_docs_update	documentation	2026-12-17T00:01:22.793822Z 00O [0KUsing docker image sha256:6902aa6f9c1ed2f90e85d0ce2d9e5d4f0e50de1d47dc7a3b4f1c2bcb2d5f0f03 for gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golang@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb ...[0;m
+check_docs_update	documentation	2026-12-17T00:01:22.793943Z 00O section_end:1797465682:prepare_executor
+check_docs_update	documentation	[0K
+check_docs_update	documentation	2026-12-17T00:01:22.794123Z 00O+section_start:1797465682:prepare_script
+check_docs_update	documentation	2026-12-17T00:01:33.125699Z 01O [32;1mChecking cache for go-check-docs-update-9d7999dff3659817c34b01b95c7950911105d6ed-3-non_protected...[0;m
+check_docs_update	documentation	2026-12-17T00:01:33.175765Z 01E Using presigned URL for cache download            [0;m 
+check_docs_update	documentation	2026-12-17T00:01:33.243681Z 01E Selecting primary cache URL                       [0;m  alternate_modified[0;m=0001-01-01 00:00:00 +0000 UTC alternate_url[0;m=https://storage.googleapis.com/gitlab-com-runners-cache/project/34675721/go-check-docs-update-9d7999dff3659817c34b01b95c7950911105d6ed-3-non_protected primary_modified[0;m=0001-01-01 00:00:00 +0000 UTC primary_url[0;m=https://storage.googleapis.com/gitlab-com-runners-cache/project/34675721/62/628bc0d26b2380d5cc15adfd91a2d031bc59f78de834c597d6d55cd01600c371
+check_docs_update	documentation	2026-12-17T00:01:33.270474Z 01E [0;33mWARNING: file does not exist                      [0;m 
+check_docs_update	documentation	2026-12-17T00:01:33.271939Z 01O [0;33mFailed to extract cache[0;m
+check_docs_update	documentation	2026-12-17T00:01:33.382734Z 00O section_end:1797465693:restore_cache
+check_docs_update	documentation	[0K
+check_docs_update	documentation	2026-12-17T00:01:33.383860Z 00O+section_start:1797465693:step_script
+check_docs_update	documentation	[0K
+check_docs_update	documentation	2026-12-17T00:01:33.383916Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+check_docs_update	documentation	2026-12-17T00:01:33.383934Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5[0;m
+check_docs_update	documentation	2026-12-17T00:01:33.384978Z 00O [0KUsing docker image sha256:6902aa6f9c1ed2f90e85d0ce2d9e5d4f0e50de1d47dc7a3b4f1c2bcb2d5f0f03 for gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golang@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb ...[0;m
+check_docs_update	documentation	2026-12-17T00:01:33.617012Z 01O [32;1m$ make gen-docs[0;m
+check_docs_update	documentation	2026-12-17T00:01:33.627142Z 01O go run ./cmd/gen-docs/docs.go
+check_docs_update	documentation	2026-12-17T00:01:33.632393Z 01E go: downloading github.com/spf13/cobra v1.10.2
+check_docs_update	documentation	2026-12-17T00:01:33.793942Z 01E go: downloading go.yaml.in/yaml/v3 v3.0.6
+check_docs_update	documentation	2026-12-17T00:01:33.795939Z 01E go: downloading golang.org/x/sys v0.50.0
+check_docs_update	documentation	2026-12-17T00:01:33.832862Z 01E go: downloading github.com/stretchr/testify v1.12.1
+check_docs_update	documentation	2026-12-17T00:01:33.842559Z 01E go: downloading github.com/hashicorp/go-multierror v1.1.1
+check_docs_update	documentation	2026-12-17T00:01:33.851785Z 01E go: downloading charm.land/bubbletea/v2 v2.3.0
+check_docs_update	documentation	2026-12-17T00:01:33.865862Z 01E go: downloading charm.land/huh/v2 v2.0.3
+check_docs_update	documentation	2026-12-17T00:01:33.873230Z 01E go: downloading charm.land/lipgloss/v2 v2.1.1
+check_docs_update	documentation	2026-12-17T00:01:34.327259Z 01E go: downloading github.com/google/go-querystring v1.2.0
+check_docs_update	documentation	2026-12-17T00:01:34.334487Z 01E go: downloading golang.org/x/time v0.16.0
+check_docs_update	documentation	2026-12-17T00:01:34.334493Z 01E go: downloading github.com/charmbracelet/ultraviolet v0.0.0-20261204153200-39a299002c94
+check_docs_update	documentation	2026-12-17T00:01:34.340640Z 01E go: downloading github.com/muesli/cancelreader v0.2.2
+check_docs_update	documentation	2026-12-17T00:01:34.349467Z 01E go: downloading charm.land/bubbles/v2 v2.0.0
+check_docs_update	documentation	2026-12-17T00:01:34.370656Z 01E go: downloading github.com/catppuccin/go v0.3.0
+check_docs_update	documentation	2026-12-17T00:01:34.370819Z 01E go: downloading github.com/charmbracelet/x/exp/ordered v0.1.0
+check_docs_update	documentation	2026-12-17T00:01:37.122302Z 01E go: downloading sigs.k8s.io/randfill v1.0.0
+check_docs_update	documentation	2026-12-17T00:01:37.132015Z 01E go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261019180522-ce908d29299b
+check_docs_update	documentation	2026-12-17T00:01:37.138272Z 01E go: downloading golang.org/x/exp v0.0.0-20260727155853-b88d891fe743
+check_docs_update	documentation	2026-12-17T00:01:37.144522Z 01E go: downloading golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da
+check_docs_update	documentation	2026-12-17T00:01:37.156951Z 01E go: downloading github.com/andybalholm/brotli v1.2.7
+check_docs_update	documentation	2026-12-17T00:01:37.174876Z 01E go: downloading github.com/go-text/typesetting v0.3.4
+check_docs_update	documentation	2026-12-17T00:01:37.242739Z 01E go: downloading github.com/d2lang/mathjax-go v0.1.0
+check_docs_update	documentation	2026-12-17T00:01:37.294852Z 01E go: downloading github.com/gorilla/css v1.0.1
+check_docs_update	documentation	2026-12-17T00:01:37.304539Z 01E go: downloading github.com/cloudflare/circl v1.6.3
+check_docs_update	documentation	2026-12-17T00:01:37.764258Z 01E go: downloading github.com/sirupsen/logrus v1.9.3
+check_docs_update	documentation	2026-12-17T00:01:37.764640Z 01E go: downloading gopkg.in/inf.v0 v0.9.1
+check_docs_update	documentation	2026-12-17T00:01:37.766865Z 01E go: downloading k8s.io/kube-openapi v0.0.0-20260721132016-d427ff9ee9ad
+check_docs_update	documentation	2026-12-17T00:01:37.766966Z 01E go: downloading sigs.k8s.io/structured-merge-diff/v6 v6.4.2
+check_docs_update	documentation	2026-12-17T00:01:37.773299Z 01E go: downloading sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730
+check_docs_update	documentation	2026-12-17T00:01:37.781054Z 01E go: downloading github.com/aofei/backoff v1.2.0
+check_docs_update	documentation	2026-12-17T00:01:37.788242Z 01E go: downloading github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822
+check_docs_update	documentation	2026-12-17T00:01:37.803642Z 01E go: downloading github.com/go-logr/logr v1.4.4
+check_docs_update	documentation	2026-12-17T00:01:37.821790Z 01E go: downloading github.com/fxamacker/cbor/v2 v2.9.1
+check_docs_update	documentation	2026-12-17T00:01:37.823357Z 01E go: downloading github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc
+check_docs_update	documentation	2026-12-17T00:01:37.837496Z 01E go: downloading sigs.k8s.io/yaml v1.6.0
+check_docs_update	documentation	2026-12-17T00:01:37.840837Z 01E go: downloading github.com/json-iterator/go v1.1.12
+check_docs_update	documentation	2026-12-17T00:01:37.855228Z 01E go: downloading go.yaml.in/yaml/v2 v2.4.4
+check_docs_update	documentation	2026-12-17T00:01:37.855236Z 01E go: downloading github.com/x448/float16 v0.8.4
+check_docs_update	documentation	2026-12-17T00:01:37.871382Z 01E go: downloading github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee
+check_docs_update	documentation	2026-12-17T00:01:37.871422Z 01E go: downloading github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd
+check_docs_update	documentation	2026-12-17T00:03:00.978948Z 01E panic: runtime error: invalid memory address or nil pointer dereference
+check_docs_update	documentation	2026-12-17T00:03:00.978958Z 01E [signal SIGSEGV: segmentation violation code=0x1 addr=0x20 pc=0x1975be4]
+check_docs_update	documentation	2026-12-17T00:03:00.978959Z 01E 
+check_docs_update	documentation	2026-12-17T00:03:00.978960Z 01E goroutine 1 [running]:
+check_docs_update	documentation	2026-12-17T00:03:00.978961Z 01E gitlab.com/gitlab-org/cli/internal/commands/minder.governanceInAgentClient({0x0, 0x0}, {0x1af4599?, 0x105644b31808?})
+check_docs_update	documentation	2026-12-17T00:03:00.978962Z 01E 	/builds/gitlab-org/cli/internal/commands/minder/governance.go:32 +0x64
+check_docs_update	documentation	2026-12-17T00:03:00.978963Z 01E gitlab.com/gitlab-org/cli/internal/commands/minder.NewLegacyGovernCmd({0x39d28f8, 0x105644203238})
+check_docs_update	documentation	2026-12-17T00:03:00.978964Z 01E 	/builds/gitlab-org/cli/internal/commands/minder/governance.go:96 +0x74
+check_docs_update	documentation	2026-12-17T00:03:00.978964Z 01E gitlab.com/gitlab-org/cli/internal/commands.NewCmdRoot({0x39d28f8, 0x105644203238})
+check_docs_update	documentation	2026-12-17T00:03:00.978965Z 01E 	/builds/gitlab-org/cli/internal/commands/root.go:133 +0x91a
+check_docs_update	documentation	2026-12-17T00:03:00.978966Z 01E main.main()
+check_docs_update	documentation	2026-12-17T00:03:00.978966Z 01E 	/builds/gitlab-org/cli/cmd/gen-docs/docs.go:62 +0x34e
+check_docs_update	documentation	2026-12-17T00:03:00.980452Z 01E exit status 2
+check_docs_update	documentation	2026-12-17T00:03:01.232750Z 01E make: *** [Makefile:99: gen-docs] Error 1
+check_docs_update	documentation	2026-12-17T00:03:06.181722Z 00O section_end:1797465786:step_script
+check_docs_update	documentation	[0K
+check_docs_update	documentation	2026-12-17T00:03:06.183266Z 00O+section_start:1797465786:cleanup_file_variables
+check_docs_update	documentation	[0K
+check_docs_update	documentation	2026-12-17T00:03:06.183277Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+check_docs_update	documentation	2026-12-17T00:03:06.515024Z 00O section_end:1797465786:cleanup_file_variables
+check_docs_update	documentation	[0K
+check_docs_update	documentation	2026-12-17T00:03:06.524848Z 00O [31;1mERROR: Job failed: exit code 2[0;m

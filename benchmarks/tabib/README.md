@@ -1,8 +1,8 @@
 # tabib benchmark
 
 When CI fails, does tabib name the right failing test, file and line, and the right kind of failure? This benchmark
-checks tabib on 170 real failed CI runs from six public projects, each with an answer labelled by hand. It runs
-offline in under 10 seconds.
+checks tabib on 220 real failed CI runs from twelve public projects on GitHub and GitLab, each with an answer
+labelled by hand. It runs offline in under 15 seconds.
 
 ```bash
 python3 benchmarks/tabib/bench.py                  # the report as Markdown
@@ -30,6 +30,36 @@ python3 benchmarks/tabib/bench.py --save-baseline  # after adding cases, or afte
 
 Each case runs `diagnosis.triage`, tabib's own code, with its GitHub calls answered from the stored case (see
 "What offline leaves out"). No code from the projects runs, nothing is fetched and no model is called.
+
+## Unseen projects (2026-12-29, tabib 0.5.0, #448)
+
+tabib fails on projects it was never fixed against. #448 asked for at least 50 failed runs from such projects,
+labelled by hand before tabib ran on them, with a draft pass line of the right kind for at least 90% and no costly
+mistake.
+
+| Unseen set, 50 runs | Result | 95% interval | Draft pass line |
+|---|---|---|---|
+| Right kind of failure | 12 = 24.0% | 14.3–37.4% | at least 90% |
+| Right failing test, file and line | 5/47 = 10.6% | 4.6–22.6% | |
+| Cause named, runs with a known fix | 0/11 | | |
+| Costly mistakes | 1 | | 0 |
+
+| Project | Forge, language | Runs | Kind right | Failures right | What tabib misses |
+|---|---|---|---|---|---|
+| encode/httpx | GitHub, Python | 10 | 5 | 5/10 | `ruff format` diffs and coverage's `fail-under` give `unknown`; mypy is read |
+| prettier/prettier | GitHub, JS | 8 | 4 | 0/8 | vitest's failing snapshot tests and esbuild's error in `node_modules` |
+| tokio-rs/axum | GitHub, Rust | 10 | 1 | 0/10 | cargo, clippy, rustdoc and cargo-deny output: 9 runs `unknown` |
+| cli/cli | GitHub, Go | 2 | 0 | | a Copilot reviewer job's setup step: `unknown` |
+| fdroid/fdroidserver | GitLab, Python | 10 | 0 | 0/10 | unittest's `FAIL:` blocks; a test skipped for `No module named 'biplist'` is read as a missing dependency (8 runs) |
+| gitlab-org/cli | GitLab, Go | 10 | 2 | 0/9 | `go test`, golangci-lint and markdown lint: 7 runs `unknown` |
+
+The costly mistake: gitlab-org/cli 3236531301, a commit-message lint (`type may not be empty`) on the change's own
+commit, which tabib calls `infra`.
+
+Most misses are `unknown` (27 of 38), which sends the person to read the log rather than the wrong way. The
+other 11 name a wrong kind: 8 fdroidserver runs called `dependency`, 2 prettier build runs broken by a
+dependency bump called `code`, and the `infra` above. The sample is small and grouped: prettier's 8 runs are one renovate pull request, seen
+twice after a force-push, and cli/cli had a log for only 2 of its 40 newest failed runs.
 
 ## Results (2026-10-10, tabib 0.3.0 with #360, #361, #362 and #366)
 
@@ -93,6 +123,15 @@ What tabib gets wrong:
 | `cases/flypython.json` | 30 | MIT (code), CC BY 4.0 (prose) | the trial, the Validate workflow, September and October 2026 |
 | `cases/click.json` | 12 | BSD-3-Clause | 10 Oct 2026: the 12 newest failed runs with a log, none skipped |
 | `cases/express.json` | 8 | MIT | 10 Oct 2026: the 8 newest failed runs with a log; 15 newer runs had no jobs and were skipped |
+| `cases/httpx.json` | 10 | BSD-3-Clause | 29 Dec 2026, unseen: the 10 newest failed runs with a log, none skipped |
+| `cases/prettier.json` | 8 | MIT | 29 Dec 2026, unseen: the newest of 40 failed runs; 32 had no log |
+| `cases/axum.json` | 10 | MIT | 29 Dec 2026, unseen: the 10 newest failed runs with a log, none skipped |
+| `cases/ghcli.json` | 2 | MIT | 29 Dec 2026, unseen: the newest of 40 failed runs; 38 had no log |
+| `cases/fdroidserver.json` | 10 | AGPL-3.0-or-later | 29 Dec 2026, unseen (GitLab): the 10 newest failed pipelines with a log; 2 had none |
+| `cases/glab.json` | 10 | MIT | 29 Dec 2026, unseen (GitLab): the 10 newest failed pipelines with a log, none skipped |
+
+The six projects of the unseen set were chosen before any of their runs was read, for languages and forges the
+first six do not cover. Each run in `skipped` is listed in its case file with the reason.
 
 By label: code 76, dependency 37, setup 30, infra 11, unknown 8 (runs with no jobs and no log), flaky 7, matrix 1
 (as the first accepted kind). Several groups are near repeats of one cause (17 flask runs fail on the same Werkzeug
@@ -161,6 +200,19 @@ deterministic, so there is no measurement noise: a change that saves time or tok
 After a change that gets more right, or after adding cases, run `--save-baseline` and commit `baseline.json`
 with the change. Time is reported, not checked: it depends on the machine.
 
-To add cases: collect failed runs with `gh run view <id> --log-failed` and `gh run view <id> --json jobs`, label
-them by hand, redact and cut the log as above, and check that tabib's triage of the excerpt equals its triage of
-the whole log. Prefer runs from projects tabib was not tuned on, and take them newest first rather than choosing.
+To add cases, use `collect.py` (#448):
+
+```bash
+python3 benchmarks/tabib/collect.py fetch github OWNER/REPO NAME --runs 10 --raw DIR   # or: fetch gitlab GROUP/PROJECT
+python3 benchmarks/tabib/collect.py build NAME --raw DIR --labels LABELS.json --license MIT --set unseen
+```
+
+`fetch` keeps the newest failed runs that have a log, with the whole logs, outside the repo. Label every run from
+those logs before tabib runs on any of them. `build` redacts each log, cuts it as above, and drops blocks of
+lines until it is under 20 KB, keeping every line that names a failure. It keeps an excerpt only when tabib's
+triage of it equals its triage of the whole log. Prefer runs from projects tabib was not tuned on, and take them
+newest first rather than choosing.
+
+A GitLab case has `"provider": "gitlab"` and replays as a pipeline: each failed job's step is its stage, as
+tabib's forge layer reads it. The unseen set's labels were written blind to tabib: each labeller read only the
+logs, the CI files and the projects' history, and never ran or read tabib.

@@ -1,0 +1,641 @@
+fedora_latest	test	2026-12-01T16:51:19.463828Z 01E /usr/lib/python3.14/site-packages/setuptools/__init__.py:94: _DeprecatedInstaller: setuptools.installer and fetch_build_eggs are deprecated.
+fedora_latest	test	2026-12-01T16:51:19.463831Z 01E !!
+fedora_latest	test	2026-12-01T16:51:19.463832Z 01E 
+fedora_latest	test	2026-12-01T16:51:34.959896Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:51:34.959898Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver/build.py", line 1277, in main
+fedora_latest	test	2026-12-01T16:51:34.959899Z 01E     used_key = [secret]
+fedora_latest	test	2026-12-01T16:51:34.971996Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:51:34.971999Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver/build.py", line 1277, in main
+fedora_latest	test	2026-12-01T16:51:34.971999Z 01E     used_key = [secret]
+fedora_latest	test	2026-12-01T16:51:41.963440Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_no_scm/tmpug290o0p
+fedora_latest	test	2026-12-01T16:51:41.962102Z 01E test_get_source_date_epoch_no_scm (tests.test_common.CommonTest.test_get_source_date_epoch_no_scm) ... ok
+fedora_latest	test	2026-12-01T16:51:41.963461Z 01E test_get_source_date_epoch_not_git (tests.test_common.CommonTest.test_get_source_date_epoch_not_git)
+fedora_latest	test	2026-12-01T16:51:41.980846Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmppn8omfye/build/com.example
+fedora_latest	test	2026-12-01T16:51:41.980921Z 01O sys.platform='linux', git_executable='git'
+fedora_latest	test	2026-12-01T16:51:41.981621Z 01O Popen(['git', 'log', '-n1', '--pretty=%ct', '--', 'metadata/com.example.yml'], cwd=/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmppn8omfye, stdin=None, shell=False, universal_newlines=False)
+fedora_latest	test	2026-12-01T16:51:48.231967Z 01O NoSuchPathError: build/com.example.noscm
+fedora_latest	test	2026-12-01T16:51:48.231398Z 01E Test SOURCE_DATE_EPOCH in FDroidPopen when build_dir has no git/scm repo. ... ok
+fedora_latest	test	2026-12-01T16:51:48.233052Z 01O skip deploying full build logs: not enabled in config
+fedora_latest	test	2026-12-01T16:51:53.374307Z 01E test_signjar (tests.test_common.CommonTest.test_signjar) ... /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/signindex/testy.jar'>
+fedora_latest	test	2026-12-01T16:51:54.081581Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+fedora_latest	test	2026-12-01T16:51:54.081583Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T16:51:54.081584Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpa8etvxua/testy.jar'>
+fedora_latest	test	2026-12-01T16:51:54.081586Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+fedora_latest	test	2026-12-01T16:51:54.081633Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T16:51:54.785617Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/signindex/guardianproject.jar'>
+fedora_latest	test	2026-12-01T16:51:54.785623Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+fedora_latest	test	2026-12-01T16:51:54.785625Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T16:51:54.785626Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpa8etvxua/guardianproject.jar'>
+fedora_latest	test	2026-12-01T16:51:54.785628Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+fedora_latest	test	2026-12-01T16:51:54.785629Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T16:51:57.927936Z 01E test_verify_apks (tests.test_common.CommonTest.test_verify_apks) ... /usr/lib64/python3.14/zipfile/__init__.py:1755: UserWarning: Duplicate name: 'META-INF/MANIFEST.MF'
+fedora_latest	test	2026-12-01T16:51:58.924371Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+fedora_latest	test	2026-12-01T16:51:58.924384Z 01E /usr/lib64/python3.14/zipfile/__init__.py:1755: UserWarning: Duplicate name: 'META-INF/CERT.SF'
+fedora_latest	test	2026-12-01T16:51:58.924385Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+fedora_latest	test	2026-12-01T16:51:58.924836Z 01E /usr/lib64/python3.14/zipfile/__init__.py:1755: UserWarning: Duplicate name: 'META-INF/CERT.RSA'
+fedora_latest	test	2026-12-01T16:51:58.924847Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+fedora_latest	test	2026-12-01T16:51:59.013058Z 01E DOES NOT VERIFY
+fedora_latest	test	2026-12-01T16:53:21.054961Z 01E fdroid build: error: option all: If you really want to build all the apps, use --all
+fedora_latest	test	2026-12-01T16:53:21.313526Z 01E 2026-12-01 16:53:21,312 INFO: Using /builds/fdroid/fdroidserver/android-sdk/build-tools/30.0.0/apksigner 
+fedora_latest	test	2026-12-01T16:53:21.314709Z 01E 2026-12-01 16:53:21,314 CRITICAL: Specify project url.
+fedora_latest	test	2026-12-01T16:53:44.051053Z 01E /usr/lib64/python3.14/unittest/case.py:615: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=1, proto=0, laddr=('127.0.0.1', 43111)>
+fedora_latest	test	2026-12-01T16:53:44.051059Z 01E   result = method()
+fedora_latest	test	2026-12-01T16:53:44.051061Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T16:54:11.526826Z 01E keytool error: java.lang.Exception: Alias <d0299f24> does not exist
+fedora_latest	test	2026-12-01T16:54:11.627527Z 01E 2026-12-01 16:54:11,626 INFO: Key does not exist - generating...
+fedora_latest	test	2026-12-01T16:54:11.627536Z 01E 2026-12-01 16:54:11,626 DEBUG: > /usr/lib/jvm/java-21-openjdk/bin/keytool -genkey -keystore /builds/fdroid/fdroidserver/.testfiles/tests.test_integration.IntegrationTest.test_run_process_when_building_and_signing_are_on_separate_machines/tmpo97oa1kh/fdroid/keystore.jks -alias d0299f24 -keyalg RSA -keysize 2048 -validity 10000 -storepass:[secret] FDROID_KEY_STORE_PASS -dname CN=Birdman, OU=Cell, O=Alcatraz, L=Alcatraz, S=California, C=US -keypass:[secret] FDROID_KEY_PASS
+fedora_latest	test	2026-12-01T16:55:51.684417Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:55:51.685096Z 01E   File "/home/testuser/.local/bin/fdroid", line 8, in <module>
+fedora_latest	test	2026-12-01T16:55:51.685098Z 01E     sys.exit(main())
+fedora_latest	test	2026-12-01T16:55:51.685158Z 01E fdroidserver.exception.FDroidException: This command requires a signing key, you can create one using: fdroid update --create-key
+fedora_latest	test	2026-12-01T16:55:51.940859Z 01E 2026-12-01 16:55:51,940 DEBUG: Reading 'config.yml'
+fedora_latest	test	2026-12-01T16:55:51.943096Z 01E 2026-12-01 16:55:51,942 INFO: Using /builds/fdroid/fdroidserver/android-sdk/build-tools/30.0.0/apksigner 
+fedora_latest	test	2026-12-01T16:55:51.943140Z 01E 2026-12-01 16:55:51,942 WARNING: unsafe permissions on 'config.yml' (should be 0600)!
+fedora_latest	test	2026-12-01T16:55:51.943664Z 01E 2026-12-01 16:55:51,943 DEBUG: skip deploying full build logs: not enabled in config
+fedora_latest	test	2026-12-01T16:55:51.943687Z 01E 2026-12-01 16:55:51,943 WARNING: repo_icon "icon.png" does not exist in "repo/icons/"! Check "config.yml".
+fedora_latest	test	2026-12-01T16:55:51.945565Z 01E 2026-12-01 16:55:51,945 DEBUG: skip deploying full build logs: not enabled in config
+fedora_latest	test	2026-12-01T16:55:51.946196Z 01E 2026-12-01 16:55:51,945 DEBUG: skip deploying full build logs: not enabled in config
+fedora_latest	test	2026-12-01T16:55:51.946480Z 01E 2026-12-01 16:55:51,946 DEBUG: Reading urzip.apk from cache
+fedora_latest	test	2026-12-01T16:55:52.353120Z 01O FETCHER: <class 'fdroidserver.fetch_metadata.TripleT1MetadataFetcher'>
+fedora_latest	test	2026-12-01T16:55:52.353121Z 01O FETCHER: <class 'fdroidserver.fetch_metadata.TripleTMetadataFetcher'>
+fedora_latest	test	2026-12-01T16:55:52.353122Z 01O FETCHER: <class 'fdroidserver.fetch_metadata.VendoredMetadataFetcher'>
+fedora_latest	test	2026-12-01T16:55:52.354755Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:55:52.355489Z 01E   File "/home/testuser/.local/bin/fdroid", line 8, in <module>
+fedora_latest	test	2026-12-01T16:55:52.355492Z 01E     sys.exit(main())
+fedora_latest	test	2026-12-01T16:55:52.355493Z 01E              ~~~~^^
+fedora_latest	test	2026-12-01T16:55:52.355532Z 01E     pubkey, repo_pubkey_fingerprint = extract_pubkey()
+fedora_latest	test	2026-12-01T16:55:52.355533Z 01E                                       ~~~~~~~~~~~~~~^^
+fedora_latest	test	2026-12-01T16:55:52.355533Z 01E   File "/home/testuser/.local/lib/python3.14/site-packages/fdroidserver/index.py", line 1623, in extract_pubkey
+fedora_latest	test	2026-12-01T16:55:52.355534Z 01E     raise FDroidException(msg)
+fedora_latest	test	2026-12-01T16:55:52.355535Z 01E fdroidserver.exception.FDroidException: Failed to get repo pubkey!
+fedora_latest	test	2026-12-01T16:55:52.394030Z 01E ok
+fedora_latest	test	2026-12-01T16:55:52.603861Z 01O 
+fedora_latest	test	2026-12-01T16:55:52.603869Z 01O Built repo based in "/builds/fdroid/fdroidserver/.testfiles/tests.test_integration.IntegrationTest.test_setup_new_repo_from_scratch_using_android_home_env_var_putting_apks_in_repo_first/tmp672fa3_e/fdroid" with this config:
+fedora_latest	test	2026-12-01T16:55:52.837228Z 01E 2026-12-01 16:55:52,836 DEBUG: Processing SpeedoMeterApp.main_1.apk
+fedora_latest	test	2026-12-01T16:55:52.888249Z 01E 2026-12-01 16:55:52,887 DEBUG: Using JAR Signature
+fedora_latest	test	2026-12-01T16:56:20.972264Z 01E test_main_empty_build_dir (tests.test_make_source_tarball.MakeSourceTarball_main.test_main_empty_build_dir) ... /builds/fdroid/fdroidserver/tests/test_make_source_tarball.py:83: ResourceWarning: unclosed GzipFile
+fedora_latest	test	2026-12-01T16:56:20.973576Z 01E   with self.assertRaises(SystemExit):
+fedora_latest	test	2026-12-01T16:56:20.973577Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T16:56:20.973959Z 01E test_main_no_build_dir (tests.test_make_source_tarball.MakeSourceTarball_main.test_main_no_build_dir) ... /builds/fdroid/fdroidserver/tests/test_make_source_tarball.py:78: ResourceWarning: unclosed GzipFile
+fedora_latest	test	2026-12-01T16:56:20.975292Z 01E   with self.assertRaises(SystemExit):
+fedora_latest	test	2026-12-01T16:56:20.975293Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T16:56:55.707513Z 01O FETCHER: <class 'fdroidserver.fetch_metadata.VendoredMetadataFetcher'>
+fedora_latest	test	2026-12-01T16:56:57.420315Z 01E ok
+fedora_latest	test	2026-12-01T16:56:57.420328Z 01E test_podman (tests.test_up.Up_main.test_podman) ... skipped 'Requires podman and podman-py to run.'
+fedora_latest	test	2026-12-01T16:56:57.420329Z 01E test_vagrant (tests.test_up.Up_main.test_vagrant) ... /builds/fdroid/fdroidserver/fdroidserver/up.py:175: DeprecationWarning: 'count' is passed as positional argument
+fedora_latest	test	2026-12-01T16:56:57.422035Z 01E   re.sub(r'([KMGT])B$', r'\1iB', str(memory), re.IGNORECASE)
+fedora_latest	test	2026-12-01T16:56:57.422656Z 01E ok
+fedora_latest	test	2026-12-01T16:56:57.422659Z 01E test_get_virt_cpus_opt_default (tests.test_up.Up_options.test_get_virt_cpus_opt_default) ... ok
+fedora_latest	test	2026-12-01T16:57:14.751707Z 01E test_parse_ipa (tests.test_update.TestParseIpa.test_parse_ipa) ... skipped "No module named 'biplist'"
+fedora_latest	test	2026-12-01T16:57:14.752005Z 01E test_scan_repo_for_ipas_no_cache (tests.test_update.TestScanRepoForIpas.test_scan_repo_for_ipas_no_cache) ... ok
+fedora_latest	test	2026-12-01T16:57:14.754364Z 01E test_version_string_to_int (tests.test_update.TestUpdateVersionStringToInt.test_version_string_to_int) ... ok
+fedora_latest	test	2026-12-01T16:57:14.754373Z 01E test_version_string_to_int_value_errors (tests.test_update.TestUpdateVersionStringToInt.test_version_string_to_int_value_errors) ... ok
+fedora_latest	test	2026-12-01T16:57:14.754378Z 01E test_allowed_keys_correct (tests.test_update.TestUpdateWithAllowedApkSigningKeys.test_allowed_keys_correct)
+fedora_latest	test	2026-12-01T16:57:17.819452Z 01O FETCHER: <class 'fdroidserver.fetch_metadata.RepoMetadataFetcher'>
+fedora_latest	test	2026-12-01T16:58:03.272540Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.272541Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 80, in test_fastlane
+fedora_latest	test	2026-12-01T16:58:03.272543Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest")
+fedora_latest	test	2026-12-01T16:58:03.272547Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.272548Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.272548Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.272552Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.272553Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 121, in test_internal
+fedora_latest	test	2026-12-01T16:58:03.272555Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest1")
+fedora_latest	test	2026-12-01T16:58:03.272557Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.272558Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.272559Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.272738Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.272739Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 149, in test_triple_t
+fedora_latest	test	2026-12-01T16:58:03.272742Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest")
+fedora_latest	test	2026-12-01T16:58:03.272744Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.272746Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.272746Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.272751Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.272752Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 182, in test_triple_t1
+fedora_latest	test	2026-12-01T16:58:03.272851Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest")
+fedora_latest	test	2026-12-01T16:58:03.272854Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.272855Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.272856Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.272860Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.272861Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 135, in test_vendor
+fedora_latest	test	2026-12-01T16:58:03.272862Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest1")
+fedora_latest	test	2026-12-01T16:58:03.272865Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.272866Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.272867Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.272886Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.272887Z 01E   File "/builds/fdroid/fdroidserver/tests/test_index.py", line 981, in test_package_metadata
+fedora_latest	test	2026-12-01T16:58:03.272888Z 01E     os.path.getsize(f'repo/{appid}/en-US/featureGraphic.png'),
+fedora_latest	test	2026-12-01T16:58:03.272891Z 01E FileNotFoundError: [Errno 2] No such file or directory: 'repo/info.guardianproject.urzip/en-US/featureGraphic.png'
+fedora_latest	test	2026-12-01T16:58:03.272892Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.272893Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.272911Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.272912Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 380, in test_fastlane_with_multi_level_subdir
+fedora_latest	test	2026-12-01T16:58:03.272914Z 01E     self.assertEqual(first_value, apps[app.id]['localized']['en-US']['name'])
+fedora_latest	test	2026-12-01T16:58:03.272916Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.272917Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.272918Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.272930Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.272931Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 355, in test_fastlane_with_schildichat
+fedora_latest	test	2026-12-01T16:58:03.272933Z 01E     self.assertEqual(right_value, apps[app.id]['localized']['en-US']['name'])
+fedora_latest	test	2026-12-01T16:58:03.272936Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.272937Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.272937Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.272958Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.272959Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 270, in test_fastlane_with_subdir
+fedora_latest	test	2026-12-01T16:58:03.272961Z 01E     self.assertEqual(first_value, apps[app.id]['localized']['en-US']['name'])
+fedora_latest	test	2026-12-01T16:58:03.272963Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.272964Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273038Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.273076Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273077Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 312, in test_fastlane_with_subdir_images_and_changelogs
+fedora_latest	test	2026-12-01T16:58:03.273079Z 01E     self.assertEqual('title', apps[app.id]['localized']['en-US']['name'])
+fedora_latest	test	2026-12-01T16:58:03.273082Z 01E KeyError: 'name'
+fedora_latest	test	2026-12-01T16:58:03.273083Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273084Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.273090Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273091Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 232, in test_insert_fastlane_default_txt_changelog
+fedora_latest	test	2026-12-01T16:58:03.273092Z 01E     self.assertEqual('default', apps[app.id]['localized']['en-US']['whatsNew'])
+fedora_latest	test	2026-12-01T16:58:03.273094Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.273095Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273095Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.273309Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273311Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 605, in test_insert_triple_t_2_metadata
+fedora_latest	test	2026-12-01T16:58:03.273313Z 01E     self.assertEqual('android@piwigo.org', app['authorEmail'])
+fedora_latest	test	2026-12-01T16:58:03.273315Z 01E KeyError: 'authorEmail'
+fedora_latest	test	2026-12-01T16:58:03.273316Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273317Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.273321Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273322Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 644, in test_insert_triple_t_anysoftkeyboard
+fedora_latest	test	2026-12-01T16:58:03.273324Z 01E     self.assertEqual(app['localized']['en-US']['name'], name)
+fedora_latest	test	2026-12-01T16:58:03.273341Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.273342Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273343Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.273347Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273348Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 684, in test_insert_triple_t_flutter
+fedora_latest	test	2026-12-01T16:58:03.273350Z 01E     self.assertEqual(app['authorWebSite'], 'https://emersion.fr')
+fedora_latest	test	2026-12-01T16:58:03.273352Z 01E KeyError: 'authorWebSite'
+fedora_latest	test	2026-12-01T16:58:03.273354Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273359Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.273451Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273453Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 666, in test_insert_triple_t_multiple_metadata
+fedora_latest	test	2026-12-01T16:58:03.273455Z 01E     self.assertEqual(app['localized']['en-US']['name'], names[p])
+fedora_latest	test	2026-12-01T16:58:03.273458Z 01E KeyError: 'localized'
+fedora_latest	test	2026-12-01T16:58:03.273459Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273459Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.273461Z 01E FAIL: test_copy_ios_screenshots_to_repo (tests.test_fetch_metadata.IosFastlaneMetadataFetcherTest2.test_copy_ios_screenshots_to_repo)
+fedora_latest	test	2026-12-01T16:58:03.273463Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T16:58:03.273464Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273465Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 465, in test_copy_ios_screenshots_to_repo
+fedora_latest	test	2026-12-01T16:58:03.273467Z 01E     self.assertListEqual(
+fedora_latest	test	2026-12-01T16:58:03.273475Z 01E AssertionError: Lists differ: [] != [call(PosixPath('build/org.fake/fastlane/s[643 chars]g'))]
+fedora_latest	test	2026-12-01T16:58:03.273477Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273478Z 01E Second list contains 4 additional elements.
+fedora_latest	test	2026-12-01T16:58:03.273504Z 01E FAIL: test_whatsnew_from_fastlane_without_cvc_set (tests.test_integration.IntegrationTest.test_whatsnew_from_fastlane_without_cvc_set)
+fedora_latest	test	2026-12-01T16:58:03.273506Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T16:58:03.273540Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273542Z 01E   File "/builds/fdroid/fdroidserver/tests/test_integration.py", line 836, in test_whatsnew_from_fastlane_without_cvc_set
+fedora_latest	test	2026-12-01T16:58:03.273544Z 01E     self.assertIn("whatsnew test", index_v1_json)
+fedora_latest	test	2026-12-01T16:58:03.273546Z 01E AssertionError: 'whatsnew test' not found in '{\n  "repo": {\n    "timestamp": 1796144179532,\n    "version": 30000,\n    "name": "My First F-Droid Repo Demo",\n    "icon": "icon.png",\n    "address": "https://example.com/fdroid/repo",\n    "description": "This is a repository of apps to be used with F-Droid. Applications in this repository are either official binaries built by the original application developers, or are binaries built from source by the admin of f-droid.org using the tools on https://gitlab.com/fdroid."\n  },\n  "requests": {\n    "install": [],\n    "uninstall": []\n  },\n  "apps": [\n    {\n      "antiFeatures": [\n        "NoSourceSince",\n        "NonFreeNet"\n      ],\n      "categories": [\n        "Multimedia",\n        "Security",\n        "Time"\n      ],\n      "suggestedVersionCode": "6",\n      "description": "Activates silent mode during calendar events.",\n      "issueTracker": "https://github.com/miguelvps/PoliteDroid/issues",\n      "license": "GPL-3.0-only",\n      "sourceCode": "https://github.com/miguelvps/PoliteDroid",\n      "summary": "Calendar tool",\n      "added": 1796144179251,\n      "icon": "com.politedroid.6.png",\n      "packageName": "com.politedroid",\n      "lastUpdated": 1796144179251,\n      "localized": {\n        "en-US": {\n          "name": "Polite Droid"\n        }\n      }\n    }\n  ],\n  "packages": {\n    "com.politedroid": [\n      {\n        "added": 1796144179251,\n        "antiFeatures": [\n          "KnownVuln",\n          "NonFreeAssets"\n        ],\n        "apkName": "com.politedroid_6.apk",\n        "hash": "70c2f776a2bac38a58a7d521f96ee0414c6f0fb1de973c3ca8b10862a009247d",\n        "hashType": "sha256",\n        "minSdkVersion": 14,\n        "packageName": "com.politedroid",\n        "sig": "b4964fd759edaa54e65bb476d0276880",\n        "signer": "32a23624c201b949f085996ba5ed53d40f703aca4989476949cae891022e0ed6",\n        "size": 16578,\n        "targetSdkVersion": 21,\n        "uses-permission": [\n          [\n            "android.permission.READ_CALENDAR",\n            null\n          ],\n          [\n            "android.permission.RECEIVE_BOOT_COMPLETED",\n            null\n          ]\n        ],\n        "versionCode": 6,\n        "versionName": "1.5"\n      }\n    ]\n  }\n}'
+fedora_latest	test	2026-12-01T16:58:03.273566Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273567Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.273568Z 01E FAIL: test_config_yml_bad_value_for_all_keys (tests.test_lint.ConfigYmlTest.test_config_yml_bad_value_for_all_keys)
+fedora_latest	test	2026-12-01T16:58:03.273570Z 01E Check all config keys with a bad value.
+fedora_latest	test	2026-12-01T16:58:03.273571Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T16:58:03.273590Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273591Z 01E   File "/usr/lib64/python3.14/unittest/mock.py", line 1439, in patched
+fedora_latest	test	2026-12-01T16:58:03.273592Z 01E     return func(*newargs, **newkeywargs)
+fedora_latest	test	2026-12-01T16:58:03.273613Z 01E AssertionError: True is not false : fetch_metadata_from_repo should fail on value of "false"
+fedora_latest	test	2026-12-01T16:58:03.273614Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.273615Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.273626Z 01E FAIL: test_insert_missing_app_names_from_apks_from_repo (tests.test_update.UpdateTest.test_insert_missing_app_names_from_apks_from_repo)
+fedora_latest	test	2026-12-01T16:58:03.273628Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T16:58:03.273629Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273630Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 518, in test_insert_missing_app_names_from_apks_from_repo
+fedora_latest	test	2026-12-01T16:58:03.273631Z 01E     self.assertEqual('title',
+fedora_latest	test	2026-12-01T16:58:03.273636Z 01E AssertionError: 'title' != 'urzip-πÇÇπÇÇ现代汉语通用字-български-عربي1234'
+fedora_latest	test	2026-12-01T16:58:03.273639Z 01E - title
+fedora_latest	test	2026-12-01T16:58:03.273639Z 01E + urzip-πÇÇπÇÇ现代汉语通用字-български-عربي1234
+fedora_latest	test	2026-12-01T16:58:03.273653Z 01E FAIL: test_insert_store_metadata (tests.test_update.UpdateTest.test_insert_store_metadata)
+fedora_latest	test	2026-12-01T16:58:03.273659Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T16:58:03.273661Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.273662Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 153, in test_insert_store_metadata
+fedora_latest	test	2026-12-01T16:58:03.273663Z 01E     self.assertTrue(
+fedora_latest	test	2026-12-01T16:58:03.273672Z 01E AssertionError: False is not true
+fedora_latest	test	2026-12-01T16:58:03.274229Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.274230Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.274232Z 01E FAIL: test_insert_triple_t_1_graphics (tests.test_update.UpdateTest.test_insert_triple_t_1_graphics)
+fedora_latest	test	2026-12-01T16:58:03.274234Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T16:58:03.274235Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.274236Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 586, in test_insert_triple_t_1_graphics
+fedora_latest	test	2026-12-01T16:58:03.274238Z 01E     self.assertTrue(os.path.exists(os.path.join('en-US', 'icon.png')))
+fedora_latest	test	2026-12-01T16:58:03.274240Z 01E AssertionError: False is not true
+fedora_latest	test	2026-12-01T16:58:03.274241Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.274242Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.274244Z 01E FAIL: test_insert_triple_t_symlink_within_checkout (tests.test_update.UpdateTest.test_insert_triple_t_symlink_within_checkout)
+fedora_latest	test	2026-12-01T16:58:03.274263Z 01E A listings dir symlinked inside the checkout is still read.
+fedora_latest	test	2026-12-01T16:58:03.274264Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T16:58:03.274265Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.274267Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 718, in test_insert_triple_t_symlink_within_checkout
+fedora_latest	test	2026-12-01T16:58:03.274268Z 01E     self.assertEqual(self._copy_triple_t(packageName).get('description'),
+fedora_latest	test	2026-12-01T16:58:03.274273Z 01E AssertionError: None != 'good description'
+fedora_latest	test	2026-12-01T16:58:03.274274Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.274275Z 01E ======================================================================
+fedora_latest	test	2026-12-01T16:58:03.274276Z 01E FAIL: test_name_title_scraping (tests.test_update.UpdateTest.test_name_title_scraping)
+fedora_latest	test	2026-12-01T16:58:03.274278Z 01E metadata file --> fdroiddata localized files --> fastlane/triple-t in app source --> APK
+fedora_latest	test	2026-12-01T16:58:03.274279Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T16:58:03.274281Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T16:58:03.274282Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 410, in test_name_title_scraping
+fedora_latest	test	2026-12-01T16:58:03.274284Z 01E     self.assertTrue('localized' in app)
+fedora_latest	test	2026-12-01T16:58:03.274286Z 01E AssertionError: False is not true
+fedora_latest	test	2026-12-01T16:58:03.274287Z 01E 
+fedora_latest	test	2026-12-01T16:58:03.274288Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T16:58:03.274291Z 01E FAILED (failures=8, errors=15, skipped=68)
+fedora_latest	test	2026-12-01T16:58:03.662044Z 00O section_end:1796144283:step_script
+fedora_latest	test	[0K
+ubuntu_jammy_pip	test	2026-12-01T16:49:40.632286Z 01E /builds/fdroid/fdroidserver/sdist-env/lib/python3.10/site-packages/setuptools/installer.py:27: SetuptoolsDeprecationWarning: setuptools.installer is deprecated. Requirements should be satisfied by a PEP 517 installer.
+ubuntu_jammy_pip	test	2026-12-01T16:49:40.632310Z 01E   warnings.warn(
+ubuntu_jammy_pip	test	2026-12-01T16:49:40.633553Z 01E WARNING: The wheel package is not available.
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.229084Z 01E Test if `fdroid build` detects installed NDKs and auto-installs when missing ... /usr/local/lib/python3.10/dist-packages/sdkmanager.py:50: DeprecationWarning: The distutils package is deprecated and slated for removal in Python 3.12. Use setuptools or check PEP 632 for potential alternatives
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.230352Z 01E   from distutils.version import LooseVersion
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.232769Z 01O now run `fdroid build --onserver`
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.370483Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.370485Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/fdroidserver/build.py", line 1277, in main
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.370486Z 01E     used_key = [secret]
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.370496Z 01E ValueError: End of central directory record (EOCD) signature not found
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.370497Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.370848Z 01E DEBUG:root:skip deploying full build logs: not enabled in config
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.384194Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.384196Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/fdroidserver/build.py", line 1277, in main
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.384197Z 01E     used_key = [secret]
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.384207Z 01E ValueError: End of central directory record (EOCD) signature not found
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.384208Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:50:14.384611Z 01E DEBUG:root:skip deploying full build logs: not enabled in config
+ubuntu_jammy_pip	test	2026-12-01T16:50:22.731678Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_no_scm/tmp087caeod
+ubuntu_jammy_pip	test	2026-12-01T16:50:22.732247Z 01O Popen(['git', 'init'], cwd=/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmpc1aq58wt, stdin=None, shell=False, universal_newlines=False)
+ubuntu_jammy_pip	test	2026-12-01T16:50:22.737148Z 01O sys.platform='linux', git_executable='git'
+ubuntu_jammy_pip	test	2026-12-01T16:50:22.751029Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmpc1aq58wt/build/com.example
+ubuntu_jammy_pip	test	2026-12-01T16:50:22.751051Z 01O sys.platform='linux', git_executable='git'
+ubuntu_jammy_pip	test	2026-12-01T16:50:22.751814Z 01O Popen(['git', 'log', '-n1', '--pretty=%ct', '--', 'metadata/com.example.yml'], cwd=/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmpc1aq58wt, stdin=None, shell=False, universal_newlines=False)
+ubuntu_jammy_pip	test	2026-12-01T16:50:27.162084Z 01O NoSuchPathError: build/com.example.noscm
+ubuntu_jammy_pip	test	2026-12-01T16:50:27.160578Z 01E Test SOURCE_DATE_EPOCH in FDroidPopen when build_dir has no git/scm repo. ... ok
+ubuntu_jammy_pip	test	2026-12-01T16:50:27.163431Z 01O skip deploying full build logs: not enabled in config
+ubuntu_jammy_pip	test	2026-12-01T16:50:32.384488Z 01E test_signjar (tests.test_common.CommonTest) ... /builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/signindex/testy.jar'>
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.100995Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.100997Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.100998Z 01E /builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpcz8lfsyg/testy.jar'>
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.100999Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.101000Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.708539Z 01E /builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/signindex/guardianproject.jar'>
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.708544Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.708545Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.708546Z 01E /builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpcz8lfsyg/guardianproject.jar'>
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.708547Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+ubuntu_jammy_pip	test	2026-12-01T16:50:33.708548Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ubuntu_jammy_pip	test	2026-12-01T16:50:37.178729Z 01E test_verify_apks (tests.test_common.CommonTest) ... /usr/lib/python3.10/zipfile.py:1541: UserWarning: Duplicate name: 'META-INF/MANIFEST.MF'
+ubuntu_jammy_pip	test	2026-12-01T16:50:38.321822Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+ubuntu_jammy_pip	test	2026-12-01T16:50:38.322227Z 01E /usr/lib/python3.10/zipfile.py:1541: UserWarning: Duplicate name: 'META-INF/CERT.SF'
+ubuntu_jammy_pip	test	2026-12-01T16:50:38.322229Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+ubuntu_jammy_pip	test	2026-12-01T16:50:38.322524Z 01E /usr/lib/python3.10/zipfile.py:1541: UserWarning: Duplicate name: 'META-INF/CERT.RSA'
+ubuntu_jammy_pip	test	2026-12-01T16:50:38.322525Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+ubuntu_jammy_pip	test	2026-12-01T16:50:38.487747Z 01E DOES NOT VERIFY
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136908Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136908Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_index.py", line 981, in test_package_metadata
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136909Z 01E     os.path.getsize(f'repo/{appid}/en-US/featureGraphic.png'),
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136911Z 01E FileNotFoundError: [Errno 2] No such file or directory: 'repo/info.guardianproject.urzip/en-US/featureGraphic.png'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136912Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136912Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136915Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136916Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 380, in test_fastlane_with_multi_level_subdir
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136917Z 01E     self.assertEqual(first_value, apps[app.id]['localized']['en-US']['name'])
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136917Z 01E KeyError: 'localized'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136918Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136918Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136973Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136973Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 355, in test_fastlane_with_schildichat
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136974Z 01E     self.assertEqual(right_value, apps[app.id]['localized']['en-US']['name'])
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136975Z 01E KeyError: 'localized'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136976Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136976Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136978Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.136979Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 270, in test_fastlane_with_subdir
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137006Z 01E     self.assertEqual(first_value, apps[app.id]['localized']['en-US']['name'])
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137007Z 01E KeyError: 'localized'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137007Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137008Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137017Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137018Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 312, in test_fastlane_with_subdir_images_and_changelogs
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137019Z 01E     self.assertEqual('title', apps[app.id]['localized']['en-US']['name'])
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137019Z 01E KeyError: 'name'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137020Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137020Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137032Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137033Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 232, in test_insert_fastlane_default_txt_changelog
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137034Z 01E     self.assertEqual('default', apps[app.id]['localized']['en-US']['whatsNew'])
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137034Z 01E KeyError: 'localized'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137035Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137035Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137037Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137038Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 605, in test_insert_triple_t_2_metadata
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137038Z 01E     self.assertEqual('android@piwigo.org', app['authorEmail'])
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137039Z 01E KeyError: 'authorEmail'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137040Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137040Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137050Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137051Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 644, in test_insert_triple_t_anysoftkeyboard
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137052Z 01E     self.assertEqual(app['localized']['en-US']['name'], name)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137052Z 01E KeyError: 'localized'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137053Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137053Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137055Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137056Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 684, in test_insert_triple_t_flutter
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137057Z 01E     self.assertEqual(app['authorWebSite'], 'https://emersion.fr')
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137057Z 01E KeyError: 'authorWebSite'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137092Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137092Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137103Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137103Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 666, in test_insert_triple_t_multiple_metadata
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137104Z 01E     self.assertEqual(app['localized']['en-US']['name'], names[p])
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137105Z 01E KeyError: 'localized'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137105Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137111Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137112Z 01E FAIL: test_config_yml_bad_value_for_all_keys (tests.test_lint.ConfigYmlTest)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137113Z 01E Check all config keys with a bad value.
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137181Z 01E ----------------------------------------------------------------------
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137182Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137183Z 01E   File "/usr/lib/python3.10/unittest/mock.py", line 1379, in patched
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137184Z 01E     return func(*newargs, **newkeywargs)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137186Z 01E AssertionError: True is not false : fetch_metadata_from_repo should fail on value of "false"
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137186Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137215Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137216Z 01E FAIL: test_insert_missing_app_names_from_apks_from_repo (tests.test_update.UpdateTest)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137216Z 01E ----------------------------------------------------------------------
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137238Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137239Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 518, in test_insert_missing_app_names_from_apks_from_repo
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137240Z 01E     self.assertEqual('title',
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137240Z 01E AssertionError: 'title' != 'urzip-πÇÇπÇÇ现代汉语通用字-български-عربي1234'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137241Z 01E - title
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137242Z 01E + urzip-πÇÇπÇÇ现代汉语通用字-български-عربي1234
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137282Z 01E FAIL: test_insert_store_metadata (tests.test_update.UpdateTest)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137283Z 01E ----------------------------------------------------------------------
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137283Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137284Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 153, in test_insert_store_metadata
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137285Z 01E     self.assertTrue(
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137285Z 01E AssertionError: False is not true
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137286Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137286Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137287Z 01E FAIL: test_insert_triple_t_1_graphics (tests.test_update.UpdateTest)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137288Z 01E ----------------------------------------------------------------------
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137319Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137319Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 586, in test_insert_triple_t_1_graphics
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137320Z 01E     self.assertTrue(os.path.exists(os.path.join('en-US', 'icon.png')))
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137321Z 01E AssertionError: False is not true
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137321Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137322Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137334Z 01E FAIL: test_insert_triple_t_symlink_within_checkout (tests.test_update.UpdateTest)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137335Z 01E A listings dir symlinked inside the checkout is still read.
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137339Z 01E ----------------------------------------------------------------------
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137340Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137340Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 718, in test_insert_triple_t_symlink_within_checkout
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137341Z 01E     self.assertEqual(self._copy_triple_t(packageName).get('description'),
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137342Z 01E AssertionError: None != 'good description'
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137343Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137348Z 01E ======================================================================
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137349Z 01E FAIL: test_name_title_scraping (tests.test_update.UpdateTest)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137349Z 01E metadata file --> fdroiddata localized files --> fastlane/triple-t in app source --> APK
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137374Z 01E ----------------------------------------------------------------------
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137375Z 01E Traceback (most recent call last):
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137376Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver-2.4.2/tests/test_update.py", line 410, in test_name_title_scraping
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137376Z 01E     self.assertTrue('localized' in app)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137377Z 01E AssertionError: False is not true
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137398Z 01E 
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137399Z 01E ----------------------------------------------------------------------
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.137453Z 01E FAILED (failures=6, errors=10, skipped=22)
+ubuntu_jammy_pip	test	2026-12-01T16:53:05.425505Z 00O section_end:1796143985:step_script
+ubuntu_jammy_pip	test	[0K
+buildserver run-tests	test	2026-12-01T16:49:36.465107Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:49:36.465109Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver/build.py", line 1277, in main
+buildserver run-tests	test	2026-12-01T16:49:36.465110Z 01E     used_key = [secret]
+buildserver run-tests	test	2026-12-01T16:49:36.465138Z 01E ValueError: End of central directory record (EOCD) signature not found
+buildserver run-tests	test	2026-12-01T16:49:36.465138Z 01E 
+buildserver run-tests	test	2026-12-01T16:49:36.466184Z 01E DEBUG:root:skip deploying full build logs: not enabled in config
+buildserver run-tests	test	2026-12-01T16:49:36.476341Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:49:36.476342Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver/build.py", line 1277, in main
+buildserver run-tests	test	2026-12-01T16:49:36.476343Z 01E     used_key = [secret]
+buildserver run-tests	test	2026-12-01T16:49:36.476361Z 01E ValueError: End of central directory record (EOCD) signature not found
+buildserver run-tests	test	2026-12-01T16:49:36.476362Z 01E 
+buildserver run-tests	test	2026-12-01T16:49:36.477457Z 01E DEBUG:root:skip deploying full build logs: not enabled in config
+buildserver run-tests	test	2026-12-01T16:49:38.623380Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_no_scm/tmpwe8ssjh2
+buildserver run-tests	test	2026-12-01T16:49:38.622823Z 01E test_get_source_date_epoch_no_scm (tests.test_common.CommonTest.test_get_source_date_epoch_no_scm) ... ok
+buildserver run-tests	test	2026-12-01T16:49:38.623446Z 01E test_get_source_date_epoch_not_git (tests.test_common.CommonTest.test_get_source_date_epoch_not_git)
+buildserver run-tests	test	2026-12-01T16:49:38.636871Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmpbr3wvtb4/build/com.example
+buildserver run-tests	test	2026-12-01T16:49:38.637440Z 01O Popen(['git', 'log', '-n1', '--pretty=%ct', '--', 'metadata/com.example.yml'], cwd=/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmpbr3wvtb4, stdin=None, shell=False, universal_newlines=False)
+buildserver run-tests	test	2026-12-01T16:49:38.623453Z 01E Test when build_dir is not a git repo, e.g. hg, svn, etc. ... ok
+buildserver run-tests	test	2026-12-01T16:49:45.282879Z 01O NoSuchPathError: build/com.example.noscm
+buildserver run-tests	test	2026-12-01T16:49:45.281520Z 01E Test SOURCE_DATE_EPOCH in FDroidPopen when build_dir has no git/scm repo. ... ok
+buildserver run-tests	test	2026-12-01T16:49:45.284195Z 01O skip deploying full build logs: not enabled in config
+buildserver run-tests	test	2026-12-01T16:49:49.803201Z 01E test_signjar (tests.test_common.CommonTest.test_signjar) ... /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/signindex/testy.jar'>
+buildserver run-tests	test	2026-12-01T16:49:50.511974Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+buildserver run-tests	test	2026-12-01T16:49:50.511975Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+buildserver run-tests	test	2026-12-01T16:49:50.511976Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpscfybr3g/testy.jar'>
+buildserver run-tests	test	2026-12-01T16:49:50.511977Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+buildserver run-tests	test	2026-12-01T16:49:50.511978Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+buildserver run-tests	test	2026-12-01T16:49:51.216722Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/signindex/guardianproject.jar'>
+buildserver run-tests	test	2026-12-01T16:49:51.216730Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+buildserver run-tests	test	2026-12-01T16:49:51.216732Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+buildserver run-tests	test	2026-12-01T16:49:51.216733Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpscfybr3g/guardianproject.jar'>
+buildserver run-tests	test	2026-12-01T16:49:51.216733Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+buildserver run-tests	test	2026-12-01T16:49:51.216765Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+buildserver run-tests	test	2026-12-01T16:49:54.442989Z 01E test_verify_apks (tests.test_common.CommonTest.test_verify_apks) ... /usr/lib/python3.13/zipfile/__init__.py:1655: UserWarning: Duplicate name: 'META-INF/MANIFEST.MF'
+buildserver run-tests	test	2026-12-01T16:49:55.483732Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+buildserver run-tests	test	2026-12-01T16:49:55.483915Z 01E /usr/lib/python3.13/zipfile/__init__.py:1655: UserWarning: Duplicate name: 'META-INF/CERT.SF'
+buildserver run-tests	test	2026-12-01T16:49:55.483918Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+buildserver run-tests	test	2026-12-01T16:49:55.484397Z 01E /usr/lib/python3.13/zipfile/__init__.py:1655: UserWarning: Duplicate name: 'META-INF/CERT.RSA'
+buildserver run-tests	test	2026-12-01T16:49:55.484398Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+buildserver run-tests	test	2026-12-01T16:49:55.603462Z 01E DOES NOT VERIFY
+buildserver run-tests	test	2026-12-01T16:51:18.081935Z 01E fdroid build: error: option all: If you really want to build all the apps, use --all
+buildserver run-tests	test	2026-12-01T16:51:18.327174Z 01E 2026-12-01 16:51:18,326 CRITICAL: Specify project url.
+buildserver run-tests	test	2026-12-01T16:51:18.650875Z 01E ok
+buildserver run-tests	test	2026-12-01T16:51:49.788905Z 01E keytool error: java.lang.Exception: Alias <d0299f24> does not exist
+buildserver run-tests	test	2026-12-01T16:51:49.889563Z 01E 2026-12-01 16:51:49,888 INFO: Key does not exist - generating...
+buildserver run-tests	test	2026-12-01T16:51:49.889673Z 01E 2026-12-01 16:51:49,889 DEBUG: > /usr/lib/jvm/java-21-openjdk-amd64/bin/keytool -genkey -keystore /builds/fdroid/fdroidserver/.testfiles/tests.test_integration.IntegrationTest.test_run_process_when_building_and_signing_are_on_separate_machines/tmp9y87r55t/fdroid/keystore.jks -alias d0299f24 -keyalg RSA -keysize 2048 -validity 10000 -storepass:[secret] FDROID_KEY_STORE_PASS -dname CN=Birdman, OU=Cell, O=Alcatraz, L=Alcatraz, S=California, C=US -keypass:[secret] FDROID_KEY_PASS
+buildserver run-tests	test	2026-12-01T16:53:18.767378Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:53:18.768023Z 01E   File "/builds/fdroid/fdroidserver/fdroid", line 22, in <module>
+buildserver run-tests	test	2026-12-01T16:53:18.768024Z 01E     fdroidserver.__main__.main()
+buildserver run-tests	test	2026-12-01T16:53:19.465669Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:53:19.466429Z 01E   File "/builds/fdroid/fdroidserver/fdroid", line 22, in <module>
+buildserver run-tests	test	2026-12-01T16:53:19.466430Z 01E     fdroidserver.__main__.main()
+buildserver run-tests	test	2026-12-01T16:54:39.790333Z 01E test_vagrant (tests.test_up.Up_main.test_vagrant) ... /builds/fdroid/fdroidserver/fdroidserver/up.py:175: DeprecationWarning: 'count' is passed as positional argument
+buildserver run-tests	test	2026-12-01T16:54:39.792082Z 01E   re.sub(r'([KMGT])B$', r'\1iB', str(memory), re.IGNORECASE)
+buildserver run-tests	test	2026-12-01T16:54:39.792667Z 01E ok
+buildserver run-tests	test	2026-12-01T16:54:57.352708Z 01E test_parse_ipa (tests.test_update.TestParseIpa.test_parse_ipa) ... /usr/lib/python3/dist-packages/biplist/__init__.py:79: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+buildserver run-tests	test	2026-12-01T16:54:57.356218Z 01E   apple_reference_date = datetime.datetime.utcfromtimestamp(978307200)
+buildserver run-tests	test	2026-12-01T16:54:57.357668Z 01E ok
+buildserver run-tests	test	2026-12-01T16:55:45.294204Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294205Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 80, in test_fastlane
+buildserver run-tests	test	2026-12-01T16:55:45.294206Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest")
+buildserver run-tests	test	2026-12-01T16:55:45.294233Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294233Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294234Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294236Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294236Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 121, in test_internal
+buildserver run-tests	test	2026-12-01T16:55:45.294237Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest1")
+buildserver run-tests	test	2026-12-01T16:55:45.294238Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294239Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294239Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294241Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294242Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 149, in test_triple_t
+buildserver run-tests	test	2026-12-01T16:55:45.294243Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest")
+buildserver run-tests	test	2026-12-01T16:55:45.294244Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294244Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294245Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294246Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294246Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 182, in test_triple_t1
+buildserver run-tests	test	2026-12-01T16:55:45.294246Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest")
+buildserver run-tests	test	2026-12-01T16:55:45.294247Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294247Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294248Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294249Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294249Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 135, in test_vendor
+buildserver run-tests	test	2026-12-01T16:55:45.294250Z 01E     self.assertEqual(self.app["localized"]["en-US"]["summary"], "summarytest1")
+buildserver run-tests	test	2026-12-01T16:55:45.294250Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294251Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294251Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294422Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294423Z 01E   File "/builds/fdroid/fdroidserver/tests/test_index.py", line 981, in test_package_metadata
+buildserver run-tests	test	2026-12-01T16:55:45.294423Z 01E     os.path.getsize(f'repo/{appid}/en-US/featureGraphic.png'),
+buildserver run-tests	test	2026-12-01T16:55:45.294434Z 01E FileNotFoundError: [Errno 2] No such file or directory: 'repo/info.guardianproject.urzip/en-US/featureGraphic.png'
+buildserver run-tests	test	2026-12-01T16:55:45.294435Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294435Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294438Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294438Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 380, in test_fastlane_with_multi_level_subdir
+buildserver run-tests	test	2026-12-01T16:55:45.294439Z 01E     self.assertEqual(first_value, apps[app.id]['localized']['en-US']['name'])
+buildserver run-tests	test	2026-12-01T16:55:45.294440Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294441Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294441Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294444Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294445Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 355, in test_fastlane_with_schildichat
+buildserver run-tests	test	2026-12-01T16:55:45.294445Z 01E     self.assertEqual(right_value, apps[app.id]['localized']['en-US']['name'])
+buildserver run-tests	test	2026-12-01T16:55:45.294447Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294447Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294448Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294685Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294686Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 270, in test_fastlane_with_subdir
+buildserver run-tests	test	2026-12-01T16:55:45.294687Z 01E     self.assertEqual(first_value, apps[app.id]['localized']['en-US']['name'])
+buildserver run-tests	test	2026-12-01T16:55:45.294688Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294689Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294689Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294692Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294692Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 312, in test_fastlane_with_subdir_images_and_changelogs
+buildserver run-tests	test	2026-12-01T16:55:45.294693Z 01E     self.assertEqual('title', apps[app.id]['localized']['en-US']['name'])
+buildserver run-tests	test	2026-12-01T16:55:45.294695Z 01E KeyError: 'name'
+buildserver run-tests	test	2026-12-01T16:55:45.294695Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294695Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294706Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294706Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 232, in test_insert_fastlane_default_txt_changelog
+buildserver run-tests	test	2026-12-01T16:55:45.294707Z 01E     self.assertEqual('default', apps[app.id]['localized']['en-US']['whatsNew'])
+buildserver run-tests	test	2026-12-01T16:55:45.294708Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294709Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294709Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294711Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294712Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 605, in test_insert_triple_t_2_metadata
+buildserver run-tests	test	2026-12-01T16:55:45.294712Z 01E     self.assertEqual('android@piwigo.org', app['authorEmail'])
+buildserver run-tests	test	2026-12-01T16:55:45.294714Z 01E KeyError: 'authorEmail'
+buildserver run-tests	test	2026-12-01T16:55:45.294714Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294715Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294717Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294717Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 644, in test_insert_triple_t_anysoftkeyboard
+buildserver run-tests	test	2026-12-01T16:55:45.294718Z 01E     self.assertEqual(app['localized']['en-US']['name'], name)
+buildserver run-tests	test	2026-12-01T16:55:45.294719Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294720Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294720Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294722Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294722Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 684, in test_insert_triple_t_flutter
+buildserver run-tests	test	2026-12-01T16:55:45.294723Z 01E     self.assertEqual(app['authorWebSite'], 'https://emersion.fr')
+buildserver run-tests	test	2026-12-01T16:55:45.294723Z 01E KeyError: 'authorWebSite'
+buildserver run-tests	test	2026-12-01T16:55:45.294724Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294724Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294725Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294726Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 666, in test_insert_triple_t_multiple_metadata
+buildserver run-tests	test	2026-12-01T16:55:45.294726Z 01E     self.assertEqual(app['localized']['en-US']['name'], names[p])
+buildserver run-tests	test	2026-12-01T16:55:45.294727Z 01E KeyError: 'localized'
+buildserver run-tests	test	2026-12-01T16:55:45.294727Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294727Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.294734Z 01E FAIL: test_copy_ios_screenshots_to_repo (tests.test_fetch_metadata.IosFastlaneMetadataFetcherTest2.test_copy_ios_screenshots_to_repo)
+buildserver run-tests	test	2026-12-01T16:55:45.294735Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.294752Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294753Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 465, in test_copy_ios_screenshots_to_repo
+buildserver run-tests	test	2026-12-01T16:55:45.294754Z 01E     self.assertListEqual(
+buildserver run-tests	test	2026-12-01T16:55:45.294758Z 01E AssertionError: Lists differ: [] != [call(PosixPath('build/org.fake/fastlane/s[643 chars]g'))]
+buildserver run-tests	test	2026-12-01T16:55:45.294759Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294759Z 01E Second list contains 4 additional elements.
+buildserver run-tests	test	2026-12-01T16:55:45.294782Z 01E FAIL: test_copy_repo_generate_java_gpg_keys_update_and_gpgsign (tests.test_integration.IntegrationTest.test_copy_repo_generate_java_gpg_keys_update_and_gpgsign)
+buildserver run-tests	test	2026-12-01T16:55:45.294783Z 01E Needs tricks to make gpg-agent run in a test harness.
+buildserver run-tests	test	2026-12-01T16:55:45.294784Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.294784Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.294785Z 01E   File "/builds/fdroid/fdroidserver/tests/test_integration.py", line 335, in test_copy_repo_generate_java_gpg_keys_update_and_gpgsign
+buildserver run-tests	test	2026-12-01T16:55:45.294786Z 01E     self.assertEqual((FILES / "repo/index.xml").read_text(), index_xml)
+buildserver run-tests	test	2026-12-01T16:55:45.294787Z 01E AssertionError: '<?xm[20683 chars]name>title</name>\n\t\t<summary>一个实用工具，获取已安装在您[1649 chars]d>\n' != '<?xm[20683 chars]name>urzip-πÇÇπÇÇ现代汉语通用字-български-عربي1234</n[1682 chars]d>\n'
+buildserver run-tests	test	2026-12-01T16:55:45.294790Z 01E Diff is 21935 characters long. Set self.maxDiff to None to see it.
+buildserver run-tests	test	2026-12-01T16:55:45.294790Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.294792Z 01E FAIL: test_whatsnew_from_fastlane_without_cvc_set (tests.test_integration.IntegrationTest.test_whatsnew_from_fastlane_without_cvc_set)
+buildserver run-tests	test	2026-12-01T16:55:45.294792Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.295000Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.295000Z 01E   File "/builds/fdroid/fdroidserver/tests/test_integration.py", line 836, in test_whatsnew_from_fastlane_without_cvc_set
+buildserver run-tests	test	2026-12-01T16:55:45.295001Z 01E     self.assertIn("whatsnew test", index_v1_json)
+buildserver run-tests	test	2026-12-01T16:55:45.295002Z 01E AssertionError: 'whatsnew test' not found in '{\n  "repo": {\n    "timestamp": 1796144025691,\n    "version": 30000,\n    "name": "My First F-Droid Repo Demo",\n    "icon": "icon.png",\n    "address": "https://example.com/fdroid/repo",\n    "description": "This is a repository of apps to be used with F-Droid. Applications in this repository are either official binaries built by the original application developers, or are binaries built from source by the admin of f-droid.org using the tools on https://gitlab.com/fdroid."\n  },\n  "requests": {\n    "install": [],\n    "uninstall": []\n  },\n  "apps": [\n    {\n      "antiFeatures": [\n        "NoSourceSince",\n        "NonFreeNet"\n      ],\n      "categories": [\n        "Multimedia",\n        "Security",\n        "Time"\n      ],\n      "suggestedVersionCode": "6",\n      "description": "Activates silent mode during calendar events.",\n      "issueTracker": "https://github.com/miguelvps/PoliteDroid/issues",\n      "license": "GPL-3.0-only",\n      "sourceCode": "https://github.com/miguelvps/PoliteDroid",\n      "summary": "Calendar tool",\n      "added": 1796144025383,\n      "icon": "com.politedroid.6.png",\n      "packageName": "com.politedroid",\n      "lastUpdated": 1796144025383,\n      "localized": {\n        "en-US": {\n          "name": "Polite Droid"\n        }\n      }\n    }\n  ],\n  "packages": {\n    "com.politedroid": [\n      {\n        "added": 1796144025383,\n        "antiFeatures": [\n          "KnownVuln",\n          "NonFreeAssets"\n        ],\n        "apkName": "com.politedroid_6.apk",\n        "hash": "70c2f776a2bac38a58a7d521f96ee0414c6f0fb1de973c3ca8b10862a009247d",\n        "hashType": "sha256",\n        "minSdkVersion": 14,\n        "packageName": "com.politedroid",\n        "sig": "b4964fd759edaa54e65bb476d0276880",\n        "signer": "32a23624c201b949f085996ba5ed53d40f703aca4989476949cae891022e0ed6",\n        "size": 16578,\n        "targetSdkVersion": 21,\n        "uses-permission": [\n          [\n            "android.permission.READ_CALENDAR",\n            null\n          ],\n          [\n            "android.permission.RECEIVE_BOOT_COMPLETED",\n            null\n          ]\n        ],\n        "versionCode": 6,\n        "versionName": "1.5"\n      }\n    ]\n  }\n}'
+buildserver run-tests	test	2026-12-01T16:55:45.295007Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.295007Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.295008Z 01E FAIL: test_config_yml_bad_value_for_all_keys (tests.test_lint.ConfigYmlTest.test_config_yml_bad_value_for_all_keys)
+buildserver run-tests	test	2026-12-01T16:55:45.295008Z 01E Check all config keys with a bad value.
+buildserver run-tests	test	2026-12-01T16:55:45.295009Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.295009Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.295009Z 01E   File "/usr/lib/python3.13/unittest/mock.py", line 1426, in patched
+buildserver run-tests	test	2026-12-01T16:55:45.295010Z 01E     return func(*newargs, **newkeywargs)
+buildserver run-tests	test	2026-12-01T16:55:45.295025Z 01E AssertionError: True is not false : fetch_metadata_from_repo should fail on value of "false"
+buildserver run-tests	test	2026-12-01T16:55:45.295026Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.295026Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.295054Z 01E FAIL: test_insert_missing_app_names_from_apks_from_repo (tests.test_update.UpdateTest.test_insert_missing_app_names_from_apks_from_repo)
+buildserver run-tests	test	2026-12-01T16:55:45.295055Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.295056Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.295057Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 518, in test_insert_missing_app_names_from_apks_from_repo
+buildserver run-tests	test	2026-12-01T16:55:45.295058Z 01E     self.assertEqual('title',
+buildserver run-tests	test	2026-12-01T16:55:45.295060Z 01E AssertionError: 'title' != 'urzip-πÇÇπÇÇ现代汉语通用字-български-عربي1234'
+buildserver run-tests	test	2026-12-01T16:55:45.295061Z 01E - title
+buildserver run-tests	test	2026-12-01T16:55:45.295062Z 01E + urzip-πÇÇπÇÇ现代汉语通用字-български-عربي1234
+buildserver run-tests	test	2026-12-01T16:55:45.295064Z 01E FAIL: test_insert_store_metadata (tests.test_update.UpdateTest.test_insert_store_metadata)
+buildserver run-tests	test	2026-12-01T16:55:45.295119Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.295120Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.295121Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 153, in test_insert_store_metadata
+buildserver run-tests	test	2026-12-01T16:55:45.295122Z 01E     self.assertTrue(
+buildserver run-tests	test	2026-12-01T16:55:45.295126Z 01E AssertionError: False is not true
+buildserver run-tests	test	2026-12-01T16:55:45.295126Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.295127Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.295127Z 01E FAIL: test_insert_triple_t_1_graphics (tests.test_update.UpdateTest.test_insert_triple_t_1_graphics)
+buildserver run-tests	test	2026-12-01T16:55:45.295128Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.295129Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.295129Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 586, in test_insert_triple_t_1_graphics
+buildserver run-tests	test	2026-12-01T16:55:45.295130Z 01E     self.assertTrue(os.path.exists(os.path.join('en-US', 'icon.png')))
+buildserver run-tests	test	2026-12-01T16:55:45.295132Z 01E AssertionError: False is not true
+buildserver run-tests	test	2026-12-01T16:55:45.295132Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.295133Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.295133Z 01E FAIL: test_insert_triple_t_symlink_within_checkout (tests.test_update.UpdateTest.test_insert_triple_t_symlink_within_checkout)
+buildserver run-tests	test	2026-12-01T16:55:45.295134Z 01E A listings dir symlinked inside the checkout is still read.
+buildserver run-tests	test	2026-12-01T16:55:45.295135Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.295155Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.295155Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 718, in test_insert_triple_t_symlink_within_checkout
+buildserver run-tests	test	2026-12-01T16:55:45.295156Z 01E     self.assertEqual(self._copy_triple_t(packageName).get('description'),
+buildserver run-tests	test	2026-12-01T16:55:45.295171Z 01E AssertionError: None != 'good description'
+buildserver run-tests	test	2026-12-01T16:55:45.295171Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.295172Z 01E ======================================================================
+buildserver run-tests	test	2026-12-01T16:55:45.295173Z 01E FAIL: test_name_title_scraping (tests.test_update.UpdateTest.test_name_title_scraping)
+buildserver run-tests	test	2026-12-01T16:55:45.295173Z 01E metadata file --> fdroiddata localized files --> fastlane/triple-t in app source --> APK
+buildserver run-tests	test	2026-12-01T16:55:45.295196Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.295197Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T16:55:45.295197Z 01E   File "/builds/fdroid/fdroidserver/tests/test_update.py", line 410, in test_name_title_scraping
+buildserver run-tests	test	2026-12-01T16:55:45.295198Z 01E     self.assertTrue('localized' in app)
+buildserver run-tests	test	2026-12-01T16:55:45.295199Z 01E AssertionError: False is not true
+buildserver run-tests	test	2026-12-01T16:55:45.295200Z 01E 
+buildserver run-tests	test	2026-12-01T16:55:45.295200Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T16:55:45.295202Z 01E FAILED (failures=9, errors=15, skipped=43)
+buildserver run-tests	test	2026-12-01T16:55:45.563171Z 00O section_end:1796144145:step_script
+buildserver run-tests	test	[0K

@@ -1,0 +1,1217 @@
+{
+ "project": "gitlab-org/cli",
+ "license": "MIT",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen",
+ "source": "https://gitlab.com/gitlab-org/cli",
+ "skipped": [],
+ "runs": [
+  {
+   "id": 3244014885,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/4847/merge",
+   "sha": "8b162f748a5e1057e99cc29bfb6ebfa05dd61f27",
+   "created": "2026-12-24T14:27:55.843Z",
+   "jobs": [
+    {
+     "name": "review-docs-cleanup",
+     "conclusion": "manual",
+     "stage": "review"
+    },
+    {
+     "name": "review-docs-deploy",
+     "conclusion": "manual",
+     "stage": "review"
+    },
+    {
+     "name": "tests:coverage",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "docs hugo_build",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_markdown",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_update",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "lint_commit",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "dependency-scanning-profile-0",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "manual",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "secret_detection",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "gitlab-advanced-sast",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3244014885.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "TestPnpmUpstreamProxyFollowsTheVersionThatRuns",
+      "file": "internal/dependencyfirewall/pm/upstreampnpm_test.go",
+      "line": 134
+     },
+     {
+      "test": "TestMatchesHostPattern"
+     },
+     {
+      "test": "TestOwnProxyConfigFilesAreRead"
+     }
+    ],
+    "cause": {
+     "fix": "d083e131",
+     "points": [
+      "internal/dependencyfirewall/pm/upstreampnpm_test.go"
+     ]
+    }
+   },
+   "label": "tests:unit (-race): 32 failures in internal/dependencyfirewall/pm, \"WARNING: DATA RACE\" write in pnpmManager.resolveUpstreamProxy (upstreampnpm.go:35) from the MR's parallel test cases; next push \"test(df): give each pnpm proxy case its own manager\" passed",
+   "uncertain": "a race detector hit is timing-dependent, but it is a real race added by the MR's tests and the MR fixed the test, so code not flaky"
+  },
+  {
+   "id": 3241985982,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "main",
+   "sha": "2aa6d7483ba8eff6e4e665fe6c7361f270c46d5c",
+   "created": "2026-12-24T02:44:04.221Z",
+   "jobs": [
+    {
+     "name": "snapcraft_release_edge",
+     "conclusion": "success",
+     "stage": "release"
+    },
+    {
+     "name": "snapcraft_build_edge",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "build_windows: [arm64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "build_windows: [amd64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows_installer: [arm64, arm64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows_installer: [amd64, x86_64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "build_test",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "tests:coverage",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "dependency-scanning-profile-0",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "secret_detection",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "gitlab-advanced-sast",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3241985982.log",
+   "expected": {
+    "kind": [
+     "flaky"
+    ],
+    "failures": [
+     {
+      "test": "TestDraftPublish_Integration",
+      "file": "internal/commands/mr/note/draft/publish/publish_integration_test.go",
+      "line": 45
+     }
+    ]
+   },
+   "label": "tests:integration on main against live gitlab.com: POST .../repository/branches: \"400 {message: Branch already exists}\"; branch name is glab-publish-it-<unix seconds>, so a concurrent/leftover run collided; the same sha 2aa6d748 passed in 7 later main pipelines",
+   "uncertain": "flaky from the same commit passing later; the test's seconds-based branch name is a latent test weakness (could also be read as infra: shared live test project state)"
+  },
+  {
+   "id": 3238810199,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/4827/merge",
+   "sha": "ca4e04d8feadc207e97cf4083eb08f050527f513",
+   "created": "2026-12-23T12:35:43.094Z",
+   "jobs": [
+    {
+     "name": "review-docs-cleanup",
+     "conclusion": "manual",
+     "stage": "review"
+    },
+    {
+     "name": "review-docs-deploy",
+     "conclusion": "manual",
+     "stage": "review"
+    },
+    {
+     "name": "tests:coverage",
+     "conclusion": "canceled",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "canceled",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "canceled",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "canceled",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "docs hugo_build",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_markdown",
+     "conclusion": "failure",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_update",
+     "conclusion": "canceled",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "lint_commit",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "dependency-scanning-profile-0",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "canceled",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "secret_detection",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "gitlab-advanced-sast",
+     "conclusion": "canceled",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3238810199.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "docs/source/artifact-central/_index.md",
+      "line": 42
+     }
+    ],
+    "cause": {
+     "fix": "b75568db",
+     "points": [
+      "docs/source/artifact-central/login.md"
+     ]
+    }
+   },
+   "label": "check_docs_markdown: rumdl \"[MD057] Relative link 'login.md' does not exist\" at docs/source/artifact-central/_index.md:42 because the MR removed the generated login page; fixed by \"docs(artifact-central): restore the generated login page\"; other jobs cancelled by the newer pipeline"
+  },
+  {
+   "id": 3236531301,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/4520/train",
+   "sha": "a112982f32d0f7315447c312a7d83e64776c73de",
+   "created": "2026-12-23T00:45:47.928Z",
+   "jobs": [
+    {
+     "name": "snapcraft_build_edge",
+     "conclusion": "canceled",
+     "stage": "build"
+    },
+    {
+     "name": "build_windows: [arm64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "build_windows: [amd64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows_installer: [arm64, arm64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows_installer: [amd64, x86_64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "build_test",
+     "conclusion": "canceled",
+     "stage": "build"
+    },
+    {
+     "name": "tests:coverage",
+     "conclusion": "canceled",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "canceled",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "docs hugo_build",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_markdown",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_update",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "lint_commit",
+     "conclusion": "failure",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "canceled",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3236531301.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "message": "type may not be empty"
+     }
+    ],
+    "cause": {
+     "fix": "1332688a",
+     "points": [
+      "MR commit messages (branch rewritten)"
+     ]
+    }
+   },
+   "label": "lint_commit on the merge train: commit 8c2e6499 \"Added the plan approval config\" fails conventional commits: \"type may not be empty\", \"subject may not be empty\"; MR branch was rewritten with test(cli): commits and the next train pipeline passed",
+   "uncertain": "a commit-message policy check; labelled code because the change's own commit message broke it and fixing the history fixed it (not setup: it does not fail by design)"
+  },
+  {
+   "id": 3231650844,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/4207/merge",
+   "sha": "f7f74b7cdee2df1bf0894675c0ca30586651dc8b",
+   "created": "2026-12-22T05:41:07.550Z",
+   "jobs": [
+    {
+     "name": "snapcraft_build_edge",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "build_windows: [arm64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "build_windows: [amd64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows_installer: [arm64, arm64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows_installer: [amd64, x86_64]",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "build_test",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "tests:coverage",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:fips",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "docs hugo_build",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_markdown",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_update",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_version",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "lint_commit",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "dependency-scanning-profile-0",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "manual",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "secret_detection",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "gitlab-advanced-sast",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3231650844.log",
+   "expected": {
+    "kind": [
+     "code",
+     "matrix"
+    ],
+    "failures": [
+     {
+      "test": "Test_AddSSHKey_Replace_PostQuantumKey",
+      "file": "internal/commands/ssh-key/add/add_test.go",
+      "line": 311
+     }
+    ],
+    "cause": {
+     "fix": "!4207 (6fa9cf21, amended)",
+     "points": [
+      "internal/commands/ssh-key/add/add_test.go"
+     ]
+    }
+   },
+   "label": "only the MR's new tests:fips job fails (tests:unit passes): \"ssh: ML-DSA is not available in this build: unsupported operation\"; the MR then skipped the test on errors.ErrUnsupported (\"ML-DSA isn't in FIPS 140-3 module v1.0.0\")",
+   "uncertain": "fails in one build variant only (FIPS), so matrix is fair, but the MR adds the FIPS job and had to change the test, so code first"
+  },
+  {
+   "id": 3219159932,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/4616/merge",
+   "sha": "b088d115cad186b1df72e8a757db7d646710bf42",
+   "created": "2026-12-18T16:37:36.885Z",
+   "jobs": [
+    {
+     "name": "tests:coverage",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "docs hugo_build",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_markdown",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_update",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "lint_commit",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "dependency-scanning-profile-0",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "manual",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "secret_detection",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "gitlab-advanced-sast",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3219159932.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "internal/commands/token/tokenutils/completions.go",
+      "line": 35
+     }
+    ]
+   },
+   "label": "golangci-lint: \"Function `ApplyRepoOverride` should pass the context parameter (contextcheck)\" at completions.go:35:38, after the MR made ApplyRepoOverride use cmd.Context(); MR pipelines still fail later"
+  },
+  {
+   "id": 3216754516,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/4361/merge",
+   "sha": "e7954f6c47960180ba91e33ba2744ee682217dab",
+   "created": "2026-12-18T06:52:51.063Z",
+   "jobs": [
+    {
+     "name": "tests:coverage",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "docs hugo_build",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_markdown",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_update",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "lint_commit",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "dependency-scanning-profile-0",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "manual",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "secret_detection",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "gitlab-advanced-sast",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3216754516.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "Test_telemetryPropertyMinVersion_coversEveryProperty",
+      "file": "cmd/glab/telemetry_version_test.go",
+      "line": 268
+     }
+    ]
+   },
+   "label": "tests:unit: Test_telemetryPropertyMinVersion_coversEveryProperty fails (telemetry_version_test.go:268): the MR's new install_method telemetry property has no entry in telemetryPropertyMinVersion; 1 failure"
+  },
+  {
+   "id": 3216695994,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/4361/merge",
+   "sha": "821b40573e287e9a529816699995524590b7d2d5",
+   "created": "2026-12-18T06:30:31.695Z",
+   "jobs": [
+    {
+     "name": "tests:coverage",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "docs hugo_build",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_markdown",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_update",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "lint_commit",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "dependency-scanning-profile-0",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "manual",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "secret_detection",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "gitlab-advanced-sast",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3216695994.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "Test_sendTelemetryData",
+      "file": "cmd/glab/telemetry_test.go",
+      "line": 206
+     },
+     {
+      "test": "Test_sendTelemetryData_instanceVersion",
+      "file": "cmd/glab/telemetry_version_test.go",
+      "line": 68
+     },
+     {
+      "test": "Test_sendTelemetryData_gitlabCom",
+      "file": "cmd/glab/telemetry_version_test.go",
+      "line": 97
+     }
+    ]
+   },
+   "label": "tests:unit: 8 failures in cmd/glab telemetry tests, \"Not equal\" on AdditionalProperties: expected len=7 with \"install_method\": \"unknown\" vs actual len=6 (and the reverse), from the MR's install_method telemetry change"
+  },
+  {
+   "id": 3215474622,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/4788/train",
+   "sha": "658ceda3191db785957a7bae8cce3aa32e68e92f",
+   "created": "2026-12-17T22:30:52.993Z",
+   "jobs": [
+    {
+     "name": "snapcraft_build_edge",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "build_windows: [arm64]",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "build_windows: [amd64]",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows_installer: [arm64, arm64]",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "windows_installer: [amd64, x86_64]",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "build_test",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "tests:coverage",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "docs hugo_build",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_markdown",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_update",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_version",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "lint_commit",
+     "conclusion": "failure",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "failure",
+     "stage": "checks"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "manual",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3215474622.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "every failed job died in get_sources/git fetch: \"The git server, Gitaly, is not available at this time\" (HTTP 503/500, exit 128); MR only bumps go.mod/go.sum and the next train pipelines passed"
+  },
+  {
+   "id": 3210449161,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/4784/merge",
+   "sha": "277fd439b05604d65e229dbc7251d90e11bd8355",
+   "created": "2026-12-17T00:01:06.694Z",
+   "jobs": [
+    {
+     "name": "tests:coverage",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "tests:integration",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "tests:unit",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "lint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint:comments",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "docs hugo_build",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_markdown",
+     "conclusion": "success",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_docs_update",
+     "conclusion": "failure",
+     "stage": "documentation"
+    },
+    {
+     "name": "check_args",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_embed",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "lint_commit",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "check_go_generated_code",
+     "conclusion": "success",
+     "stage": "checks"
+    },
+    {
+     "name": "dependency-scanning-profile-0",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "govulncheck",
+     "conclusion": "manual",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "secret_detection",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    },
+    {
+     "name": "gitlab-advanced-sast",
+     "conclusion": "success",
+     "stage": "application-security-testing"
+    }
+   ],
+   "log": "logs/glab/3210449161.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "TestOnlyTheCommandTreeReachesSetup",
+      "file": "internal/commands/govern/setup/consent_test.go",
+      "line": 33
+     },
+     {
+      "file": "internal/commands/minder/governance.go",
+      "line": 32
+     }
+    ],
+    "cause": {
+     "fix": "d964b23c (amended MR commit)",
+     "points": [
+      "internal/commands/minder/governance.go",
+      "internal/commands/root.go"
+     ]
+    }
+   },
+   "label": "tests:unit: TestOnlyTheCommandTreeReachesSetup \"only the command tree may register the governance commands\" (governance.go instead of root.go); check_docs_update: gen-docs \"panic: runtime error: invalid memory address or nil pointer dereference\" in minder.governanceInAgentClient (governance.go:32)",
+   "uncertain": "cause commit is the amended MR commit; the exact lines that fixed it are not isolated"
+  }
+ ]
+}

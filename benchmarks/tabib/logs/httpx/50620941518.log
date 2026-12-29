@@ -1,0 +1,80 @@
+Python 3.13	UNKNOWN STEP	﻿2026-12-20T11:46:28.8494358Z Current runner version: '2.338.2'
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8510886Z ##[group]Runner Image Provisioner
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8511409Z Hosted Compute Agent
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8511757Z Version: 20261207.648
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8512188Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8512684Z Build Date: 2026-12-07T12:11:09Z
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8513126Z Worker ID: {dec17dc5-2ef5-49c3-a159-cc3cb9858679}
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8513554Z Region: eastus2
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8513883Z Cloud: Azure
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8514256Z ##[endgroup]
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8515031Z ##[group]Operating System
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8515428Z Ubuntu
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8515756Z 26.04.1
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8516073Z LTS
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:28.8516418Z ##[endgroup]
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9503132Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9503320Z ##[endgroup]
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9558096Z + ./scripts/sync-version
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9574198Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9574501Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9574800Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9592340Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9592675Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9592968Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9609141Z CHANGELOG_VERSION: 0.29.0
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9609560Z VERSION: 0.29.0
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9610556Z + ruff format httpx tests --diff
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9765311Z +        request.headers["X-Body-SHA256"] = hashlib.sha256(request.content).hexdigest()
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9765706Z          return request
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9765893Z  
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9766298Z  
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9766388Z 
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9766484Z --- tests/test_auth_digest.py
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9766713Z +++ tests/test_auth_digest.py
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9766927Z @@ -24,9 +24,11 @@
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9767236Z      assert auth.authenticate_response(httpx.Response(200, request=retry)) is None
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9767573Z  
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9767822Z      next_request = httpx.Request("GET", "https://example.com")
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9768185Z -    assert auth.authenticate_request(next_request).headers[
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9786744Z -        "Authorization"
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9786985Z -    ].startswith("Digest ")
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9787185Z +    assert (
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9787390Z +        auth.authenticate_request(next_request)
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9787660Z +        .headers["Authorization"]
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9787892Z +        .startswith("Digest ")
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9788042Z +    )
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9788153Z  
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9788257Z  
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9788453Z  def test_digest_auth_retries_once_per_flow_and_resets_for_new_flow() -> None:
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9788819Z 
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9796789Z ##[error]Process completed with exit code 1.
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:43.9905126Z Post job cleanup.
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0495640Z [command]/usr/bin/git version
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0525385Z git version 2.56.1
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0546081Z Temporarily overriding HOME='/home/runner/work/_temp/e98b8a51-8a3f-4dbc-bf49-0ab0244dd024' before making global git config changes
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0546664Z Adding repository directory to the temporary git global config as a safe directory
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0549493Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/httpx/httpx
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0579112Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0606431Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0831896Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0851148Z http.https://github.com/.extraheader
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0858544Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.0885292Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.1103390Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.1128437Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.1506118Z Cleaning up orphan processes
+Python 3.13	UNKNOWN STEP	2026-12-20T11:46:44.1770881Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+
+Python 3.14	annotation	The strategy configuration was canceled because "tests._3_13" failed
+Python 3.14	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.14	annotation	The operation was canceled.
+Python 3.12	annotation	The strategy configuration was canceled because "tests._3_13" failed
+Python 3.12	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.12	annotation	The operation was canceled.
+Python 3.10	annotation	The strategy configuration was canceled because "tests._3_13" failed
+Python 3.10	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.10	annotation	The operation was canceled.
+Python 3.11	annotation	The strategy configuration was canceled because "tests._3_13" failed
+Python 3.11	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.11	annotation	The operation was canceled.

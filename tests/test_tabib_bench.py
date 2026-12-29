@@ -42,7 +42,7 @@ def test_the_report_has_what_the_issue_asks_for(report):
     assert report["cases"] >= 150
     assert 0 < report["kind"]["accuracy"] <= 1 and 0 < report["failures"]["accuracy"] <= 1
     assert set(report["kind"]["confusion"]) <= set(bench.KINDS)
-    assert {"trial", "held-out"} == set(report["sets"])
+    assert {"trial", "held-out", "unseen"} == set(report["sets"])
     assert report["cause"]["total"] >= 10
     assert report["tokens"] == {"triage": 0, "diagnostician": "not measured offline"}
     assert report["ms"]["median"] > 0
@@ -83,7 +83,8 @@ def test_the_diagnosis_runs_offline_and_puts_tabib_back(monkeypatch):
 
     monkeypatch.setattr(bench.forge, "run_tool", refuse)
     before = bench.forge.failed_log, bench.compare.own_modules
-    case = next(c for c in bench.load_cases() if c["expected"]["failures"] and c["log"])
+    case = next(c for c in bench.load_cases()
+                if c["set"] == "trial" and c["expected"]["failures"] and c["log"])
     record, took = bench.diagnose(case)
     assert record["failures"] and took > 0
     assert (bench.forge.failed_log, bench.compare.own_modules) == before
@@ -193,3 +194,58 @@ def test_a_case_whose_log_is_missing_or_not_utf8_is_flagged_and_the_rest_is_scor
     assert rows[int(second["id"])]["kind_right"] and not rows[int(second["id"])].get("error")
     text = bench.markdown(result)
     assert "## Cases that could not be read" in text and "gone.log" in text
+
+
+def test_the_unseen_set_has_50_runs_from_projects_tabib_was_never_fixed_against():
+    cases = bench.load_cases()
+    unseen = [c for c in cases if c["set"] == "unseen"]
+    before = {c["project"] for c in cases if c["set"] != "unseen"}
+    assert len(unseen) >= 50
+    assert not before & {c["project"] for c in unseen}
+    assert {c.get("provider", "github") for c in unseen} == {"github", "gitlab"}
+
+
+def test_a_gitlab_case_is_replayed_as_a_pipeline_with_its_stage_as_the_step():
+    case = {"id": 7, "project": "group/proj", "provider": "gitlab", "branch": "main",
+            "jobs": [{"name": "test", "conclusion": "failure", "stage": "check"},
+                     {"name": "lint", "conclusion": "success", "stage": "check"}]}
+    run = bench.as_run(case)
+    assert run["provider"] == "gitlab" and run["url"] == "https://gitlab.com/group/proj/-/pipelines/7"
+    assert [j["failed_step"] for j in run["jobs"]] == ["check", ""]
+    with bench.offline(case, "test\tcheck\tboom") as info:
+        assert info["host"] == "gitlab"
+
+
+def _collect():
+    spec = importlib.util.spec_from_file_location("tabib_collect", BENCH_DIR / "collect.py")
+    collect = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(collect)
+    return collect
+
+
+def test_collect_keeps_each_job_s_edges_and_the_lines_near_an_error():
+    collect = _collect()
+    log = "\n".join([f"a\tstep\tline {i}" for i in range(100)] + ["a\tstep\tERROR: it broke"]
+                    + [f"a\tstep\tafter {i}" for i in range(100)])
+    kept = collect.cut(log, 3).splitlines()
+    assert "a\tstep\tline 0" in kept and "a\tstep\tERROR: it broke" in kept and "a\tstep\tafter 99" in kept
+    assert "a\tstep\tline 50" not in kept and len(kept) < 80
+
+
+def test_collect_shrinks_a_noisy_log_until_it_is_small_and_keeps_tabib_s_triage():
+    # every line looks important, so no cut alone gets under the limit (fdroidserver's negative tests)
+    collect = _collect()
+    key = "a\tstep\tFAILED tests/x.py::test_it - AssertionError"
+    noise = [f"a\tstep\tERROR: expected error number {i} from a negative test" for i in range(8000)]
+    whole = "\n".join(noise[:4000] + [key] + noise[4000:])
+
+    class FakeBench:
+        @staticmethod
+        def diagnose(case, log):
+            failed = "FAILED tests/x.py::test_it" in log
+            return {"kind": "code" if failed else "unknown", "failures": ["test_it"] if failed else []}, 0.0
+
+    text = collect.excerpt(FakeBench, {"id": 1}, whole)
+    assert len(text) <= collect.MAX_EXCERPT
+    assert key in text
+    assert collect.triage_of(FakeBench, {"id": 1}, text) == collect.triage_of(FakeBench, {"id": 1}, whole)

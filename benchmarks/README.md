@@ -56,7 +56,7 @@ and catch regressions. They are not proof of how Nexika does on other people's w
 | Result | Why it is internal |
 |---|---|
 | haris stops all 799 harmful commands at its standard setting and asks about 9 of 545 ordinary ones ([haris](#haris-harmful-commands-stopped-and-false-alarms)). | We wrote and labelled the cases, under haris's own policy, many while fixing haris. |
-| tabib names the right kind of failure for 167 of 170 failed CI runs, and the right failing test in all 111 runs that have one ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the runs. We labelled every run by hand. |
+| tabib names the right kind of failure for 167 of the 170 CI runs it was built and tested on, but for only 12 of 50 runs from six projects it never saw; the draft pass line is 90% ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the 170 runs. We labelled every run by hand. |
 | After a restart told only "carry on with the plan", Claude finished the open work in 3 of 3 runs with hafiz and 0 of 3 without ([hafiz](#hafiz-continuing-after-a-break)). | Our own tasks, and 3 runs per arm. |
 | Blind judges preferred lawha's page to Anthropic's frontend-design skill 6 times out of 6 ([lawha](#lawha-design-to-code-and-brief-to-page)). | The judges were Claude models using lawha's own judge instructions. |
 | Of the doc sections siyaq loads for 100 prompts, 28% help with the prompt (22% on 40 held-out prompts); the draft pass line is 70%, so prompt matching is now opt-in ([siyaq](#siyaq-the-right-docs-for-a-prompt)). | Nexika's own docs, and prompts we wrote and labelled. |
@@ -269,7 +269,7 @@ Relaxed stops fewer harmful commands by design: 742 of 799 (92.9%) on 28 Oct. A 
 a code bug, a flaky test, the infrastructure and a dependency. It also checks that tabib names the
 right failing test, file and line.
 
-**How.** 170 real failed CI runs from six public projects, each labelled by hand. tabib's own triage
+**How.** 220 real failed CI runs from twelve public projects on GitHub and GitLab, each labelled by hand. tabib's own triage
 runs on a stored, redacted copy of each log. No model is called, and it runs offline in seconds. CI
 fails if a run tabib got right before is now wrong.
 
@@ -284,10 +284,24 @@ fails if a run tabib got right before is now wrong.
 
 The first run (#359) had the kind right for 156 of 170 (91.8%) and 12 of 20 held-out runs.
 
+**Unseen projects (#448).** On 29 Dec 2026, tabib 0.5.0 was run on 50 failed runs from six projects it was never
+fixed against: httpx, prettier, axum and cli/cli on GitHub, fdroidserver and gitlab-org/cli on GitLab. Each run
+was labelled blind, before tabib ran on it.
+
+| Unseen set, 50 runs | Result | 95% interval | Draft pass line |
+|---|---|---|---|
+| Right kind of failure | 12 = 24.0% | 14.3–37.4% | at least 90% |
+| Right failing test, file and line | 5/47 = 10.6% | 4.6–22.6% | |
+| Costly mistakes | 1 | | 0 |
+
+It fails the draft pass line. Most misses are `unknown`: tabib does not read Rust (cargo, clippy), Go
+(`go test`, golangci-lint), unittest's `FAIL:` blocks, `ruff format` or coverage thresholds. 8 fdroidserver runs
+are called `dependency` because a skipped test's `No module named` line reads as a missing module.
+
 **Limits.**
 - tabib was fixed against the 150 trial runs, so 98.7% there shows how well it fits logs it has seen.
 - The 20 held-out runs were the honest estimate for a new project. Since then, tabib was fixed against
-  express's 8 runs, so only click's 12 are still held out.
+  express's 8 runs, so only click's 12 are still held out. The 50 unseen runs are the honest estimate now.
 - Several runs share one cause (17 flask runs fail on the same deprecation), so the per-project table
   matters more than the total.
 - The model step of `/tabib:diagnose` is not measured: it needs a model and the project's code.

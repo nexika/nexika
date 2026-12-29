@@ -1,0 +1,93 @@
+check (examples)	UNKNOWN STEP	2026-12-22T12:06:27.2555534Z  ^[[1m^[[94m--> ^[[0mCargo.toml:8:1
+check (examples)	UNKNOWN STEP	2026-12-22T12:06:27.2556180Z   ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-22T12:06:27.2556842Z ^[[1m^[[94m8^[[0m ^[[1m^[[94m|^[[0m rust-version = "1.75"
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:37.9198674Z ^[[1m^[[92m   Compiling^[[0m derive_more-impl v2.1.1
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:38.0201942Z ^[[1m^[[92m    Checking^[[0m bitvec v1.1.1
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:38.1518592Z ^[[1m^[[92m    Checking^[[0m quanta v0.12.6
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:38.2639647Z ^[[1m^[[92m    Checking^[[0m chrono v0.4.45
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:39.2444730Z ^[[1m^[[92m   Compiling^[[0m proc-macro-error2 v2.0.1
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:39.6818555Z ^[[1m^[[92m    Checking^[[0m num-bigint v0.4.8
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:40.1639607Z ^[[1m^[[92m    Checking^[[0m metrics v0.24.6
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:40.3613848Z ^[[1m^[[92m   Compiling^[[0m serde_with_macros v3.21.0
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:41.8838429Z ^[[1m^[[92m    Checking^[[0m crypto-mac v0.11.0
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:41.9332605Z ^[[1m^[[92m    Checking^[[0m crypto-mac v0.8.0
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:41.9831395Z ^[[1m^[[92m   Compiling^[[0m typed-builder-macro v0.22.0
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:42.8575622Z ^[[1m^[[92m   Compiling^[[0m thiserror-impl v1.0.69
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:43.0948511Z ^[[1m^[[92m    Checking^[[0m serde_bytes v0.11.19
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:43.2117697Z ^[[1m^[[92m    Checking^[[0m event-listener v2.5.3
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:43.2868642Z ^[[1m^[[92m    Checking^[[0m sketches-ddsketch v0.3.1
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:49.9303198Z ^[[1m^[[92m    Checking^[[0m listenfd v1.0.2
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:49.9828374Z ^[[1m^[[92m    Checking^[[0m minijinja v3.1.0
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:49.9980033Z ^[[1m^[[92m    Checking^[[0m eventsource-stream v0.2.3
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:50.1108805Z ^[[1m^[[92m    Checking^[[0m assert-json-diff v2.0.2
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:50.2158839Z ^[[1m^[[92m    Checking^[[0m example-compression v0.1.0 (/home/runner/work/axum/axum/examples/compression)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:50.4129180Z ^[[1m^[[92m    Checking^[[0m example-diesel-async-postgres v0.1.0 (/home/runner/work/axum/axum/examples/diesel-async-postgres)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:50.8550416Z ^[[1m^[[92m    Checking^[[0m redis v1.3.0
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:52.4490877Z ^[[1m^[[92m    Checking^[[0m example-sqlx-postgres v0.1.0 (/home/runner/work/axum/axum/examples/sqlx-postgres)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:52.6299396Z ^[[1m^[[92m    Checking^[[0m example-diesel-postgres v0.1.0 (/home/runner/work/axum/axum/examples/diesel-postgres)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:52.8918899Z ^[[1m^[[92m    Checking^[[0m example-validator v0.1.0 (/home/runner/work/axum/axum/examples/validator)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.0634156Z ^[[1m^[[92m    Checking^[[0m example-anyhow-error-response v0.1.0 (/home/runner/work/axum/axum/examples/anyhow-error-response)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.1713774Z ^[[1m^[[92m    Checking^[[0m example-sse v0.1.0 (/home/runner/work/axum/axum/examples/sse)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.2026479Z ^[[1m^[[92m    Checking^[[0m example-tracing-aka-logging v0.1.0 (/home/runner/work/axum/axum/examples/tracing-aka-logging)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.3028793Z ^[[1m^[[92m    Checking^[[0m example-request-id v0.1.0 (/home/runner/work/axum/axum/examples/request-id)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.3515033Z ^[[1m^[[92m    Checking^[[0m example-testing v0.1.0 (/home/runner/work/axum/axum/examples/testing)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.4382368Z ^[[1m^[[92m    Checking^[[0m example-error-handling v0.1.0 (/home/runner/work/axum/axum/examples/error-handling)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.4879379Z ^[[1m^[[92m    Checking^[[0m example-cors v0.1.0 (/home/runner/work/axum/axum/examples/cors)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.6219093Z ^[[1m^[[92m    Checking^[[0m example-static-file-server v0.1.0 (/home/runner/work/axum/axum/examples/static-file-server)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.6463057Z ^[[1m^[[92m    Checking^[[0m example-websockets v0.1.0 (/home/runner/work/axum/axum/examples/websockets)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.7531128Z ^[[1m^[[92m    Checking^[[0m example-todos v0.1.0 (/home/runner/work/axum/axum/examples/todos)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.8399647Z ^[[1m^[[92m    Checking^[[0m example-key-value-store v0.1.0 (/home/runner/work/axum/axum/examples/key-value-store)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:53.9428992Z ^[[1m^[[92m    Checking^[[0m example-multipart-form v0.1.0 (/home/runner/work/axum/axum/examples/multipart-form)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0184353Z ^[[1m^[[91merror^[[0m^[[1m: the `Err`-variant returned from this function is very large^[[0m
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0186041Z    ^[[1m^[[94m--> ^[[0mkey-value-store/src/main.rs:155:60
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0186855Z     ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0188287Z ^[[1m^[[94m155^[[0m ^[[1m^[[94m|^[[0m async fn check_bearer(mut request: Request, next: Next) -> Result<impl IntoResponse, Response> {
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0190184Z     ^[[1m^[[94m|^[[0m                                                            ^[[1m^[[91m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[91mthe `Err`-variant is at least 128 bytes^[[0m
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0204979Z     ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: to override `-D warnings` add `#[allow(clippy::result_large_err)]`
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0205786Z 
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0301389Z ^[[1m^[[92m    Checking^[[0m example-graceful-shutdown v0.1.0 (/home/runner/work/axum/axum/examples/graceful-shutdown)
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0381200Z ^[[1m^[[91merror^[[0m: could not compile `example-key-value-store` (bin "example-key-value-store" test) due to 1 previous error
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:54.0382836Z ^[[1m^[[33mwarning^[[0m: build failed, waiting for other jobs to finish...
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5012784Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `axum-extra`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5013510Z   ^[[1m^[[94m--> ^[[0msimple-router-wasm/Cargo.toml:16:1
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5014044Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5014681Z ^[[1m^[[94m16^[[0m ^[[1m^[[94m|^[[0m axum-extra = { path = "../../axum-extra", default-features = false }
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5015404Z    ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^[[0m
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5015821Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5016604Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `cargo::unused_dependencies` is set to `warn` by default
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5017594Z ^[[1m^[[96mhelp^[[0m: consider removing the dependency on `axum-extra`
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5018391Z ^[[1m^[[33mwarning^[[0m: `example-simple-router-wasm` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5751763Z ##[error]Process completed with exit code 101.
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.5877887Z Post job cleanup.
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.6736325Z [command]/usr/bin/git version
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.6775385Z git version 2.56.1
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.6814461Z Temporarily overriding HOME='/home/runner/work/_temp/4a73344d-078c-49b7-bca4-98abb2ed40f6' before making global git config changes
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.6815639Z Adding repository directory to the temporary git global config as a safe directory
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.6821292Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/axum/axum
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.6852819Z Removing SSH command configuration
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.6859533Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.6894545Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7158401Z Removing HTTP extra header
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7159522Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7192658Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7415094Z Removing includeIf entries pointing to credentials config files
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7422044Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7449740Z includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7450614Z includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7451124Z includeif.gitdir:/github/workspace/.git.path
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7451509Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7459591Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7482550Z /home/runner/work/_temp/git-credentials-5c2cd554-c6f6-4db5-bb53-edf2e82de015.config
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7492543Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git.path /home/runner/work/_temp/git-credentials-5c2cd554-c6f6-4db5-bb53-edf2e82de015.config
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7527550Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7549560Z /home/runner/work/_temp/git-credentials-5c2cd554-c6f6-4db5-bb53-edf2e82de015.config
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7558701Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-5c2cd554-c6f6-4db5-bb53-edf2e82de015.config
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7591564Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7613727Z /github/runner_temp/git-credentials-5c2cd554-c6f6-4db5-bb53-edf2e82de015.config
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7624668Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-5c2cd554-c6f6-4db5-bb53-edf2e82de015.config
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7656522Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7678236Z /github/runner_temp/git-credentials-5c2cd554-c6f6-4db5-bb53-edf2e82de015.config
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7687087Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-5c2cd554-c6f6-4db5-bb53-edf2e82de015.config
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7727996Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.7971504Z Removing credentials config '/home/runner/work/_temp/git-credentials-5c2cd554-c6f6-4db5-bb53-edf2e82de015.config'
+check (examples)	UNKNOWN STEP	2026-12-22T12:07:59.8160067Z Cleaning up orphan processes

@@ -1,0 +1,145 @@
+tests:unit	test	2026-12-18T06:30:33.592541Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+tests:unit	test	2026-12-18T06:30:33.592557Z 00O [0K  on k8s.saas-linux-medium-amd64.runners-manager.gitlab.com/default j8vTLRhES, system ID: r_9HlvEfkUaW79[0;m
+tests:unit	test	2026-12-18T06:30:33.592559Z 00O [0K  UUID: 01a01aa6-2f91-7d2c-b24d-7e2d2752ac58[0;m
+tests:unit	test	2026-12-18T06:30:33.592565Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+tests:unit	test	2026-12-18T06:30:33.592591Z 00O [0K[36;1mResolving secrets[0;m[0;m
+tests:unit	test	2026-12-18T06:30:33.592761Z 00O section_start:1797575433:prepare_executor
+tests:unit	test	[0K
+tests:unit	test	2026-12-18T06:30:33.592763Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+tests:unit	test	2026-12-18T06:30:33.673527Z 00O [0KUsing Docker executor with image gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 ...[0;m
+tests:unit	test	2026-12-18T06:30:33.673562Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+tests:unit	test	2026-12-18T06:30:33.673570Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+tests:unit	test	2026-12-18T06:30:33.674263Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+tests:unit	test	2026-12-18T06:30:34.734645Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+tests:unit	test	2026-12-18T06:30:36.129866Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+tests:unit	test	2026-12-18T06:30:36.129880Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+tests:unit	test	2026-12-18T06:30:36.130716Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+tests:unit	test	2026-12-18T06:30:36.130726Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5[0;m
+tests:unit	test	2026-12-18T06:30:36.131256Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+tests:unit	test	2026-12-18T06:30:36.131263Z 00O [0KPulling docker image gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 ...[0;m
+tests:unit	test	2026-12-18T06:30:47.518797Z 00O [0KUsing docker image sha256:6902aa6f9c1ed2f90e85d0ce2d9e5d4f0e50de1d47dc7a3b4f1c2bcb2d5f0f03 for gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golang@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb ...[0;m
+tests:unit	test	2026-12-18T06:30:47.518891Z 00O section_end:1797575447:prepare_executor
+tests:unit	test	[0K
+tests:unit	test	2026-12-18T06:30:47.518981Z 00O+section_start:1797575447:prepare_script
+tests:unit	test	2026-12-18T06:33:22.406960Z 00O+section_start:1797575602:step_script
+tests:unit	test	[0K
+tests:unit	test	2026-12-18T06:33:22.406967Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+tests:unit	test	2026-12-18T06:33:22.406979Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5[0;m
+tests:unit	test	2026-12-18T06:33:22.409483Z 00O [0KUsing docker image sha256:6902aa6f9c1ed2f90e85d0ce2d9e5d4f0e50de1d47dc7a3b4f1c2bcb2d5f0f03 for gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golang@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb ...[0;m
+tests:unit	test	2026-12-18T06:33:22.716354Z 01O [32;1m$ make test-race[0;m
+tests:unit	test	2026-12-18T06:33:22.793126Z 01O curl -L https://github.com/gotestyourself/gotestsum/releases/download/v1.13.0/gotestsum_1.13.0_linux_amd64.tar.gz | tar -zOxf - gotestsum > ./bin/gotestsum-1.13.0 && chmod +x ./bin/gotestsum-1.13.0
+tests:unit	test	2026-12-18T06:33:22.923692Z 01E   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+tests:unit	test	2026-12-18T06:35:22.866391Z 01O ✓  internal/commands/auth/logout (1.843s) (coverage: 80.0% of statements)
+tests:unit	test	2026-12-18T06:35:25.864643Z 01O ✓  internal/commands/auth/status (2.175s) (coverage: 93.7% of statements)
+tests:unit	test	2026-12-18T06:35:27.554415Z 01O ✓  internal/commands/auth/generate (16.142s) (coverage: 29.3% of statements)
+tests:unit	test	2026-12-18T06:35:39.607742Z 01O ✓  internal/commands/autoflow/workflow/cancel (2.431s) (coverage: 88.9% of statements)
+tests:unit	test	2026-12-18T06:35:41.170047Z 01O ✓  internal/commands/autoflow/workflow/get (2.897s) (coverage: 91.8% of statements)
+tests:unit	test	2026-12-18T06:35:50.022191Z 01O ✓  internal/commands/autoflow/workflow/send (2.338s) (coverage: 93.2% of statements)
+tests:unit	test	2026-12-18T06:35:54.581519Z 01O ✓  internal/commands/autoflow/workflow/start (3.436s) (coverage: 93.8% of statements)
+tests:unit	test	2026-12-18T06:36:02.400955Z 01O ✓  internal/commands (1m34.963s) (coverage: 93.8% of statements)
+tests:unit	test	2026-12-18T06:36:02.681157Z 01O ✓  internal/commands/ci (1.779s) (coverage: 100.0% of statements)
+tests:unit	test	2026-12-18T06:36:05.811831Z 01O ✓  internal/commands/ci/artifact (1.822s) (coverage: 76.9% of statements)
+tests:unit	test	2026-12-18T06:36:08.036495Z 01O ✓  internal/commands/ci/cancel (1.633s) (coverage: 100.0% of statements)
+tests:unit	test	2026-12-18T06:36:09.128163Z 01O ✓  internal/commands/ci/cancel/job (1.607s) (coverage: 89.5% of statements)
+tests:unit	test	2026-12-18T06:36:11.509737Z 01O ✓  internal/commands/ci/cancel/pipeline (1.773s) (coverage: 69.7% of statements)
+tests:unit	test	2026-12-18T06:36:15.995471Z 01O ✓  internal/commands/ci/ciutils (1.884s) (coverage: 62.7% of statements)
+tests:unit	test	2026-12-18T06:36:16.254002Z 01O ✓  internal/commands/ci/config/compile (1.712s) (coverage: 91.7% of statements)
+tests:unit	test	2026-12-18T06:36:18.503120Z 01O ✓  internal/commands/ci/delete (1.819s) (coverage: 97.0% of statements)
+tests:unit	test	2026-12-18T06:42:16.580915Z 01O ✓  internal/utils (1.296s) (coverage: 79.9% of statements)
+tests:unit	test	2026-12-18T06:42:17.461305Z 01O ✓  cmd/gen-docs/urlwrapper (cached) (coverage: 93.5% of statements)
+tests:unit	test	2026-12-18T06:42:17.464908Z 01O ✓  cmd/gen-docs (cached) (coverage: 68.7% of statements)
+tests:unit	test	2026-12-18T06:42:21.914082Z 01O ✖  cmd/glab (3.317s) (coverage: 84.6% of statements)
+tests:unit	test	2026-12-18T06:43:27.890977Z 01O ✓  internal/dependencyfirewall/pm (1m27.124s) (coverage: 90.0% of statements)
+tests:unit	test	2026-12-18T06:43:28.278208Z 01O 
+tests:unit	test	2026-12-18T06:43:28.278215Z 01O === Failed
+tests:unit	test	2026-12-18T06:43:28.278216Z 01O === FAIL: cmd/glab Test_sendTelemetryData/command_with_subcommand (0.01s)
+tests:unit	test	2026-12-18T06:43:28.278217Z 01O     telemetry_test.go:206: 
+tests:unit	test	2026-12-18T06:43:28.278217Z 01O         	Error Trace:	/builds/gitlab-org/cli/cmd/glab/telemetry_test.go:206
+tests:unit	test	2026-12-18T06:43:28.278218Z 01O         	Error:      	Not equal: 
+tests:unit	test	2026-12-18T06:43:28.278219Z 01O         	            	expected: []main.trackEventOptions{main.trackEventOptions{Event:"gitlab_cli_command_used", SendToSnowplow:(*bool)(0xc00017612f), ProjectPath:"OWNER/REPO", AdditionalProperties:map[string]string{"architecture":"amd64", "cli_version":"test", "command_and_subcommand":"mr view", "install_method":"unknown", "label":"mr", "platform":"linux", "property":"view"}}}
+tests:unit	test	2026-12-18T06:43:28.278220Z 01O         	            	actual  : []main.trackEventOptions{main.trackEventOptions{Event:"gitlab_cli_command_used", SendToSnowplow:(*bool)(0xc00032649f), ProjectPath:"OWNER/REPO", AdditionalProperties:map[string]string{"architecture":"amd64", "cli_version":"test", "command_and_subcommand":"mr view", "label":"mr", "platform":"linux", "property":"view"}}}
+tests:unit	test	2026-12-18T06:43:28.278221Z 01O         	            	
+tests:unit	test	2026-12-18T06:43:28.278226Z 01O         	            	    (string) (len=5) "label": (string) (len=2) "mr",
+tests:unit	test	2026-12-18T06:43:28.278226Z 01O         	Test:       	Test_sendTelemetryData/command_with_subcommand
+tests:unit	test	2026-12-18T06:43:28.278227Z 01O 
+tests:unit	test	2026-12-18T06:43:28.278227Z 01O === FAIL: cmd/glab Test_sendTelemetryData/command_with_multiple_subcommands (0.00s)
+tests:unit	test	2026-12-18T06:43:28.278227Z 01O     telemetry_test.go:206: 
+tests:unit	test	2026-12-18T06:43:28.278228Z 01O         	Error Trace:	/builds/gitlab-org/cli/cmd/glab/telemetry_test.go:206
+tests:unit	test	2026-12-18T06:43:28.278228Z 01O         	Error:      	Not equal: 
+tests:unit	test	2026-12-18T06:43:28.278228Z 01O         	            	expected: []main.trackEventOptions{main.trackEventOptions{Event:"gitlab_cli_command_used", SendToSnowplow:(*bool)(0xc00017765f), ProjectPath:"OWNER/REPO", AdditionalProperties:map[string]string{"architecture":"amd64", "cli_version":"test", "command_and_subcommand":"command subcommand1 subcommand2", "install_method":"unknown", "label":"command", "platform":"linux", "property":"subcommand1 subcommand2"}}}
+tests:unit	test	2026-12-18T06:43:28.278229Z 01O         	            	actual  : []main.trackEventOptions{main.trackEventOptions{Event:"gitlab_cli_command_used", SendToSnowplow:(*bool)(0xc00034234f), ProjectPath:"OWNER/REPO", AdditionalProperties:map[string]string{"architecture":"amd64", "cli_version":"test", "command_and_subcommand":"command subcommand1 subcommand2", "label":"command", "platform":"linux", "property":"subcommand1 subcommand2"}}}
+tests:unit	test	2026-12-18T06:43:28.278231Z 01O         	            	
+tests:unit	test	2026-12-18T06:43:28.278262Z 01O         	            	    (string) (len=5) "label": (string) (len=7) "command",
+tests:unit	test	2026-12-18T06:43:28.278263Z 01O         	Test:       	Test_sendTelemetryData/command_with_multiple_subcommands
+tests:unit	test	2026-12-18T06:43:28.278263Z 01O 
+tests:unit	test	2026-12-18T06:43:28.278263Z 01O === FAIL: cmd/glab Test_sendTelemetryData/single_command_only (0.00s)
+tests:unit	test	2026-12-18T06:43:28.278264Z 01O     telemetry_test.go:206: 
+tests:unit	test	2026-12-18T06:43:28.278264Z 01O         	Error Trace:	/builds/gitlab-org/cli/cmd/glab/telemetry_test.go:206
+tests:unit	test	2026-12-18T06:43:28.278265Z 01O         	Error:      	Not equal: 
+tests:unit	test	2026-12-18T06:43:28.278265Z 01O         	            	expected: []main.trackEventOptions{main.trackEventOptions{Event:"gitlab_cli_command_used", SendToSnowplow:(*bool)(0xc00034e3df), ProjectPath:"OWNER/REPO", AdditionalProperties:map[string]string{"architecture":"amd64", "cli_version":"test", "command_and_subcommand":"version", "install_method":"unknown", "label":"version", "platform":"linux", "property":""}}}
+tests:unit	test	2026-12-18T06:43:28.278266Z 01O         	            	actual  : []main.trackEventOptions{main.trackEventOptions{Event:"gitlab_cli_command_used", SendToSnowplow:(*bool)(0xc00034e2ff), ProjectPath:"OWNER/REPO", AdditionalProperties:map[string]string{"architecture":"amd64", "cli_version":"test", "command_and_subcommand":"version", "label":"version", "platform":"linux", "property":""}}}
+tests:unit	test	2026-12-18T06:43:28.278267Z 01O         	            	
+tests:unit	test	2026-12-18T06:43:28.278271Z 01O         	            	    (string) (len=5) "label": (string) (len=7) "version",
+tests:unit	test	2026-12-18T06:43:28.278272Z 01O         	Test:       	Test_sendTelemetryData/single_command_only
+tests:unit	test	2026-12-18T06:43:28.278272Z 01O 
+tests:unit	test	2026-12-18T06:43:28.278272Z 01O === FAIL: cmd/glab Test_sendTelemetryData (0.02s)
+tests:unit	test	2026-12-18T06:43:28.278273Z 01O 
+tests:unit	test	2026-12-18T06:43:28.278273Z 01O === FAIL: cmd/glab Test_sendTelemetryData_instanceVersion/first_release_that_accepts_any_property (0.00s)
+tests:unit	test	2026-12-18T06:43:28.278273Z 01O     telemetry_version_test.go:68: 
+tests:unit	test	2026-12-18T06:43:28.278274Z 01O         	Error Trace:	/builds/gitlab-org/cli/cmd/glab/telemetry_version_test.go:68
+tests:unit	test	2026-12-18T06:43:28.278274Z 01O         	Error:      	Not equal: 
+tests:unit	test	2026-12-18T06:43:28.278280Z 01O         	            	expected: []string{"architecture", "cli_version", "coding_agent", "command_and_subcommand", "label", "platform", "property"}
+tests:unit	test	2026-12-18T06:43:28.278281Z 01O         	            	actual  : []string{"architecture", "cli_version", "coding_agent", "command_and_subcommand", "install_method", "label", "platform", "property"}
+tests:unit	test	2026-12-18T06:43:28.278281Z 01O         	            	
+tests:unit	test	2026-12-18T06:43:28.278285Z 01O         	            	  (string) (len=5) "label",
+tests:unit	test	2026-12-18T06:43:28.278285Z 01O         	Test:       	Test_sendTelemetryData_instanceVersion/first_release_that_accepts_any_property
+tests:unit	test	2026-12-18T06:43:28.278286Z 01O 
+tests:unit	test	2026-12-18T06:43:28.278286Z 01O === FAIL: cmd/glab Test_sendTelemetryData_instanceVersion (0.02s)
+tests:unit	test	2026-12-18T06:43:28.278286Z 01O 
+tests:unit	test	2026-12-18T06:43:28.278287Z 01O === FAIL: cmd/glab Test_sendTelemetryData_gitlabCom (0.00s)
+tests:unit	test	2026-12-18T06:43:28.278287Z 01O     telemetry_version_test.go:97: 
+tests:unit	test	2026-12-18T06:43:28.278287Z 01O         	Error Trace:	/builds/gitlab-org/cli/cmd/glab/telemetry_version_test.go:97
+tests:unit	test	2026-12-18T06:43:28.278288Z 01O         	Error:      	Not equal: 
+tests:unit	test	2026-12-18T06:43:28.278288Z 01O         	            	expected: []string{"architecture", "cli_version", "coding_agent", "command_and_subcommand", "label", "platform", "property"}
+tests:unit	test	2026-12-18T06:43:28.278289Z 01O         	            	actual  : []string{"architecture", "cli_version", "coding_agent", "command_and_subcommand", "install_method", "label", "platform", "property"}
+tests:unit	test	2026-12-18T06:43:28.278289Z 01O         	            	
+tests:unit	test	2026-12-18T06:43:28.278289Z 01O         	            	Diff:
+tests:unit	test	2026-12-18T06:43:28.278290Z 01O         	            	--- Expected
+tests:unit	test	2026-12-18T06:43:28.278290Z 01O         	            	+++ Actual
+tests:unit	test	2026-12-18T06:43:28.278290Z 01O         	            	@@ -1,2 +1,2 @@
+tests:unit	test	2026-12-18T06:43:28.278291Z 01O         	            	-([]string) (len=7) {
+tests:unit	test	2026-12-18T06:43:28.278291Z 01O         	            	+([]string) (len=8) {
+tests:unit	test	2026-12-18T06:43:28.278291Z 01O         	            	  (string) (len=12) "architecture",
+tests:unit	test	2026-12-18T06:43:28.278292Z 01O         	            	@@ -5,2 +5,3 @@
+tests:unit	test	2026-12-18T06:43:28.278292Z 01O         	            	  (string) (len=22) "command_and_subcommand",
+tests:unit	test	2026-12-18T06:43:28.278292Z 01O         	            	+ (string) (len=14) "install_method",
+tests:unit	test	2026-12-18T06:43:28.278293Z 01O         	            	  (string) (len=5) "label",
+tests:unit	test	2026-12-18T06:43:28.278293Z 01O         	Test:       	Test_sendTelemetryData_gitlabCom
+tests:unit	test	2026-12-18T06:43:28.278294Z 01O 
+tests:unit	test	2026-12-18T06:43:28.278294Z 01O === FAIL: cmd/glab Test_telemetryPropertyMinVersion_coversEveryProperty (0.00s)
+tests:unit	test	2026-12-18T06:43:28.278294Z 01O     telemetry_version_test.go:266: 
+tests:unit	test	2026-12-18T06:43:28.278294Z 01O         	Error Trace:	/builds/gitlab-org/cli/cmd/glab/telemetry_version_test.go:266
+tests:unit	test	2026-12-18T06:43:28.278295Z 01O         	Error:      	map[string]*version.Version{"api_endpoint":(*version.Version)(0xc000496900), "architecture":(*version.Version)(0xc000496900), "cli_version":(*version.Version)(0xc000496900), "coding_agent":(*version.Version)(0xc000496900), "command_and_subcommand":(*version.Version)(0xc000496780), "http_method":(*version.Version)(0xc000496900), "label":(*version.Version)(0xc000496780), "platform":(*version.Version)(0xc000496900), "property":(*version.Version)(0xc000496780)} does not contain "install_method"
+tests:unit	test	2026-12-18T06:43:28.278301Z 01O         	Test:       	Test_telemetryPropertyMinVersion_coversEveryProperty
+tests:unit	test	2026-12-18T06:43:28.279010Z 01O 
+tests:unit	test	2026-12-18T06:43:28.279014Z 01O DONE 13383 tests, 38 skipped, 8 failures in 598.303s
+tests:unit	test	2026-12-18T06:43:28.341443Z 01E make: *** [Makefile:174: test-race] Error 1
+tests:unit	test	2026-12-18T06:43:28.517079Z 00O section_end:1797576208:step_script
+tests:unit	test	[0K
+tests:unit	test	2026-12-18T06:43:28.517693Z 00O+section_start:1797576208:upload_artifacts_on_failure
+tests:unit	test	[0K
+tests:unit	test	2026-12-18T06:43:28.517699Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+tests:unit	test	2026-12-18T06:43:28.831742Z 01O [32;1mUploading artifacts...[0;m
+tests:unit	test	2026-12-18T06:43:28.890909Z 01E coverage-unit.txt: found 1 matching artifact files and directories[0;m 
+tests:unit	test	2026-12-18T06:43:29.637318Z 01E Uploading artifacts as "archive" to coordinator... 201 Created[0;m  correlation_id[0;m=c1c8ac548f3b4358adf46d75bdf28a20 id[0;m=19106987285 status[0;m=201 token[0;m=76_zPqEXR
+tests:unit	test	2026-12-18T06:43:29.693007Z 01O [32;1mUploading artifacts...[0;m
+tests:unit	test	2026-12-18T06:43:29.746133Z 01E coverage-unit.xml: found 1 matching artifact files and directories[0;m 
+tests:unit	test	2026-12-18T06:43:30.211238Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=5fc3a2dd4a8f4af1b1f9f05544a628de id[0;m=19106987285 status[0;m=201 token[0;m=76_zPqEXR
+tests:unit	test	2026-12-18T06:43:30.326203Z 00O section_end:1797576210:upload_artifacts_on_failure
+tests:unit	test	[0K
+tests:unit	test	2026-12-18T06:43:30.326721Z 00O+section_start:1797576210:cleanup_file_variables
+tests:unit	test	[0K
+tests:unit	test	2026-12-18T06:43:30.326728Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+tests:unit	test	2026-12-18T06:43:30.676787Z 00O section_end:1797576210:cleanup_file_variables
+tests:unit	test	[0K
+tests:unit	test	2026-12-18T06:43:30.892073Z 00O [31;1mERROR: Job failed: exit code 2[0;m

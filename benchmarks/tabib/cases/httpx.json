@@ -1,0 +1,492 @@
+{
+ "project": "encode/httpx",
+ "license": "BSD-3-Clause",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen",
+ "source": "https://github.com/encode/httpx",
+ "skipped": [],
+ "runs": [
+  {
+   "id": 51636232316,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "add-socket-options",
+   "sha": "9ce639a2a382ae7a2db28229fb49404dbd0200a0",
+   "created": "2026-12-24T17:39:02Z",
+   "jobs": [
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.14",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.11",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.13",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Python 3.12",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/51636232316.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/client/test_client.py",
+      "line": 472
+     },
+     {
+      "file": "tests/client/test_client.py",
+      "line": 483
+     },
+     {
+      "file": "tests/client/test_async_client.py",
+      "line": 385
+     }
+    ]
+   },
+   "label": "mypy on the PR's new tests: \"BaseTransport\" has no attribute \"_pool\" [attr-defined] (3 errors); other matrix jobs cancelled by fail-fast"
+  },
+  {
+   "id": 51457063253,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "urlparse-ipv6-netloc-uppercase-scheme",
+   "sha": "1d6a5396dbeb41810a50fd86160920a5eded2cab",
+   "created": "2026-12-23T22:49:27Z",
+   "jobs": [
+    {
+     "name": "Python 3.11",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.13",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.12",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Python 3.14",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/51457063253.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "httpx/_urlparse.py",
+      "line": 251
+     }
+    ]
+   },
+   "label": "all 1419 tests pass but coverage gate fails: \"Coverage failure: total of 99 is less than fail-under=100\", httpx/_urlparse.py line 251 not covered by the PR's change"
+  },
+  {
+   "id": 50755603383,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "fix/httpx-digest-sha512-256",
+   "sha": "3b9845293913f35237f6245d1fb947a6ef09239c",
+   "created": "2026-12-21T07:57:15Z",
+   "jobs": [
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.11",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Python 3.12",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.13",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.14",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/50755603383.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "httpx/_auth.py",
+      "line": 177
+     }
+    ]
+   },
+   "label": "mypy: httpx/_auth.py:177: error: Redundant cast to \"HASH\" [redundant-cast] in the PR's digest SHA-512-256 change"
+  },
+  {
+   "id": 50753619488,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "fix/raw-deflate-short-first-chunk",
+   "sha": "342833d3a191e6eb89bd29d309790e38603d1ea5",
+   "created": "2026-12-21T07:43:16Z",
+   "jobs": [
+    {
+     "name": "Python 3.14",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.13",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Python 3.12",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.11",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/50753619488.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/test_decoders.py",
+      "line": 72
+     }
+    ]
+   },
+   "label": "ruff check: E501 Line too long (89 > 88) at tests/test_decoders.py:72:89 in the PR's new docstring"
+  },
+  {
+   "id": 50620941518,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "fix/windows-closed-event-loop",
+   "sha": "ef531860331a965d6a0807287eee1729b1c69829",
+   "created": "2026-12-20T11:46:22Z",
+   "jobs": [
+    {
+     "name": "Python 3.14",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.12",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.11",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.13",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/50620941518.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/test_auth_core.py",
+      "line": 0
+     },
+     {
+      "file": "tests/test_auth_digest.py",
+      "line": 0
+     }
+    ]
+   },
+   "label": "ruff format --diff: \"2 files would be reformatted\" (tests/test_auth_core.py, tests/test_auth_digest.py) in the PR's tests"
+  },
+  {
+   "id": 50532689614,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "pstarh/fix-auth-redirect-history",
+   "sha": "ae2429721cb832c2f88bbc6b3fcb3783107a2770",
+   "created": "2026-12-19T19:56:33Z",
+   "jobs": [
+    {
+     "name": "Python 3.13",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.11",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.14",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.12",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/50532689614.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/test_auth_redirect_history.py",
+      "line": 0
+     }
+    ]
+   },
+   "label": "ruff format --diff: \"1 file would be reformatted\": the PR's new tests/test_auth_redirect_history.py needs a blank line after the docstring"
+  },
+  {
+   "id": 50520373713,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "text-mode-multipart",
+   "sha": "731c50998efd3a6f0ad35fa8e7e648fe90da7f9d",
+   "created": "2026-12-19T17:57:16Z",
+   "jobs": [
+    {
+     "name": "Python 3.11",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Python 3.12",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.14",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.13",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/50520373713.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/test_multipart.py",
+      "line": 478
+     }
+    ]
+   },
+   "label": "mypy: tests/test_multipart.py:478: Argument \"files\" to \"Request\" has incompatible type ... _TemporaryFileWrapper[str] [arg-type] (PR's text-mode multipart test)"
+  },
+  {
+   "id": 50478915311,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "cookies-clear-fix",
+   "sha": "2584fc453d1c34a45914029ef34c8d565fbdd04f",
+   "created": "2026-12-19T10:57:13Z",
+   "jobs": [
+    {
+     "name": "Python 3.12",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.14",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Python 3.13",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.11",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/50478915311.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "httpx/_models.py",
+      "line": 0
+     }
+    ]
+   },
+   "label": "ruff format --diff: \"1 file would be reformatted\": httpx/_models.py, the PR's long ValueError line in Cookies.clear must be wrapped"
+  },
+  {
+   "id": 50466965675,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "fix/no-proxy-ipv4-cidr",
+   "sha": "0f0d12bd2c95b22e49fa451e40dd382dcc5bf471",
+   "created": "2026-12-19T08:45:56Z",
+   "jobs": [
+    {
+     "name": "Python 3.14",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.12",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.11",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.13",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/50466965675.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "httpx/_utils.py",
+      "line": 191
+     }
+    ]
+   },
+   "label": "mypy: httpx/_utils.py:191: error: Attribute \"host_regex\" already defined on line 189 [no-redef] in the PR's no_proxy CIDR change"
+  },
+  {
+   "id": 50446604304,
+   "workflow": "Test Suite",
+   "event": "pull_request",
+   "branch": "fix/headers-eq-non-iterable",
+   "sha": "bdaa8372a1f5939f2ef240f1566d59f1a69f0097",
+   "created": "2026-12-19T05:02:44Z",
+   "jobs": [
+    {
+     "name": "Python 3.11",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Python 3.10",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.12",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.13",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Python 3.14",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/httpx/50446604304.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/models/test_headers.py",
+      "line": 0
+     }
+    ]
+   },
+   "label": "ruff format --diff: \"1 file would be reformatted\": tests/models/test_headers.py needs a second blank line before the PR's new test"
+  }
+ ]
+}

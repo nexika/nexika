@@ -1,0 +1,887 @@
+{
+ "project": "tokio-rs/axum",
+ "license": "MIT",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen",
+ "source": "https://github.com/tokio-rs/axum",
+ "skipped": [],
+ "runs": [
+  {
+   "id": 52085014787,
+   "workflow": "CI",
+   "event": "pull_request",
+   "branch": "remove-body-data-stream",
+   "sha": "0f96e40b2297ae60decf15ba3ec9f1bb94d7ba90",
+   "created": "2026-12-27T09:00:55Z",
+   "jobs": [
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "success"
+    },
+    {
+     "name": "dependencies-are-sorted",
+     "conclusion": "success"
+    },
+    {
+     "name": "check-docs",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-hack",
+     "conclusion": "success"
+    },
+    {
+     "name": "external-types",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (examples)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (.)",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-nightly",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-versions",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/52085014787.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "axum-core/src/body.rs",
+      "line": 70
+     },
+     {
+      "file": "examples/stream-to-file/src/main.rs",
+      "line": 56
+     }
+    ]
+   },
+   "label": "PR removes Body::into_data_stream: rustdoc fails on now-broken links (\"unresolved link to `Body::size_hint`\") and the stream-to-file example no longer compiles (\"no method named `into_data_stream` found for struct `axum::body::Body`\")"
+  },
+  {
+   "id": 51805037804,
+   "workflow": "CI",
+   "event": "pull_request",
+   "branch": "fix/TASK-101-filestream-utf8-filenames",
+   "sha": "99dff7080d987f6797e9965c44f4eb38c9ba2adc",
+   "created": "2026-12-25T15:11:24Z",
+   "jobs": [
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "success"
+    },
+    {
+     "name": "dependencies-are-sorted",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-hack",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "success"
+    },
+    {
+     "name": "external-types",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (.)",
+     "conclusion": "success"
+    },
+    {
+     "name": "check-docs",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (examples)",
+     "conclusion": "success"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "failure"
+    },
+    {
+     "name": "test-nightly",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions (beta, examples)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "test-versions (stable, .)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions (stable, examples)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "test-versions (beta, .)",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/51805037804.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "response::attachment::tests::attachment_with_non_ascii_filename",
+      "file": "axum-extra/src/response/attachment.rs",
+      "line": 134
+     },
+     {
+      "file": "axum-extra/src/response/content_disposition.rs",
+      "line": 27
+     }
+    ]
+   },
+   "label": "PR's new non-ASCII filename handling: test attachment_with_non_ascii_filename fails (\"assertion `left == right` failed\") on msrv and stable, and cargo-hack finds \"function `attachment_filename` is never used\" with only the multipart feature; beta/examples jobs cancelled as a result"
+  },
+  {
+   "id": 51068236058,
+   "workflow": "CI",
+   "event": "push",
+   "branch": "v0.8.x",
+   "sha": "c81a7c2663f7862143d325187f637b7a1ef2d2ef",
+   "created": "2026-12-22T13:22:06Z",
+   "jobs": [
+    {
+     "name": "check-docs",
+     "conclusion": "failure"
+    },
+    {
+     "name": "check",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-hack",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-docs",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/51068236058.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "axum/src/lib.rs",
+      "line": 1
+     },
+     {
+      "file": "axum-core/src/extract/mod.rs",
+      "line": 33
+     },
+     {
+      "message": "Unsoundness in `Error::downcast_mut()`"
+     }
+    ]
+   },
+   "label": "Push to old v0.8.x branch (only Cargo.lock/axum-extra version touched), first CI since May: newer toolchain flags untouched code (rustdoc \"redundant explicit link target\", clippy \"enum with no variants\" / empty_enums) and cargo-deny reports new RUSTSEC advisories in dependencies (\"advisories FAILED\")",
+   "uncertain": "dependency vs code: the code is unchanged and became an error because of a new Rust/clippy release and new advisories; same failures as run 51065530834"
+  },
+  {
+   "id": 51065530834,
+   "workflow": "CI",
+   "event": "push",
+   "branch": "v0.8.x",
+   "sha": "6d97338fe2fdaf686c7b085a96e2ee04f2e9cd9a",
+   "created": "2026-12-22T13:08:57Z",
+   "jobs": [
+    {
+     "name": "check-docs",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-hack",
+     "conclusion": "success"
+    },
+    {
+     "name": "check",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-docs",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/51065530834.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "axum/src/lib.rs",
+      "line": 1
+     },
+     {
+      "file": "axum-core/src/extract/mod.rs",
+      "line": 33
+     },
+     {
+      "message": "Unsoundness in `Error::downcast_mut()`"
+     }
+    ]
+   },
+   "label": "Push to old v0.8.x branch (commit only edits axum-extra/CHANGELOG.md), first CI since May: newer toolchain flags untouched code (rustdoc \"redundant explicit link target\", clippy \"enum with no variants\") and cargo-deny reports new RUSTSEC advisories (\"advisories FAILED\")",
+   "uncertain": "dependency vs code: the code is unchanged and became an error because of a new Rust/clippy release and new advisories"
+  },
+  {
+   "id": 51053121272,
+   "workflow": "CI",
+   "event": "pull_request",
+   "branch": "examples/key-value-store-remove-use-of-deprecated-method",
+   "sha": "64502ff22abd7b0cbc6e3de30100375eab2b86a9",
+   "created": "2026-12-22T12:06:11Z",
+   "jobs": [
+    {
+     "name": "check-docs",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-hack",
+     "conclusion": "success"
+    },
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "dependencies-are-sorted",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (examples)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "success"
+    },
+    {
+     "name": "external-types",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (.)",
+     "conclusion": "success"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-nightly",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-versions",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/51053121272.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "examples/key-value-store/src/main.rs",
+      "line": 155
+     }
+    ]
+   },
+   "label": "PR's new check_bearer function in the key-value-store example fails clippy -D warnings: \"the `Err`-variant returned from this function is very large\" (result_large_err)"
+  },
+  {
+   "id": 50486463786,
+   "workflow": "CI",
+   "event": "pull_request",
+   "branch": "fix/unicode-filename-content-disposition",
+   "sha": "951a70cee792b9a4f61eb991f5657390457030c5",
+   "created": "2026-12-19T12:18:43Z",
+   "jobs": [
+    {
+     "name": "cargo-hack",
+     "conclusion": "failure"
+    },
+    {
+     "name": "external-types",
+     "conclusion": "success"
+    },
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "success"
+    },
+    {
+     "name": "check-docs",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (.)",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "success"
+    },
+    {
+     "name": "dependencies-are-sorted",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (examples)",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "success"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-nightly",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions (beta, examples)",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions (stable, examples)",
+     "conclusion": "success"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions (stable, .)",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions (beta, .)",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/50486463786.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "axum-extra/src/response/content_disposition.rs",
+      "line": 23
+     }
+    ]
+   },
+   "label": "cargo hack --each-feature: PR's new helper is dead with only the multipart feature: \"function `attachment_filename` is never used\" (-D dead-code)"
+  },
+  {
+   "id": 48529978234,
+   "workflow": "CI",
+   "event": "pull_request",
+   "branch": "sabtain05-axum-bug-investigation",
+   "sha": "6b5d26c7edc7f754999b4dee72d9c62e93e150eb",
+   "created": "2026-12-10T10:55:02Z",
+   "jobs": [
+    {
+     "name": "dependencies-are-sorted",
+     "conclusion": "success"
+    },
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "external-types",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-hack",
+     "conclusion": "success"
+    },
+    {
+     "name": "check-docs",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (.)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "check (examples)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-nightly",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/48529978234.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "axum/src/routing/url_params.rs",
+      "line": 52
+     }
+    ]
+   },
+   "label": "Clippy -D warnings on the PR's change in url_params.rs: \"you seem to be trying to use `match` for destructuring a single pattern. Consider using `if let`\" (single_match_else); check (examples) cancelled as a result"
+  },
+  {
+   "id": 47756096230,
+   "workflow": "CI",
+   "event": "pull_request",
+   "branch": "ws-accept-openssl",
+   "sha": "ee8d5c80151ac86c794e5de7f1107f46179c95a7",
+   "created": "2026-12-07T05:24:52Z",
+   "jobs": [
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "check-docs",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (.)",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (examples)",
+     "conclusion": "success"
+    },
+    {
+     "name": "external-types",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-hack",
+     "conclusion": "success"
+    },
+    {
+     "name": "dependencies-are-sorted",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-nightly",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "failure"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "success"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "failure"
+    },
+    {
+     "name": "test-versions (stable, .)",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions (beta, examples)",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions (stable, examples)",
+     "conclusion": "success"
+    },
+    {
+     "name": "test-versions (beta, .)",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/47756096230.log",
+   "expected": {
+    "kind": [
+     "code",
+     "matrix"
+    ],
+    "failures": [
+     {
+      "message": "failed to run custom build command for `openssl-sys v0.9.24`"
+     },
+     {
+      "message": "failed to run custom build command for `openssl-sys v0.9.118`"
+     }
+    ]
+   },
+   "label": "PR adds an openssl dependency for WebSocket accept: under minimal-versions on MSRV openssl-sys 0.9.24 panics (\"This crate is only compatible with OpenSSL 1.0.1, 1.0.2, and 1.1.0\"), and the armv5te musl cross check \"Could not find directory of OpenSSL installation\"; other jobs pass",
+   "uncertain": "code vs matrix: only the msrv (minimal-versions) and armv5te jobs fail, but both fail because the change itself added openssl"
+  },
+  {
+   "id": 47754411303,
+   "workflow": "CI",
+   "event": "pull_request",
+   "branch": "ws-accept-openssl",
+   "sha": "a332d58a356103d0ab69e7c8c9e128ebfc140627",
+   "created": "2026-12-07T05:11:16Z",
+   "jobs": [
+    {
+     "name": "external-types",
+     "conclusion": "success"
+    },
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "dependencies-are-sorted",
+     "conclusion": "failure"
+    },
+    {
+     "name": "check-docs",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-hack",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (.)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "check (examples)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "success"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-nightly",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-versions",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/47754411303.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "message": "Dependencies for axum are not sorted"
+     },
+     {
+      "message": "cannot update the lock file /home/runner/work/axum/axum/Cargo.lock because --locked was passed to prevent this"
+     }
+    ]
+   },
+   "label": "PR adds a dependency to axum/Cargo.toml out of order (cargo-sort: \"Dependencies for axum are not sorted\") and without updating Cargo.lock (clippy --locked: \"cannot update the lock file ... because --locked was passed\"); check (examples) cancelled"
+  },
+  {
+   "id": 47455045186,
+   "workflow": "CI",
+   "event": "pull_request",
+   "branch": "codex/axum-websocket-base64-023",
+   "sha": "4197d513514bc5350e7e14d417f83fd47886a606",
+   "created": "2026-12-05T00:31:56Z",
+   "jobs": [
+    {
+     "name": "cargo-hack",
+     "conclusion": "success"
+    },
+    {
+     "name": "dependencies-are-sorted",
+     "conclusion": "success"
+    },
+    {
+     "name": "check-docs",
+     "conclusion": "success"
+    },
+    {
+     "name": "Spell Check with Typos",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (.)",
+     "conclusion": "success"
+    },
+    {
+     "name": "cargo-deny check (bans licenses sources)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "cargo-deny check (advisories)",
+     "conclusion": "success"
+    },
+    {
+     "name": "check (examples)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "external-types",
+     "conclusion": "success"
+    },
+    {
+     "name": "armv5te-unknown-linux-musleabi",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-nightly",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-msrv",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "wasm32-unknown-unknown",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "test-versions",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/axum/47455045186.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "message": "found 2 duplicate entries for crate 'base64'"
+     },
+     {
+      "message": "cannot update the lock file /home/runner/work/axum/axum/examples/Cargo.lock because --locked was passed to prevent this"
+     }
+    ]
+   },
+   "label": "PR bumps axum to base64 0.23: cargo-deny bans fails (\"found 2 duplicate entries for crate 'base64'\") and examples/Cargo.lock is out of date (\"cannot update the lock file ... because --locked was passed\")"
+  }
+ ]
+}

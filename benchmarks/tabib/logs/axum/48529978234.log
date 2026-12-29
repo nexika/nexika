@@ -1,0 +1,148 @@
+check (.)	UNKNOWN STEP	2026-12-10T10:55:08.8837587Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (.)	UNKNOWN STEP	2026-12-10T10:55:08.8838892Z env:
+check (.)	UNKNOWN STEP	2026-12-10T10:55:08.8839701Z   CARGO_TERM_COLOR: always
+check (.)	UNKNOWN STEP	2026-12-10T10:55:08.8840880Z   MSRV: 1.85
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.5913439Z ##[start-action display=rustup default beta;id=__dtolnay_rust-toolchain.__run_5]
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.5956939Z ##[group]Run rustup default "$toolchain" --force-non-host
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.5957362Z ^[[36;1mrustup default "$toolchain" --force-non-host^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6000969Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6001343Z env:
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6001554Z   CARGO_TERM_COLOR: always
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6001791Z   MSRV: 1.85
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6274284Z ^[[36;1mDATE=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-date: \(20[0-9][0-9]\)-\([01][0-9]\)-\([0-3][0-9]\)$/\1\2\3/p')^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6275116Z ^[[36;1mHASH=$(rustc +"$toolchain" --version --verbose | sed -ne 's/^commit-hash: //p')^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6275636Z ^[[36;1mecho "cachekey=$(echo $DATE$HASH | head -c12)" >> $GITHUB_OUTPUT^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6318880Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6319240Z env:
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6319446Z   CARGO_TERM_COLOR: always
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6319673Z   MSRV: 1.85
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6692892Z ^[[36;1mif [ -z "${CARGO_INCREMENTAL+set}" ]; then^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6693264Z ^[[36;1m  echo CARGO_INCREMENTAL=0 >> $GITHUB_ENV^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6693550Z ^[[36;1mfi^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6737810Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6738159Z env:
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6738362Z   CARGO_TERM_COLOR: always
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6738603Z   MSRV: 1.85
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6846500Z ^[[36;1mif [ -z "${CARGO_TERM_COLOR+set}" ]; then^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6846833Z ^[[36;1m  echo CARGO_TERM_COLOR=always >> $GITHUB_ENV^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6847129Z ^[[36;1mfi^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6891345Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6891703Z env:
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6891901Z   CARGO_TERM_COLOR: always
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.6892127Z   MSRV: 1.85
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7006067Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7006416Z ^[[36;1m  fi^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7006606Z ^[[36;1mfi^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7049177Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7049540Z env:
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7049744Z   CARGO_TERM_COLOR: always
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7050236Z   MSRV: 1.85
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7051096Z   toolchain: beta
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7051294Z ##[endgroup]
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7358612Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=38]
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7363265Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7392750Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7393526Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7394173Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7394665Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7394980Z ^[[36;1mfi^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7440911Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7441462Z env:
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7441833Z   CARGO_TERM_COLOR: always
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7442229Z   MSRV: 1.85
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7640003Z ##[start-action display=rustc +beta --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7669719Z ##[group]Run rustc +"$toolchain" --version --verbose
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7670371Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7714336Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7714688Z env:
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7714891Z   CARGO_TERM_COLOR: always
+check (.)	UNKNOWN STEP	2026-12-10T10:55:17.7715128Z   MSRV: 1.85
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7031794Z   MSRV: 1.85
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7032002Z   CARGO_HOME: /home/runner/.cargo
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7032258Z   CARGO_INCREMENTAL: 0
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7032482Z   CACHE_ON_FAILURE: false
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7032705Z ##[endgroup]
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7465445Z ^[[1m^[[33mwarning^[[0m^[[1m: `package.homepage` is redundant with `package.repository`^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7466612Z   ^[[1m^[[94m--> ^[[0maxum-core/Cargo.toml:6:12
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7467451Z    ^[[1m^[[94m|^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7468612Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7469430Z    ^[[1m^[[94m|^[[0m            ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7478908Z ^[[1m^[[96mhelp^[[0m: consider removing `package.homepage`
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7479517Z ^[[1m^[[33mwarning^[[0m: `axum-core` (manifest) generated 1 warning
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7480644Z ^[[1m^[[33mwarning^[[0m^[[1m: `package.homepage` is redundant with `package.repository`^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7481236Z   ^[[1m^[[94m--> ^[[0maxum-extra/Cargo.toml:6:12
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7481709Z    ^[[1m^[[94m|^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7482196Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7482906Z    ^[[1m^[[94m|^[[0m            ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7486199Z ^[[1m^[[96mhelp^[[0m: consider removing `package.homepage`
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7486732Z ^[[1m^[[33mwarning^[[0m: `axum-extra` (manifest) generated 1 warning
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7487449Z ^[[1m^[[33mwarning^[[0m^[[1m: `package.homepage` is redundant with `package.repository`^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7488064Z   ^[[1m^[[94m--> ^[[0maxum-macros/Cargo.toml:6:12
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7488488Z    ^[[1m^[[94m|^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7489005Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7489545Z    ^[[1m^[[94m|^[[0m            ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7493102Z ^[[1m^[[96mhelp^[[0m: consider removing `package.homepage`
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7493720Z ^[[1m^[[33mwarning^[[0m: `axum-macros` (manifest) generated 1 warning
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7494409Z ^[[1m^[[33mwarning^[[0m^[[1m: `package.homepage` is redundant with `package.repository`^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7494970Z   ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:8:12
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7495679Z    ^[[1m^[[94m|^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7496232Z ^[[1m^[[94m 8^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7496811Z    ^[[1m^[[94m|^[[0m            ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7500214Z ^[[1m^[[96mhelp^[[0m: consider removing `package.homepage`
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7500725Z ^[[1m^[[33mwarning^[[0m: `axum` (manifest) generated 1 warning
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7501372Z ^[[1m^[[33mwarning^[[0m^[[1m: `package.homepage` is redundant with `package.repository`^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7501996Z   ^[[1m^[[94m--> ^[[0mtower-serve/Cargo.toml:8:12
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7502424Z    ^[[1m^[[94m|^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7502930Z ^[[1m^[[94m 8^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check (.)	UNKNOWN STEP	2026-12-10T10:55:20.7503481Z    ^[[1m^[[94m|^[[0m            ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:21.6175190Z ^[[1m^[[92m    Checking^[[0m axum-core v0.5.6 (/home/runner/work/axum/axum/axum-core)
+check (.)	UNKNOWN STEP	2026-12-10T10:55:22.8166776Z ^[[1m^[[92m    Checking^[[0m tower-serve v0.1.0 (/home/runner/work/axum/axum/tower-serve)
+check (.)	UNKNOWN STEP	2026-12-10T10:55:23.1177711Z ^[[1m^[[92m    Checking^[[0m axum v0.8.9 (/home/runner/work/axum/axum/axum)
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.2625801Z ^[[1m^[[91merror^[[0m^[[1m: you seem to be trying to use `match` for destructuring a single pattern. Consider using `if let`^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.2627748Z   ^[[1m^[[94m--> ^[[0maxum/src/routing/url_params.rs:52:21
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.2628554Z    ^[[1m^[[94m|^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.2629689Z ^[[1m^[[94m52^[[0m ^[[1m^[[94m|^[[0m           let value = match PercentDecodedStr::new(value) {
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.2630940Z    ^[[1m^[[94m|^[[0m ^[[1m^[[91m _____________________^^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.2653721Z ^[[1m^[[94m56^[[0m ^[[92m~         }^[[0m;
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.2654351Z    ^[[1m^[[94m|^[[0m
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.2654849Z 
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.3366902Z ^[[1m^[[91merror^[[0m: could not compile `axum` (lib) due to 1 previous error
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.3367654Z ^[[1m^[[33mwarning^[[0m: build failed, waiting for other jobs to finish...
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.5434391Z ^[[1m^[[91merror^[[0m: could not compile `axum` (lib) due to 1 previous error
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.5658228Z ##[error]Process completed with exit code 101.
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.5794851Z Post job cleanup.
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.6690529Z [command]/usr/bin/git version
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.6764412Z git version 2.56.1
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.6808208Z Temporarily overriding HOME='/home/runner/work/_temp/f7deedba-f714-4138-9bc9-c18896f86c7c' before making global git config changes
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.6810103Z Adding repository directory to the temporary git global config as a safe directory
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.6814407Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/axum/axum
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.6858002Z Removing SSH command configuration
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.6866341Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.6898321Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7145512Z Removing HTTP extra header
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7152308Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7192287Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7434653Z Removing includeIf entries pointing to credentials config files
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7442396Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7475914Z includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7476728Z includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7477441Z includeif.gitdir:/github/workspace/.git.path
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7477982Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7486303Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7511538Z /home/runner/work/_temp/git-credentials-d75e5cf0-0ee6-4a22-9e68-f5b400ee084e.config
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7522724Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git.path /home/runner/work/_temp/git-credentials-d75e5cf0-0ee6-4a22-9e68-f5b400ee084e.config
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7561499Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7585832Z /home/runner/work/_temp/git-credentials-d75e5cf0-0ee6-4a22-9e68-f5b400ee084e.config
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7595966Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-d75e5cf0-0ee6-4a22-9e68-f5b400ee084e.config
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7636602Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7661399Z /github/runner_temp/git-credentials-d75e5cf0-0ee6-4a22-9e68-f5b400ee084e.config
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7671219Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-d75e5cf0-0ee6-4a22-9e68-f5b400ee084e.config
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7709187Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7733331Z /github/runner_temp/git-credentials-d75e5cf0-0ee6-4a22-9e68-f5b400ee084e.config
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7742438Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-d75e5cf0-0ee6-4a22-9e68-f5b400ee084e.config
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.7786429Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.8022876Z Removing credentials config '/home/runner/work/_temp/git-credentials-d75e5cf0-0ee6-4a22-9e68-f5b400ee084e.config'
+check (.)	UNKNOWN STEP	2026-12-10T10:55:25.8182608Z Cleaning up orphan processes
+
+check (examples)	annotation	The strategy configuration was canceled because "check._" failed
+check (examples)	annotation	The operation was canceled.

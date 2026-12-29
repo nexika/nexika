@@ -1,0 +1,531 @@
+{
+ "project": "prettier/prettier",
+ "license": "MIT",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen",
+ "source": "https://github.com/prettier/prettier",
+ "skipped": [
+  {
+   "id": 52366530455,
+   "why": "gh run view 52366530455 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52366530659,
+   "why": "gh run view 52366530659 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52366530563,
+   "why": "gh run view 52366530563 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52366530580,
+   "why": "gh run view 52366530580 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52366530496,
+   "why": "gh run view 52366530496 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52366531721,
+   "why": "gh run view 52366531721 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52259877999,
+   "why": "gh run view 52259877999 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52259876510,
+   "why": "gh run view 52259876510 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52259876770,
+   "why": "gh run view 52259876770 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52259877025,
+   "why": "gh run view 52259877025 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52259876769,
+   "why": "gh run view 52259876769 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52259876618,
+   "why": "gh run view 52259876618 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190687121,
+   "why": "gh run view 52190687121 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190686451,
+   "why": "gh run view 52190686451 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190686555,
+   "why": "gh run view 52190686555 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190686394,
+   "why": "gh run view 52190686394 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190686438,
+   "why": "gh run view 52190686438 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190686428,
+   "why": "gh run view 52190686428 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190617967,
+   "why": "gh run view 52190617967 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190617925,
+   "why": "gh run view 52190617925 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190619114,
+   "why": "gh run view 52190619114 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190617887,
+   "why": "gh run view 52190617887 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190617839,
+   "why": "gh run view 52190617839 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52190617833,
+   "why": "gh run view 52190617833 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52189590163,
+   "why": "gh run view 52189590163 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52189591006,
+   "why": "gh run view 52189591006 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52189590123,
+   "why": "gh run view 52189590123 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52189590130,
+   "why": "gh run view 52189590130 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52189590120,
+   "why": "gh run view 52189590120 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52189590096,
+   "why": "gh run view 52189590096 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52189550549,
+   "why": "gh run view 52189550549 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52189550654,
+   "why": "gh run view 52189550654 -R prettier/prettier --log-failed: failed to get run log: log not found"
+  }
+ ],
+ "runs": [
+  {
+   "id": 52435075980,
+   "workflow": "Check Sizes",
+   "event": "pull_request",
+   "branch": "renovate/typescript-eslint",
+   "sha": "1df5c1eaf5214283f0835f17696f79329cdf8951",
+   "created": "2026-12-29T02:41:52Z",
+   "jobs": [
+    {
+     "name": "Check Sizes",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/prettier/52435075980.log",
+   "expected": {
+    "kind": [
+     "dependency"
+    ],
+    "failures": [
+     {
+      "message": "Could not resolve \"path\" [plugin strip-node-protocol]",
+      "file": "node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js",
+      "line": 41
+     }
+    ]
+   },
+   "label": "Check Sizes (v8.79.0 sha 1df5c1e): esbuild bundling fails after the typescript-eslint bump (renovate PR #20930): the new typescript-estree file imports bare \"path\", which prettier's strip-node-protocol plugin cannot resolve: 'Could not resolve \"path\" [plugin strip-node-protocol]'",
+   "uncertain": "code could be a fair second kind: in earlier typescript-eslint bumps (e.g. #20667, #20393) prettier fixed this in its own build script; PR #20930 is still open with no fix commit, so no cause is recorded"
+  },
+  {
+   "id": 52435075957,
+   "workflow": "Prod",
+   "event": "pull_request",
+   "branch": "renovate/typescript-eslint",
+   "sha": "1df5c1eaf5214283f0835f17696f79329cdf8951",
+   "created": "2026-12-29T02:41:52Z",
+   "jobs": [
+    {
+     "name": "Build / Build",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Lint",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "Preview release",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "${{ ((matrix.FULL_TEST && '[Full Test] ') || '') }} Node.js ${{ matrix.node }} on ${{ ((startsWith(matrix.os, 'macos') && 'MacOS') || (startsWith(matrix.os, 'windows') && 'Windows') || 'Linux') }}",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "${{ ((matrix.FULL_TEST && '[Full Test] ') || '') }} Browser(${{ matrix.browser }}) on ${{ ((startsWith(matrix.os, 'macos') && 'MacOS') || (startsWith(matrix.os, 'windows') && 'Windows') || 'Linux') }}",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "CLI",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/prettier/52435075957.log",
+   "expected": {
+    "kind": [
+     "dependency"
+    ],
+    "failures": [
+     {
+      "message": "Could not resolve \"path\" [plugin strip-node-protocol]",
+      "file": "node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js",
+      "line": 41
+     }
+    ]
+   },
+   "label": "Prod 'Build / Build' (sha 1df5c1e): esbuild bundling fails after the typescript-eslint bump (renovate PR #20930): the new typescript-estree file imports bare \"path\", which prettier's strip-node-protocol plugin cannot resolve: 'Could not resolve \"path\" [plugin strip-node-protocol]'",
+   "uncertain": "code could be a fair second kind: in earlier typescript-eslint bumps (e.g. #20667, #20393) prettier fixed this in its own build script; PR #20930 is still open with no fix commit, so no cause is recorded"
+  },
+  {
+   "id": 52435075878,
+   "workflow": "Dev Package Test",
+   "event": "pull_request",
+   "branch": "renovate/typescript-eslint",
+   "sha": "1df5c1eaf5214283f0835f17696f79329cdf8951",
+   "created": "2026-12-29T02:41:52Z",
+   "jobs": [
+    {
+     "name": "Test with pnpm",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Test with yarn",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Test with npm",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/prettier/52435075878.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "import-source.js > format[typescript]",
+      "file": "tests/format/js/import-statement/long-module-name/format.test.js"
+     },
+     {
+      "test": "import-phase.js > format[typescript]",
+      "file": "tests/format/js/import-expression/format.test.js"
+     }
+    ]
+   },
+   "label": "Dev Package Test: same 2 format tests fail in every job (npm, yarn, pnpm) after the typescript-eslint bump: the typescript parser now accepts import.source(...) that prettier's snapshots expect to throw: 'Received promise resolved instead of rejected'",
+   "uncertain": "dependency first because the change is only a dependency bump (renovate); the fix will be in prettier's tests/snapshots (code second). Not matrix: all OS/Node versions fail identically"
+  },
+  {
+   "id": 52435076031,
+   "workflow": "Dev",
+   "event": "pull_request",
+   "branch": "renovate/typescript-eslint",
+   "sha": "1df5c1eaf5214283f0835f17696f79329cdf8951",
+   "created": "2026-12-29T02:41:52Z",
+   "jobs": [
+    {
+     "name": "Node.js 22 on MacOS",
+     "conclusion": "failure"
+    },
+    {
+     "name": "[Full Test]  Node.js 26 on Linux",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 26 on Windows",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 26 on MacOS",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 24 on Linux",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 22 on Linux",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 22 on Windows",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 27 on Linux",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/prettier/52435076031.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "import-source.js > format[typescript]",
+      "file": "tests/format/js/import-statement/long-module-name/format.test.js"
+     },
+     {
+      "test": "import-phase.js > format[typescript]",
+      "file": "tests/format/js/import-expression/format.test.js"
+     }
+    ]
+   },
+   "label": "Dev: same 2 format tests fail in every job (Node 22/24/26/27 on Linux, MacOS, Windows) after the typescript-eslint bump: the typescript parser now accepts import.source(...) that prettier's snapshots expect to throw: 'Received promise resolved instead of rejected'",
+   "uncertain": "dependency first because the change is only a dependency bump (renovate); the fix will be in prettier's tests/snapshots (code second). Not matrix: all OS/Node versions fail identically"
+  },
+  {
+   "id": 52360573077,
+   "workflow": "Prod",
+   "event": "pull_request",
+   "branch": "renovate/typescript-eslint",
+   "sha": "b63e32a315a6742daeec0b8c1c5ef356317a9f1f",
+   "created": "2026-12-28T18:41:43Z",
+   "jobs": [
+    {
+     "name": "Build / Build",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Lint",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "Preview release",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "${{ ((matrix.FULL_TEST && '[Full Test] ') || '') }} Node.js ${{ matrix.node }} on ${{ ((startsWith(matrix.os, 'macos') && 'MacOS') || (startsWith(matrix.os, 'windows') && 'Windows') || 'Linux') }}",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "CLI",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "${{ ((matrix.FULL_TEST && '[Full Test] ') || '') }} Browser(${{ matrix.browser }}) on ${{ ((startsWith(matrix.os, 'macos') && 'MacOS') || (startsWith(matrix.os, 'windows') && 'Windows') || 'Linux') }}",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/prettier/52360573077.log",
+   "expected": {
+    "kind": [
+     "dependency"
+    ],
+    "failures": [
+     {
+      "message": "Could not resolve \"path\" [plugin strip-node-protocol]",
+      "file": "node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js",
+      "line": 41
+     }
+    ]
+   },
+   "label": "Prod 'Build / Build' (sha b63e32a): esbuild bundling fails after the typescript-eslint bump (renovate PR #20930): the new typescript-estree file imports bare \"path\", which prettier's strip-node-protocol plugin cannot resolve: 'Could not resolve \"path\" [plugin strip-node-protocol]'",
+   "uncertain": "code could be a fair second kind: in earlier typescript-eslint bumps (e.g. #20667, #20393) prettier fixed this in its own build script; PR #20930 is still open with no fix commit, so no cause is recorded"
+  },
+  {
+   "id": 52360572959,
+   "workflow": "Check Sizes",
+   "event": "pull_request",
+   "branch": "renovate/typescript-eslint",
+   "sha": "b63e32a315a6742daeec0b8c1c5ef356317a9f1f",
+   "created": "2026-12-28T18:41:43Z",
+   "jobs": [
+    {
+     "name": "Check Sizes",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/prettier/52360572959.log",
+   "expected": {
+    "kind": [
+     "dependency"
+    ],
+    "failures": [
+     {
+      "message": "Could not resolve \"path\" [plugin strip-node-protocol]",
+      "file": "node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js",
+      "line": 41
+     }
+    ]
+   },
+   "label": "Check Sizes (sha b63e32a): esbuild bundling fails after the typescript-eslint bump (renovate PR #20930): the new typescript-estree file imports bare \"path\", which prettier's strip-node-protocol plugin cannot resolve: 'Could not resolve \"path\" [plugin strip-node-protocol]'",
+   "uncertain": "code could be a fair second kind: in earlier typescript-eslint bumps (e.g. #20667, #20393) prettier fixed this in its own build script; PR #20930 is still open with no fix commit, so no cause is recorded"
+  },
+  {
+   "id": 52360573025,
+   "workflow": "Dev Package Test",
+   "event": "pull_request",
+   "branch": "renovate/typescript-eslint",
+   "sha": "b63e32a315a6742daeec0b8c1c5ef356317a9f1f",
+   "created": "2026-12-28T18:41:43Z",
+   "jobs": [
+    {
+     "name": "Test with yarn",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Test with npm",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Test with pnpm",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/prettier/52360573025.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "import-source.js > format[typescript]",
+      "file": "tests/format/js/import-statement/long-module-name/format.test.js"
+     },
+     {
+      "test": "import-phase.js > format[typescript]",
+      "file": "tests/format/js/import-expression/format.test.js"
+     }
+    ]
+   },
+   "label": "Dev Package Test: same 2 format tests fail in every job (npm, yarn, pnpm) after the typescript-eslint bump: the typescript parser now accepts import.source(...) that prettier's snapshots expect to throw: 'Received promise resolved instead of rejected'",
+   "uncertain": "dependency first because the change is only a dependency bump (renovate); the fix will be in prettier's tests/snapshots (code second). Not matrix: all OS/Node versions fail identically"
+  },
+  {
+   "id": 52360572977,
+   "workflow": "Dev",
+   "event": "pull_request",
+   "branch": "renovate/typescript-eslint",
+   "sha": "b63e32a315a6742daeec0b8c1c5ef356317a9f1f",
+   "created": "2026-12-28T18:41:43Z",
+   "jobs": [
+    {
+     "name": "Node.js 22 on MacOS",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 24 on Linux",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 22 on Windows",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 26 on MacOS",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 27 on Linux",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 26 on Windows",
+     "conclusion": "failure"
+    },
+    {
+     "name": "[Full Test]  Node.js 26 on Linux",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Node.js 22 on Linux",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/prettier/52360572977.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "import-source.js > format[typescript]",
+      "file": "tests/format/js/import-statement/long-module-name/format.test.js"
+     },
+     {
+      "test": "import-phase.js > format[typescript]",
+      "file": "tests/format/js/import-expression/format.test.js"
+     }
+    ]
+   },
+   "label": "Dev: same 2 format tests fail in every job (Node 22/24/26/27 on Linux, MacOS, Windows) after the typescript-eslint bump: the typescript parser now accepts import.source(...) that prettier's snapshots expect to throw: 'Received promise resolved instead of rejected'",
+   "uncertain": "dependency first because the change is only a dependency bump (renovate); the fix will be in prettier's tests/snapshots (code second). Not matrix: all OS/Node versions fail identically"
+  }
+ ]
+}

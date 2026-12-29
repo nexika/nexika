@@ -1,0 +1,167 @@
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3681265Z   ^[[1m^[[94m--> ^[[0maxum-macros/Cargo.toml:6:12
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3681429Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3681652Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3739490Z   ^[[1m^[[94m--> ^[[0maxum-extra/Cargo.toml:6:12
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3739653Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3740039Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3803262Z   ^[[1m^[[94m--> ^[[0maxum-core/Cargo.toml:6:12
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3803422Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3803626Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3821944Z   ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:8:12
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3822100Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:07.3822383Z ^[[1m^[[94m 8^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3532075Z   ^[[1m^[[94m--> ^[[0maxum-macros/Cargo.toml:6:12
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3532327Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3532638Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3604687Z   ^[[1m^[[94m--> ^[[0maxum-extra/Cargo.toml:6:12
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3604920Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3605205Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3676008Z   ^[[1m^[[94m--> ^[[0maxum-core/Cargo.toml:6:12
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3676170Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3676372Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3694837Z   ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:8:12
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3694994Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:15.3695185Z ^[[1m^[[94m 8^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check-docs	UNKNOWN STEP	2026-12-22T13:09:27.4868792Z ^[[1m^[[92m    Checking^[[0m hyper v1.7.0
+check-docs	UNKNOWN STEP	2026-12-22T13:09:27.9677890Z ^[[1m^[[92m    Checking^[[0m hyper-util v0.1.17
+check-docs	UNKNOWN STEP	2026-12-22T13:09:28.4917042Z ^[[1m^[[92m    Checking^[[0m reqwest v0.12.23
+check-docs	UNKNOWN STEP	2026-12-22T13:09:28.7436229Z ^[[1m^[[92m Documenting^[[0m axum v0.8.9 (/home/runner/work/axum/axum/axum)
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3628160Z ^[[1m^[[91merror^[[0m^[[1m: redundant explicit link target^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3628578Z    ^[[1m^[[94m--> ^[[0maxum/src/lib.rs:1:1
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3628885Z     ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3629472Z ^[[1m^[[94m  1^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m/^[[0m //! axum is an HTTP routing and request-handling library that focuses on ergonomics and modularity.
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3630359Z ^[[1m^[[94m  2^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m|^[[0m //!
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3633629Z     ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `-D rustdoc::redundant-explicit-links` implied by `-D rustdoc::all`
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3634175Z     ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: to override `-D rustdoc::all` add `#[allow(rustdoc::redundant_explicit_links)]`
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3634369Z 
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3634493Z ^[[1m^[[91merror^[[0m^[[1m: redundant explicit link target^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3634697Z    ^[[1m^[[94m--> ^[[0maxum/src/lib.rs:1:1
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3634857Z     ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3635168Z ^[[1m^[[94m  1^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m/^[[0m //! axum is an HTTP routing and request-handling library that focuses on ergonomics and modularity.
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3635488Z ^[[1m^[[94m  2^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m|^[[0m //!
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3636449Z ^[[1m^[[94m474^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m|^[[0m //! [`FromRef`]: crate::extract::FromRef
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3636787Z ^[[1m^[[94m475^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m|^[[0m //! [`Router::with_state`]: crate::routing::Router::with_state
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3637317Z     ^[[1m^[[94m|^[[0m ^[[1m^[[91m|______________________________________________________________^^[[0m ^[[1m^[[91mexplicit target `crate::extract` is redundant because label `extract` resolves to same destination^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3637679Z     ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3637870Z     ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: when a link's destination is not specified,
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3638082Z             the label is used to resolve intra-doc links
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3638199Z 
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3638307Z ^[[1m^[[91merror^[[0m^[[1m: redundant explicit link target^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3638507Z    ^[[1m^[[94m--> ^[[0maxum/src/lib.rs:1:1
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3638663Z     ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3638970Z ^[[1m^[[94m  1^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m/^[[0m //! axum is an HTTP routing and request-handling library that focuses on ergonomics and modularity.
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3639288Z ^[[1m^[[94m  2^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m|^[[0m //!
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3639510Z ^[[1m^[[94m  3^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m|^[[0m //! # High-level features
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3639722Z ^[[1m^[[94m  4^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m|^[[0m //!
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3640071Z ^[[1m^[[94m...^[[0m   ^[[1m^[[91m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3640439Z ^[[1m^[[94m474^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m|^[[0m //! [`FromRef`]: crate::extract::FromRef
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3640914Z ^[[1m^[[94m475^[[0m ^[[1m^[[94m|^[[0m ^[[1m^[[91m|^[[0m //! [`Router::with_state`]: crate::routing::Router::with_state
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3641454Z     ^[[1m^[[94m|^[[0m ^[[1m^[[91m|______________________________________________________________^^[[0m ^[[1m^[[91mexplicit target `crate::response` is redundant because label `response` resolves to same destination^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3641821Z     ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3642014Z     ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: when a link's destination is not specified,
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3642225Z             the label is used to resolve intra-doc links
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.3642341Z 
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5001431Z ^[[1m^[[91merror^[[0m: could not document `axum`
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5188404Z ##[error]Process completed with exit code 101.
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5325969Z Post job cleanup.
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5869184Z [command]/usr/bin/git version
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5897095Z git version 2.56.1
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5917203Z Temporarily overriding HOME='/home/runner/work/_temp/a137ee13-09d1-4af4-b7df-acef1e9c09f5' before making global git config changes
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5917817Z Adding repository directory to the temporary git global config as a safe directory
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5919702Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/axum/axum
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5946568Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.5971075Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.6143176Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.6163541Z http.https://github.com/.extraheader
+check-docs	UNKNOWN STEP	2026-12-22T13:09:29.6170233Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+check	UNKNOWN STEP	2026-12-22T13:09:21.7148396Z   ^[[1m^[[94m--> ^[[0maxum-core/Cargo.toml:6:12
+check	UNKNOWN STEP	2026-12-22T13:09:21.7148664Z    ^[[1m^[[94m|^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:21.7148999Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check	UNKNOWN STEP	2026-12-22T13:09:21.7313035Z   ^[[1m^[[94m--> ^[[0maxum-extra/Cargo.toml:6:12
+check	UNKNOWN STEP	2026-12-22T13:09:21.7313249Z    ^[[1m^[[94m|^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:21.7313537Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check	UNKNOWN STEP	2026-12-22T13:09:21.7325436Z   ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:8:12
+check	UNKNOWN STEP	2026-12-22T13:09:21.7325633Z    ^[[1m^[[94m|^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:21.7325880Z ^[[1m^[[94m 8^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check	UNKNOWN STEP	2026-12-22T13:09:21.7333410Z   ^[[1m^[[94m--> ^[[0maxum-macros/Cargo.toml:6:12
+check	UNKNOWN STEP	2026-12-22T13:09:21.7333629Z    ^[[1m^[[94m|^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:21.7333894Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check	UNKNOWN STEP	2026-12-22T13:09:40.3387607Z ^[[1m^[[92m    Checking^[[0m tokio-native-tls v0.3.1
+check	UNKNOWN STEP	2026-12-22T13:09:40.3885880Z ^[[1m^[[92m   Compiling^[[0m axum-macros v0.5.1 (/home/runner/work/axum/axum/axum-macros)
+check	UNKNOWN STEP	2026-12-22T13:09:41.2402251Z ^[[1m^[[92m    Checking^[[0m matchit v0.8.4
+check	UNKNOWN STEP	2026-12-22T13:09:47.0831739Z ^[[1m^[[92m    Checking^[[0m universal-hash v0.5.1
+check	UNKNOWN STEP	2026-12-22T13:09:47.1231285Z ^[[1m^[[92m    Checking^[[0m polyval v0.6.2
+check	UNKNOWN STEP	2026-12-22T13:09:47.1771560Z ^[[1m^[[92m    Checking^[[0m ghash v0.5.1
+check	UNKNOWN STEP	2026-12-22T13:09:47.1850867Z ^[[1m^[[91merror^[[0m^[[1m: enum with no variants^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:47.1851381Z   ^[[1m^[[94m--> ^[[0maxum-core/src/extract/mod.rs:33:5
+check	UNKNOWN STEP	2026-12-22T13:09:47.1890809Z    ^[[1m^[[94m|^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:47.1920682Z ^[[1m^[[94m33^[[0m ^[[1m^[[94m|^[[0m     pub enum ViaParts {}
+check	UNKNOWN STEP	2026-12-22T13:09:47.1950677Z    ^[[1m^[[94m|^[[0m     ^[[1m^[[91m^^^^^^^^^^^^^^^^^^^^^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:47.1970548Z    ^[[1m^[[94m|^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:47.2001019Z    ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: consider using the uninhabited type `!` (never type) or a wrapper around it to introduce a type which can't be instantiated
+check	UNKNOWN STEP	2026-12-22T13:09:47.2027834Z    ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: for further information visit https://clippy.rust-lang.org/beta/index.html#empty_enums
+check	UNKNOWN STEP	2026-12-22T13:09:47.2037944Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `-D clippy::empty-enums` implied by `-D warnings`
+check	UNKNOWN STEP	2026-12-22T13:09:47.2060920Z    ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: to override `-D warnings` add `#[allow(clippy::empty_enums)]`
+check	UNKNOWN STEP	2026-12-22T13:09:47.2090273Z 
+check	UNKNOWN STEP	2026-12-22T13:09:47.2130628Z ^[[1m^[[91merror^[[0m^[[1m: enum with no variants^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:47.2150579Z   ^[[1m^[[94m--> ^[[0maxum-core/src/extract/mod.rs:36:5
+check	UNKNOWN STEP	2026-12-22T13:09:47.2150974Z    ^[[1m^[[94m|^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:47.2151313Z ^[[1m^[[94m36^[[0m ^[[1m^[[94m|^[[0m     pub enum ViaRequest {}
+check	UNKNOWN STEP	2026-12-22T13:09:47.2151730Z    ^[[1m^[[94m|^[[0m     ^[[1m^[[91m^^^^^^^^^^^^^^^^^^^^^^^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:47.2152030Z    ^[[1m^[[94m|^[[0m
+check	UNKNOWN STEP	2026-12-22T13:09:47.2152645Z    ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: consider using the uninhabited type `!` (never type) or a wrapper around it to introduce a type which can't be instantiated
+check	UNKNOWN STEP	2026-12-22T13:09:47.2153482Z    ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: for further information visit https://clippy.rust-lang.org/beta/index.html#empty_enums
+check	UNKNOWN STEP	2026-12-22T13:09:47.2153853Z 
+check	UNKNOWN STEP	2026-12-22T13:09:47.2153983Z ^[[1m^[[92m    Checking^[[0m aes v0.8.4
+check	UNKNOWN STEP	2026-12-22T13:09:47.2816711Z ^[[1m^[[91merror^[[0m: could not compile `axum-core` (lib) due to 2 previous errors
+check	UNKNOWN STEP	2026-12-22T13:09:47.2817388Z ^[[1m^[[33mwarning^[[0m: build failed, waiting for other jobs to finish...
+check	UNKNOWN STEP	2026-12-22T13:09:54.0266769Z ##[error]Process completed with exit code 101.
+check	UNKNOWN STEP	2026-12-22T13:09:54.0353394Z Post job cleanup.
+check	UNKNOWN STEP	2026-12-22T13:09:54.0968796Z [command]/usr/bin/git version
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6859045Z ^[[0m^[[1m^[[38;5;9merror[unsound]^[[0m^[[1m: Unsoundness in `Error::downcast_mut()`^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6861765Z   ^[[0m^[[36m┌─^[[0m /github/workspace/Cargo.lock:9:1
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6862735Z   ^[[0m^[[36m│^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6880826Z   ^[[0m^[[36m├^[[0m Affected versions of this crate violate borrow rules, resulting in undefined behavior, when the user adds context to an error via `Error::context` and then later calls `Error::downcast_mut` on the returned `Error`.
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6883190Z     
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6885561Z     The flaw was corrected in commit `6e8c000` by revising how the mutable reference is constructed, avoiding inclusion of a shared reference in the resulting borrow chain.
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6897743Z         let mut error = Error::msg("inner error").context(ErrorContext("old context"));
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6898828Z         let context: &mut ErrorContext = error.downcast_mut().unwrap();
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6899677Z         context.0 = "new context";
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6905294Z     error: Undefined Behavior: trying to retag from <1538> for Unique permission at alloc602[0x38], but that tag only grants SharedReadOnly permission for this location
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6907084Z        --> src/ptr.rs:170:18
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6908791Z         |
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6909719Z     170 |         unsafe { &mut *self.ptr.as_ptr() }
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6918925Z        --> src/ptr.rs:89:18
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6919595Z         |
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6920115Z      89 |             ptr: NonNull::from(ptr),
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6923113Z                     at src/ptr.rs:170:18: 170:41
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6924073Z                 1: anyhow::error::<impl anyhow::Error>::downcast_mut::<ErrorContext>
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6924986Z                     at src/error.rs:560:18: 560:46
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6925639Z                 2: main
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6926454Z                     at examples/downcast_mut.rs:15:38: 15:58
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6927227Z     ```
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6928309Z   ^[[0m^[[36m├^[[0m Announcement: https://github.com/dtolnay/anyhow/issues/451
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6943458Z ^[[0m^[[1m^[[38;5;9merror[vulnerability]^[[0m^[[1m: h2 unbounded empty DATA frames^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6944514Z    ^[[0m^[[36m┌─^[[0m /github/workspace/Cargo.lock:61:1
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6945279Z    ^[[0m^[[36m│^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6979867Z ^[[0m^[[1m^[[38;5;9merror[unsound]^[[0m^[[1m: `AsyncFd::new` and related constructors violate I/O safety^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6981202Z     ^[[0m^[[36m┌─^[[0m /github/workspace/Cargo.lock:175:1
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.6982110Z     ^[[0m^[[36m│^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7040688Z ^[[0m^[[1m^[[38;5;9merror[vulnerability]^[[0m^[[1m: Stack overflow in `Url::origin()` on nested `blob:` URLs^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7041314Z     ^[[0m^[[36m┌─^[[0m /github/workspace/Cargo.lock:202:1
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7041784Z     ^[[0m^[[36m│^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7068144Z ^[[0m^[[1m^[[38;5;9merror[vulnerability]^[[0m^[[1m: Private cookie nonces can repeat in processes that fork^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7068945Z    ^[[0m^[[36m┌─^[[0m /github/workspace/Cargo.lock:30:1
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7069587Z    ^[[0m^[[36m│^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7158543Z ^[[0m^[[1m^[[38;5;9merror[vulnerability]^[[0m^[[1m: Deserializing RawValue from Map skips JSON validation^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7159412Z     ^[[0m^[[36m┌─^[[0m /github/workspace/Cargo.lock:148:1
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7160060Z     ^[[0m^[[36m│^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7204690Z ^[[0m^[[1m^[[38;5;9merror[vulnerability]^[[0m^[[1m: Parsing Value from untrusted input can overflow stack^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7205657Z     ^[[0m^[[36m┌─^[[0m /github/workspace/Cargo.lock:148:1
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7206582Z     ^[[0m^[[36m│^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7240134Z ^[[0m^[[1m^[[38;5;9merror[vulnerability]^[[0m^[[1m: Deserialization of `bool` in a map key can produce non-UTF-8 error message^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7241117Z     ^[[0m^[[36m┌─^[[0m /github/workspace/Cargo.lock:148:1
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7241782Z     ^[[0m^[[36m│^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:26.7334830Z advisories ^[[31mFAILED^[[0m
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:36.5783786Z Post job cleanup.
+cargo-deny check (advisories)	UNKNOWN STEP	2026-12-22T13:09:36.6612371Z [command]/usr/bin/git version

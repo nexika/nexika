@@ -1,0 +1,68 @@
+Python 3.11	UNKNOWN STEP	﻿2026-12-19T17:57:25.0129497Z Current runner version: '2.338.2'
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0161566Z ##[group]Runner Image Provisioner
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0163131Z Hosted Compute Agent
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0163991Z Version: 20261207.648
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0165015Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0166140Z Build Date: 2026-12-07T12:11:09Z
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0167166Z Worker ID: {afe8fb35-8213-447b-af6a-1d260d24508e}
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0168253Z Region: centralus
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0168979Z Cloud: Azure
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0169910Z ##[endgroup]
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0171836Z ##[group]Operating System
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0173027Z Ubuntu
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0173881Z 26.04.1
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0174694Z LTS
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:25.0175475Z ##[endgroup]
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5284514Z shell: /usr/bin/bash -e {0}
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5284939Z env:
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5285300Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5285862Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5286382Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5286811Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5287297Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5287733Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5288128Z ##[endgroup]
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5341411Z + ./scripts/sync-version
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5358412Z grep: warning: ? at start of expression
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5359210Z grep: warning: ? at start of expression
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5359975Z grep: warning: ? at start of expression
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5378503Z grep: warning: ? at start of expression
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5379502Z grep: warning: ? at start of expression
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5380282Z grep: warning: ? at start of expression
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5395608Z CHANGELOG_VERSION: 0.29.0
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5396146Z VERSION: 0.29.0
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5396684Z + ruff format httpx tests --diff
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5597723Z 60 files already formatted
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:45.5604485Z + mypy httpx tests
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:53.5486374Z tests/test_multipart.py:478: error: Argument "files" to "Request" has incompatible type "dict[str, tuple[str, _TemporaryFileWrapper[str]]]"; expected "Mapping[str, IO[bytes] | bytes | str | tuple[str | None, IO[bytes] | bytes | str] | tuple[str | None, IO[bytes] | bytes | str, str | None] | tuple[str | None, IO[bytes] | bytes | str, str | None, Mapping[str, str]]] | Sequence[tuple[str, IO[bytes] | bytes | str | tuple[str | None, IO[bytes] | bytes | str] | tuple[str | None, IO[bytes] | bytes | str, str | None] | tuple[str | None, IO[bytes] | bytes | str, str | None, Mapping[str, str]]]] | None"  [arg-type]
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.0010399Z Found 1 error in 1 file (checked 60 source files)
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.0131299Z ##[error]Process completed with exit code 1.
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.0306367Z Post job cleanup.
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1127038Z [command]/usr/bin/git version
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1163654Z git version 2.56.1
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1197164Z Temporarily overriding HOME='/home/runner/work/_temp/9956de37-3a73-45a2-8dda-f70cb4b04319' before making global git config changes
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1199235Z Adding repository directory to the temporary git global config as a safe directory
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1202949Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/httpx/httpx
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1235781Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1264684Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1495291Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1515867Z http.https://github.com/.extraheader
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1524516Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1553559Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1773523Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.1800371Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.2150496Z Cleaning up orphan processes
+Python 3.11	UNKNOWN STEP	2026-12-19T17:57:54.2506204Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+
+Python 3.12	annotation	The strategy configuration was canceled because "tests._3_11" failed
+Python 3.12	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.12	annotation	The operation was canceled.
+Python 3.14	annotation	The strategy configuration was canceled because "tests._3_11" failed
+Python 3.14	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.14	annotation	Process completed with exit code 1.
+Python 3.13	annotation	The strategy configuration was canceled because "tests._3_11" failed
+Python 3.13	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.13	annotation	The operation was canceled.
+Python 3.10	annotation	The strategy configuration was canceled because "tests._3_11" failed
+Python 3.10	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.10	annotation	The operation was canceled.

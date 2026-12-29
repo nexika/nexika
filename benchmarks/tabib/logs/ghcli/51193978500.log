@@ -1,0 +1,5 @@
+copilot-pull-request-reviewer	UNKNOWN STEP	2026-12-22T23:09:20.8567066Z ^[[36;1m    echo "::error title=Copilot Error::${FALLBACK_MSG}"^[[0m
+copilot-pull-request-reviewer	UNKNOWN STEP	2026-12-22T23:09:20.8567277Z ^[[36;1m    rm -f "$FALLBACK_FILE"^[[0m
+copilot-pull-request-reviewer	UNKNOWN STEP	2026-12-22T23:09:20.8567441Z ^[[36;1m  fi^[[0m
+copilot-pull-request-reviewer	UNKNOWN STEP	2026-12-22T23:15:32.9036467Z Terminate orphan process: pid (10529) (MainThread)
+copilot-pull-request-reviewer	UNKNOWN STEP	2026-12-22T23:15:32.9081787Z Terminate orphan process: pid (10662) (MainThread)

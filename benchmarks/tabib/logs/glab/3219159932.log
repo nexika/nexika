@@ -1,0 +1,63 @@
+lint	test	2026-12-18T16:37:38.957282Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+lint	test	2026-12-18T16:37:38.957297Z 00O [0K  on k8s.saas-linux-medium-amd64.runners-manager.gitlab.com/default j8vTLRhES, system ID: r_9HlvEfkUaW79[0;m
+lint	test	2026-12-18T16:37:38.957299Z 00O [0K  UUID: 01a01aa6-2f91-7d2c-b24d-7e2d2752ac58[0;m
+lint	test	2026-12-18T16:37:38.957305Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+lint	test	2026-12-18T16:37:38.957347Z 00O [0K[36;1mResolving secrets[0;m[0;m
+lint	test	2026-12-18T16:37:38.957528Z 00O section_start:1797611858:prepare_executor
+lint	test	[0K
+lint	test	2026-12-18T16:37:38.957531Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+lint	test	2026-12-18T16:37:39.040673Z 00O [0KUsing Docker executor with image gitlab.com:443/gitlab-org/dependency_proxy/containers/golangci/golangci-lint:v2.16.0-alpine ...[0;m
+lint	test	2026-12-18T16:37:39.040727Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+lint	test	2026-12-18T16:37:39.040738Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+lint	test	2026-12-18T16:37:39.041403Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+lint	test	2026-12-18T16:37:47.993129Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+lint	test	2026-12-18T16:37:49.409818Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+lint	test	2026-12-18T16:37:49.409833Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+lint	test	2026-12-18T16:37:49.410689Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+lint	test	2026-12-18T16:37:49.410700Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golangci/golangci-lint:v2.16.0-alpine[0;m
+lint	test	2026-12-18T16:37:49.411295Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+lint	test	2026-12-18T16:37:49.411302Z 00O [0KPulling docker image gitlab.com:443/gitlab-org/dependency_proxy/containers/golangci/golangci-lint:v2.16.0-alpine ...[0;m
+lint	test	2026-12-18T16:37:57.319540Z 00O [0KUsing docker image sha256:8d2c82c9fb988d7fe9ca5064b57f0932198dc9ddec1143fae88f052abc1741fb for gitlab.com:443/gitlab-org/dependency_proxy/containers/golangci/golangci-lint:v2.16.0-alpine with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golangci/golangci-lint@sha256:6f57a3cf4ec1cfcfc6d7f17eaf42b139372d760baa4b4ef11323d72d0be28ad5 ...[0;m
+lint	test	2026-12-18T16:37:57.319645Z 00O section_end:1797611877:prepare_executor
+lint	test	[0K
+lint	test	2026-12-18T16:37:57.319786Z 00O+section_start:1797611877:prepare_script
+lint	test	2026-12-18T16:38:04.532485Z 01O 
+lint	test	2026-12-18T16:38:04.532490Z 01O [32;1mSkipping Git submodules setup[0;m
+lint	test	2026-12-18T16:38:04.532492Z 01O [32;1m$ git remote set-url origin "${CI_REPOSITORY_URL}" || echo 'Not a git repository; skipping'[0;m
+lint	test	2026-12-18T16:38:04.801139Z 00O section_end:1797611884:get_sources
+lint	test	[0K
+lint	test	2026-12-18T16:38:04.891828Z 00O+section_start:1797611884:restore_cache
+lint	test	[0K
+lint	test	2026-12-18T16:38:04.891840Z 00O+[0K[36;1mRestoring cache[0;m[0;m
+lint	test	2026-12-18T16:38:05.151070Z 01O [32;1mChecking cache for go-lint-8e53c615372d3cb8e97a3c3f1b767fae41d7abab-3-non_protected...[0;m
+lint	test	2026-12-18T16:38:05.200842Z 01E Using presigned URL for cache download            [0;m 
+lint	test	2026-12-18T16:38:05.258899Z 01E Selecting primary cache URL                       [0;m  alternate_modified[0;m=0001-01-01 00:00:00 +0000 UTC alternate_url[0;m=https://storage.googleapis.com/gitlab-com-runners-cache/project/34675721/go-lint-8e53c615372d3cb8e97a3c3f1b767fae41d7abab-3-non_protected primary_modified[0;m=2026-12-18 16:28:24 +0000 UTC primary_url[0;m=https://storage.googleapis.com/gitlab-com-runners-cache/project/34675721/9c/9c2c00abb83cb78bc234d07ce14a5408b7a32639eabb0a22981e34b51c65c1eb
+lint	test	2026-12-18T16:38:05.387208Z 01E Downloading cache from https://storage.googleapis.com/gitlab-com-runners-cache/project/34675721/9c/9c2c00abb83cb78bc234d07ce14a5408b7a32639eabb0a22981e34b51c65c1eb[0;m  etag[0;m="06e8efb9a12ecc0cb9d0ae0cb37c24f5"
+lint	test	2026-12-18T16:38:42.384640Z 01O [32;1mSuccessfully extracted cache[0;m
+lint	test	2026-12-18T16:39:01.621311Z 00O section_end:1797611941:restore_cache
+lint	test	[0K
+lint	test	2026-12-18T16:39:01.622270Z 00O+section_start:1797611941:step_script
+lint	test	[0K
+lint	test	2026-12-18T16:39:01.622280Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+lint	test	2026-12-18T16:39:01.622294Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golangci/golangci-lint:v2.16.0-alpine[0;m
+lint	test	2026-12-18T16:39:01.624558Z 00O [0KUsing docker image sha256:8d2c82c9fb988d7fe9ca5064b57f0932198dc9ddec1143fae88f052abc1741fb for gitlab.com:443/gitlab-org/dependency_proxy/containers/golangci/golangci-lint:v2.16.0-alpine with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golangci/golangci-lint@sha256:6f57a3cf4ec1cfcfc6d7f17eaf42b139372d760baa4b4ef11323d72d0be28ad5 ...[0;m
+lint	test	2026-12-18T16:39:01.860209Z 01O [32;1m$ golangci-lint run --output.text.path=stdout --output.text.colors=false --output.text.print-issued-lines=false --output.code-climate.path=gl-code-quality-report.json[0;m
+lint	test	2026-12-18T16:40:45.604566Z 01O internal/commands/token/tokenutils/completions.go:35:38: Function `ApplyRepoOverride` should pass the context parameter (contextcheck)
+lint	test	2026-12-18T16:40:45.604571Z 01O 1 issues:
+lint	test	2026-12-18T16:40:45.604572Z 01O * contextcheck: 1
+lint	test	2026-12-18T16:40:46.835417Z 00O section_end:1797612046:step_script
+lint	test	[0K
+lint	test	2026-12-18T16:40:46.836072Z 00O+section_start:1797612046:upload_artifacts_on_failure
+lint	test	[0K
+lint	test	2026-12-18T16:40:46.836077Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+lint	test	2026-12-18T16:40:47.089225Z 01O [32;1mUploading artifacts...[0;m
+lint	test	2026-12-18T16:40:47.139718Z 01E gl-code-quality-report.json: found 1 matching artifact files and directories[0;m 
+lint	test	2026-12-18T16:40:47.542275Z 01E Uploading artifacts as "codequality" to coordinator... 201 Created[0;m  correlation_id[0;m=31fdbc69839d4c9eb6dbc28d98205103 id[0;m=19125502741 status[0;m=201 token[0;m=76_7zK9xz
+lint	test	2026-12-18T16:40:47.655577Z 00O section_end:1797612047:upload_artifacts_on_failure
+lint	test	[0K
+lint	test	2026-12-18T16:40:47.655920Z 00O+section_start:1797612047:cleanup_file_variables
+lint	test	[0K
+lint	test	2026-12-18T16:40:47.655924Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+lint	test	2026-12-18T16:40:47.980466Z 00O section_end:1797612047:cleanup_file_variables
+lint	test	[0K
+lint	test	2026-12-18T16:40:48.157169Z 00O [31;1mERROR: Job failed: exit code 1[0;m

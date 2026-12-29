@@ -1,0 +1,165 @@
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:25.5984599Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:25.6010399Z     
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:25.6040394Z     Received promise resolved instead of rejected
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:25.6117746Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:25.6118409Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:25.6119028Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:25.6119856Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:25.6120260Z 
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:25.6121039Z PASS tests/format/js/ternaries/parenthesis/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:26.7322528Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:26.7359943Z     
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:26.7389697Z     Received promise resolved instead of rejected
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:26.7582218Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:26.7582871Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:26.7583514Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:26.7584229Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:26.7584643Z 
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:26.7860561Z PASS tests/format/css/attribute/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:47.9220690Z PASS tests/format/vue/ts-expression/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:47.9850747Z PASS tests/format/vue/html-vue/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:47.9898593Z PASS tests/format/vue/_errors_/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:47.9910129Z PASS tests/format/vue/event-binding/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.0091227Z PASS tests/format/css/variables/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.0125855Z PASS tests/format/vue/interpolation/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.2204678Z PASS tests/format/css/bom/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.2250933Z PASS tests/format/css/atword/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.2286371Z PASS tests/format/css/case/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.2300477Z PASS tests/format/css/_errors_/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.2666821Z PASS tests/format/css/color/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.3645082Z PASS tests/format/css/atrule/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7220999Z 
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7223440Z Summary of all failing tests
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7226665Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7227524Z import-source.js > format[typescript]
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7230445Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7230798Z     
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7231525Z     Received promise resolved instead of rejected
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7337751Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7338399Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7338997Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7339914Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7340323Z 
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7340512Z FAIL tests/format/js/import-expression/format.test.js
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7341045Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7341266Z     
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7341420Z     Received promise resolved instead of rejected
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7348861Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7349458Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7349835Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7350246Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7350486Z 
+Test with yarn	UNKNOWN STEP	2026-12-28T18:44:48.7350497Z 
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.4706161Z PASS tests/format/typescript/_errors_/class-property-named-constructor/format.test.js
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.4746298Z PASS tests/format/js/trailing-comma/format.test.js
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5174130Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5176344Z import-source.js > format[typescript]
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5215237Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5247688Z     
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5274834Z     Received promise resolved instead of rejected
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5586820Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5587588Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5588290Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5589083Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5589601Z 
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:04.5589995Z PASS tests/format/markdown/broken-plugins/format.test.js
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:05.6036196Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:05.6036687Z     
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:05.6037037Z     Received promise resolved instead of rejected
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:05.6057616Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:05.6058352Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:05.6059087Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:05.6059877Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:05.6060435Z 
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:05.6534828Z PASS tests/format/css/attribute/format.test.js
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3368525Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3368736Z     
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3370024Z     Received promise resolved instead of rejected
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3460135Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3460728Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3461271Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3461889Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3462259Z 
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3462435Z FAIL tests/format/js/import-expression/format.test.js
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3463103Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3463402Z     
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3463619Z     Received promise resolved instead of rejected
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3473366Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3473732Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3474073Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3474645Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3474873Z 
+Test with npm	UNKNOWN STEP	2026-12-28T18:44:23.3474878Z 
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:09.6852718Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:09.6853747Z     
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:09.6854478Z     Received promise resolved instead of rejected
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:09.6883295Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:09.6884520Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:09.6885494Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:09.6886892Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:09.6887730Z 
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:09.6888185Z PASS tests/integration/__tests__/plugin-extensions.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:11.1642654Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:11.1672118Z     
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:11.1682269Z     Received promise resolved instead of rejected
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:11.1732036Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:11.1733434Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:11.1734754Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:11.1736136Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:11.1736911Z 
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:11.2803172Z PASS tests/format/css/attribute/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.0712841Z PASS tests/format/mjml/mjml/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.0852701Z PASS tests/format/scss/at-rule/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.1872673Z PASS tests/format/less/custom-properties/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.2302759Z PASS tests/format/less/comments/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.2382822Z PASS tests/format/less/at-rule-interpolation/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.2422853Z PASS tests/format/less/_errors_/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.2423999Z PASS tests/format/less/case/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.2470204Z PASS tests/format/flow/variance/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.2516950Z PASS tests/format/flow/unique-symbol/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.5362212Z PASS tests/format/flow/all/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.5372801Z PASS tests/format/html/text/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.5389160Z PASS tests/format/html/yaml/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.5405039Z PASS tests/format/flow/_errors_/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.5442648Z PASS tests/format/html/symbol_entities/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.5454615Z PASS tests/format/html/svg/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.5455335Z PASS tests/format/html/srcset/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.8362693Z PASS tests/format/vue/ts-expression/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.8665964Z PASS tests/format/vue/interpolation/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.8713964Z PASS tests/format/vue/html-vue/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.8742414Z PASS tests/format/vue/_errors_/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.8825528Z PASS tests/format/css/variables/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.8932691Z PASS tests/format/css/url/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:36.9026184Z PASS tests/format/css/units/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.1093672Z PASS tests/format/css/bom/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.1642539Z PASS tests/format/css/comments/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.1702739Z PASS tests/format/css/atword/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.1782633Z PASS tests/format/css/_errors_/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.2157692Z PASS tests/format/css/color/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.3434741Z PASS tests/format/css/atrule/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6126091Z 
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6127393Z Summary of all failing tests
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6133764Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6134963Z import-source.js > format[typescript]
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6138610Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6139289Z     
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6141635Z     Received promise resolved instead of rejected
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6151854Z     Resolved to value: {"changed": true, "eolVisualizedOutput": "import.source(\"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\");<LF>
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6190596Z       // Comment
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6194141Z       \"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\"
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6194900Z     )
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6315695Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6317007Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6318019Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6318889Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6319427Z 
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6319650Z FAIL tests/format/js/import-expression/format.test.js
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6320558Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6320964Z     
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6321607Z     Received promise resolved instead of rejected
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6336452Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6337105Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6337726Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6338429Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6338846Z 
+Test with pnpm	UNKNOWN STEP	2026-12-28T18:45:37.6338854Z 

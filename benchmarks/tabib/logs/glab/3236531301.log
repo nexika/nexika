@@ -1,0 +1,125 @@
+lint_commit	checks	2026-12-23T00:45:49.112237Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+lint_commit	checks	2026-12-23T00:45:49.112253Z 00O [0K  on k8s.saas-linux-medium-amd64.runners-manager.gitlab.com/default j8vTLRhES, system ID: r_Qk4nMNobQOND[0;m
+lint_commit	checks	2026-12-23T00:45:49.112255Z 00O [0K  UUID: 01a01aa6-2f91-7d2c-b24d-7e2d2752ac58[0;m
+lint_commit	checks	2026-12-23T00:45:49.112262Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+lint_commit	checks	2026-12-23T00:45:49.112291Z 00O [0K[36;1mResolving secrets[0;m[0;m
+lint_commit	checks	2026-12-23T00:45:49.112468Z 00O section_start:1797986749:prepare_executor
+lint_commit	checks	[0K
+lint_commit	checks	2026-12-23T00:45:49.112472Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+lint_commit	checks	2026-12-23T00:45:49.194623Z 00O [0KUsing Docker executor with image gitlab.com:443/gitlab-org/dependency_proxy/containers/node:24-slim ...[0;m
+lint_commit	checks	2026-12-23T00:45:49.194663Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+lint_commit	checks	2026-12-23T00:45:49.194671Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+lint_commit	checks	2026-12-23T00:45:49.195259Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+lint_commit	checks	2026-12-23T00:45:50.224259Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+lint_commit	checks	2026-12-23T00:45:51.643432Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+lint_commit	checks	2026-12-23T00:45:51.643466Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+lint_commit	checks	2026-12-23T00:45:51.644384Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+lint_commit	checks	2026-12-23T00:45:51.644397Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/node:24-slim[0;m
+lint_commit	checks	2026-12-23T00:45:51.644997Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+lint_commit	checks	2026-12-23T00:45:51.645004Z 00O [0KPulling docker image gitlab.com:443/gitlab-org/dependency_proxy/containers/node:24-slim ...[0;m
+lint_commit	checks	2026-12-23T00:45:55.711638Z 00O [0KUsing docker image sha256:98f9bb5782a822b7a796239bc6f7d3d649566e92eaa07bdd0ba0abbd7539b634 for gitlab.com:443/gitlab-org/dependency_proxy/containers/node:24-slim with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/node@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 ...[0;m
+lint_commit	checks	2026-12-23T00:45:55.711728Z 00O section_end:1797986755:prepare_executor
+lint_commit	checks	[0K
+lint_commit	checks	2026-12-23T00:45:55.711824Z 00O+section_start:1797986755:prepare_script
+lint_commit	checks	2026-12-23T00:46:01.807412Z 00O+section_start:1797986761:step_script
+lint_commit	checks	[0K
+lint_commit	checks	2026-12-23T00:46:01.807420Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+lint_commit	checks	2026-12-23T00:46:01.807430Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/node:24-slim[0;m
+lint_commit	checks	2026-12-23T00:46:01.808392Z 00O [0KUsing docker image sha256:98f9bb5782a822b7a796239bc6f7d3d649566e92eaa07bdd0ba0abbd7539b634 for gitlab.com:443/gitlab-org/dependency_proxy/containers/node:24-slim with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/node@sha256:57701ab7c5e907b8a28c043c4ae5dad66156fc2016bc05602f07d688cf2c0202 ...[0;m
+lint_commit	checks	2026-12-23T00:46:02.023802Z 01O [32;1m$ apt-get update && apt-get install -y git[0;m
+lint_commit	checks	2026-12-23T00:46:02.066161Z 01O Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+lint_commit	checks	2026-12-23T00:46:02.104038Z 01O Get:2 http://deb.debian.org/debian bookworm-updates InRelease [55.4 kB]
+lint_commit	checks	2026-12-23T00:46:04.247377Z 01O Reading state information...
+lint_commit	checks	2026-12-23T00:46:04.371024Z 01O The following additional packages will be installed:
+lint_commit	checks	2026-12-23T00:46:04.371038Z 01O   ca-certificates git-man krb5-locales less libbrotli1 libbsd0 libcbor0.8
+lint_commit	checks	2026-12-23T00:46:04.371039Z 01O   libcurl3-gnutls libedit2 liberror-perl libexpat1 libfido2-1 libgdbm-compat4
+lint_commit	checks	2026-12-23T00:46:04.371173Z 01O   libgdbm6 libgssapi-krb5-2 libk5crypto3 libkeyutils1 libkrb5-3
+lint_commit	checks	2026-12-23T00:46:04.371210Z 01O   libkrb5support0 libldap-2.5-0 libldap-common libnghttp2-14 libperl5.36
+lint_commit	checks	2026-12-23T00:46:04.371519Z 01O   libpsl5 librtmp1 libsasl2-2 libsasl2-modules libsasl2-modules-db libssh2-1
+lint_commit	checks	2026-12-23T00:46:04.372530Z 01O   libtap-harness-archive-perl
+lint_commit	checks	2026-12-23T00:46:04.586657Z 01O The following NEW packages will be installed:
+lint_commit	checks	2026-12-23T00:46:04.586745Z 01O   ca-certificates git git-man krb5-locales less libbrotli1 libbsd0 libcbor0.8
+lint_commit	checks	2026-12-23T00:46:04.586746Z 01O   libcurl3-gnutls libedit2 liberror-perl libexpat1 libfido2-1 libgdbm-compat4
+lint_commit	checks	2026-12-23T00:46:04.586930Z 01O   libgdbm6 libgssapi-krb5-2 libk5crypto3 libkeyutils1 libkrb5-3
+lint_commit	checks	2026-12-23T00:46:04.586979Z 01O   libkrb5support0 libldap-2.5-0 libldap-common libnghttp2-14 libperl5.36
+lint_commit	checks	2026-12-23T00:46:04.587341Z 01O   libpsl5 librtmp1 libsasl2-2 libsasl2-modules libsasl2-modules-db libssh2-1
+lint_commit	checks	2026-12-23T00:46:04.809535Z 01O Get:29 http://deb.debian.org/debian-security bookworm-security/main amd64 libssh2-1 amd64 1.10.0-3+deb12u1 [176 kB]
+lint_commit	checks	2026-12-23T00:46:04.815094Z 01O Get:30 http://deb.debian.org/debian bookworm/main amd64 libcurl3-gnutls amd64 7.88.1-10+deb12u15 [386 kB]
+lint_commit	checks	2026-12-23T00:46:04.823033Z 01O Get:31 http://deb.debian.org/debian-security bookworm-security/main amd64 libexpat1 amd64 2.5.0-1+deb12u6 [111 kB]
+lint_commit	checks	2026-12-23T00:46:04.823354Z 01O Get:32 http://deb.debian.org/debian bookworm/main amd64 liberror-perl all 0.17029-2 [29.0 kB]
+lint_commit	checks	2026-12-23T00:46:04.823802Z 01O Get:33 http://deb.debian.org/debian bookworm/main amd64 git-man all 1:2.39.5-0+deb12u3 [2053 kB]
+lint_commit	checks	2026-12-23T00:46:04.831993Z 01O Get:34 http://deb.debian.org/debian bookworm/main amd64 git amd64 1:2.39.5-0+deb12u3 [7264 kB]
+lint_commit	checks	2026-12-23T00:46:04.878003Z 01O Get:35 http://deb.debian.org/debian bookworm/main amd64 libldap-common all 2.5.13+dfsg-5 [29.3 kB]
+lint_commit	checks	2026-12-23T00:46:06.977348Z 01O Selecting previously unselected package libexpat1:amd64.
+lint_commit	checks	2026-12-23T00:46:06.978270Z 01O Preparing to unpack .../30-libexpat1_2.5.0-1+deb12u6_amd64.deb ...
+lint_commit	checks	2026-12-23T00:46:06.981323Z 01O Unpacking libexpat1:amd64 (2.5.0-1+deb12u6) ...
+lint_commit	checks	2026-12-23T00:46:07.010512Z 01O Selecting previously unselected package liberror-perl.
+lint_commit	checks	2026-12-23T00:46:07.011496Z 01O Preparing to unpack .../31-liberror-perl_0.17029-2_all.deb ...
+lint_commit	checks	2026-12-23T00:46:07.014309Z 01O Unpacking liberror-perl (0.17029-2) ...
+lint_commit	checks	2026-12-23T00:46:07.036696Z 01O Selecting previously unselected package git-man.
+lint_commit	checks	2026-12-23T00:46:07.037688Z 01O Preparing to unpack .../32-git-man_1%3a2.39.5-0+deb12u3_all.deb ...
+lint_commit	checks	2026-12-23T00:46:07.040295Z 01O Unpacking git-man (1:2.39.5-0+deb12u3) ...
+lint_commit	checks	2026-12-23T00:46:08.190920Z 01O Setting up libsasl2-modules:amd64 (2.1.28+dfsg-10+deb12u1) ...
+lint_commit	checks	2026-12-23T00:46:08.203382Z 01O Setting up libldap-2.5-0:amd64 (2.5.13+dfsg-5) ...
+lint_commit	checks	2026-12-23T00:46:08.210979Z 01O Setting up ca-certificates (20250419~deb12u2) ...
+lint_commit	checks	2026-12-23T00:46:08.276658Z 01O debconf: unable to initialize frontend: Dialog
+lint_commit	checks	2026-12-23T00:46:08.276669Z 01O debconf: (TERM is not set, so the dialog frontend is not usable.)
+lint_commit	checks	2026-12-23T00:46:08.276670Z 01O debconf: falling back to frontend: Readline
+lint_commit	checks	2026-12-23T00:46:08.282762Z 01O debconf: unable to initialize frontend: Readline
+lint_commit	checks	2026-12-23T00:46:08.282764Z 01O debconf: (This frontend requires a controlling tty.)
+lint_commit	checks	2026-12-23T00:46:08.282765Z 01O debconf: falling back to frontend: Teletype
+lint_commit	checks	2026-12-23T00:46:08.648291Z 01O Updating certificates in /etc/ssl/certs...
+lint_commit	checks	2026-12-23T00:46:09.293382Z 01O Setting up libcurl3-gnutls:amd64 (7.88.1-10+deb12u15) ...
+lint_commit	checks	2026-12-23T00:46:09.301222Z 01O Setting up perl (5.36.0-7+deb12u4) ...
+lint_commit	checks	2026-12-23T00:46:09.317441Z 01O Setting up xauth (1:1.1.2-1) ...
+lint_commit	checks	2026-12-23T00:46:09.325517Z 01O Setting up liberror-perl (0.17029-2) ...
+lint_commit	checks	2026-12-23T00:46:09.332974Z 01O Setting up git (1:2.39.5-0+deb12u3) ...
+lint_commit	checks	2026-12-23T00:46:09.347716Z 01O Processing triggers for libc-bin (2.36-9+deb12u15) ...
+lint_commit	checks	2026-12-23T00:46:09.360854Z 01O Processing triggers for ca-certificates (20250419~deb12u2) ...
+lint_commit	checks	2026-12-23T00:46:10.160884Z 01O [32;1m$ node --test scripts/commit-lint/lint.test.mjs[0;m
+lint_commit	checks	2026-12-23T00:46:10.332543Z 01O INFO: Checking all commits that will be added by this MR.
+lint_commit	checks	2026-12-23T00:46:10.381489Z 01O INFO: Checking all commits that will be added by this MR.
+lint_commit	checks	2026-12-23T00:46:10.381496Z 01O WARNING: merge trains are not enabled, so invalid commits can still be added after this job.
+lint_commit	checks	2026-12-23T00:46:10.425397Z 01O INFO: Checking all commits that will be added by this MR.
+lint_commit	checks	2026-12-23T00:46:10.437321Z 01O INFO: The MR is set to squash. Linting the MR title (used as the commit message by default).
+lint_commit	checks	2026-12-23T00:46:10.447936Z 01O ✔ message "feat: add thing" (2.019922ms)
+lint_commit	checks	2026-12-23T00:46:10.459544Z 01O ✔ CI: keeps leading whitespace of a commit title (45.930497ms)
+lint_commit	checks	2026-12-23T00:46:10.474148Z 01O INFO: The MR is set to squash. Linting the MR title (used as the commit message by default).
+lint_commit	checks	2026-12-23T00:46:10.481542Z 01O INFO: The MR is set to squash. Linting the MR title (used as the commit message by default).
+lint_commit	checks	2026-12-23T00:46:10.482393Z 01O ✔ CI squash: lints the title fetched from the API and strips "Draft: " (47.182853ms)
+lint_commit	checks	2026-12-23T00:46:10.484623Z 01O WARN: could not fetch the MR title (HTTP 500); using CI_MERGE_REQUEST_TITLE.
+lint_commit	checks	2026-12-23T00:46:10.528652Z 01O INFO: Checking all commits that will be added by this MR.
+lint_commit	checks	2026-12-23T00:46:10.581251Z 01O INFO: Checking all commits that will be added by this MR.
+lint_commit	checks	2026-12-23T00:46:10.872269Z 01O ✔ CI squash: falls back to CI_MERGE_REQUEST_TITLE when the API fails (3.976355ms)
+lint_commit	checks	2026-12-23T00:46:10.873549Z 01O ✔ CI squash: merge train pipelines lint commits, not the title (53.892171ms)
+lint_commit	checks	2026-12-23T00:46:10.873556Z 01O ✔ CI: throws when neither parent of the merge commit is the target branch tip (47.735137ms)
+lint_commit	checks	2026-12-23T00:46:10.873736Z 01O ✔ CLI: --edit exits non-zero for a bad message and zero for a good one (75.072216ms)
+lint_commit	checks	2026-12-23T00:46:10.873972Z 01O ✔ CLI: --edit applies the commitlint default ignores (35.247469ms)
+lint_commit	checks	2026-12-23T00:46:10.874362Z 01O ✔ CLI: --edit prints the help URL only when there are problems (66.806827ms)
+lint_commit	checks	2026-12-23T00:46:10.874431Z 01O ✔ CLI: --edit ignores the diff below the scissors line of `git commit -v` (34.299683ms)
+lint_commit	checks	2026-12-23T00:46:10.875442Z 01O ✔ CLI: runs when invoked through a symlink or a path with a space (73.378079ms)
+lint_commit	checks	2026-12-23T00:46:10.885598Z 01O ℹ tests 64
+lint_commit	checks	2026-12-23T00:46:10.885601Z 01O ℹ suites 0
+lint_commit	checks	2026-12-23T00:46:10.885602Z 01O ℹ pass 64
+lint_commit	checks	2026-12-23T00:46:10.885602Z 01O ℹ fail 0
+lint_commit	checks	2026-12-23T00:46:10.885603Z 01O ℹ cancelled 0
+lint_commit	checks	2026-12-23T00:46:10.885603Z 01O ℹ skipped 0
+lint_commit	checks	2026-12-23T00:46:10.887676Z 01O ℹ todo 0
+lint_commit	checks	2026-12-23T00:46:10.887677Z 01O ℹ duration_ms 685.223846
+lint_commit	checks	2026-12-23T00:46:10.890512Z 01O [32;1m$ node scripts/commit-lint/lint.mjs[0;m
+lint_commit	checks	2026-12-23T00:46:10.922128Z 01O INFO: Checking all commits that will be added by this MR.
+lint_commit	checks	2026-12-23T00:46:11.019120Z 01E 
+lint_commit	checks	2026-12-23T00:46:11.019123Z 01E   input: 8c2e6499 Added the plan approval config
+lint_commit	checks	2026-12-23T00:46:11.019124Z 01E   ✖  type may not be empty
+lint_commit	checks	2026-12-23T00:46:11.019126Z 01E   ✖  subject may not be empty
+lint_commit	checks	2026-12-23T00:46:11.019183Z 01E 
+lint_commit	checks	2026-12-23T00:46:11.019183Z 01E   Commit message help: https://gitlab.com/gitlab-org/gitlab-vscode-extension/-/blob/main/docs/developer/commits.md
+lint_commit	checks	2026-12-23T00:46:11.019184Z 01E 
+lint_commit	checks	2026-12-23T00:46:11.945494Z 00O section_end:1797986771:step_script
+lint_commit	checks	[0K
+lint_commit	checks	2026-12-23T00:46:11.946357Z 00O+section_start:1797986771:cleanup_file_variables
+lint_commit	checks	[0K
+lint_commit	checks	2026-12-23T00:46:11.946362Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+lint_commit	checks	2026-12-23T00:46:12.265648Z 00O section_end:1797986772:cleanup_file_variables
+lint_commit	checks	[0K
+lint_commit	checks	2026-12-23T00:46:12.329740Z 00O [31;1mERROR: Job failed: exit code 1[0;m

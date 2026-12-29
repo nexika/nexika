@@ -1,0 +1,122 @@
+tests:fips	test	2026-12-22T05:41:09.389092Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+tests:fips	test	2026-12-22T05:41:09.389106Z 00O [0K  on k8s.saas-linux-medium-amd64.runners-manager.gitlab.com/default j8vTLRhES, system ID: r_9HlvEfkUaW79[0;m
+tests:fips	test	2026-12-22T05:41:09.389108Z 00O [0K  UUID: 01a01aa6-2f91-7d2c-b24d-7e2d2752ac58[0;m
+tests:fips	test	2026-12-22T05:41:09.389116Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+tests:fips	test	2026-12-22T05:41:09.389155Z 00O [0K[36;1mResolving secrets[0;m[0;m
+tests:fips	test	2026-12-22T05:41:09.389411Z 00O section_start:1797918069:prepare_executor
+tests:fips	test	[0K
+tests:fips	test	2026-12-22T05:41:09.389415Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+tests:fips	test	2026-12-22T05:41:09.469975Z 00O [0KUsing Docker executor with image gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 ...[0;m
+tests:fips	test	2026-12-22T05:41:09.470038Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+tests:fips	test	2026-12-22T05:41:09.470050Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+tests:fips	test	2026-12-22T05:41:09.470675Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+tests:fips	test	2026-12-22T05:41:10.512711Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+tests:fips	test	2026-12-22T05:41:11.891872Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+tests:fips	test	2026-12-22T05:41:11.891885Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+tests:fips	test	2026-12-22T05:41:11.892803Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+tests:fips	test	2026-12-22T05:41:11.892814Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5[0;m
+tests:fips	test	2026-12-22T05:41:11.893395Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+tests:fips	test	2026-12-22T05:41:11.893401Z 00O [0KPulling docker image gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 ...[0;m
+tests:fips	test	2026-12-22T05:41:23.093973Z 00O [0KUsing docker image sha256:78748f114251b305afbb014c6977d5b411f88cdc53431f43f2aca29c6aaa093a for gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golang@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a ...[0;m
+tests:fips	test	2026-12-22T05:41:23.094048Z 00O section_end:1797918083:prepare_executor
+tests:fips	test	[0K
+tests:fips	test	2026-12-22T05:41:23.094169Z 00O+section_start:1797918083:prepare_script
+tests:fips	test	2026-12-22T05:41:33.293981Z 01O [32;1mChecking cache for go-tests-fips-21f1a4ea818390b0e41105162ede54fb67588dde-3-protected...[0;m
+tests:fips	test	2026-12-22T05:41:33.343198Z 01E Using presigned URL for cache download            [0;m 
+tests:fips	test	2026-12-22T05:41:33.402061Z 01E Selecting primary cache URL                       [0;m  alternate_modified[0;m=0001-01-01 00:00:00 +0000 UTC alternate_url[0;m=https://storage.googleapis.com/gitlab-com-runners-cache/project/34675721/go-tests-fips-21f1a4ea818390b0e41105162ede54fb67588dde-3-protected primary_modified[0;m=0001-01-01 00:00:00 +0000 UTC primary_url[0;m=https://storage.googleapis.com/gitlab-com-runners-cache/project/34675721/be/bea1ca2c96f4e5f7fb1ef895e46ec1b34ead85b8cd2136a9cff66cec55b43e30
+tests:fips	test	2026-12-22T05:41:33.428113Z 01E [0;33mWARNING: file does not exist                      [0;m 
+tests:fips	test	2026-12-22T05:41:33.429927Z 01O [0;33mFailed to extract cache[0;m
+tests:fips	test	2026-12-22T05:41:33.543968Z 00O section_end:1797918093:restore_cache
+tests:fips	test	[0K
+tests:fips	test	2026-12-22T05:41:33.544542Z 00O+section_start:1797918093:step_script
+tests:fips	test	[0K
+tests:fips	test	2026-12-22T05:41:33.544576Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+tests:fips	test	2026-12-22T05:41:33.544586Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5[0;m
+tests:fips	test	2026-12-22T05:41:33.545432Z 00O [0KUsing docker image sha256:78748f114251b305afbb014c6977d5b411f88cdc53431f43f2aca29c6aaa093a for gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golang@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a ...[0;m
+tests:fips	test	2026-12-22T05:41:33.765402Z 01O [32;1m$ make check-fips-binary[0;m
+tests:fips	test	2026-12-22T05:41:33.775812Z 01O CGO_ENABLED=0 go build -o bin/glab-fips ./cmd/glab
+tests:fips	test	2026-12-22T05:41:33.806563Z 01E go: downloading charm.land/fang/v2 v2.1.0
+tests:fips	test	2026-12-22T05:41:34.543858Z 01E go: downloading github.com/spf13/afero v1.15.0
+tests:fips	test	2026-12-22T05:41:34.558724Z 01E go: downloading github.com/spf13/cast v1.10.0
+tests:fips	test	2026-12-22T05:41:34.569294Z 01E go: downloading github.com/stretchr/testify v1.12.1
+tests:fips	test	2026-12-22T05:41:34.597218Z 01E go: downloading github.com/hashicorp/go-multierror v1.1.1
+tests:fips	test	2026-12-22T05:41:34.601050Z 01E go: downloading github.com/google/go-querystring v1.2.0
+tests:fips	test	2026-12-22T05:41:34.601073Z 01E go: downloading golang.org/x/time v0.16.0
+tests:fips	test	2026-12-22T05:41:34.601804Z 01E go: downloading github.com/denisbrodbeck/machineid v1.0.1
+tests:fips	test	2026-12-22T05:41:34.608122Z 01E go: downloading github.com/google/uuid v1.6.0
+tests:fips	test	2026-12-22T05:41:34.610643Z 01E go: downloading github.com/yuin/goldmark-emoji v1.0.6
+tests:fips	test	2026-12-22T05:41:34.613894Z 01E go: downloading github.com/aymanbagabas/go-osc52/v2 v2.0.1
+tests:fips	test	2026-12-22T05:41:34.614998Z 01E go: downloading github.com/muesli/cancelreader v0.2.2
+tests:fips	test	2026-12-22T05:41:34.620585Z 01E go: downloading charm.land/bubbles/v2 v2.0.0
+tests:fips	test	2026-12-22T05:41:34.646830Z 01E go: downloading github.com/catppuccin/go v0.3.0
+tests:fips	test	2026-12-22T05:41:34.646833Z 01E go: downloading github.com/charmbracelet/x/exp/ordered v0.1.0
+tests:fips	test	2026-12-22T05:41:37.496590Z 01E go: downloading sigs.k8s.io/randfill v1.0.0
+tests:fips	test	2026-12-22T05:41:37.499666Z 01E go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20261019180522-ce908d29299b
+tests:fips	test	2026-12-22T05:41:37.502808Z 01E go: downloading golang.org/x/exp v0.0.0-20260727155853-b88d891fe743
+tests:fips	test	2026-12-22T05:41:37.507360Z 01E go: downloading golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da
+tests:fips	test	2026-12-22T05:41:37.514438Z 01E go: downloading github.com/andybalholm/brotli v1.2.7
+tests:fips	test	2026-12-22T05:41:37.515948Z 01E go: downloading github.com/go-text/typesetting v0.3.4
+tests:fips	test	2026-12-22T05:41:37.591565Z 01E go: downloading github.com/d2lang/mathjax-go v0.1.0
+tests:fips	test	2026-12-22T05:44:11.078797Z 01O ✓  internal/commands/auth/generate (624ms)
+tests:fips	test	2026-12-22T05:44:15.890969Z 01O ✓  internal/commands/auth/logout (170ms)
+tests:fips	test	2026-12-22T05:44:15.924653Z 01O ✓  internal/commands/auth/status (162ms)
+tests:fips	test	2026-12-22T05:44:21.151857Z 01O ✓  internal/commands/autoflow/workflow/cancel (342ms)
+tests:fips	test	2026-12-22T05:44:23.342310Z 01O ✓  internal/commands/autoflow/workflow/get (405ms)
+tests:fips	test	2026-12-22T05:44:26.760893Z 01O ✓  internal/commands/autoflow/workflow/send (349ms)
+tests:fips	test	2026-12-22T05:44:29.021948Z 01O ✓  internal/commands/autoflow/workflow/start (508ms)
+tests:fips	test	2026-12-22T05:44:31.641885Z 01O ✓  internal/commands/changelog/generate (620ms)
+tests:fips	test	2026-12-22T05:44:32.469746Z 01O ✓  internal/commands/ci (136ms)
+tests:fips	test	2026-12-22T05:44:35.451933Z 01O ✓  internal/commands/ci/artifact (121ms)
+tests:fips	test	2026-12-22T05:44:35.658944Z 01O ✓  internal/commands/ci/cancel (101ms)
+tests:fips	test	2026-12-22T05:44:39.443932Z 01O ✓  internal/commands/ci/cancel/job (108ms)
+tests:fips	test	2026-12-22T05:44:39.583903Z 01O ✓  internal/commands/ci/cancel/pipeline (135ms)
+tests:fips	test	2026-12-22T05:44:45.455303Z 01O ✓  internal/commands/ci/ciutils (320ms)
+tests:fips	test	2026-12-22T05:44:45.587024Z 01O ✓  internal/commands/ci/config/compile (138ms)
+tests:fips	test	2026-12-22T05:44:50.133136Z 01O ✓  internal/commands/ci/delete (171ms)
+tests:fips	test	2026-12-22T05:47:49.565881Z 01O ✓  internal/commands/snippet (66ms)
+tests:fips	test	2026-12-22T05:47:49.894370Z 01O ✓  internal/commands/snippet/create (51ms)
+tests:fips	test	2026-12-22T05:47:50.290902Z 01O ✓  internal/commands/ssh-key (50ms)
+tests:fips	test	2026-12-22T05:47:51.125811Z 01O ✖  internal/commands/ssh-key/add (62ms)
+tests:fips	test	2026-12-22T05:47:51.341925Z 01O ✓  internal/commands/ssh-key/delete (84ms)
+tests:fips	test	2026-12-22T05:47:51.487096Z 01O ✓  internal/commands/ssh-key/get (51ms)
+tests:fips	test	2026-12-22T05:47:52.313176Z 01O ✓  internal/commands/ssh-key/list (42ms)
+tests:fips	test	2026-12-22T05:48:34.733756Z 01O ✓  internal/systemd (3ms)
+tests:fips	test	2026-12-22T05:48:34.990247Z 01O ✓  internal/tableprinter (4ms)
+tests:fips	test	2026-12-22T05:48:35.818008Z 01O ✓  internal/testing/cmdtest (29ms)
+tests:fips	test	2026-12-22T05:48:36.191983Z 01O ✓  internal/text (7ms)
+tests:fips	test	2026-12-22T05:48:36.466684Z 01O ✓  internal/theme (5ms)
+tests:fips	test	2026-12-22T05:48:37.306126Z 01O ✓  internal/upload (25ms)
+tests:fips	test	2026-12-22T05:48:37.980563Z 01O ✓  internal/utils (34ms)
+tests:fips	test	2026-12-22T05:48:39.659719Z 01O ✓  internal/oauth2 (5.208s)
+tests:fips	test	2026-12-22T05:48:40.634896Z 01O ✓  cmd/gen-docs (96ms)
+tests:fips	test	2026-12-22T05:48:40.847951Z 01O ✓  cmd/gen-docs/urlwrapper (10ms)
+tests:fips	test	2026-12-22T05:48:43.615107Z 01O ✓  cmd/glab (956ms)
+tests:fips	test	2026-12-22T05:49:06.263861Z 01O ✓  internal/dependencyfirewall/proxy (52.563s)
+tests:fips	test	2026-12-22T05:49:56.647371Z 01O ✓  internal/dependencyfirewall/pm (1m43.609s)
+tests:fips	test	2026-12-22T05:49:56.909780Z 01O 
+tests:fips	test	2026-12-22T05:49:56.909784Z 01O === Failed
+tests:fips	test	2026-12-22T05:49:56.909785Z 01O === FAIL: internal/commands/ssh-key/add Test_AddSSHKey_Replace_PostQuantumKey (0.00s)
+tests:fips	test	2026-12-22T05:49:56.909786Z 01O     add_test.go:311: 
+tests:fips	test	2026-12-22T05:49:56.909787Z 01O         	Error Trace:	/builds/gitlab-org/cli/internal/commands/ssh-key/add/add_test.go:311
+tests:fips	test	2026-12-22T05:49:56.909787Z 01O         	Error:      	Received unexpected error:
+tests:fips	test	2026-12-22T05:49:56.909788Z 01O         	            	ssh: ML-DSA is not available in this build: unsupported operation
+tests:fips	test	2026-12-22T05:49:56.909788Z 01O         	Test:       	Test_AddSSHKey_Replace_PostQuantumKey
+tests:fips	test	2026-12-22T05:49:56.909977Z 01O 
+tests:fips	test	2026-12-22T05:49:56.909977Z 01O DONE 13588 tests, 38 skipped, 1 failure in 406.148s
+tests:fips	test	2026-12-22T05:49:56.949238Z 01E make: *** [Makefile:188: test-fips] Error 1
+tests:fips	test	2026-12-22T05:49:57.077292Z 00O section_end:1797918597:step_script
+tests:fips	test	[0K
+tests:fips	test	2026-12-22T05:49:57.078127Z 00O+section_start:1797918597:upload_artifacts_on_failure
+tests:fips	test	[0K
+tests:fips	test	2026-12-22T05:49:57.078133Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+tests:fips	test	2026-12-22T05:49:57.337047Z 01O [32;1mUploading artifacts...[0;m
+tests:fips	test	2026-12-22T05:49:57.386720Z 01E coverage-fips.xml: found 1 matching artifact files and directories[0;m 
+tests:fips	test	2026-12-22T05:49:57.722223Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=21a25bb4aa864725b7144b833c08984b id[0;m=19206108509 status[0;m=201 token[0;m=76_PdSDEb
+tests:fips	test	2026-12-22T05:49:57.834948Z 00O section_end:1797918597:upload_artifacts_on_failure
+tests:fips	test	[0K
+tests:fips	test	2026-12-22T05:49:57.835285Z 00O+section_start:1797918597:cleanup_file_variables
+tests:fips	test	[0K
+tests:fips	test	2026-12-22T05:49:57.835290Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+tests:fips	test	2026-12-22T05:49:58.163583Z 00O section_end:1797918598:cleanup_file_variables
+tests:fips	test	[0K
+tests:fips	test	2026-12-22T05:49:58.172422Z 00O [31;1mERROR: Job failed: exit code 2[0;m

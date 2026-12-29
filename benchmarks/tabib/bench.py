@@ -59,9 +59,18 @@ def read_log(case: dict) -> str | None:
 
 
 def as_run(case: dict) -> dict:
-    """The run as tabib's forge layer returns it from GitHub."""
-    return {"provider": "github", "id": int(case["id"]),
-            "url": f"https://github.com/{case['project']}/actions/runs/{int(case['id'])}",
+    """The run as tabib's forge layer returns it from GitHub, or from GitLab for a case with
+    "provider": "gitlab" (a pipeline; a failed job's step is its stage, as forge._gl_run gives it)."""
+    if case.get("provider") == "gitlab":
+        return {**_run(case, "gitlab", f"https://gitlab.com/{case['project']}/-/pipelines/{int(case['id'])}"),
+                "jobs": [{"id": None, "name": j["name"], "conclusion": j["conclusion"],
+                          "failed_step": j.get("stage", "") if j["conclusion"] == "failure" else ""}
+                         for j in case.get("jobs") or []]}
+    return _run(case, "github", f"https://github.com/{case['project']}/actions/runs/{int(case['id'])}")
+
+
+def _run(case: dict, provider: str, url: str) -> dict:
+    return {"provider": provider, "id": int(case["id"]), "url": url,
             "workflow": case.get("workflow", ""), "sha": case.get("sha", ""),
             "branch": case.get("branch", ""),
             "event": case.get("event", ""), "attempt": 1, "number": 1, "created": case.get("created", ""),
@@ -104,7 +113,8 @@ def offline(case: dict, log: str | None):
         for (module, name), fn in patches.items():
             setattr(module, name, fn)
         try:
-            yield {"repo": str(base / "project"), "branch": case.get("branch", ""), "host": "github",
+            yield {"repo": str(base / "project"), "branch": case.get("branch", ""),
+                   "host": case.get("provider", "github"),
                    "default": "main", "head": ""}
         finally:
             for (module, name), fn in saved.items():

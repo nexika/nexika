@@ -1,0 +1,135 @@
+check-docs	UNKNOWN STEP	2026-12-27T09:01:13.5868531Z   CARGO_TERM_COLOR: always
+check-docs	UNKNOWN STEP	2026-12-27T09:01:13.5868782Z   MSRV: 1.85
+check-docs	UNKNOWN STEP	2026-12-27T09:01:13.6043225Z ##[start-action display=rustc +stable --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+check-docs	UNKNOWN STEP	2026-12-27T09:01:13.6073463Z ##[group]Run rustc +"$toolchain" --version --verbose
+check-docs	UNKNOWN STEP	2026-12-27T09:01:13.6073864Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:13.6104174Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check-docs	UNKNOWN STEP	2026-12-27T09:01:13.6104543Z env:
+check-docs	UNKNOWN STEP	2026-12-27T09:01:13.6104778Z   CARGO_TERM_COLOR: always
+check-docs	UNKNOWN STEP	2026-12-27T09:01:13.6105027Z   MSRV: 1.85
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.0088063Z   RUSTDOCFLAGS: -D rustdoc::all -A rustdoc::private-doc-tests
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.0088540Z   CARGO_HOME: /home/runner/.cargo
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.0088921Z   CARGO_INCREMENTAL: 0
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.0089282Z   CACHE_ON_FAILURE: false
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.0089645Z ##[endgroup]
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.0472939Z ^[[1m^[[92m    Updating^[[0m crates.io index
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.1883029Z ^[[1m^[[92m Documenting^[[0m axum-core v0.5.6 (/home/runner/work/axum/axum/axum-core)
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7682856Z ^[[1m^[[91merror^[[0m^[[1m: unresolved link to `Body::size_hint`^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7684097Z   ^[[1m^[[94m--> ^[[0maxum-core/src/body.rs:70:63
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7684779Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7685868Z ^[[1m^[[94m70^[[0m ^[[1m^[[94m|^[[0m     /// [`Body::empty`] lies in the upper bound returned by [`Body::size_hint`]:
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7687513Z    ^[[1m^[[94m|^[[0m                                                               ^[[1m^[[91m^^^^^^^^^^^^^^^^[[0m ^[[1m^[[91mthe struct `Body` has no field or associated item named `size_hint`^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7689527Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `-D rustdoc::broken-intra-doc-links` implied by `-D rustdoc::all`
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7690970Z    ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: to override `-D rustdoc::all` add `#[allow(rustdoc::broken_intra_doc_links)]`
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7691640Z 
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7692093Z ^[[1m^[[91merror^[[0m^[[1m: unresolved link to `Body::is_end_stream`^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7692890Z   ^[[1m^[[94m--> ^[[0maxum-core/src/body.rs:75:17
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7693615Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7694417Z ^[[1m^[[94m75^[[0m ^[[1m^[[94m|^[[0m     /// i.e., [`Body::is_end_stream`] returns `true`, and when polled via
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7695663Z    ^[[1m^[[94m|^[[0m                 ^[[1m^[[91m^^^^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[91mthe struct `Body` has no field or associated item named `is_end_stream`^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7696302Z 
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7696940Z ^[[1m^[[91merror^[[0m^[[1m: unresolved link to `Body::poll_frame`^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7697661Z   ^[[1m^[[94m--> ^[[0maxum-core/src/body.rs:76:11
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7698267Z    ^[[1m^[[94m|^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7699103Z ^[[1m^[[94m76^[[0m ^[[1m^[[94m|^[[0m     /// [`Body::poll_frame`], it immediately returns `Poll::Ready(None)`.
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7700415Z    ^[[1m^[[94m|^[[0m           ^[[1m^[[91m^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[91mthe struct `Body` has no field or associated item named `poll_frame`^[[0m
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.7701055Z 
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.8079361Z ^[[1m^[[91merror^[[0m: could not document `axum-core`
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.8151022Z ##[error]Process completed with exit code 101.
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.8315147Z Post job cleanup.
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9198886Z [command]/usr/bin/git version
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9237149Z git version 2.56.1
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9272620Z Temporarily overriding HOME='/home/runner/work/_temp/3bfb46ff-128f-46b5-b078-5e447b56c6b2' before making global git config changes
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9273590Z Adding repository directory to the temporary git global config as a safe directory
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9278889Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/axum/axum
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9311780Z Removing SSH command configuration
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9318404Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9353596Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9555514Z Removing HTTP extra header
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9562158Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9597636Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9809075Z Removing includeIf entries pointing to credentials config files
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9821019Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9851513Z includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9852581Z includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9853294Z includeif.gitdir:/github/workspace/.git.path
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9853960Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9865307Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9893196Z /home/runner/work/_temp/git-credentials-7b9c20cf-361e-4c79-aefd-6f47bdf165fb.config
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9907616Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git.path /home/runner/work/_temp/git-credentials-7b9c20cf-361e-4c79-aefd-6f47bdf165fb.config
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9952752Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9977911Z /home/runner/work/_temp/git-credentials-7b9c20cf-361e-4c79-aefd-6f47bdf165fb.config
+check-docs	UNKNOWN STEP	2026-12-27T09:01:17.9989347Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-7b9c20cf-361e-4c79-aefd-6f47bdf165fb.config
+check-docs	UNKNOWN STEP	2026-12-27T09:01:18.0032058Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+check-docs	UNKNOWN STEP	2026-12-27T09:01:18.0055560Z /github/runner_temp/git-credentials-7b9c20cf-361e-4c79-aefd-6f47bdf165fb.config
+check-docs	UNKNOWN STEP	2026-12-27T09:01:18.0067108Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-7b9c20cf-361e-4c79-aefd-6f47bdf165fb.config
+check-docs	UNKNOWN STEP	2026-12-27T09:01:18.0107109Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-27T09:01:09.4659151Z  ^[[1m^[[94m--> ^[[0mCargo.toml:8:1
+check (examples)	UNKNOWN STEP	2026-12-27T09:01:09.4659529Z   ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:01:09.4660015Z ^[[1m^[[94m8^[[0m ^[[1m^[[94m|^[[0m rust-version = "1.75"
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.2024232Z ^[[1m^[[92m    Checking^[[0m example-tokio-redis v0.1.0 (/home/runner/work/axum/axum/examples/tokio-redis)
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.3573751Z ^[[1m^[[92m    Checking^[[0m example-customize-extractor-error v0.1.0 (/home/runner/work/axum/axum/examples/customize-extractor-error)
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.3968223Z ^[[1m^[[92m    Checking^[[0m example-versioning v0.1.0 (/home/runner/work/axum/axum/examples/versioning)
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.4603040Z ^[[1m^[[92m    Checking^[[0m example-customize-path-rejection v0.1.0 (/home/runner/work/axum/axum/examples/customize-path-rejection)
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.4682640Z ^[[1m^[[92m    Checking^[[0m example-serve-with-hyper v0.1.0 (/home/runner/work/axum/axum/examples/serve-with-hyper)
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.6686495Z ^[[1m^[[92m    Checking^[[0m example-routes-and-handlers-close-together v0.1.0 (/home/runner/work/axum/axum/examples/routes-and-handlers-close-together)
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.6972890Z ^[[1m^[[92m    Checking^[[0m example-unix-domain-socket v0.1.0 (/home/runner/work/axum/axum/examples/unix-domain-socket)
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7194464Z ^[[1m^[[92m    Checking^[[0m example-hello-world v0.1.0 (/home/runner/work/axum/axum/examples/hello-world)
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7283235Z ^[[1m^[[91merror[E0599]^[[0m^[[1m: no method named `into_data_stream` found for struct `axum::body::Body` in the current scope^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7284195Z    ^[[1m^[[94m--> ^[[0mstream-to-file/src/main.rs:56:52
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7284619Z     ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7285143Z ^[[1m^[[94m 56^[[0m ^[[1m^[[94m|^[[0m     stream_to_file(&file_name, request.into_body().into_data_stream()).await
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7287908Z     ^[[1m^[[94m|^[[0m                                                    ^[[1m^[[91m^^^^^^^^^^^^^^^^^[[0m ^[[1m^[[91mmethod not found in `axum::body::Body`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7288804Z     ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7289348Z ^[[1m^[[92mnote^[[0m: the method is available on trait `BodyExt` for `axum::body::Body`
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7290477Z    ^[[1m^[[94m--> ^[[0m/home/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/http-body-util-0.1.3/src/lib.rs:147:1
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7291117Z     ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7291753Z ^[[1m^[[94m 36^[[0m ^[[1m^[[94m|^[[0m pub trait BodyExt: http_body::Body {
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7292228Z ^[[1m^[[94m...^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7297896Z ^[[1m^[[94m  7^[[0m ^[[92m+ use http_body_util::BodyExt;^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7298274Z     ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7298527Z 
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7634832Z ^[[1mFor more information about this error, try `rustc --explain E0599`.^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7666056Z ^[[1m^[[91merror^[[0m: could not compile `example-stream-to-file` (bin "example-stream-to-file" test) due to 1 previous error
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:11.7668918Z ^[[1m^[[33mwarning^[[0m: build failed, waiting for other jobs to finish...
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7013161Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `axum-extra`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7013525Z   ^[[1m^[[94m--> ^[[0msimple-router-wasm/Cargo.toml:16:1
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7013714Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7014097Z ^[[1m^[[94m16^[[0m ^[[1m^[[94m|^[[0m axum-extra = { path = "../../axum-extra", default-features = false }
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7014370Z    ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7014532Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7014937Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `cargo::unused_dependencies` is set to `warn` by default
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7015277Z ^[[1m^[[96mhelp^[[0m: consider removing the dependency on `axum-extra`
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7015609Z ^[[1m^[[33mwarning^[[0m: `example-simple-router-wasm` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7678693Z ##[error]Process completed with exit code 101.
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.7761021Z Post job cleanup.
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8326887Z [command]/usr/bin/git version
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8357305Z git version 2.56.1
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8381051Z Temporarily overriding HOME='/home/runner/work/_temp/ea0d1664-8a51-45f2-9fd5-0c30612804c0' before making global git config changes
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8381924Z Adding repository directory to the temporary git global config as a safe directory
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8384903Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/axum/axum
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8412525Z Removing SSH command configuration
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8416527Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8445353Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8662571Z Removing HTTP extra header
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8665635Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8690880Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8870919Z Removing includeIf entries pointing to credentials config files
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8875363Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8898710Z includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8899084Z includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8899393Z includeif.gitdir:/github/workspace/.git.path
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8899673Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8905587Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8925257Z /home/runner/work/_temp/git-credentials-f4c3a87a-f8ff-447f-9b34-6fe641c8bd7c.config
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8932997Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git.path /home/runner/work/_temp/git-credentials-f4c3a87a-f8ff-447f-9b34-6fe641c8bd7c.config
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8961290Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8979955Z /home/runner/work/_temp/git-credentials-f4c3a87a-f8ff-447f-9b34-6fe641c8bd7c.config
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.8986675Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-f4c3a87a-f8ff-447f-9b34-6fe641c8bd7c.config
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.9013660Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.9031459Z /github/runner_temp/git-credentials-f4c3a87a-f8ff-447f-9b34-6fe641c8bd7c.config
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.9037852Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-f4c3a87a-f8ff-447f-9b34-6fe641c8bd7c.config
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.9064792Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.9082727Z /github/runner_temp/git-credentials-f4c3a87a-f8ff-447f-9b34-6fe641c8bd7c.config
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.9088255Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-f4c3a87a-f8ff-447f-9b34-6fe641c8bd7c.config
+check (examples)	UNKNOWN STEP	2026-12-27T09:02:14.9120680Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url

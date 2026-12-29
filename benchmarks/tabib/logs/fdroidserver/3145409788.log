@@ -1,0 +1,55 @@
+pylint	lint	2026-12-02T21:41:03.756833Z 00O [0KRunning with gitlab-runner 19.7.0~pre.79.ge7a8f01d (e7a8f01d)[0;m
+pylint	lint	2026-12-02T21:41:03.756853Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_CoMecarlAhZk[0;m
+pylint	lint	2026-12-02T21:41:03.756855Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+pylint	lint	2026-12-02T21:41:03.756863Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_HASH_CACHE_KEYS:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+pylint	lint	2026-12-02T21:41:03.756891Z 00O [0K[36;1mResolving secrets[0;m[0;m
+pylint	lint	2026-12-02T21:41:03.757039Z 00O section_start:1796247663:prepare_executor
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:41:03.757042Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+pylint	lint	2026-12-02T21:41:03.830993Z 00O [0KUsing Docker executor with image debian:trixie-slim ...[0;m
+pylint	lint	2026-12-02T21:41:03.831046Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.7.0 )[0;m
+pylint	lint	2026-12-02T21:41:03.831057Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d[0;m
+pylint	lint	2026-12-02T21:41:03.831760Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d ...[0;m
+pylint	lint	2026-12-02T21:41:05.133435Z 00O [0KUsing docker image sha256:cfa093fa6aac96893594faa9a995e57e9fe028d1074e6df22175940327300d6e for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:c2faabe05bfd2e62d152b9ff5a84efc1af4ff243fa03a55313214109a5a08c11 ...[0;m
+pylint	lint	2026-12-02T21:41:06.588995Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.7.0 )[0;m
+pylint	lint	2026-12-02T21:41:06.589010Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d[0;m
+pylint	lint	2026-12-02T21:41:27.726601Z 01O Collecting lazy-importer>=0.1 (from importlib-metadata->pylint-gitlab)
+pylint	lint	2026-12-02T21:41:27.747771Z 01O   Downloading lazy_importer-0.1.0-py3-none-any.whl.metadata (7.3 kB)
+pylint	lint	2026-12-02T21:41:27.787833Z 01O Downloading pylint_gitlab-2.1.1-py3-none-any.whl (20 kB)
+pylint	lint	2026-12-02T21:41:27.815286Z 01O Downloading anybadge-1.18.0-py3-none-any.whl (56 kB)
+pylint	lint	2026-12-02T21:41:27.847714Z 01O Downloading importlib_metadata-10.2.0-py3-none-any.whl (34 kB)
+pylint	lint	2026-12-02T21:41:27.874983Z 01O Downloading lazy_importer-0.1.0-py3-none-any.whl (12 kB)
+pylint	lint	2026-12-02T21:41:27.901408Z 01O Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+pylint	lint	2026-12-02T21:41:27.928733Z 01O Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+pylint	lint	2026-12-02T21:41:27.975346Z 01O Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+pylint	lint	2026-12-02T21:41:28.002035Z 01O Downloading tomli-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (283 kB)
+pylint	lint	2026-12-02T21:41:28.049786Z 01O Downloading wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (248 kB)
+pylint	lint	2026-12-02T21:41:28.085398Z 01O Installing collected packages: zipp, wrapt, tomli, markupsafe, lazy-importer, anybadge, jinja2, importlib-metadata, pylint-gitlab
+pylint	lint	2026-12-02T21:41:28.298122Z 01O 
+pylint	lint	2026-12-02T21:41:28.299652Z 01O Successfully installed anybadge-1.18.0 importlib-metadata-10.2.0 jinja2-3.1.6 lazy-importer-0.1.0 markupsafe-3.0.4 pylint-gitlab-2.1.1 tomli-2.5.0 wrapt-2.5.2 zipp-4.1.2
+pylint	lint	2026-12-02T21:41:28.300024Z 01E WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+pylint	lint	2026-12-02T21:41:28.408326Z 01O [32;1m$ pylint --output-format=colorized,pylint_gitlab.GitlabCodeClimateReporter:pylint-report.json fdroid makebuildserver setup.py fdroidserver/*.py tests/*.py[0;m
+pylint	lint	2026-12-02T21:41:59.757226Z 01O [7;33m************* Module fdroidserver.destroy_all[0m
+pylint	lint	2026-12-02T21:41:59.757233Z 01O fdroidserver/destroy_all.py:66:8: W0702: [35mNo exception type(s) specified[0m ([35mbare-except[0m)
+pylint	lint	2026-12-02T21:41:59.757234Z 01O [7;33m************* Module fdroidserver.open_shell[0m
+pylint	lint	2026-12-02T21:41:59.757235Z 01O fdroidserver/open_shell.py:26:59: W0613: [35mUnused argument 'verbose'[0m ([35munused-argument[0m)
+pylint	lint	2026-12-02T21:41:59.757235Z 01O 
+pylint	lint	2026-12-02T21:41:59.757236Z 01O ------------------------------------
+pylint	lint	2026-12-02T21:41:59.757236Z 01O Your code has been rated at 10.00/10
+pylint	lint	2026-12-02T21:41:59.757237Z 01O 
+pylint	lint	2026-12-02T21:41:59.950142Z 00O section_end:1796247719:step_script
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:41:59.950611Z 00O+section_start:1796247719:upload_artifacts_on_failure
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:41:59.950616Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+pylint	lint	2026-12-02T21:42:00.220868Z 01O [32;1mUploading artifacts...[0;m
+pylint	lint	2026-12-02T21:42:00.275562Z 01E pylint-report.json: found 1 matching artifact files and directories[0;m 
+pylint	lint	2026-12-02T21:42:00.651603Z 01E Uploading artifacts as "codequality" to coordinator... 201 Created[0;m  correlation_id[0;m=5e10b998c752407182974a4c54e2ecb1 id[0;m=18587858421 status[0;m=201 token[0;m=75_fzJzab
+pylint	lint	2026-12-02T21:42:00.762287Z 00O section_end:1796247720:upload_artifacts_on_failure
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:42:00.762585Z 00O+section_start:1796247720:cleanup_file_variables
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:42:00.762589Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+pylint	lint	2026-12-02T21:42:01.093311Z 00O section_end:1796247721:cleanup_file_variables
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:42:01.170948Z 00O [31;1mERROR: Job failed: exit code 4[0;m
