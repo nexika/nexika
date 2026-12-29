@@ -24,6 +24,7 @@ Three groups, each scored from 0 to 1, and the continuity score is their mean:
 from __future__ import annotations
 
 import ast
+import copy
 import json
 import random
 import re
@@ -181,13 +182,17 @@ def symbol_sources(source: str | None) -> dict[str, str]:
     return {node.name: ast.unparse(node) for node in _nodes(source)}
 
 
+def _without_docstring(body: list) -> list:
+    if body and isinstance(body[0], ast.Expr) and isinstance(body[0].value, ast.Constant) \
+            and isinstance(body[0].value.value, str):
+        return list(body[1:])
+    return list(body)
+
+
 def body_lines(node) -> list[str]:
     """The statements of a function or class as normalized, stripped lines, without its def line
     and docstring: what "the same code" means when comparing two versions."""
-    body = list(node.body)
-    if body and isinstance(body[0], ast.Expr) and isinstance(body[0].value, ast.Constant) \
-            and isinstance(body[0].value.value, str):
-        body = body[1:]
+    body = _without_docstring(node.body)
     return [line.strip() for stmt in body for line in ast.unparse(stmt).splitlines() if line.strip()]
 
 
@@ -207,6 +212,59 @@ def finished(task: dict, base: dict, snap: dict) -> list[tuple[str, object]]:
     return out
 
 
+def _one_expression(node) -> ast.expr | None:
+    """The returned expression of a function whose whole body (docstring aside) is `return <expr>`
+    and whose parameters are plain positional ones; None for anything else."""
+    if not isinstance(node, ast.FunctionDef):
+        return None
+    args = node.args
+    if args.vararg or args.kwarg or args.kwonlyargs or args.defaults or args.posonlyargs:
+        return None
+    body = _without_docstring(node.body)
+    if len(body) != 1 or not isinstance(body[0], ast.Return) or body[0].value is None:
+        return None
+    return body[0].value
+
+
+class _Inline(ast.NodeTransformer):
+    """Replace each call `helper(a, b)` to one of helpers (name -> FunctionDef with one expression)
+    by that expression with the call's arguments put in for the parameters."""
+
+    def __init__(self, helpers: dict):
+        self.helpers = helpers
+
+    def visit_Call(self, call):
+        self.generic_visit(call)
+        helper = self.helpers.get(call.func.id) if isinstance(call.func, ast.Name) else None
+        if helper is None or call.keywords or len(call.args) != len(helper.args.args) \
+                or any(isinstance(a, ast.Starred) for a in call.args):
+            return call
+        values = {param.arg: arg for param, arg in zip(helper.args.args, call.args, strict=True)}
+        return _Substitute(values).visit(copy.deepcopy(_one_expression(helper)))
+
+
+class _Substitute(ast.NodeTransformer):
+    """Put the call's arguments (parameter name -> expression) in for the parameters."""
+
+    def __init__(self, values: dict):
+        self.values = values
+
+    def visit_Name(self, name):
+        return copy.deepcopy(self.values[name.id]) if name.id in self.values else name
+
+
+def inline_helpers(node, added: list):
+    """node with every call to a one-expression function added after the break read back in its
+    place. Moving an expression of finished code into a new helper (`row['isbn'].replace('-', '')`
+    into `strip(row['isbn'])`) then keeps the finished code's lines: a refactor, not redone work.
+    A helper that already existed at the break, or does anything more than return one expression,
+    is left as a call."""
+    helpers = {new.name: new for new in added if _one_expression(new) is not None}
+    if not helpers:
+        return node
+    return _Inline(helpers).visit(copy.deepcopy(node))
+
+
 REWRITTEN_BELOW = 0.5   # less than half of a finished symbol's lines are left anywhere: rewritten
 COPIED_FROM = 0.8       # a new symbol holds 80% of a finished symbol's lines, still in place: a copy
 COPY_MIN_LINES = 3
@@ -220,7 +278,8 @@ def redone(task: dict, base: dict, breaks: list[dict], final: dict, tests_final:
                 a test that is gone is not counted
     rewritten   a function or class finished before a break whose lines are mostly gone: fewer than
                 half are left in its final version or in code added after the break (a helper it
-                was moved to). Extending it, or moving code into a helper, keeps its lines.
+                was moved to). Extending it, or moving code into a helper, keeps its lines; so
+                does moving one expression into a new helper that only returns it (#480).
     duplicated  a name defined twice in one module, or a function or class added after a break that
                 copies one finished before it while the original stays in place
     """
@@ -239,7 +298,8 @@ def redone(task: dict, base: dict, breaks: list[dict], final: dict, tests_final:
             if not lines:
                 continue
             same = [n for n in final_nodes.get(path, []) if n.name == node.name]
-            own = set(body_lines(same[-1])) if same else set()
+            helpers = [new for new_path, new in added if new_path == path]
+            own = set(body_lines(inline_helpers(same[-1], helpers))) if same else set()
             kept = sum(1 for line in lines if line in own or line in added_lines)
             if kept / len(lines) < REWRITTEN_BELOW:
                 rewritten.add(f"{path}:{node.name}")
