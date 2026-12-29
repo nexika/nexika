@@ -17,9 +17,11 @@ LIMIT="${LIMIT:-55}"
 CAP=0.50       # USD per run; the dearest of pilot 2's 200 A and haris+barq runs cost $0.28
 ATTEMPTS=2
 BATCH=10
-PYTHON="$BENCH/venv/bin/python"
+PYTHON="${PYTHON:-$BENCH/venv/bin/python}"   # a python with swebench, for grading
 PILOT="$REPO/benchmarks/agent/pilot-2.json"
 
+# Without swebench every task's gold patch "fails" and the whole list is excluded, so check first.
+"$PYTHON" -c 'import swebench.harness.run_evaluation' || { echo "no swebench in $PYTHON" >&2; exit 1; }
 [ -s "$BENCH/.token" ] || { echo "no token in $BENCH/.token" >&2; exit 1; }
 CLAUDE_CODE_OAUTH_TOKEN=$(cat "$BENCH/.token")
 export CLAUDE_CODE_OAUTH_TOKEN
