@@ -1,0 +1,20 @@
+fedora-i686/test	test	2026-08-20T10:47:39.545077Z 01E In file included from test-strnlen.c:28:
+fedora-i686/test	test	2026-08-20T10:47:39.545090Z 01E test-strnlen.c: In function 'main':
+fedora-i686/test	test	2026-08-20T10:47:39.545092Z 01E test-strnlen.c:45:11: warning: 'strnlen' specified bound 1048576 exceeds source size 1 [-Wstringop-overread]
+fedora-i686/test	test	2026-08-20T10:47:39.545096Z 01E macros.h:83:13: note: in definition of macro 'ASSERT'
+fedora-i686/test	test	2026-08-20T10:47:39.545097Z 01E    83 |       if (!(expr))                                                           \
+fedora-i686/test	test	2026-08-20T10:47:39.545098Z 01E       |             ^~~~
+fedora-i686/test	test	2026-08-20T10:48:52.907026Z 01O # XFAIL: 0
+fedora-i686/test	test	2026-08-20T10:48:52.907027Z 01O # FAIL:  0
+fedora-i686/test	test	2026-08-20T10:48:52.907027Z 01O # XPASS: 0
+fedora-i686/test	test	2026-08-20T10:48:52.907028Z 01O # ERROR: 0
+fedora-i686/test	test	2026-08-20T11:12:01.800381Z 01O FAIL: key-material-dtls
+fedora-i686/test	test	2026-08-20T11:12:01.800912Z 01E Terminated                 "$@" >> "$log_file" 2>&1
+fedora-i686/test	test	2026-08-20T11:12:01.900368Z 01O ============================================================================
+fedora-i686/test	test	2026-08-20T11:12:01.901378Z 01O # FAIL:  1
+fedora-i686/test	test	2026-08-20T11:12:01.901507Z 01O # XPASS: 0
+fedora-i686/test	test	2026-08-20T11:12:01.901682Z 01O # ERROR: 0
+fedora-cross/ppc64le-linux-gnu/test	test	2026-08-20T11:11:11.633129Z 01O FAIL: test-hash-large.sh
+fedora-cross/ppc64le-linux-gnu/test	test	2026-08-20T11:11:11.677714Z 01O ============================================================================
+fedora-cross/ppc64le-linux-gnu/test	test	2026-08-20T11:11:11.677725Z 01O Testsuite summary for GnuTLS 3.8.13
+fedora-cross/ppc64le-linux-gnu/test	test	2026-08-20T11:11:12.109709Z 00O [31;1mERROR: Job failed: execution took longer than 30m0s seconds[0;m

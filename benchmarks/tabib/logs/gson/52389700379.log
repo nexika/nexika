@@ -1,0 +1,67 @@
+check-android-compatibility	UNKNOWN STEP	﻿2026-12-28T21:30:44.8196320Z Current runner version: '2.338.2'
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8219245Z ##[group]Runner Image Provisioner
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8220154Z Hosted Compute Agent
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8220826Z Version: 20261207.648
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8221481Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8222159Z Build Date: 2026-12-07T12:11:09Z
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8222801Z Worker ID: {9b635fec-acf0-4b79-bad9-545edcf03466}
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8223536Z Region: eastus3
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8224030Z Cloud: Azure
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8224593Z ##[endgroup]
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8225928Z ##[group]Operating System
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8226507Z Ubuntu
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8227023Z 26.04.1
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8227494Z LTS
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:44.8227983Z ##[endgroup]
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:54.9841606Z [INFO] Recompiling the module because of changed source code.
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:54.9918543Z [INFO] Compiling 87 source files with javac [debug deprecation release 8] to target/classes
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2610594Z [INFO] -------------------------------------------------------------
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2619425Z [ERROR] COMPILATION ERROR : 
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2649562Z [INFO] -------------------------------------------------------------
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2670429Z [ERROR] /home/runner/work/gson/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2672496Z   modifier 'static' is only allowed in constant variable declarations
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2673316Z [INFO] 1 error
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2674021Z [INFO] -------------------------------------------------------------
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2675137Z [INFO] ------------------------------------------------------------------------
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2676032Z [INFO] Reactor Summary for Gson Parent 2.15.1-SNAPSHOT:
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2676757Z [INFO] 
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2677423Z [INFO] Gson Parent ........................................ SUCCESS [  0.445 s]
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2678344Z [INFO] Gson ............................................... FAILURE [  2.703 s]
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2679091Z [INFO] Gson Extras ........................................ SKIPPED
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2679855Z [INFO] ------------------------------------------------------------------------
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2681702Z [INFO] BUILD FAILURE
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2682123Z [INFO] ------------------------------------------------------------------------
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2682566Z [INFO] Total time:  5.051 s
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2682907Z [INFO] Finished at: 2026-12-28T21:30:57Z
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2683336Z [INFO] ------------------------------------------------------------------------
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2684088Z [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.16.0:compile (default-compile) on project gson: Compilation failure
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2685701Z [ERROR] /home/runner/work/gson/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2686838Z [ERROR]   modifier 'static' is only allowed in constant variable declarations
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2687301Z [ERROR] -> [Help 1]
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2687607Z [ERROR] 
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2688163Z [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2689072Z [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2689527Z [ERROR] 
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2689925Z [ERROR] For more information about the errors and possible solutions, please read the following articles:
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2690877Z [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2691274Z [ERROR] 
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2691583Z [ERROR] After correcting the problems, you can resume the build with the command
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2691974Z [ERROR]   mvn <args> -rf :gson
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.2923793Z ##[error]Process completed with exit code 1.
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.3114542Z Post job cleanup.
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.3939134Z Post job cleanup.
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.4730252Z [command]/usr/bin/git version
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.4768598Z git version 2.56.1
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.4801878Z Temporarily overriding HOME='/home/runner/work/_temp/de28955c-be44-4c5a-ad37-3dd92b4e4e9f' before making global git config changes
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.4802761Z Adding repository directory to the temporary git global config as a safe directory
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.4808261Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/gson/gson
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.4844214Z Removing SSH command configuration
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.4852042Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.4888709Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.5125447Z Removing HTTP extra header
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.5131358Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.5162817Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.5395282Z Removing includeIf entries pointing to credentials config files
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.5400218Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.5427899Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+check-android-compatibility	UNKNOWN STEP	2026-12-28T21:30:57.5783292Z Cleaning up orphan processes

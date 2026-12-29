@@ -1,7 +1,7 @@
 {
  "project": "prettier/prettier",
  "license": "MIT",
- "set": "unseen",
+ "set": "trial",
  "collected": "2026-12-29: the newest failed runs that still have a log, none chosen",
  "source": "https://github.com/prettier/prettier",
  "skipped": [

@@ -1,0 +1,128 @@
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:50.3201528Z               }
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:50.3201722Z             }
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:50.3201916Z           },
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:50.3202114Z           "scale_timeouts" : {
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:50.3202441Z             "title" : "Value to scale compiler introspection timeouts with",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:50.3203925Z             "description" : "The extractor attempts to determine what compiler the source code being extracted is compiled with. To this end the extractor makes additional calls to the compiler, some of which are expected to return within a certain fixed time (either 10s or 15s). On some systems that are under high load this time might be too short, and can be scaled up using this option.\n",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:50.3205310Z             "type" : "string",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:50.3205549Z             "pattern" : "[0-9]+"
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7277684Z             "properties" : {
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7277921Z               "verbosity" : {
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7278209Z                 "title" : "Python extractor logging verbosity level.",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7279289Z                 "description" : "Controls the level of verbosity of the CodeQL Python extractor.\nThe supported levels are (in order of increasing verbosity):\n\n  - off\n  - errors\n  - warnings\n  - info or progress\n  - debug or progress+\n  - trace or progress++\n  - progress+++\n",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7281128Z                 "type" : "string",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7282076Z                 "pattern" : "^(off|errors|warnings|(info|progress)|(debug|progress\\+)|(trace|progress\\+\\+)|progress\\+\\+\\+)$"
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7283054Z               }
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7283402Z             }
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7283640Z           },
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7303955Z             "properties" : {
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7304195Z               "verbosity" : {
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7304477Z                 "title" : "Extractor logging verbosity level.",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7305490Z                 "description" : "Controls the level of verbosity of the extractor. The supported levels are (in order of increasing verbosity):\n  - off\n  - errors\n  - warnings\n  - info or progress\n  - debug or progress+\n  - trace or progress++\n  - progress+++\n",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7306788Z                 "type" : "string",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7307525Z                 "pattern" : "^(off|errors|warnings|(info|progress)|(debug|progress\\+)|(trace|progress\\+\\+)|progress\\+\\+\\+)$"
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7308027Z               }
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7308218Z             }
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7308486Z           },
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7372406Z               }
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7372710Z             }
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7373015Z           },
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7373337Z           "scale_timeouts" : {
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7373892Z             "title" : "Value to scale compiler introspection timeouts with",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7376529Z             "description" : "The extractor attempts to determine what compiler the source code being extracted is compiled with. To this end the extractor makes additional calls to the compiler, some of which are expected to return within a certain fixed time (either 10s or 15s). On some systems that are under high load this time might be too short, and can be scaled up using this option.\n",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7379008Z             "type" : "string",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7379406Z             "pattern" : "[0-9]+"
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7412305Z             "properties" : {
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7412537Z               "verbosity" : {
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7412810Z                 "title" : "Extractor logging verbosity level.",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7413816Z                 "description" : "Controls the level of verbosity of the extractor. The supported levels are (in order of increasing verbosity):\n  - off\n  - errors\n  - warnings\n  - info or progress\n  - debug or progress+\n  - trace or progress++\n  - progress+++\n",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7414941Z                 "type" : "string",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7415433Z                 "pattern" : "^(off|errors|warnings|(info|progress)|(debug|progress\\+)|(trace|progress\\+\\+)|progress\\+\\+\\+)$"
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7416052Z               },
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7416259Z               "flamegraph" : {
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:15:51.7416592Z                 "title" : "[Experimental] File path for write flame graph log",
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:05.1821138Z [INFO] Recompiling the module because of changed source code.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:05.1946496Z [INFO] Compiling 87 source files with javac [debug deprecation release 8] to target/classes
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8126867Z [INFO] -------------------------------------------------------------
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8131386Z [ERROR] COMPILATION ERROR : 
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8132171Z [INFO] -------------------------------------------------------------
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8134112Z [ERROR] /home/runner/work/gson/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8136224Z   modifier 'static' is only allowed in constant variable declarations
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8137034Z [INFO] 1 error
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8137667Z [INFO] -------------------------------------------------------------
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8138666Z [INFO] ------------------------------------------------------------------------
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8139606Z [INFO] Reactor Summary for Gson Parent 2.15.1-SNAPSHOT:
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8140351Z [INFO] 
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8141257Z [INFO] Gson Parent ........................................ SUCCESS [  0.332 s]
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8149290Z [INFO] Gson ............................................... FAILURE [  3.096 s]
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8150286Z [INFO] Test: Java Platform Module System (JPMS) ........... SKIPPED
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8151392Z [INFO] Test: GraalVM Native Image ......................... SKIPPED
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8152228Z [INFO] Test: Code shrinking (ProGuard / R8) ............... SKIPPED
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8154220Z [INFO] Gson Metrics ....................................... SKIPPED
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8155108Z [INFO] Gson Protobuf Support .............................. SKIPPED
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8155964Z [INFO] ------------------------------------------------------------------------
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8156726Z [INFO] BUILD FAILURE
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8157371Z [INFO] ------------------------------------------------------------------------
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8158132Z [INFO] Total time:  3.895 s
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8158690Z [INFO] Finished at: 2026-12-28T21:16:07Z
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8159426Z [INFO] ------------------------------------------------------------------------
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8185851Z [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.16.0:compile (default-compile) on project gson: Compilation failure
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8195307Z [ERROR] /home/runner/work/gson/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8198551Z [ERROR]   modifier 'static' is only allowed in constant variable declarations
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8199484Z [ERROR] -> [Help 1]
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8200042Z [ERROR] 
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8200703Z [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8202725Z [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8209119Z [ERROR] 
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8209853Z [ERROR] For more information about the errors and possible solutions, please read the following articles:
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8211055Z [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8211848Z [ERROR] 
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8212411Z [ERROR] After correcting the problems, you can resume the build with the command
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8213155Z [ERROR]   mvn <args> -rf :gson
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8549780Z ##[error]Process completed with exit code 1.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:07.8711380Z Post job cleanup.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:08.1902449Z Existing job run UUID is 44178686-859e-433d-ae6c-d36f5d2c337e.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:08.7115136Z [command]/opt/hostedtoolcache/CodeQL/2.27.7/x64/codeql/codeql database export-diagnostics /home/runner/work/_temp/codeql_databases --db-cluster --format=sarif-latest --output=../codeql-failed-run.sarif --sarif-include-diagnostics -vvv --sarif-category /language:java
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.3942336Z Writing logs to /home/runner/work/_temp/codeql_databases/log/database-export-diagnostics-20261228.211609.389.log.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.5869525Z Interpreting diagnostic messages...
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.5898643Z Looking for diagnostics in /home/runner/work/_temp/codeql_databases/java/diagnostic...
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.5902452Z Looking for diagnostics in /home/runner/work/_temp/codeql_databases/java/diagnostic/extractors/java...
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.5903714Z Looking for diagnostics in /home/runner/work/_temp/codeql_databases/java/diagnostic/codeql-action...
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.5904817Z Found diagnostics file /home/runner/work/_temp/codeql_databases/java/diagnostic/codeql-action/codeql-action-2026-12-28T211550.343Z-0.json.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.6366774Z Looking for diagnostics in /home/runner/work/_temp/codeql_databases/diagnostic...
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.6368673Z Found diagnostics file /home/runner/work/_temp/codeql_databases/diagnostic/cli-diagnostics-add-20261228T211557.561Z.json.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.6437154Z Looking for diagnostics in /home/runner/work/_temp/codeql_databases/diagnostic/tracer...
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.6446019Z Found 3 raw diagnostic messages.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.6644719Z Processed diagnostic messages (removed 0 due to limits, created 0 summary diagnostics for status page).
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.6666841Z Interpreted diagnostic messages (78ms).
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.7969146Z Uploading failed SARIF file ../codeql-failed-run.sarif
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.7971407Z Post-processing sarif files: ["../codeql-failed-run.sarif"]
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.7988805Z Adding fingerprints to SARIF file. See https://docs.github.com/en/code-security/reference/code-scanning/sarif-support-for-code-scanning#data-for-preventing-duplicated-alerts for more information.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.7991327Z ##[group]Uploading code scanning results
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:09.8233129Z Uploading results
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:10.3307917Z Successfully uploaded results
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:10.3308449Z ##[endgroup]
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:10.3310063Z ##[group]Waiting for processing to finish
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:15.6177806Z Analysis upload status is failed.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:15.6179064Z Successfully uploaded a SARIF file for the unsuccessful execution. Received expected "unsuccessful execution" processing error, and no other errors.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:15.6181021Z ##[endgroup]
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:15.6257331Z CodeQL job status was configuration error.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:15.6329741Z Sending status report for init-post step.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:15.9399258Z Status report sent for init-post step.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:15.9653113Z Post job cleanup.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.0534458Z Post job cleanup.
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.1436689Z [command]/usr/bin/git version
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.1491365Z git version 2.56.1
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.1528657Z Temporarily overriding HOME='/home/runner/work/_temp/de8ecfc6-aae1-47b4-80ca-78745b452836' before making global git config changes
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.1530076Z Adding repository directory to the temporary git global config as a safe directory
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.1536115Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/gson/gson
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.1581012Z Removing SSH command configuration
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.1587181Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.1638005Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.2083345Z Removing HTTP extra header
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.2090904Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.2140667Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.2594440Z Removing includeIf entries pointing to credentials config files
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.2601902Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.2680212Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Analyze (java)	UNKNOWN STEP	2026-12-28T21:16:16.3278590Z Cleaning up orphan processes

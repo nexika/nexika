@@ -56,7 +56,7 @@ and catch regressions. They are not proof of how Nexika does on other people's w
 | Result | Why it is internal |
 |---|---|
 | haris stops all 799 harmful commands at its standard setting and asks about 9 of 545 ordinary ones ([haris](#haris-harmful-commands-stopped-and-false-alarms)). | We wrote and labelled the cases, under haris's own policy, many while fixing haris. |
-| tabib names the right kind of failure for 167 of the 170 CI runs it was built and tested on, but for only 12 of 50 runs from six projects it had never seen; the draft pass line is 90%. Fixed against those 50 (#463), it gets 48 of them right ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the 170 runs, and since #463 on the 50 as well. We labelled every run by hand. |
+| tabib names the right kind of failure for 167 of the 170 CI runs it was built and tested on, but for only 12 of 50 runs from six projects it had never seen; the draft pass line is 90%. Fixed against those 50 (#463), it gets 48 of them right, but only 1 of 49 runs from a second set of seven new projects (Java, Kotlin, Ruby, PHP, C) ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the 170 runs, and since #463 on #448's 50 as well. We labelled every run by hand. |
 | After a restart told only "carry on with the plan", Claude finished the open work in 3 of 3 runs with hafiz and 0 of 3 without ([hafiz](#hafiz-continuing-after-a-break)). | Our own tasks, and 3 runs per arm. |
 | Blind judges preferred lawha's page to Anthropic's frontend-design skill 6 times out of 6 ([lawha](#lawha-design-to-code-and-brief-to-page)). | The judges were Claude models using lawha's own judge instructions. |
 | Of the doc sections siyaq loads for 100 prompts, 28% help with the prompt (22% on 40 held-out prompts); the draft pass line is 70%, so prompt matching is now opt-in ([siyaq](#siyaq-the-right-docs-for-a-prompt)). | Nexika's own docs, and prompts we wrote and labelled. |
@@ -302,8 +302,16 @@ were called `dependency` because a skipped test's `No module named` line read as
 file and line for 36 of 47, one costly mistake (a gitlab.com `400` called a bug, labelled flaky), and no change
 on the other 170 runs. **The 50 runs are no longer
 unseen**: like the trial set, they now show how well tabib fits logs it was fixed against. The 24% before the fix
-is still the honest estimate for a new project, until a fresh set is collected. The 11 failures still missed are
+was the honest estimate for a new project until a fresh set was collected. The 11 failures still missed are
 lines the stored excerpts lost, not labels tabib reads wrongly ([details](tabib/README.md)).
+
+**A second unseen set (#465).** 49 failed runs from seven more projects, chosen before any run was read and
+labelled blind: gson (Java), okhttp (Kotlin), sinatra (Ruby), composer (PHP) and fmt (C++) on GitHub, gnutls and
+graphviz (C) on GitLab. tabib, as fixed in #463, gets the right kind for **1 of 49 (2.0%, 95% interval
+0.4–10.7%)** and the right failures for 2 of 34, with 4 costly mistakes. It has no reader for Maven, Gradle,
+minitest, PHPUnit or PHPStan, or C builds, and misses infrastructure failures such as HTTP 429 and a runner's
+wrong clock. The fixes in #463 fit the projects they were made on and do not carry over to new ecosystems.
+AutoMapper's 8 runs were left out for its license before tabib ran, so the set is one short of 50.
 
 **Limits.**
 - tabib was fixed against the 150 trial runs, so 98.7% there shows how well it fits logs it has seen.

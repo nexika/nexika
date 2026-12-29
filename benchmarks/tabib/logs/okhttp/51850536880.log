@@ -1,0 +1,100 @@
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:08.6690573Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/CertificatePinner.kt:199:26 'val subjectDN: Principal!' is deprecated. Deprecated in Java.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:08.6720433Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/Handshake.kt:142:31 'val subjectDN: Principal!' is deprecated. Deprecated in Java.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:08.6730629Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/HttpUrl.kt:389:14 'constructor(p0: String!): URL' is deprecated. Deprecated in Java.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:08.6750338Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/-UtilJvm.kt:269:22 This class is not recommended for use in Kotlin. Use 'kotlin.collections.Collection' instead.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:08.6761387Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/connection/ConnectPlan.kt:379:29 'val subjectDN: Principal!' is deprecated. Deprecated in Java.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:08.6790015Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/dns/-DnsMessageWriter.kt:71:35 Redundant call of conversion method.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:08.6791444Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/dns/-DnsMessageWriter.kt:72:38 Redundant call of conversion method.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:08.6793013Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/tls/BasicCertificateChainCleaner.kt:112:18 'val issuerDN: Principal!' is deprecated. Deprecated in Java.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:08.6794762Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/tls/BasicCertificateChainCleaner.kt:112:42 'val subjectDN: Principal!' is deprecated. Deprecated in Java.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4614537Z 
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4639914Z > Task :okhttp:compileJvmMainJava NO-SOURCE
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4682017Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/androidMain/kotlin/okhttp3/android/AndroidDns.kt:69:44 'static fun getInstance(): DnsResolver' is deprecated. Deprecated in Java.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4683889Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/Cookie.kt:619:20 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'String?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4685699Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/Cookie.kt:620:22 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'String?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4687490Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/Cookie.kt:621:22 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'String?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4689441Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/Cookie.kt:625:26 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'String?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4691259Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/Cookie.kt:629:31 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'String?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4693094Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/Cookie.kt:634:20 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'String?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4699537Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/Dns.kt:272:50 Java type mismatch: inferred type is 'String?', but 'CharSequence' was expected.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4701460Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/-UtilJvm.kt:269:22 This class is not recommended for use in Kotlin. Use 'kotlin.collections.Collection' instead.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4703651Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/-UtilJvm.kt:330:9 Java type mismatch: inferred type is 'Class<in CapturedType(*)!>?', but 'Class<*>' was expected.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4711985Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/connection/RouteSelector.kt:309:16 Java type mismatch: inferred type is 'String?', but 'String' was expected.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4713678Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/dns/-DnsMessageWriter.kt:71:35 Redundant call of conversion method.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4715117Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/dns/-DnsMessageWriter.kt:72:38 Redundant call of conversion method.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4716779Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/http/DateFormatting.kt:77:16 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'DateFormat?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.4718690Z w: file:///home/runner/work/okhttp/okhttp/okhttp/src/commonJvmAndroid/kotlin/okhttp3/internal/http/DateFormatting.kt:111:39 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'DateFormat?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.5629610Z 
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:09.5670405Z > Task :okhttp:compressAndroidMainJavaRes
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:16.7790877Z w: file:///home/runner/work/okhttp/okhttp/mockwebserver/src/main/kotlin/mockwebserver3/MockResponse.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:16.7819714Z w: file:///home/runner/work/okhttp/okhttp/mockwebserver/src/main/kotlin/mockwebserver3/MockResponse.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:16.7882407Z w: file:///home/runner/work/okhttp/okhttp/mockwebserver/src/main/kotlin/mockwebserver3/MockWebServer.kt:18:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:16.7906889Z w: file:///home/runner/work/okhttp/okhttp/mockwebserver/src/main/kotlin/mockwebserver3/MockWebServer.kt:20:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:16.9676578Z 
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:16.9753540Z > Task :okhttp-dnsoverhttps:compileJava9Java
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:17.9730361Z w: file:///home/runner/work/okhttp/okhttp/okhttp-tls/src/main/kotlin/okhttp3/tls/internal/der/Adapters.kt:384:40 Unchecked cast of 'DerAdapter<*>' to 'DerAdapter<Any?>'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:17.9760102Z w: file:///home/runner/work/okhttp/okhttp/okhttp-tls/src/main/kotlin/okhttp3/tls/internal/der/Adapters.kt:423:18 Unchecked cast of 'DerAdapter<*>' to 'DerAdapter<Any?>'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:17.9790248Z w: file:///home/runner/work/okhttp/okhttp/okhttp-tls/src/main/kotlin/okhttp3/tls/internal/der/Adapters.kt:449:48 Unchecked cast of 'DerAdapter<*>?' to 'DerAdapter<Any?>?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:17.9820048Z w: file:///home/runner/work/okhttp/okhttp/okhttp-tls/src/main/kotlin/okhttp3/tls/internal/der/Adapters.kt:457:48 Unchecked cast of 'DerAdapter<*>?' to 'DerAdapter<Any?>?'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:17.9841958Z w: file:///home/runner/work/okhttp/okhttp/okhttp-tls/src/main/kotlin/okhttp3/tls/internal/der/Adapters.kt:507:26 Unchecked cast of 'DerAdapter<*>' to 'DerAdapter<Any?>'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:17.9880157Z w: file:///home/runner/work/okhttp/okhttp/okhttp-tls/src/main/kotlin/okhttp3/tls/internal/der/BasicDerAdapter.kt:51:43 Unchecked cast of 'T? (of class BasicDerAdapter<T>)' to 'T (of class BasicDerAdapter<T>)'.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:18.0639499Z 
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:18.0730025Z > Task :mockwebserver3-junit4:compileKotlin
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:25.8709974Z MockWebServerRuleTest > statementStartsAndStops FAILED
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:25.8749745Z     java.lang.AssertionError: Gave up waiting for queue to shut down
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:25.8779800Z         at mockwebserver3.MockWebServer.close(MockWebServer.kt:406)
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:25.8780595Z         at mockwebserver3.junit4.MockWebServerRule.after(MockWebServerRule.kt:50)
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:25.8805780Z         at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:59)
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:25.8829927Z         at mockwebserver3.junit4.MockWebServerRuleTest.statementStartsAndStops(MockWebServerRuleTest.kt:45)
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:26.4616776Z 
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:26.4616794Z 
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:26.4626426Z > Task :mockwebserver3-junit4:test FAILED
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:26.4649545Z 1 test completed, 1 failed
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.6640089Z > Task :samples:tlssurvey:kspKotlin
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9671897Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/ConnectionEvent.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9674850Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/ConnectionEvent.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9677705Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/OkHttpClientTestRule.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9680717Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/OkHttpClientTestRule.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9683697Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/RecordingConnectionListener.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9686614Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/RecordingConnectionListener.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9688844Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/TestUtilJvm.kt:92:12 'static fun runFinalization(): Unit' is deprecated. Deprecated in Java.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9691185Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/TestValueFactory.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9712109Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/TestValueFactory.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9715253Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/internal/concurrent/TaskFaker.kt:18:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:29.9718284Z w: file:///home/runner/work/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/internal/concurrent/TaskFaker.kt:20:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:30.4618116Z gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1798234096189.json
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:30.4622801Z 
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:30.4707529Z BUILD FAILED in 2m 22s
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:30.5674993Z Configuration cache entry stored.
+jvm (21)	UNKNOWN STEP	2026-12-25T21:30:30.9163070Z ##[error]Process completed with exit code 1.
+openjdklatest	UNKNOWN STEP	2026-12-25T21:29:50.2693365Z BUILD FAILED in 1m 27s
+openjdklatest	UNKNOWN STEP	2026-12-25T21:29:50.2694189Z Configuration cache entry stored.
+openjdklatest	UNKNOWN STEP	2026-12-25T21:29:50.6601166Z ##[error]Process completed with exit code 1.
+checks	UNKNOWN STEP	2026-12-25T21:29:39.1872884Z > Task :mockwebserver3:spotlessKotlinCheck FAILED
+checks	UNKNOWN STEP	2026-12-25T21:29:39.1962895Z > Task :okhttp-hpacktests:generateJvmMainLintModel
+checks	UNKNOWN STEP	2026-12-25T21:29:42.3831024Z 
+checks	UNKNOWN STEP	2026-12-25T21:29:47.3885509Z BUILD FAILED in 1m 28s
+checks	UNKNOWN STEP	2026-12-25T21:29:47.3885630Z 
+checks	UNKNOWN STEP	2026-12-25T21:29:47.3885865Z Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:03.2891978Z BUILD FAILED in 2m 48s
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:03.6800421Z ##[error]Process completed with exit code 1.
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:03.6970955Z Post job cleanup.
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.3828969Z /home/runner/work/_temp/git-credentials-ee6ca760-4dd7-47c9-ba43-2c2c016ea1c2.config
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.3839804Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/okhttp/okhttp/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-ee6ca760\-4dd7\-47c9\-ba43\-2c2c016ea1c2\.config
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.3884423Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/okhttp/okhttp/.git/worktrees/*.path
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.3908340Z /home/runner/work/_temp/git-credentials-ee6ca760-4dd7-47c9-ba43-2c2c016ea1c2.config
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.3917655Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/okhttp/okhttp/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-ee6ca760\-4dd7\-47c9\-ba43\-2c2c016ea1c2\.config
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.3950680Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.3973642Z /github/runner_temp/git-credentials-ee6ca760-4dd7-47c9-ba43-2c2c016ea1c2.config
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.3981325Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-ee6ca760\-4dd7\-47c9\-ba43\-2c2c016ea1c2\.config
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.4013888Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.4036671Z /github/runner_temp/git-credentials-ee6ca760-4dd7-47c9-ba43-2c2c016ea1c2.config
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.4045407Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-ee6ca760\-4dd7\-47c9\-ba43\-2c2c016ea1c2\.config
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.4078824Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.4351218Z Removing credentials config '/home/runner/work/_temp/git-credentials-ee6ca760-4dd7-47c9-ba43-2c2c016ea1c2.config'
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.4496881Z Cleaning up orphan processes
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.4831248Z Terminate orphan process: pid (2780) (java)
+jvm (8)	UNKNOWN STEP	2026-12-25T21:31:04.4867263Z Terminate orphan process: pid (3051) (java)
+
+jvm (17)	annotation	The job has exceeded the maximum execution time of 6h0m0s
+jvm (17)	annotation	The operation was canceled.

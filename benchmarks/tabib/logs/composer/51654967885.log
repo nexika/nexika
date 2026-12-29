@@ -1,0 +1,123 @@
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	﻿2026-12-24T19:42:27.4390761Z Current runner version: '2.338.2'
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4414292Z ##[group]Runner Image Provisioner
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4415430Z Hosted Compute Agent
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4416032Z Version: 20261207.648
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4417176Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4417979Z Build Date: 2026-12-07T12:11:09Z
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4418706Z Worker ID: {25e933cc-8053-4f11-857a-25f3b690800e}
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4419446Z Region: westus2
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4420001Z Cloud: Azure
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4420563Z ##[endgroup]
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4422021Z ##[group]Operating System
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4422622Z Ubuntu
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4423203Z 26.04.1
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4423724Z LTS
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:27.4424299Z ##[endgroup]
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:30.1895377Z with:
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:30.1895771Z   coverage: none
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:30.1896169Z   extensions: intl, zip
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:30.1896818Z   ini-values: memory_limit=-1, phar.readonly=0, error_reporting=E_ALL, display_errors=On, display_startup_errors=On
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:30.1897450Z   php-version: 8.5
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:30.1897884Z   tools: composer:snapshot
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:30.1898279Z   ini-file: production
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2559810Z ^[[90;1m==> ^[[0m^[[37;1mAdd php.ini values^[[0m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2650031Z ^[[32;1m✓ ^[[0m^[[34;1mmemory_limit=-1 ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2651818Z ^[[32;1m✓ ^[[0m^[[34;1mphar.readonly=0 ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2652875Z ^[[32;1m✓ ^[[0m^[[34;1merror_reporting=E_ALL ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2666429Z ^[[32;1m✓ ^[[0m^[[34;1mdisplay_errors=On ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2668144Z ^[[32;1m✓ ^[[0m^[[34;1mdisplay_startup_errors=On ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2668699Z 
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2669023Z ^[[90;1m==> ^[[0m^[[37;1mSponsor setup-php^[[0m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2669997Z ^[[32;1m✓ ^[[0m^[[34;1msetup-php ^[[0m^[[90;1mhttps://setup-php.com/sponsor^[[0m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2902933Z env:
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2903351Z   COMPOSER_FLAGS: --ansi --no-interaction --no-progress --prefer-dist
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2903837Z   COMPOSER_UPDATE_FLAGS: 
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2904227Z   COMPOSER_PROCESS_TIMEOUT: 0
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2904591Z   COMPOSER_NO_INTERACTION: 1
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2905294Z   COMPOSER_NO_AUDIT: 1
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.2905638Z ##[endgroup]
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.4644621Z env:
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.4645284Z   COMPOSER_FLAGS: --ansi --no-interaction --no-progress --prefer-dist
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.4645809Z   COMPOSER_UPDATE_FLAGS: 
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.4646189Z   COMPOSER_PROCESS_TIMEOUT: 0
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.4646531Z   COMPOSER_NO_INTERACTION: 1
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.4646903Z   COMPOSER_NO_AUDIT: 1
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.4647224Z ##[endgroup]
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.6334725Z env:
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.6335252Z   COMPOSER_FLAGS: --ansi --no-interaction --no-progress --prefer-dist
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.6335841Z   COMPOSER_UPDATE_FLAGS: 
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.6336187Z   COMPOSER_PROCESS_TIMEOUT: 0
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.6336566Z   COMPOSER_NO_INTERACTION: 1
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.6336917Z   COMPOSER_NO_AUDIT: 1
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:33.6337248Z   COMPOSER_POLICY_COOLDOWN_PERIOD: 0
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4343989Z   - Downloading ^[[32mpsr/container^[[39m (^[[33mdev-master 7079847^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4345910Z   - Downloading ^[[32msymfony/service-contracts^[[39m (^[[33mdev-main 85109fc^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4347353Z   - Downloading ^[[32msymfony/polyfill-php85^[[39m (^[[33m1.x-dev 94c794c^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4348376Z   - Downloading ^[[32msymfony/console^[[39m (^[[33m8.3.x-dev eb4702f^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4349493Z   - Downloading ^[[32msymfony/filesystem^[[39m (^[[33m8.3.x-dev 92c979b^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4350503Z   - Downloading ^[[32msymfony/phpunit-bridge^[[39m (^[[33m8.3.x-dev f6aad4a^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4351560Z   - Downloading ^[[32msymfony/polyfill-php73^[[39m (^[[33m1.x-dev 0f68c03^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4352595Z   - Downloading ^[[32msymfony/polyfill-php80^[[39m (^[[33m1.x-dev 9c6a5d6^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4353574Z   - Downloading ^[[32msymfony/polyfill-php81^[[39m (^[[33m1.x-dev 6bfb9c7^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4354629Z   - Downloading ^[[32msymfony/polyfill-php84^[[39m (^[[33m1.x-dev 22c6548^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:34.4355742Z   - Downloading ^[[32msymfony/process^[[39m (^[[33m8.3.x-dev e9ce444^[[39m)
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6410144Z     ^[[30;43mFailed to download symfony/deprecation-contracts from dist: The "https://codeload.github.com/symfony/deprecation-contracts/legacy.zip/7e56e1ffaf1cf1e989d55abfc47e122b330139f1" file could not be downloaded (HTTP/2 429 )^[[39;49m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6498103Z ##[error]The "https://codeload.github.com/symfony/deprecation-contracts/legacy.zip/7e56e1ffaf1cf1e989d55abfc47e122b330139f1" file could not be downloaded (HTTP/2 429 )
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6505775Z 
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6506368Z ^[[33mIn CurlDownloader.php line 1130:^[[39m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6507203Z ^[[37;41m                                                                               ^[[39;49m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6508052Z ^[[37;41m  The "https://codeload.github.com/symfony/deprecation-contracts/legacy.zip/7  ^[[39;49m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6508826Z ^[[37;41m  e56e1ffaf1cf1e989d55abfc47e122b330139f1" file could not be downloaded (HTTP  ^[[39;49m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6509530Z ^[[37;41m  /2 429 )                                                                     ^[[39;49m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6510073Z ^[[37;41m                                                                               ^[[39;49m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6510375Z 
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6513884Z ^[[32mupdate [--with WITH] [--prefer-source] [--prefer-dist] [--prefer-install PREFER-INSTALL] [--dry-run] [--dev] [--no-dev] [--lock] [--no-install] [--no-audit] [--audit-format AUDIT-FORMAT] [--no-security-blocking] [--no-blocking] [--no-cooldown] [--no-autoloader] [--no-suggest] [--no-progress] [-w|--with-dependencies] [-W|--with-all-dependencies] [-v|vv|vvv|--verbose] [-o|--optimize-autoloader] [-a|--classmap-authoritative] [--strict-psr-autoloader] [--apcu-autoloader] [--apcu-autoloader-prefix APCU-AUTOLOADER-PREFIX] [--ignore-platform-req IGNORE-PLATFORM-REQ] [--ignore-platform-reqs] [--prefer-stable] [--prefer-lowest] [-m|--minimal-changes] [--patch-only] [-i|--interactive] [--root-reqs] [--bump-after-update [BUMP-AFTER-UPDATE]] [--] [<packages>...]^[[39m
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6516883Z 
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6719067Z ##[error]Process completed with exit code 100.
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.6910268Z Post job cleanup.
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.7711358Z [command]/usr/bin/git version
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.7746836Z git version 2.56.1
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.7777081Z Temporarily overriding HOME='/home/runner/work/_temp/f437f887-ec5b-4620-96bb-1d4c1101266b' before making global git config changes
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.7778333Z Adding repository directory to the temporary git global config as a safe directory
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.7781634Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/composer/composer
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.7810118Z Removing SSH command configuration
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.7816553Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.7848701Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.8068548Z Removing HTTP extra header
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.8073527Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.8099711Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.8311678Z Removing includeIf entries pointing to credentials config files
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.8320092Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.8345644Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+CI (8.5, highest, ubuntu-latest, false)	UNKNOWN STEP	2026-12-24T19:42:37.8684915Z Cleaning up orphan processes
+
+CI (7.4, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (7.4, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.3, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (7.3, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.2, lowest, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (7.2, lowest, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.2, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (7.2, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.5, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.5, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.5, macos-latest, locked, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.5, macos-latest, locked, false)	annotation	The operation was canceled.
+CI (8.5, macos-latest, locked, false)	annotation	Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+CI (8.0, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.0, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.4, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.4, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.6, lowest-ignore, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.6, lowest-ignore, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.1, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.1, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.5, windows-latest, locked, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.5, windows-latest, locked, false)	annotation	The operation was canceled.
+CI (8.2, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.2, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.6, highest-ignore, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.6, highest-ignore, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.2, highest, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.3, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_5_highest_ubuntu-lates" failed
+CI (8.3, locked, ubuntu-latest, false)	annotation	The operation was canceled.

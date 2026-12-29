@@ -1,0 +1,77 @@
+fedora-static-analyzers/build	build	2026-12-15T11:41:02.092950Z 00O [0KRunning with gitlab-runner 19.5.2 (66ad5002)[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:02.092969Z 00O [0K  on asosedki-alpha-runner-project oMp_5Hnht, system ID: s_45655da4675b[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:02.092971Z 00O [0K  UUID: 019f378a-5aa2-791f-9de9-9d57545ce619[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:02.092976Z 00O [0K  feature flags: FF_NETWORK_PER_BUILD:true[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:02.093000Z 00O [0K[36;1mResolving secrets[0;m[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:02.093190Z 00O section_start:1797334862:prepare_executor
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:41:02.093193Z 00O+[0K[36;1mPreparing the "docker" executor[0;m[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:02.268927Z 00O [0KUsing Docker executor with image registry.gitlab.com/gnutls/build-images:buildenv-fedora43 ...[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:03.360195Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/gnutls/build-images:buildenv-fedora43[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:03.364376Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:03.364386Z 00O [0KPulling docker image registry.gitlab.com/gnutls/build-images:buildenv-fedora43 ...[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:04.840337Z 00O [0KUsing docker image sha256:c17d687b1440c58193e2bd51650e279b0dd209321eed063134a03e6f3839527d for registry.gitlab.com/gnutls/build-images:buildenv-fedora43 with digest registry.gitlab.com/gnutls/build-images@sha256:742a9b43dda8a54a1af3d48148988d2ba465964bda199fdaf2b72b62a29589c1 ...[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:04.840349Z 00O section_end:1797334864:prepare_executor
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.024184Z 01O Removing gl/arpa_inet.in.h
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.024184Z 01O Removing gl/asnprintf.c
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.024185Z 01O Removing gl/asprintf.c
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.024185Z 01O Removing gl/assert.in.h
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.024932Z 01O Removing gl/attribute.h
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.024932Z 01O Removing gl/basename-lgpl.c
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.024933Z 01O Removing gl/basename-lgpl.h
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.032180Z 01O Removing m4/absolute-header.m4
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.032181Z 01O Removing m4/alloca.m4
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.032182Z 01O Removing m4/arpa_inet_h.m4
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.032182Z 01O Removing m4/assert_h.m4
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.032183Z 01O Removing m4/build-to-host.m4
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.032183Z 01O Removing m4/builtin-expect.m4
+fedora-static-analyzers/build	build	2026-12-15T11:41:07.032184Z 01O Removing m4/byteswap.m4
+fedora-static-analyzers/build	build	2026-12-15T11:41:13.482110Z 00O+[0K[36;1mRestoring cache[0;m[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:13.763763Z 01O [32;1mChecking cache for fedora-static-analyzers/build-ver47-10-protected...[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:13.797342Z 01E No URL provided, cache will not be downloaded from shared cache server. Instead a local version of cache will be extracted.[0;m 
+fedora-static-analyzers/build	build	2026-12-15T11:41:13.797351Z 01E [0;33mWARNING: Cache file does not exist                [0;m 
+fedora-static-analyzers/build	build	2026-12-15T11:41:13.798098Z 01O [0;33mFailed to extract cache[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:41:13.862417Z 00O section_end:1797334873:restore_cache
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:41:13.862915Z 00O+section_start:1797334873:download_artifacts
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.054190Z 01O checking for a BSD-compatible install... /usr/bin/install -c
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.060039Z 01O checking whether sleep supports fractional seconds... yes
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.061867Z 01O checking filesystem timestamp resolution... 0.01
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.134650Z 01O checking whether build environment is sane... no
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.163035Z 01E configure: error: newly created file is older than distributed files!
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.163037Z 01E Check your system clock
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.214023Z 01O scan-build: Analysis run complete.
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.214027Z 01O scan-build: Removing directory '/tmp/scan-build-2026-12-15-114201-60372-1' because it contains no reports.
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.214028Z 01O scan-build: No bugs found.
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.279820Z 00O section_end:1797334922:step_script
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.280274Z 00O+section_start:1797334922:after_script
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.280280Z 00O+[0K[36;1mRunning after_script[0;m[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.523200Z 01O [32;1mRunning after script...[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.523226Z 01O [32;1m$ mkdir -p cache[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.524227Z 01O [32;1m$ export CCACHE_BASEDIR=${PWD}[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.524231Z 01O [32;1m$ export CCACHE_DIR=${PWD}/cache[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.524232Z 01O [32;1m$ export CCACHE_FILE=${CCACHE_DIR}/config.cache[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.524235Z 01O [32;1m$ export CC="ccache $COMPILER"[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.524238Z 01O [32;1m$ ccache -s[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.528877Z 01O Local storage:
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.528881Z 01O   Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.583780Z 00O section_end:1797334922:after_script
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.585505Z 00O+section_start:1797334922:upload_artifacts_on_failure
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.585514Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.794280Z 01O [32;1mUploading artifacts...[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.832329Z 01E [0;33mWARNING: scan-build-lib: no matching files. Ensure that the artifact path is relative to the working directory (/builds/gnutls/gnutls)[0;m 
+fedora-static-analyzers/build	build	2026-12-15T11:42:02.846385Z 01E untracked: found 1923 files                       [0;m 
+fedora-static-analyzers/build	build	2026-12-15T11:42:12.146760Z 01E Uploading artifacts as "archive" to coordinator... 201 Created[0;m  correlation_id[0;m=a6a536937cd1bb9c-PRG id[0;m=18991492193 status[0;m=201 token[0;m=76_NhvUrk
+fedora-static-analyzers/build	build	2026-12-15T11:42:12.208331Z 00O section_end:1797334932:upload_artifacts_on_failure
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:42:12.208951Z 00O+section_start:1797334932:cleanup_file_variables
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:42:12.208959Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+fedora-static-analyzers/build	build	2026-12-15T11:42:12.590046Z 00O section_end:1797334932:cleanup_file_variables
+fedora-static-analyzers/build	build	[0K
+fedora-static-analyzers/build	build	2026-12-15T11:42:12.892725Z 00O [31;1mERROR: Job failed: exit code 1[0;m

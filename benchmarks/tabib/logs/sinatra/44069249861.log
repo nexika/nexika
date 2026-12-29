@@ -1,0 +1,33 @@
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:29.4685244Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/3.4.0/gems/protocol-http-0.72.1/lib/protocol/http/body/streamable.rb:130: warning: assigned but unused variable - error
+3.4
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:29.7761893Z thin is not installed, skipping integration tests
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:43.3627026Z CompileTest#test_does_not_compile_Foo_0 [test/compile_test.rb:24]:
+3.4
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:43.3627302Z Pattern "/:Foo" compiles but it should not.
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:43.3628048Z CompileTest#test_does_not_compile_a_a_0 [test/compile_test.rb:24]:
+3.4
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:43.3628312Z Pattern "/:a/:a" compiles but it should not.
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:43.3629242Z CompileTest#test_does_not_compile_captures_0 [test/compile_test.rb:24]:
+3.4
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:43.3629522Z Pattern "/:captures" compiles but it should not.
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:43.3753617Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/3.4.0/gems/minitest-5.27.0/lib/minitest/test_task.rb:194:in 'block in Minitest::TestTask#define'
+3.4
+(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:43.3754086Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/3.4.0/gems/rake-13.4.2/exe/rake:27:in '<top (required)>'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:48.6189697Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/4.0.0/gems/protocol-http-0.72.1/lib/protocol/http/body/streamable.rb:130: warning: assigned but unused variable - error
+4.0
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:56:49.1329773Z thin is not installed, skipping integration tests
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:03.3165828Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/4.0.0/gems/minitest-5.27.0/lib/minitest/test_task.rb:194:in 'block in Minitest::TestTask#define'
+4.0
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:03.3166740Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/4.0.0/gems/rake-13.4.2/exe/rake:27:in '<top (required)>'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:17.0076732Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/4.1.0+5/gems/protocol-http-0.72.1/lib/protocol/http/body/streamable.rb:130: warning: assigned but unused variable - error
+4.1.0-preview1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:17.4201658Z thin is not installed, skipping integration tests
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:30.9073780Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/4.1.0+5/gems/minitest-5.27.0/lib/minitest/test_task.rb:194:in 'block in Minitest::TestTask#define'
+4.1.0-preview1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:30.9074690Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/4.1.0+5/gems/rake-13.4.2/exe/rake:27:in '<top (required)>'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:20.6208172Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/3.3.0/gems/protocol-http-0.72.1/lib/protocol/http/body/streamable.rb:131: warning: assigned but unused variable - error
+3.3
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:21.1319430Z thin is not installed, skipping integration tests
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:38.0072798Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/3.3.0/gems/minitest-5.27.0/lib/minitest/test_task.rb:194:in `block in define'
+3.3
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-17T10:57:38.0074639Z /home/runner/work/sinatra/sinatra/vendor/bundle/ruby/3.3.0/gems/rake-13.4.2/exe/rake:27:in `<top (required)>'

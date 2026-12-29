@@ -1,0 +1,110 @@
+rocky8-test	test	2026-12-23T03:22:04.346522Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+rocky8-test	test	2026-12-23T03:22:04.346540Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_JcDYqwzJSQuD[0;m
+rocky8-test	test	2026-12-23T03:22:04.346543Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+rocky8-test	test	2026-12-23T03:22:04.346549Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+rocky8-test	test	2026-12-23T03:22:04.346575Z 00O [0K[36;1mResolving secrets[0;m[0;m
+rocky8-test	test	2026-12-23T03:22:04.346720Z 00O section_start:1797996124:prepare_executor
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:04.346722Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+rocky8-test	test	2026-12-23T03:22:04.429291Z 00O [0KUsing Docker executor with image registry.gitlab.com/graphviz/graphviz/rocky8:458d58d8cfe35a96ff657d2277fe13cf0f211740 ...[0;m
+rocky8-test	test	2026-12-23T03:22:04.429331Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+rocky8-test	test	2026-12-23T03:22:04.429339Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+rocky8-test	test	2026-12-23T03:22:04.429914Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+rocky8-test	test	2026-12-23T03:22:05.681218Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+rocky8-test	test	2026-12-23T03:22:07.113633Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+rocky8-test	test	2026-12-23T03:22:07.113646Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+rocky8-test	test	2026-12-23T03:22:31.298925Z 00O section_end:1797996151:prepare_executor
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:31.299039Z 00O+section_start:1797996151:prepare_script
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:31.299045Z 00O+[0K[36;1mPreparing environment[0;m[0;m
+rocky8-test	test	2026-12-23T03:22:31.299076Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+rocky8-test	test	2026-12-23T03:22:31.299096Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+rocky8-test	test	2026-12-23T03:22:31.299850Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+rocky8-test	test	2026-12-23T03:22:31.299859Z 00O [0KUsing effective pull policy of [always] for container sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63[0;m
+rocky8-test	test	2026-12-23T03:22:35.122027Z 01O Running on runner-nezyxejex-project-4207231-concurrent-0 via runner-nezyxejex-s-l-s-amd64-1797996043-c616214d...
+rocky8-test	test	2026-12-23T03:22:35.124668Z 01O Running on CPU: INTEL(R) XEON(R) PLATINUM 8581C CPU @ 2.10GHz (avx, avx2, avx512f)
+rocky8-test	test	2026-12-23T03:22:35.229920Z 00O section_end:1797996155:prepare_script
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:35.230360Z 00O+section_start:1797996155:get_sources
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:35.230365Z 00O+[0K[36;1mGetting source from Git repository[0;m[0;m
+rocky8-test	test	2026-12-23T03:22:35.446038Z 01O [32;1mGitaly correlation ID: ff760b1a2f564b15b87979f6ee7657cd[0;m
+rocky8-test	test	2026-12-23T03:22:35.451597Z 01O [32;1mFetching changes...[0;m
+rocky8-test	test	2026-12-23T03:22:35.455669Z 01O Initialized empty Git repository in /builds/graphviz/graphviz/.git/
+rocky8-test	test	2026-12-23T03:22:35.457724Z 01O [32;1mCreated fresh repository.[0;m
+rocky8-test	test	2026-12-23T03:22:41.055527Z 01E error: 140 bytes of body are still expected
+rocky8-test	test	2026-12-23T03:22:41.056426Z 01E fetch-pack: unexpected disconnect while reading sideband packet
+rocky8-test	test	2026-12-23T03:22:41.056427Z 01E fatal: early EOF
+rocky8-test	test	2026-12-23T03:22:41.057178Z 01E fatal: fetch-pack: invalid index-pack output
+rocky8-test	test	2026-12-23T03:22:41.598213Z 00O section_end:1797996161:get_sources
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:41.598691Z 00O+section_start:1797996161:upload_artifacts_on_failure
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:41.598697Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+rocky8-test	test	2026-12-23T03:22:41.861459Z 01O [32;1mUploading artifacts...[0;m
+rocky8-test	test	2026-12-23T03:22:41.912045Z 01E [0;33mWARNING: report.xml: no matching files. Ensure that the artifact path is relative to the working directory (/builds/graphviz/graphviz)[0;m 
+rocky8-test	test	2026-12-23T03:22:41.912051Z 01E [31;1mERROR: No files to upload                         [0;m 
+rocky8-test	test	2026-12-23T03:22:42.013680Z 00O section_end:1797996162:upload_artifacts_on_failure
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:42.014001Z 00O+section_start:1797996162:cleanup_file_variables
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:42.014006Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+rocky8-test	test	2026-12-23T03:22:42.346174Z 00O section_end:1797996162:cleanup_file_variables
+rocky8-test	test	[0K
+rocky8-test	test	2026-12-23T03:22:42.354104Z 00O [31;1mERROR: Job failed: exit code 128[0;m
+windows-cygwin-build	build	2026-12-23T03:18:34.890385Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+windows-cygwin-build	build	2026-12-23T03:18:34.890398Z 00O [0K  on k8s.saas-windows-medium-amd64.runners-manager.gitlab.com ZNnc_lWgg, system ID: r_EHRmViPzcxD6[0;m
+windows-cygwin-build	build	2026-12-23T03:18:34.890400Z 00O [0K  UUID: 01a03ddc-5dd5-70ed-b776-7775649708ae[0;m
+windows-cygwin-build	build	2026-12-23T03:18:34.890406Z 00O [0K  feature flags: FF_USE_POWERSHELL_PATH_RESOLVER:true, FF_USE_JOB_ROUTER:true[0;m
+windows-cygwin-build	build	2026-12-23T03:18:34.890428Z 00O [0K[36;1mResolving secrets[0;m[0;m
+windows-cygwin-build	build	2026-12-23T03:18:34.890568Z 00O section_start:1797995914:prepare_executor
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:18:34.890571Z 00O+[0K[36;1mPreparing the "custom" executor[0;m[0;m
+windows-cygwin-build	build	2026-12-23T03:18:34.896011Z 00O [0KUsing Custom executor with driver autoscaler 0.13.0 (76d4c0a)...[0;m
+windows-cygwin-build	build	2026-12-23T03:18:34.900519Z 00O Creating virtual machine for the job...
+windows-cygwin-build	build	2026-12-23T03:21:55.791953Z 00O Virtual machine created!
+windows-cygwin-build	build	2026-12-23T03:21:55.793158Z 00O section_end:1797996115:prepare_executor
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:21:55.793310Z 00O+section_start:1797996115:prepare_script
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:22:09.771839Z 00O section_end:1797996129:prepare_script
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:22:09.772240Z 00O+section_start:1797996129:get_sources
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:22:09.772244Z 00O+[0K[36;1mGetting source from Git repository[0;m[0;m
+windows-cygwin-build	build	2026-12-23T03:22:26.621469Z 01O [32;1mGitaly correlation ID: 541df1fb9e28417dad1e744bc5b19ec6[0;m
+windows-cygwin-build	build	2026-12-23T03:22:28.272147Z 01O [32;1mFetching changes...[0;m
+windows-cygwin-build	build	2026-12-23T03:22:28.272159Z 01O Initialized empty Git repository in C:/GitLab-Runner/builds/graphviz/graphviz/.git/
+windows-cygwin-build	build	2026-12-23T03:22:28.272160Z 01O [32;1mCreated fresh repository.[0;m
+windows-cygwin-build	build	2026-12-23T03:22:36.439042Z 01O fatal: Unable to persist credentials with the 'wincredman' credential store.
+windows-cygwin-build	build	2026-12-23T03:22:36.439049Z 01O See https://aka.ms/gcm/credstores for more information.
+windows-cygwin-build	build	2026-12-23T03:22:41.258884Z 01O error: 16618 bytes of body are still expected
+windows-cygwin-build	build	2026-12-23T03:22:41.258892Z 01O fetch-pack: unexpected disconnect while reading sideband packet
+windows-cygwin-build	build	2026-12-23T03:22:41.258893Z 01O fatal: early EOF
+windows-cygwin-build	build	2026-12-23T03:22:41.258894Z 01O fatal: fetch-pack: invalid index-pack output
+windows-cygwin-build	build	2026-12-23T03:22:41.263085Z 00O section_end:1797996161:get_sources
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:22:41.263467Z 00O+section_start:1797996161:upload_artifacts_on_failure
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:22:41.263471Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+windows-cygwin-build	build	2026-12-23T03:22:52.364258Z 01O Version:      19.3.0
+windows-cygwin-build	build	2026-12-23T03:22:52.364285Z 01O Git revision: 9cbf0074
+windows-cygwin-build	build	2026-12-23T03:22:52.364286Z 01O Git branch:   19-3-stable
+windows-cygwin-build	build	2026-12-23T03:22:52.364287Z 01O GO version:   go1.26.5
+windows-cygwin-build	build	2026-12-23T03:22:52.364288Z 01O Built:        2026-08-19T08:58:54Z
+windows-cygwin-build	build	2026-12-23T03:22:52.364289Z 01O OS/Arch:      windows/amd64
+windows-cygwin-build	build	2026-12-23T03:22:52.364290Z 01O [32;1mUploading artifacts...[0;m
+windows-cygwin-build	build	2026-12-23T03:22:52.364291Z 01O Runtime platform                                  [0;m  arch[0;m=amd64 os[0;m=windows pid[0;m=4368 revision[0;m=9cbf0074 version[0;m=19.3.0
+windows-cygwin-build	build	2026-12-23T03:22:52.364292Z 01O [0;33mWARNING: Packages/*/*.xz: no matching files. Ensure that the artifact path is relative to the working directory (C:\GitLab-Runner\builds\graphviz\graphviz)[0;m 
+windows-cygwin-build	build	2026-12-23T03:22:52.364293Z 01O [31;1mERROR: No files to upload                         [0;m 
+windows-cygwin-build	build	2026-12-23T03:22:52.368285Z 00O section_end:1797996172:upload_artifacts_on_failure
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:22:52.368551Z 00O+section_start:1797996172:cleanup_file_variables
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:22:52.368555Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+windows-cygwin-build	build	2026-12-23T03:22:55.312121Z 01O fatal: Unable to persist credentials with the 'wincredman' credential store.
+windows-cygwin-build	build	2026-12-23T03:22:55.312144Z 01O See https://aka.ms/gcm/credstores for more information.
+windows-cygwin-build	build	2026-12-23T03:22:55.827281Z 00O section_end:1797996175:cleanup_file_variables
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-23T03:23:34.074636Z 00O [31;1mERROR: Job failed: exit status 1[0;m

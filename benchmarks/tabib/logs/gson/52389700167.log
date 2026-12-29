@@ -1,0 +1,116 @@
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:04.9942167Z [ERROR] 
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:04.9943106Z [ERROR] After correcting the problems, you can resume the build with the command
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:04.9944082Z [ERROR]   mvn <args> -rf :gson
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.0197759Z ##[error]Process completed with exit code 1.
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.0343860Z Post job cleanup.
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1179952Z [command]/usr/bin/git version
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1222596Z git version 2.56.1
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1260212Z Temporarily overriding HOME='/home/runner/work/_temp/9b32f5c3-859f-4a65-bad6-4ffc103e2571' before making global git config changes
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1262174Z Adding repository directory to the temporary git global config as a safe directory
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1267075Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/gson/gson
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1302726Z Removing SSH command configuration
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1308729Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1369118Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1645052Z Removing HTTP extra header
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1650118Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1685577Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1951358Z Removing includeIf entries pointing to credentials config files
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1958064Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.1989937Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+GraalVM Native Image test (JDK 21)	UNKNOWN STEP	2026-12-28T21:31:05.2393469Z Cleaning up orphan processes
+Build on JDK 11 (jdk)	UNKNOWN STEP	﻿2026-12-28T21:30:43.1998100Z Current runner version: '2.338.2'
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2017776Z ##[group]Runner Image Provisioner
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2018608Z Hosted Compute Agent
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2019110Z Version: 20261207.648
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2019638Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2020388Z Build Date: 2026-12-07T12:11:09Z
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2020962Z Worker ID: {c6b3bc2b-4693-448c-a286-3b356cd84771}
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2021637Z Region: eastus
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2022143Z Cloud: Azure
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2022709Z ##[endgroup]
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2024006Z ##[group]Operating System
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2024780Z Ubuntu
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2025325Z 26.04.1
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2025904Z LTS
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:43.2026437Z ##[endgroup]
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:45.3634548Z [command]/usr/bin/tar -xf /home/runner/work/_temp/503adb1a-1a2e-4302-be6e-dab006acad0c/cache.tzst -P -C /home/runner/work/gson/gson --use-compress-program unzstd
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:45.4264377Z Cache restored successfully
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:45.4281158Z Cache restored from key: setup-java-Linux-x64-maven-8b27a2a2da1971c9fe8143e15cd70cab40909f0bc109ff66943005acf96ddd27
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:45.4451446Z ##[group]Run mvn verify javadoc:jar -Denforcer.fail=false --projects '!test-graal-native-image,!proto'
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:45.4453047Z ^[[36;1mmvn verify javadoc:jar -Denforcer.fail=false --projects '!test-graal-native-image,!proto'^[[0m
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:45.4492525Z shell: /usr/bin/bash -e {0}
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:45.4493148Z env:
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:45.4493838Z   MAVEN_ARGS: --show-version --batch-mode --no-transfer-progress
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:50.9705661Z [INFO] 
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:50.9731712Z [INFO] --- enforcer:3.7.0:enforce (enforce-versions) @ gson-parent ---
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:51.1234716Z [INFO] Rule 0: org.apache.maven.enforcer.rules.version.RequireMavenVersion passed
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:51.1379165Z [WARNING] Rule 1: org.apache.maven.enforcer.rules.version.RequireJavaVersion failed with message:
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:51.1379875Z Detected JDK /usr/lib/jvm/temurin-11-jdk-amd64 is version 11.0.33-1 which is not in the allowed range [17,26).
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:51.1381234Z [INFO] 
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:51.1381546Z [INFO] --- javadoc:3.12.0:jar (default-cli) @ gson-parent ---
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:54.4909038Z [INFO] Recompiling the module because of changed source code.
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:54.4994884Z [INFO] Compiling 87 source files with javac [debug deprecation release 8] to target/classes
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5923889Z [INFO] -------------------------------------------------------------
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5945420Z [ERROR] COMPILATION ERROR : 
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5952735Z [INFO] -------------------------------------------------------------
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5953823Z [ERROR] /home/runner/work/gson/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5954935Z   modifier 'static' is only allowed in constant variable declarations
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5961204Z [INFO] 1 error
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5961667Z [INFO] -------------------------------------------------------------
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5962281Z [INFO] ------------------------------------------------------------------------
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5962831Z [INFO] Reactor Summary for Gson Parent 2.15.1-SNAPSHOT:
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5963253Z [INFO] 
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5963671Z [INFO] Gson Parent ........................................ SUCCESS [  2.906 s]
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5964192Z [INFO] Gson ............................................... FAILURE [  2.740 s]
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5964865Z [INFO] Test: Java Platform Module System (JPMS) ........... SKIPPED
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5967015Z [INFO] Test: Code shrinking (ProGuard / R8) ............... SKIPPED
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5971577Z [INFO] Gson Extras ........................................ SKIPPED
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5972400Z [INFO] Gson Metrics ....................................... SKIPPED
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5975631Z [INFO] ------------------------------------------------------------------------
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5976122Z [INFO] BUILD FAILURE
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5976546Z [INFO] ------------------------------------------------------------------------
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5977270Z [INFO] Total time:  7.783 s
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5986551Z [INFO] Finished at: 2026-12-28T21:30:56Z
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5987192Z [INFO] ------------------------------------------------------------------------
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5991274Z [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.16.0:compile (default-compile) on project gson: Compilation failure
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5992587Z [ERROR] /home/runner/work/gson/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5993627Z [ERROR]   modifier 'static' is only allowed in constant variable declarations
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5994111Z [ERROR] -> [Help 1]
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5994615Z [ERROR] 
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5995048Z [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5995654Z [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5996476Z [ERROR] 
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5997150Z [ERROR] For more information about the errors and possible solutions, please read the following articles:
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5997910Z [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5998415Z [ERROR] 
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5998842Z [ERROR] After correcting the problems, you can resume the build with the command
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.5999343Z [ERROR]   mvn <args> -rf :gson
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.6409484Z ##[error]Process completed with exit code 1.
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.6547097Z Post job cleanup.
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.7135669Z Post job cleanup.
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.7684166Z [command]/usr/bin/git version
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.7714828Z git version 2.56.1
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.7736140Z Temporarily overriding HOME='/home/runner/work/_temp/e38e1994-edf9-459d-bbad-c2eece0c7d8a' before making global git config changes
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.7736846Z Adding repository directory to the temporary git global config as a safe directory
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.7739471Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/gson/gson
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.7767118Z Removing SSH command configuration
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.7770904Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.7798291Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.8016228Z Removing HTTP extra header
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.8019340Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.8045231Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.8254038Z Removing includeIf entries pointing to credentials config files
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.8259104Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.8314915Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build on JDK 11 (jdk)	UNKNOWN STEP	2026-12-28T21:30:56.8633282Z Cleaning up orphan processes
+
+Build on JDK 25 (jdk)	annotation	The strategy configuration was canceled because "build._11_jdk_-Denforcer_fail_f" failed
+Build on JDK 25 (jdk)	annotation	The operation was canceled.
+GraalVM Native Image test (JDK 25)	annotation	The strategy configuration was canceled because "native-image-test._21" failed
+GraalVM Native Image test (JDK 25)	annotation	The operation was canceled.
+Build on JDK 17 (jdk)	annotation	The strategy configuration was canceled because "build._11_jdk_-Denforcer_fail_f" failed
+Build on JDK 17 (jdk)	annotation	Process completed with exit code 1.
+Build on JDK 25 (jdk+jmods)	annotation	The strategy configuration was canceled because "build._11_jdk_-Denforcer_fail_f" failed
+Build on JDK 25 (jdk+jmods)	annotation	The operation was canceled.
+Build on JDK 21 (jdk)	annotation	The strategy configuration was canceled because "build._11_jdk_-Denforcer_fail_f" failed
+Build on JDK 21 (jdk)	annotation	The operation was canceled.

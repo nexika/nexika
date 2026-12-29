@@ -1,0 +1,3344 @@
+{
+ "project": "graphviz/graphviz",
+ "license": "EPL-2.0",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen (#465)",
+ "source": "https://gitlab.com/graphviz/graphviz",
+ "skipped": [],
+ "runs": [
+  {
+   "id": 3258136066,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "main",
+   "sha": "2f69a25b9d662ec44bbe6090b48bb2c9e6d7e074",
+   "created": "2026-12-29T02:35:13.635Z",
+   "jobs": [
+    {
+     "name": "deployment",
+     "conclusion": "skipped",
+     "stage": "deploy"
+    },
+    {
+     "name": "lint_markdown",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_python",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_html",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cmake_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cpplint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_clang_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-autotools-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "meta-data",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "pages",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "windows-cygwin-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-ASan-build-and-test-including-ctest",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-minimal-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build-using-autogen",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "macos-autotools-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "out-of-source-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "portable-source",
+     "conclusion": "success",
+     "stage": "source"
+    },
+    {
+     "name": "docker_push_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_fedora45",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_fedora44",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky10",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky9",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky8",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora45",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora44",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky9",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky8",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    }
+   ],
+   "log": "logs/graphviz/3258136066.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "windows-cmake-x64-asan, windows-cmake-Win32-asan and windows-cygwin-build stop partway through (pytest output and a cygwin make end with no error or summary) and then \"ERROR: Job failed: exit status 1\"; the merge (gvpr change) passed in its MR pipeline and every Windows job passed on the previous main pipeline",
+   "uncertain": "No error is printed, only scripts cut off mid-output on the GitLab SaaS Windows runners, so 'infra' is a judgement. The change itself passed on Windows in its MR pipeline"
+  },
+  {
+   "id": 3254722387,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "renovate/rockylinux-rockylinux-9-ubi-init",
+   "sha": "87b3e93189db4561669c9887ec70116adb8ce558",
+   "created": "2026-12-28T08:10:07.430Z",
+   "jobs": [
+    {
+     "name": "lint_markdown",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_python",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_html",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cmake_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cpplint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_clang_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-autotools-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "meta-data",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "windows-cygwin-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-asan-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-ASan-build-and-test-including-ctest",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-minimal-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build-using-autogen",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-autotools-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "out-of-source-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "portable-source",
+     "conclusion": "success",
+     "stage": "source"
+    },
+    {
+     "name": "docker_build_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora45",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora44",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky9",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky8",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    }
+   ],
+   "log": "logs/graphviz/3254722387.log",
+   "expected": {
+    "kind": [
+     "flaky",
+     "infra"
+    ],
+    "failures": [
+     {
+      "test": "tests/test_regression.py::test_2782",
+      "file": "tests/test_regression.py"
+     }
+    ]
+   },
+   "label": "Renovate bump of ci/rocky9/Dockerfile (cannot affect Windows): windows-cmake-Win32-asan-debug-build shows \"FAILED tests/test_regression.py::test_2782\", then hangs after tests/test_tools.py::test_sandbox_write_2 until the job ends with failure_reason job_token_expired (~2 h)",
+   "uncertain": "Flaky because the commit only touches a Linux Dockerfile and the same Win32 ASan job passes on other pipelines; test_2782 also fails on this job in runs 3237542126 and 3236815607"
+  },
+  {
+   "id": 3251785272,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "renovate/rockylinux-rockylinux-8-ubi-init",
+   "sha": "49a44575dbf75993723c672aa1fdffb6c9a4d4fa",
+   "created": "2026-12-27T08:10:00.485Z",
+   "jobs": [
+    {
+     "name": "lint_markdown",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_python",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_html",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cmake_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cpplint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_clang_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-autotools-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "meta-data",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "windows-cygwin-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-asan-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-ASan-build-and-test-including-ctest",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-minimal-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build-using-autogen",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-autotools-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "out-of-source-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "portable-source",
+     "conclusion": "success",
+     "stage": "source"
+    },
+    {
+     "name": "docker_build_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora45",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora44",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky9",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky8",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    }
+   ],
+   "log": "logs/graphviz/3251785272.log",
+   "expected": {
+    "kind": [
+     "flaky"
+    ],
+    "failures": [
+     {
+      "test": "tests/test_regression.py::test_827",
+      "file": "tests/test_regression.py"
+     }
+    ]
+   },
+   "label": "Renovate bump of ci/rocky8/Dockerfile (cannot affect Windows): Win32 ASan build \"FAILED tests/test_regression.py::test_827\": dot -Tsvg b15.gv \"AddressSanitizer: access-violation on unknown address 0x00000000\" (exit status 42); 1 failed, 2918 passed",
+   "uncertain": "A crash in graphviz itself, but intermittent: it happens only on the Win32 ASan job, for a commit that changes no code, and that job passes on neighbouring main pipelines. It may be a real latent bug that only shows sometimes"
+  },
+  {
+   "id": 3250482930,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "smattr/0f77012a-5399-4a0e-94f4-8981d4ba5d06",
+   "sha": "9ee19f20c872db441bf4771efec9b137506bcd3e",
+   "created": "2026-12-26T19:59:34.403Z",
+   "jobs": [
+    {
+     "name": "lint_markdown",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_python",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_html",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cmake_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cpplint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_clang_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "macos-autotools-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "meta-data",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "windows-cygwin-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-static-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-release-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-release-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-ASan-build-and-test-including-ctest",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-minimal-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build-using-autogen",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-autotools-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "out-of-source-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "portable-source",
+     "conclusion": "success",
+     "stage": "source"
+    },
+    {
+     "name": "docker_build_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora45",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora44",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky9",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky8",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    }
+   ],
+   "log": "logs/graphviz/3250482930.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "tests/test_regression.py::test_698066",
+      "file": "tests/test_regression.py"
+     },
+     {
+      "test": "tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth]",
+      "file": "tests/test_regression.py"
+     },
+     {
+      "test": "tests/test_regression.py::test_background_style_reset",
+      "file": "tests/test_regression.py"
+     }
+    ]
+   },
+   "label": "Draft MR !5264 \"API BREAK: common parse_style: return an array of arrays of strings\" makes dot crash on every platform: \"Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>\", 4 failed tests in every Linux/macOS test job (the Windows and ASan builds fail too)"
+  },
+  {
+   "id": 3237542126,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "main",
+   "sha": "75c001ada6eeb01dd13a9c536e43edaaeca1e82a",
+   "created": "2026-12-23T07:14:15.797Z",
+   "jobs": [
+    {
+     "name": "deployment",
+     "conclusion": "skipped",
+     "stage": "deploy"
+    },
+    {
+     "name": "lint_markdown",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_python",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_html",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cmake_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cpplint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_clang_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-autotools-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "meta-data",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "pages",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "windows-cygwin-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-asan-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-ASan-build-and-test-including-ctest",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-minimal-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build-using-autogen",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-autotools-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "out-of-source-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "portable-source",
+     "conclusion": "success",
+     "stage": "source"
+    },
+    {
+     "name": "docker_push_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_fedora45",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_fedora44",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky10",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky9",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky8",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora45",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora44",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky9",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky8",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    }
+   ],
+   "log": "logs/graphviz/3237542126.log",
+   "expected": {
+    "kind": [
+     "flaky",
+     "infra"
+    ],
+    "failures": [
+     {
+      "test": "tests/test_regression.py::test_2782",
+      "file": "tests/test_regression.py"
+     }
+    ]
+   },
+   "label": "Only windows-cmake-Win32-asan-debug-build fails: \"FAILED tests/test_regression.py::test_2782\", then it hangs after tests/test_tools.py::test_sandbox_write_2 until job_token_expired (~2 h); the merged branch (smattr/gitlab-5251) passed every job in its own pipeline and later main pipelines are green",
+   "uncertain": "Flaky because the same failure (test_2782 on Win32 ASan plus a hang) shows up on commits that don't touch code (the renovate run 3254722387). The merge does change lib/dotgen/dotsplines.c, but its MR pipeline passed Win32 ASan"
+  },
+  {
+   "id": 3236917818,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "main",
+   "sha": "458d58d8cfe35a96ff657d2277fe13cf0f211740",
+   "created": "2026-12-23T03:14:57.646Z",
+   "jobs": [
+    {
+     "name": "deployment",
+     "conclusion": "skipped",
+     "stage": "deploy"
+    },
+    {
+     "name": "lint_markdown",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_python",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_html",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cmake_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cpplint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_clang_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-autotools-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "meta-data",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "pages",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "windows-cygwin-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-asan-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-asan-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-ASan-build-and-test-including-ctest",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-minimal-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build-using-autogen",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "macos-autotools-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "out-of-source-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "portable-source",
+     "conclusion": "success",
+     "stage": "source"
+    },
+    {
+     "name": "docker_push_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_fedora45",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_fedora44",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky10",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky9",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky8",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora45",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora44",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky9",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky8",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    }
+   ],
+   "log": "logs/graphviz/3236917818.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "rocky8-test and windows-cygwin-build fail while getting sources: \"fetch-pack: unexpected disconnect while reading sideband packet\" / \"fatal: early EOF\" (git clone from GitLab cut off)"
+  },
+  {
+   "id": 3236815607,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "main",
+   "sha": "f1851317484193b93c077d542d502a99bc106647",
+   "created": "2026-12-23T02:34:39.558Z",
+   "jobs": [
+    {
+     "name": "deployment",
+     "conclusion": "skipped",
+     "stage": "deploy"
+    },
+    {
+     "name": "lint_markdown",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_python",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_html",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cmake_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cpplint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_clang_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-autotools-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "meta-data",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "pages",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "windows-cygwin-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-ASan-build-and-test-including-ctest",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-minimal-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build-using-autogen",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "macos-autotools-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "out-of-source-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "portable-source",
+     "conclusion": "success",
+     "stage": "source"
+    },
+    {
+     "name": "docker_push_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_fedora45",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_fedora44",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky10",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky9",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_push_rocky8",
+     "conclusion": "success",
+     "stage": "push_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora45",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora44",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky9",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky8",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    }
+   ],
+   "log": "logs/graphviz/3236815607.log",
+   "expected": {
+    "kind": [
+     "flaky",
+     "infra"
+    ],
+    "failures": [
+     {
+      "test": "tests/test_regression.py::test_2782",
+      "file": "tests/test_regression.py"
+     }
+    ]
+   },
+   "label": "Four Windows jobs fail: Win32-asan has \"FAILED tests/test_regression.py::test_2782\", x64-debug stops making progress after test_sandbox_write_2 for ~17 min, and x64-asan and cygwin-build are cut off mid-output with \"exit status 1\" and no error; the next main pipeline (42c2b238, whose parent is this commit) passed every Windows job",
+   "uncertain": "The commit changes lib/common/emit.c and shapes.c, but the next pipeline on a child commit passed all Windows jobs and the Linux and macOS tests passed here, so this is judged flaky/runner trouble, not code"
+  },
+  {
+   "id": 3226172640,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "renovate/rockylinux-rockylinux-9-ubi-init",
+   "sha": "de99f87989425c47d225509a9f392e1cd2f942ae",
+   "created": "2026-12-21T02:44:44.943Z",
+   "jobs": [
+    {
+     "name": "windows-cygwin-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "lint_markdown",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_python",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_html",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cmake_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_cpplint",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "lint_clang_format",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "macos-autotools-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora45-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora44-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky9-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "rocky8-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.10-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-26.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-24.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu-22.04-test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "meta-data",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "windows-cmake-x64-debug-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-asan-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-x64-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-debug-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cmake-Win32-release-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "macos-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-ASan-build-and-test-including-ctest",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-minimal-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-cmake-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build-using-autogen",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "windows-cygwin-build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "macos-autotools-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "out-of-source-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-24.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-static-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-26.04-debug-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "ubuntu-22.04-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora45-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora44-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky10-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky9-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "rocky8-build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "portable-source",
+     "conclusion": "success",
+     "stage": "source"
+    },
+    {
+     "name": "docker_build_ubuntu-26.10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-26.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-24.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_ubuntu-22.04",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora45",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_fedora44",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky10",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky9",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    },
+    {
+     "name": "docker_build_rocky8",
+     "conclusion": "success",
+     "stage": "build_docker_images"
+    }
+   ],
+   "log": "logs/graphviz/3226172640.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "Renovate bump of ci/rocky9/Dockerfile: six Windows jobs (cmake x64/Win32 debug and asan, both cygwin builds) end with \"ERROR: Job failed: exit status 1\" and no error, some after \"2880 passed\", others cut off mid-build; windows-cygwin-cmake-build's first attempt failed with runner_system_failure",
+   "uncertain": "No error is printed, so 'infra' (unstable GitLab SaaS Windows runners) is a judgement; the commit only changes a Linux Dockerfile"
+  }
+ ]
+}

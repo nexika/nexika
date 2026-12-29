@@ -1,0 +1,2396 @@
+{
+ "project": "gnutls/gnutls",
+ "license": "GPL-3.0-or-later (LGPL-2.1-or-later library)",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen (#465)",
+ "source": "https://gitlab.com/gnutls/gnutls",
+ "skipped": [],
+ "runs": [
+  {
+   "id": 3206273738,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "master",
+   "sha": "34bc711a937e027296eaa663147b69c49bc5660d",
+   "created": "2026-12-16T08:10:09.298Z",
+   "jobs": [
+    {
+     "name": "release-tarball/archive",
+     "conclusion": "skipped",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw32/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw64/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "release-tarball/test-autoreconf",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-revdeps",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-minimal",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-docs",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-ready",
+     "conclusion": "manual",
+     "stage": "test"
+    },
+    {
+     "name": "mingw32/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "mingw64/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "debian/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-i686/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-abicoverage/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-threadsan/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-nettle/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-legacy/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 1, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 0, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, basic, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 3way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 2way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-minimal/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [no-reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-docdist/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/build-b",
+     "conclusion": "manual",
+     "stage": "build"
+    },
+    {
+     "name": "release-tarball/build-a",
+     "conclusion": "manual",
+     "stage": "build"
+    },
+    {
+     "name": "mingw32/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "debian/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-i686/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-abicoverage/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-static-analyzers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-threadsan/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-nettle/build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-legacy/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-minimal/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-sanitizers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-docdist/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "mingw32/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "debian/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora-cross/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    }
+   ],
+   "log": "logs/gnutls/3206273738.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "fedora-nettle/build: configure stops with \"newly created file is older than distributed files! Check your system clock\"; the job ran on the self-hosted 'asosedkin alpha' runner whose log clock runs ~3 min behind the job start time; the next master pipeline (09b0893e) passed"
+  },
+  {
+   "id": 3201737113,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "master",
+   "sha": "def111580a6b536c15f44223ff015253afdfa7f3",
+   "created": "2026-12-15T11:43:32.363Z",
+   "jobs": [
+    {
+     "name": "release-tarball/archive",
+     "conclusion": "skipped",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw32/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw64/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "release-tarball/test-autoreconf",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-revdeps",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-minimal",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-docs",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-ready",
+     "conclusion": "manual",
+     "stage": "test"
+    },
+    {
+     "name": "mingw32/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "mingw64/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "debian/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-i686/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-abicoverage/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-threadsan/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-nettle/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-legacy/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 1, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 0, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, basic, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 3way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 2way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-minimal/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [no-reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-docdist/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/build-b",
+     "conclusion": "manual",
+     "stage": "build"
+    },
+    {
+     "name": "release-tarball/build-a",
+     "conclusion": "manual",
+     "stage": "build"
+    },
+    {
+     "name": "mingw32/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "debian/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-i686/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-abicoverage/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-static-analyzers/build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-threadsan/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-nettle/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-legacy/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-minimal/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-sanitizers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-docdist/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "mingw32/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "debian/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora-cross/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    }
+   ],
+   "log": "logs/gnutls/3201737113.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "fedora-static-analyzers/build: configure stops with \"newly created file is older than distributed files! Check your system clock\" on the self-hosted 'asosedkin alpha' runner (clock skew); the same job passed on GitLab SaaS runners in neighbouring pipelines"
+  },
+  {
+   "id": 3201319610,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "master",
+   "sha": "2031b22edb012eeaf0345aba7a1cfd51474fddea",
+   "created": "2026-12-15T10:28:30.572Z",
+   "jobs": [
+    {
+     "name": "release-tarball/archive",
+     "conclusion": "skipped",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw32/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw64/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "release-tarball/test-autoreconf",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-revdeps",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-minimal",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-docs",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-ready",
+     "conclusion": "manual",
+     "stage": "test"
+    },
+    {
+     "name": "mingw32/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "mingw64/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "debian/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-i686/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-abicoverage/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-threadsan/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-nettle/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-legacy/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 1, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 0, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, basic, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 3way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 2way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-minimal/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [no-reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-docdist/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/build-b",
+     "conclusion": "manual",
+     "stage": "build"
+    },
+    {
+     "name": "release-tarball/build-a",
+     "conclusion": "manual",
+     "stage": "build"
+    },
+    {
+     "name": "mingw32/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "debian/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-i686/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-abicoverage/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-static-analyzers/build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-threadsan/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-nettle/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-legacy/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-minimal/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-sanitizers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-docdist/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "mingw32/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "debian/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora-cross/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    }
+   ],
+   "log": "logs/gnutls/3201319610.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "fedora-static-analyzers/build: configure stops with \"newly created file is older than distributed files! Check your system clock\" on the self-hosted 'asosedkin alpha' runner (clock skew), not a code problem"
+  },
+  {
+   "id": 3193497775,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "master",
+   "sha": "4c40ca6709292830c6fe6d8c383fabde5ce8b286",
+   "created": "2026-12-14T01:34:52.130Z",
+   "jobs": [
+    {
+     "name": "release-tarball/archive",
+     "conclusion": "skipped",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw32/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw64/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "release-tarball/test-autoreconf",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-revdeps",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-minimal",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/test-docs",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "release-ready",
+     "conclusion": "manual",
+     "stage": "test"
+    },
+    {
+     "name": "mingw32/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "mingw64/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "debian/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-i686/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-abicoverage/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-threadsan/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-nettle/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-legacy/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 1, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 0, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, basic, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 3way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 2way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-minimal/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [no-reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-docdist/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "release-tarball/build-b",
+     "conclusion": "manual",
+     "stage": "build"
+    },
+    {
+     "name": "release-tarball/build-a",
+     "conclusion": "manual",
+     "stage": "build"
+    },
+    {
+     "name": "mingw32/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "debian/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-i686/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-abicoverage/build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-static-analyzers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-threadsan/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-nettle/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-legacy/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-minimal/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-sanitizers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-docdist/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "mingw32/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "debian/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora-cross/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    }
+   ],
+   "log": "logs/gnutls/3193497775.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "fedora-abicoverage/build: configure stops with \"newly created file is older than distributed files! Check your system clock\" on the self-hosted 'asosedkin alpha' runner (clock skew); master passed again 6 hours later"
+  },
+  {
+   "id": 2912928481,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "master",
+   "sha": "1e5be97c0e87cb18fca8bd33565d2c2191635ada",
+   "created": "2026-10-05T10:00:56.136Z",
+   "jobs": [
+    {
+     "name": "mingw32/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw64/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw32/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "mingw64/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "debian/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-i686/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-abicoverage/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-threadsan/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-nettle/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-legacy/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 1, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 0, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, basic, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 3way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 2way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, pqc, no-ktls]",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-minimal/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [no-reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-docdist/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "mingw32/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "debian/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-i686/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-abicoverage/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-static-analyzers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-threadsan/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-nettle/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-legacy/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-minimal/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-sanitizers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-docdist/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "mingw32/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "debian/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora-cross/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    }
+   ],
+   "log": "logs/gnutls/2912928481.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "fedora-cross/s390x and fedora/test [fips, pqc, no-ktls] both hit \"execution took longer than 30m0s seconds\" on the self-hosted 'asosedkin beta' runner; the tests it shows as FAIL (testrandom.sh, chain.sh, record-retvals, mini-record-2) were killed by the timeout (\"Terminated\")",
+   "uncertain": "The job hit its time limit on a slow runner. A real hang from the elf_aux_info_check merge can't be fully ruled out, but the next master pipeline passed and other merges on this runner were timing out in the same weeks"
+  },
+  {
+   "id": 2846677664,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "master",
+   "sha": "e4eb3c6b32f17d835a8189622750642644f676ec",
+   "created": "2026-09-14T11:18:36.104Z",
+   "jobs": [
+    {
+     "name": "mingw32/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw64/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw32/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "mingw64/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "debian/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-i686/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-abicoverage/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-threadsan/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-nettle/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-legacy/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 1, 2]",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 0, 2]",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, other, 0, 1]",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, other, 0, 1]",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, basic, 0, 1]",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 3way, 0, 1]",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 2way, 0, 1]",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, ktls]",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-minimal/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [no-reclaim]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [reclaim]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-docdist/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "mingw32/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "debian/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-i686/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-abicoverage/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-static-analyzers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-threadsan/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-nettle/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-legacy/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-minimal/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-sanitizers/build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-docdist/build",
+     "conclusion": "failure",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "mingw32/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "debian/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora-cross/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    }
+   ],
+   "log": "logs/gnutls/2846677664.log",
+   "expected": {
+    "kind": [
+     "infra",
+     "flaky"
+    ],
+    "failures": [
+     {
+      "test": "naked-alerts"
+     }
+    ]
+   },
+   "label": "fedora-sanitizers/build and fedora-docdist/build hit \"execution took longer than 30m0s seconds\" on the 'asosedkin beta' runner; fedora/test [fips, no-pqc, ktls] had \"FAIL: naked-alerts\" (the merge only changed documentation comments in lib/record.c and the next master pipeline passed it); the 7 fedora-interop jobs (allow_failure) fail with tmt \"Error: No such option: --feeling-safe\", which is a tmt CLI incompatibility that also fails in the next, green pipeline",
+   "uncertain": "naked-alerts is called flaky because the merge was comment-only and the next pipeline passed; no re-run of the same commit is on record. The interop jobs are allow_failure and look like a setup/dependency problem with tmt, which is not what failed the pipeline"
+  },
+  {
+   "id": 2775796913,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "master",
+   "sha": "df251463bbc740512a7cd25200ee81e0d9c5bbec",
+   "created": "2026-08-20T10:34:35.145Z",
+   "jobs": [
+    {
+     "name": "mingw32/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw64/archive",
+     "conclusion": "success",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw32/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "mingw64/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "debian/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-i686/test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/test",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-abicoverage/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-threadsan/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-nettle/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-legacy/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 1, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 0, 2]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, other, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, basic, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 3way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 2way, 0, 1]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, pqc, no-ktls]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-minimal/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [no-reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [reclaim]",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-docdist/test",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "mingw32/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "debian/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-i686/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-abicoverage/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-static-analyzers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-threadsan/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-nettle/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-legacy/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-minimal/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-sanitizers/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-docdist/build",
+     "conclusion": "success",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "mingw32/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "debian/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora-cross/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora/bootstrap",
+     "conclusion": "success",
+     "stage": "bootstrap"
+    }
+   ],
+   "log": "logs/gnutls/2775796913.log",
+   "expected": {
+    "kind": [
+     "infra",
+     "flaky"
+    ],
+    "failures": []
+   },
+   "label": "fedora-i686/test and fedora-cross/ppc64le test hit \"execution took longer than 30m0s seconds\" on the 'asosedkin beta' runner; key-material-dtls (i686) and test-hash-large.sh (ppc64le) were the tests running when the job was killed (\"Terminated\")",
+   "uncertain": "The time limit was hit on a slow self-hosted runner; the earlier master pipelines that day timed out on the same runner too, and master went green two days later with an unrelated change. A real hang in key-material-dtls can't be fully ruled out"
+  },
+  {
+   "id": 2774175668,
+   "provider": "gitlab",
+   "workflow": "push",
+   "event": "push",
+   "branch": "rockdaboot/memleak-gnutls_alt_name_assign_virt_type",
+   "sha": "6c3f59a5a66872ca9e816e575dc695586c677013",
+   "created": "2026-08-19T20:53:35.073Z",
+   "jobs": [
+    {
+     "name": "mingw32/archive",
+     "conclusion": "skipped",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw64/archive",
+     "conclusion": "skipped",
+     "stage": "archive"
+    },
+    {
+     "name": "mingw32/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "mingw64/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "debian/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-i686/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-abicoverage/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-threadsan/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-nettle/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-legacy/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 1, 2]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, 2way, 0, 2]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [nss, other, 0, 1]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, other, 0, 1]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, basic, 0, 1]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 3way, 0, 1]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-interop/test: [openssl, 2way, 0, 1]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, ktls]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, ktls]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, no-pqc, no-ktls]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [no-fips, pqc, no-ktls]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, no-pqc, no-ktls]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora/test: [fips, pqc, no-ktls]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-minimal/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [no-reclaim]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-sanitizers/test: [reclaim]",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora-docdist/test",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "mingw32/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "debian/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-i686/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/s390x-linux-gnu/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/ppc64le-linux-gnu/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-cross/aarch64-linux-gnu/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-abicoverage/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-static-analyzers/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-threadsan/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-nettle/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-legacy/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-minimal/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-sanitizers/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "fedora-docdist/build",
+     "conclusion": "skipped",
+     "stage": "build"
+    },
+    {
+     "name": "mingw64/bootstrap",
+     "conclusion": "skipped",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "mingw32/bootstrap",
+     "conclusion": "skipped",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "debian/bootstrap",
+     "conclusion": "skipped",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora-cross/bootstrap",
+     "conclusion": "skipped",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "fedora/bootstrap",
+     "conclusion": "skipped",
+     "stage": "bootstrap"
+    },
+    {
+     "name": "commit-check",
+     "conclusion": "failure",
+     "stage": ".pre"
+    }
+   ],
+   "log": "logs/gnutls/2774175668.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "lib/x509/virt-san.c",
+      "line": 105
+     },
+     {
+      "file": "lib/x509/virt-san.c",
+      "line": 122
+     },
+     {
+      "file": "lib/x509/x509_ext.c",
+      "line": 129
+     }
+    ],
+    "cause": {
+     "fix": "22dc3b52",
+     "points": [
+      "lib/x509/virt-san.c",
+      "lib/x509/x509_ext.c"
+     ]
+    }
+   },
+   "label": "commit-check: devel/indent-gnutls (clang-format) reformats lines this commit changed, so \"git diff --exit-code\" fails (e.g. gnutls_idna_map((const char *)san->data, san->size, ...) needs re-wrapping); the amended commit 22dc3b52 that was merged has those lines wrapped"
+  }
+ ]
+}

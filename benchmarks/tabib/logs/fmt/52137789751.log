@@ -1,0 +1,133 @@
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.0143768Z /home/runner/work/fmt/fmt/include/fmt/core.h:761:42: error: useless cast to type ‘unsigned int’ [-Werror=useless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.0145218Z   761 |     data_ = (data_ & ~fill_size_mask) | (unsigned(size) << fill_size_shift);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.0172888Z       |                                          ^~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.2693664Z /home/runner/work/fmt/fmt/include/fmt/format.h:1184:18: error: useless cast to type ‘int’ [-Werror=useless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.2739532Z  1184 |     num_digits = int(digits + digits_size - p);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.2740239Z       |                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.2744375Z /home/runner/work/fmt/fmt/include/fmt/format.h:2433:24: error: useless cast to type ‘uint64_t’ {aka ‘long long unsigned int’} [-Werror=useless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.2745708Z  2433 |       auto p = value * static_cast<uint64_t>((1ull << 39) / 100 + 1);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.2746424Z       |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.2823588Z /home/runner/work/fmt/fmt/include/fmt/format.h:3164:20: error: useless cast to type ‘int’ [-Werror=useless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.2852851Z  3164 |   int num_digits = static_cast<int>(end - begin);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.2882827Z       |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4750086Z /home/runner/work/fmt/fmt/include/fmt/format.h: In function ‘Char* fmt::v12::detail::do_format_decimal(Char*, UInt, int)’:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4793586Z /home/runner/work/fmt/fmt/include/fmt/format.h:2433:24: error: useless cast to type ‘uint64_t’ {aka ‘long long unsigned int’} [-Werror=useless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4822931Z  2433 |       auto p = value * static_cast<uint64_t>((1ull << 39) / 100 + 1);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4852866Z       |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4863660Z /home/runner/work/fmt/fmt/include/fmt/format.h: In function ‘Char* fmt::v12::detail::do_format_decimal(Char*, UInt, int)’:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4883727Z /home/runner/work/fmt/fmt/include/fmt/format.h:2433:24: warning: useless cast to type ‘uint64_t’ {aka ‘long long unsigned int’} [-Wuseless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4885072Z  2433 |       auto p = value * static_cast<uint64_t>((1ull << 39) / 100 + 1);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4885802Z       |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4887736Z /home/runner/work/fmt/fmt/include/fmt/format.h: In function ‘constexpr OutputIt fmt::v12::detail::write_int(OutputIt, fmt::v12::detail::write_int_arg<T>, const fmt::v12::format_specs&)’:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4913424Z /home/runner/work/fmt/fmt/include/fmt/format.h:3164:20: error: useless cast to type ‘int’ [-Werror=useless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4949616Z  3164 |   int num_digits = static_cast<int>(end - begin);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4983243Z       |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.4985086Z /home/runner/work/fmt/fmt/include/fmt/format.h: In function ‘constexpr OutputIt fmt::v12::detail::write_int(OutputIt, fmt::v12::detail::write_int_arg<T>, const fmt::v12::format_specs&)’:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.5003400Z /home/runner/work/fmt/fmt/include/fmt/format.h:3164:20: warning: useless cast to type ‘int’ [-Wuseless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.5004464Z  3164 |   int num_digits = static_cast<int>(end - begin);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.5005082Z       |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.6263163Z cc1plus: all warnings being treated as errors
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.6354176Z gmake[2]: *** [CMakeFiles/fmt.dir/build.make:93: CMakeFiles/fmt.dir/src/os.cc.o] Error 1
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.6355275Z gmake[2]: *** Waiting for unfinished jobs....
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:58.6413108Z [  5%] Building CXX object test/CMakeFiles/noexception-test.dir/noexception-test.cc.o
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.1164157Z In file included from /home/runner/work/fmt/fmt/include/fmt/format.h:41,
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.1193095Z                  from /home/runner/work/fmt/fmt/include/fmt/args.h:17,
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.1213151Z                  from /home/runner/work/fmt/fmt/test/noexception-test.cc:8:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.1215145Z /home/runner/work/fmt/fmt/include/fmt/core.h: In member function ‘constexpr void fmt::v12::basic_specs::set_fill_size(size_t)’:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.1243604Z /home/runner/work/fmt/fmt/include/fmt/core.h:761:42: warning: useless cast to type ‘unsigned int’ [-Wuseless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.1273195Z   761 |     data_ = (data_ & ~fill_size_mask) | (unsigned(size) << fill_size_shift);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.1312802Z       |                                          ^~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3223620Z In file included from /home/runner/work/fmt/fmt/include/fmt/args.h:17,
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3253189Z                  from /home/runner/work/fmt/fmt/test/noexception-test.cc:8:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3255884Z /home/runner/work/fmt/fmt/include/fmt/format.h: In function ‘fmt::v12::zmij::detail::big_decimal fmt::v12::zmij::detail::to_decimal_big(fmt::v12::zmij::detail::bigint, int, int, fmt::v12::zmij::format, char*, int)’:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3283648Z /home/runner/work/fmt/fmt/include/fmt/format.h:1184:18: warning: useless cast to type ‘int’ [-Wuseless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3295104Z  1184 |     num_digits = int(digits + digits_size - p);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3322917Z       |                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3373700Z /home/runner/work/fmt/fmt/include/fmt/format.h: In function ‘Char* fmt::v12::detail::do_format_decimal(Char*, UInt, int)’:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3383731Z /home/runner/work/fmt/fmt/include/fmt/format.h:2433:24: warning: useless cast to type ‘uint64_t’ {aka ‘long long unsigned int’} [-Wuseless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3412945Z  2433 |       auto p = value * static_cast<uint64_t>((1ull << 39) / 100 + 1);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3432980Z       |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3494109Z /home/runner/work/fmt/fmt/include/fmt/format.h: In function ‘constexpr OutputIt fmt::v12::detail::write_int(OutputIt, fmt::v12::detail::write_int_arg<T>, const fmt::v12::format_specs&)’:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3523621Z /home/runner/work/fmt/fmt/include/fmt/format.h:3164:20: warning: useless cast to type ‘int’ [-Wuseless-cast]
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3524689Z  3164 |   int num_digits = static_cast<int>(end - begin);
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:29:59.3525296Z       |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:02.1051509Z [  6%] Linking CXX static library libnoexception-test.a
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:02.7963346Z [  6%] Built target noexception-test
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:03.0970786Z cc1plus: all warnings being treated as errors
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:03.1111624Z gmake[2]: *** [CMakeFiles/fmt.dir/build.make:79: CMakeFiles/fmt.dir/src/format.cc.o] Error 1
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:03.1114029Z gmake[1]: *** [CMakeFiles/Makefile2:209: CMakeFiles/fmt.dir/all] Error 2
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:03.1115069Z gmake[1]: *** Waiting for unfinished jobs....
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:09.7798270Z [  7%] Linking CXX static library libgtest.a
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:09.8894618Z [  7%] Built target gtest
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:09.8900462Z gmake: *** [Makefile:166: all] Error 2
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:09.8924936Z ##[error]Process completed with exit code 2.
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:09.9068628Z Post job cleanup.
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:09.9933459Z [command]/usr/bin/git version
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:09.9978471Z git version 2.56.1
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0014405Z Temporarily overriding HOME='/home/runner/work/_temp/0c98390a-a860-4a8f-96ce-7f14ffef9730' before making global git config changes
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0015810Z Adding repository directory to the temporary git global config as a safe directory
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0019417Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/fmt/fmt
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0053893Z Removing SSH command configuration
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0060307Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0099413Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0371785Z Removing HTTP extra header
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0377403Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0416685Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0676087Z Removing includeIf entries pointing to credentials config files
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0684165Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0709671Z includeif.gitdir:/home/runner/work/fmt/fmt/.git.path
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0710870Z includeif.gitdir:/home/runner/work/fmt/fmt/.git/worktrees/*.path
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0711616Z includeif.gitdir:/github/workspace/.git.path
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0712520Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0720911Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/fmt/fmt/.git.path
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0746459Z /home/runner/work/_temp/git-credentials-1422c994-a643-4368-ba15-529ce7282d47.config
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0756805Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/fmt/fmt/.git.path /home/runner/work/_temp/git-credentials-1422c994-a643-4368-ba15-529ce7282d47.config
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0795296Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/fmt/fmt/.git/worktrees/*.path
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0821297Z /home/runner/work/_temp/git-credentials-1422c994-a643-4368-ba15-529ce7282d47.config
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0831034Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/fmt/fmt/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-1422c994-a643-4368-ba15-529ce7282d47.config
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0865872Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0889678Z /github/runner_temp/git-credentials-1422c994-a643-4368-ba15-529ce7282d47.config
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0930756Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-1422c994-a643-4368-ba15-529ce7282d47.config
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.0981931Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.1008109Z /github/runner_temp/git-credentials-1422c994-a643-4368-ba15-529ce7282d47.config
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.1016515Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-1422c994-a643-4368-ba15-529ce7282d47.config
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.1055510Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.1335628Z Removing credentials config '/home/runner/work/_temp/git-credentials-1422c994-a643-4368-ba15-529ce7282d47.config'
+g++-11 c++17 Release    -m32	UNKNOWN STEP	2026-12-27T16:30:10.1488228Z Cleaning up orphan processes
+
+g++-4.9 c++11 Release	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+g++-4.9 c++11 Release	annotation	The operation was canceled.
+g++-14 c++23 Release Ninja    ASan UBSan	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+g++-14 c++23 Release Ninja    ASan UBSan	annotation	The operation was canceled.
+clang++-11 c++11 Release	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-11 c++11 Release	annotation	The operation was canceled.
+g++-11 c++17 Debug	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+g++-11 c++17 Debug	annotation	The operation was canceled.
+clang++-11 c++17 Debug    -stdlib=libc++	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-11 c++17 Debug    -stdlib=libc++	annotation	The operation was canceled.
+g++-11 c++11 Debug	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+g++-11 c++11 Debug	annotation	The operation was canceled.
+clang++-3.6 c++11 Release	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-3.6 c++11 Release	annotation	The operation was canceled.
+g++-4.9 c++11 Debug	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+g++-4.9 c++11 Debug	annotation	The operation was canceled.
+clang++-11 c++11 Debug	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-11 c++11 Debug	annotation	The operation was canceled.
+g++-13 c++23 Release   Shared	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+g++-11 c++11 Release	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+g++-11 c++11 Release	annotation	The operation was canceled.
+clang++-3.6 c++11 Debug	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-3.6 c++11 Debug	annotation	The operation was canceled.
+g++-11 c++14 Debug	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+g++-11 c++14 Debug	annotation	The operation was canceled.
+clang++-14 c++20 Debug	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-14 c++20 Debug	annotation	The operation was canceled.
+g++-11 c++20 Debug	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+g++-11 c++20 Debug	annotation	The operation was canceled.
+clang++-14 c++20 Debug    -stdlib=libc++	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-14 c++20 Debug    -stdlib=libc++	annotation	The operation was canceled.
+clang++-20 c++20 Debug Ninja   -stdlib=libc++ ASan UBSan	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-20 c++20 Debug Ninja   -stdlib=libc++ ASan UBSan	annotation	The operation was canceled.
+g++-16 c++26 Debug    -freflection	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-11 c++17 Debug  Fuzz	annotation	The strategy configuration was canceled because "build.g__-11_Release_17_-m32_-m" failed
+clang++-11 c++17 Debug  Fuzz	annotation	The operation was canceled.
