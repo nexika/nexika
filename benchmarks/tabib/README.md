@@ -21,7 +21,7 @@ python3 benchmarks/tabib/bench.py --save-baseline  # after adding cases, or afte
 - **Failures**: for runs with a labelled failure, whether tabib names every labelled failure with the right test,
   file and line (each one only when the label has it). For a check with no test or file, such as a pull request
   title check, the label gives a phrase of the check's own message instead. The report also counts runs where
-  nothing failed in the code but tabib still names a failure (none today).
+  nothing failed in the code but tabib still names a failure (two today: sinatra's native gem build).
 - **Cause**: for the 26 runs with a known fix (a fixing commit, or the change the label names), whether the
   triage's text names the place the fix touched (`expected.cause.points`): the file, package or setting.
 - **Time** per triage on this machine, and **tokens**: tabib's triage makes no model call, so 0. The
@@ -31,47 +31,74 @@ python3 benchmarks/tabib/bench.py --save-baseline  # after adding cases, or afte
 Each case runs `diagnosis.triage`, tabib's own code, with its GitHub calls answered from the stored case (see
 "What offline leaves out"). No code from the projects runs, nothing is fetched and no model is called.
 
-## Unseen projects, second set (2026-12-29, tabib 0.5.0 with #463, #465)
+## Unseen projects, second set (2026-12-29, tabib 0.5.0 with #463, #465; fixed in #472)
 
 #448's 50 runs stopped being unseen when #463 fixed tabib against them, so #465 collected a fresh set: 49 runs
 from seven projects tabib was never fixed against, labelled blind before tabib ran on them. tabib was run once,
-before any fix. The draft pass line is the same: the right kind for at least 90%, and no costly mistake.
+before any fix. The draft pass line is the same: the right kind for at least 90%, and no costly mistake. #472 then
+fixed tabib against these runs.
 
-| Unseen set, 49 runs | Result | 95% interval | Draft pass line |
-|---|---|---|---|
-| Right kind of failure | 1 = 2.0% | 0.4–10.7% | at least 90% |
-| Right failing test, file and line | 2/34 = 5.9% | 1.6–19.1% | |
-| Cause named, runs with a known fix | 0/19 | | |
-| Costly mistakes | 4 | | 0 |
+**These 49 runs are no longer unseen.** The "before" column is the honest estimate for a project tabib was never
+fixed against. The "after" column is how well tabib fits runs it was fixed against, like the trial set. An honest
+estimate again needs a third set of new projects, collected with `collect.py`.
 
-| Project | Forge, language | Runs | Kind right | Failures right | What tabib misses |
+| Unseen set, 49 runs | Before: tabib 0.5.0 | 95% interval | After #472 | Draft pass line |
+|---|---|---|---|---|
+| Right kind of failure | 1 = 2.0% | 0.4–10.7% | 34 = 69.4% | at least 90% |
+| Right failing test, file and line | 2/34 = 5.9% | 1.6–19.1% | 21/34 = 61.8% | |
+| Cause named, runs with a known fix | 0/19 | | 14/19 | |
+| Costly mistakes | 4 | | 4 | 0 |
+
+| Project | Forge, language | Runs | Kind right, before → after | Failures right, before → after | What tabib reads since #472 |
 |---|---|---|---|---|---|
-| google/gson | GitHub, Java (Maven) | 8 | 0 | 0/8 | Maven's `[ERROR] File.java:[324,41]` compile errors: all `unknown` |
-| square/okhttp | GitHub, Kotlin (Gradle) | 8 | 0 | 0/7 | Gradle and JUnit failures; two 6-hour timeouts are `infra` where the labels say a hang the change brought (`code`) |
-| sinatra/sinatra | GitHub, Ruby | 8 | 0 | 0/6 | minitest failures; a native gem that fails to build on one Ruby is `code`, labelled `dependency`/`matrix` |
-| composer/composer | GitHub, PHP | 8 | 0 | 0/5 | PHP parse errors, PHPStan, PHPUnit, and HTTP 429 from GitHub: all `unknown` |
-| fmtlib/fmt | GitHub, C++ | 1 | 0 | 0/1 | gcc's `-Werror` errors in a new 32-bit job |
-| gnutls/gnutls | GitLab, C | 8 | 0 | 0/2 | a self-hosted runner's clock ("Check your system clock"), job time limits: all `unknown` |
-| graphviz/graphviz | GitLab, C | 8 | 1 | 2/5 | Windows runners that stop with no error, a cut-off clone, a flaky ASan crash called `code` |
+| google/gson | GitHub, Java (Maven) | 8 | 0 → 8 | 0/8 → 8/8 | Maven's `[ERROR] File.java:[324,41]` javac errors, also from OSS-Fuzz's `/src/<project>`; CodeQL's `Analyze (java)` beside `Analyze (actions)` is no `matrix` failure |
+| square/okhttp | GitHub, Kotlin (Gradle) | 8 | 0 → 4 | 0/7 → 2/7 | Gradle's `Class > test FAILED` with its stack, failed Gradle tasks, spotless, Gradle's `status code 429` |
+| sinatra/sinatra | GitHub, Ruby | 8 | 0 → 4 | 0/6 → 6/6 | minitest's failures and errors; a native gem that does not build is `dependency` |
+| composer/composer | GitHub, PHP | 8 | 0 → 7 | 0/5 → 2/5 | PHP parse and fatal errors, `php -l`, PHPUnit, PHPStan's table, `HTTP/2 429` |
+| fmtlib/fmt | GitHub, C++ | 1 | 0 → 1 | 0/1 → 1/1 | gcc's and clang's `file:line:col: error:` with `-Werror=`, MSVC's errors |
+| gnutls/gnutls | GitLab, C | 8 | 0 → 8 | 0/2 → 0/2 | "Check your system clock", GitLab's "execution took longer than", configure's errors, a printed `git diff` |
+| graphviz/graphviz | GitLab, C | 8 | 1 → 2 | 2/5 → 2/5 | a git clone cut off ("early EOF") |
 
-The costly mistakes are okhttp 51905530397 and 51850536880 (`infra` for timeouts the labels call a hang from the
-change, both labelled with an `uncertain` note), sinatra 51222701785 (`infra` for a dependency change that broke
-tests) and graphviz 3251785272 (`code` for a crash the label calls flaky, also a judgement).
+The four costly mistakes before were okhttp 51905530397 and 51850536880 and sinatra 51222701785 (`infra` for
+timeouts, read before any test failure), and graphviz 3251785272. tabib now reads the tests, so the first three
+are gone. Four remain, all on judgement labels:
+- **graphviz 3251785272, `code`, labelled `flaky`.** `dot` crashes under AddressSanitizer on one Windows job,
+  for a commit that changes no code. The label's own note says it may be a real latent bug. tabib calls a crash
+  in the project's own program `code`; a rule calling it flaky would also call real crashes flaky.
+- **okhttp 52247910632, 51706490822 (`code`) and 51861317021 (`matrix`), labelled `flaky`.** Each is one
+  test failing on one JDK (`Broken pipe`, a connection left open). The labels call them flaky from other runs:
+  the same failure on `main` and on another pull request, or a commit that only touches another module. The
+  stored cases have no such history, so tabib reads a failing test as a bug. Before, it read nothing and said
+  `unknown`.
 
-**The result is worse than #448's 24%.** The new set leans on languages tabib has no reader for (Java, Kotlin,
-Ruby, PHP, C) and on infrastructure failures written in words tabib does not know. After #463, tabib fits the
-twelve projects it was fixed against (96% on #448's runs), and that does not carry over to new ecosystems.
+What is still missed, and why:
+- **sinatra, 4 runs, `code` labelled `dependency`.** commonmarker 3 dropped heading anchors, so two markdown
+  tests fail on every job. Nothing in the log or the case (no lock file change, no dependency branch) says a
+  dependency moved.
+- **graphviz, 5 runs `unknown`.** Two are Windows jobs cut off with no error (labelled `infra`, a judgement:
+  tabib has nothing to read). Three fail `test_2782` in a pytest-xdist line (`[gw0] [ 79%] FAILED ...`) and
+  then hang; tabib does not read xdist's progress lines, and reading them would make these three `code` where
+  the labels say flaky. An open question for the maintainer.
+- **composer 51029969840, `unknown`, labelled `infra`/`flaky`.** A PHPStan worker died with a bus error. A
+  crash with nothing else read is not called `infra`: the project's own program can crash too.
+- **okhttp 52207050166, `dependency`, labelled `flaky`/`infra`.** npm's 404 for a renovate tarball reads as a
+  missing package version; the label calls it a registry outage.
+- **Failures missed, lines the excerpts lost**: composer's PHPStan rows (`FilesystemRepository.php:181`,
+  `Git.php:132`) and two of three PHPUnit entries; gnutls's `virt-san.c` diff header; okhttp's spotless hunk
+  (`MockWebServer.kt:439`). okhttp's `TrailersTest` and `WebSocketHttpTest` have no frame in their own class,
+  so no log line gives their file. gnutls's `naked-alerts` is an automake `FAIL:` line, which tabib does not
+  read: in this set every other automake `FAIL:` is a test the job's time limit killed.
 
-How the set was made:
-- The eight projects were chosen before any run was read, for languages and CI tools the earlier sets lack. Each
-  gave its 8 newest failed runs that still had a log (fmt had a log for only 1 of 32).
-- **AutoMapper/AutoMapper was left out** (8 runs, labelled): its license is now the Reciprocal Public License 1.5
-  with terms of access, so the maintainer chose not to store its logs. This was decided before tabib ran. The set
-  is 49 runs, one short of the 50 #465 asked for.
-- Labels were written by four agents blind to tabib. Notes worth knowing: AutoMapper's "Test Report" runs are
-  `workflow_run` runs, whose commit is `main`; okhttp's repository was renamed to lysine-dev/okhttp, which made
-  `collect.py` mark its own pushes as forks (fixed, and the 8 runs re-read from GitHub).
-- #448's six projects now count as `trial`: tabib was fixed against them.
+No label looks wrong. Judgement calls in #472, for the maintainer:
+- **A matrix value is where a failure happens only on an axis of environments**: the values its passing
+  siblings have must name environments too, and the failures must be read in the jobs that have it. gson's
+  `Analyze (java)` failing beside a passing `Analyze (actions)` is CodeQL's language, not a JDK.
+- **A configure error that a sign of trouble explains is that sign**: "newly created file is older than
+  distributed files" is the runner's clock (`infra`), not the code's build.
+- **A `git diff` printed in a GitLab job that failed with nothing else read is the failure** (`generated`): the
+  job's script ran a formatter or generator and then `git diff --exit-code`. GitLab's excerpt often hides the
+  script (`# collapsed multi-line command`), so the check itself is not required there. On GitHub it still is
+  (#174).
 
 ## Unseen projects, first set (2026-12-29, tabib 0.5.0, #448; fixed in #463)
 

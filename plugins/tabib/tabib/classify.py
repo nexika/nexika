@@ -68,6 +68,27 @@ def environment(value: str) -> bool:
     return any(ENVIRONMENT.search(part) for part in value.split(", "))
 
 
+def where_it_fails(jobs: list[dict], only: str, failures: list[dict]) -> bool:
+    """Whether the matrix value `only` names where the failures happen (#472): it names an environment, the
+    values its passing siblings have instead name environments too (not 'Analyze (actions)' beside
+    'Analyze (java)': which part a job checks), and the failures were read in the jobs that have it."""
+    if not environment(only):
+        return False
+    values = set(only.split(", "))
+    for base, sides in _matrix_groups(jobs).items():
+        if not sides["passed"] or not any(values <= set(p) for p in sides["failed"]):
+            continue
+        shared = set.intersection(*(set(p) for p in sides["failed"]))
+        instead = set().union(*(set(p) for p in sides["passed"])) - shared
+        if not all(environment(v) for v in instead):
+            return False
+        named = {j.get("name") for j in jobs if matrix_parts(j.get("name", ""))[0] == base
+                 and values <= set(matrix_parts(j.get("name", ""))[1])}
+        placed = {f.get("job") for f in failures if f.get("job")}
+        return not placed or bool(placed & named)
+    return False
+
+
 def one_matrix_job(jobs: list[dict]) -> bool:
     """Exactly one job of a matrix failed while its siblings passed: a weak sign either way."""
     groups = [g for g in _matrix_groups(jobs).values() if g["failed"]]
@@ -356,7 +377,7 @@ def classify(facts: dict) -> dict:
                         "values. Likely a clock race: the test and the code read the clock a moment apart, "
                         "across a second boundary. A re-run tells.")
         return {"kind": "flaky", "detail": {"clock": True}, "confidence": "low", "evidence": evidence}
-    if only and failures and environment(only):   # where a known failure happens, not a cause (#255)
+    if only and failures and where_it_fails(facts.get("jobs") or [], only, failures):   # not a cause (#255)
         evidence.append(f"Only the jobs with {only} failed; the same job passed with other values.")
         return {"kind": "matrix", "detail": {"value": only, "count": len(failures), "what": what},
                 "confidence": "medium", "evidence": evidence}
