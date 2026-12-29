@@ -68,7 +68,8 @@ approves, and amin keeps no state of its own. The collector looked in three plac
 
 So the triage half of the pass line cannot be measured from what exists. Measuring it needs both a record of
 each proposal and what was applied (a new file amin writes, a maintainer decision) and real triage runs: 20
-proposals at least, the minimum this benchmark sets before it reports a rate.
+proposals at least, the minimum this benchmark sets before it reports a rate. On 29 Dec 2026 the maintainer
+chose not to add that record, so the triage half stays unmeasured.
 
 ## Limits
 
