@@ -378,6 +378,37 @@ files Claude reads or edits.
 - Only prompts are measured, not the docs siyaq loads when Claude reads or edits a file.
 - Whether a wrong section makes the work worse needs the agent benchmark.
 
+## mizan: a failed CI run shown, and the context warned
+
+[Full page](mizan/README.md)
+
+**What it measures.** How long after a CI run on the session's branch fails mizan's band shows it, and whether
+the band warned about the context before Claude Code compacted the session on its own (auto-compact), and how
+early.
+
+**How.** Offline replay, with no model and no network. Context: 27 real sessions from the maintainer's machine
+(every interactive session from 30 Nov to 28 Dec 2026), stored as timelines of token counts only, no text. mizan's
+own level function reads each reply. CI: this repo's 24 failed runs since 1 Oct, replayed with a session open on
+the branch. mizan's own cache and refresh code runs every 15 seconds, with gh answered from the stored runs. CI
+fails if a case gets worse.
+
+**Results.** Measured on 29 Dec 2026 with mizan 0.4.1.
+
+| Draft pass line | Result | |
+|---|---|---|
+| A failed CI run shows within 2 minutes | 24 of 24 (median 50 s, max 71 s) when the commit was pushed from the session; 22 of 24 when the run was started elsewhere | met, on replayed sessions |
+| A context warning before auto-compact, in at least 90% of cases | 0 of 9 | not met |
+
+mizan's levels are a share of the context window (mid at 40%, full at 75%), and Claude Code reports a
+1,000,000-token window for these sessions. It compacted them at 21% to 37% of it: 3 times at about 367,000 tokens
+while working, and 6 times about 55 minutes after the last reply. The band read "fresh" before every one.
+
+**Limits.**
+- No real session had a CI failure on its branch while it was open: this repo had no failed run in those 30 days,
+  and the sessions in it did not record their branch. The CI result is on replayed sessions.
+- 9 compactions from 5 sessions of one person, one model and one window.
+- When Claude Code compacts is its own choice, and it may change with its version.
+
 ## Not measured yet
 
 - **prof, bayan, mizan and amin** have no benchmark. Their criteria are drafted in #391; prof's test

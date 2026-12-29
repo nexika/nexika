@@ -1,0 +1,5571 @@
+{
+ "rule": "Every failed CI run of nexika/nexika (event push or pull_request: a branch a person can have checked out; merge-queue runs left out) created on or after 2026-10-01, with the runs of its branch from 6 hours before it to an hour after. Not chosen by hand.",
+ "collected": "2026-12-29",
+ "gh_seconds": 1.08,
+ "sessions": {
+  "sessions": 3,
+  "with_branch": 0,
+  "failures_while_open": 0,
+  "repo_failures_in_period": 0
+ },
+ "failures": {
+  "all": 27,
+  "kept": 24
+ },
+ "cases": [
+  {
+   "id": 37371978989,
+   "branch": "feat/bayan",
+   "event": "pull_request",
+   "pr": {
+    "number": 12,
+    "createdAt": "2026-10-05T20:48:00Z",
+    "closedAt": "2026-10-05T21:33:41Z"
+   },
+   "runs": [
+    {
+     "databaseId": 37374240464,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "e2b026ceee2a7d9a251dcb187b463fad203ea7bb",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T21:10:37Z",
+     "startedAt": "2026-10-05T21:10:37Z",
+     "updatedAt": "2026-10-05T21:25:53Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 111978643823,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:10:45Z",
+       "completedAt": "2026-10-05T21:10:51Z"
+      },
+      {
+       "id": 111978643965,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:10:50Z",
+       "completedAt": "2026-10-05T21:11:16Z"
+      },
+      {
+       "id": 111978644030,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:20:46Z",
+       "completedAt": "2026-10-05T21:20:53Z"
+      },
+      {
+       "id": 111978644044,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-05T21:10:38Z",
+       "completedAt": "2026-10-05T21:25:41Z"
+      },
+      {
+       "id": 111978644084,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:15:51Z",
+       "completedAt": "2026-10-05T21:16:20Z"
+      },
+      {
+       "id": 111978644158,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:15:55Z",
+       "completedAt": "2026-10-05T21:16:23Z"
+      },
+      {
+       "id": 111978644337,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-05T21:10:38Z",
+       "completedAt": "2026-10-05T21:25:41Z"
+      },
+      {
+       "id": 111984062339,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:25:49Z",
+       "completedAt": "2026-10-05T21:25:52Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37371978989,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "be552d0a80806850058a2255d7ec059677fb2cb1",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T20:48:04Z",
+     "startedAt": "2026-10-05T20:48:04Z",
+     "updatedAt": "2026-10-05T21:08:56Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 111971124782,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:29Z",
+       "completedAt": "2026-10-05T20:53:43Z"
+      },
+      {
+       "id": 111971125105,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:25Z",
+       "completedAt": "2026-10-05T20:53:29Z"
+      },
+      {
+       "id": 111971125157,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:21Z",
+       "completedAt": "2026-10-05T20:53:36Z"
+      },
+      {
+       "id": 111971125183,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:20Z",
+       "completedAt": "2026-10-05T20:53:40Z"
+      },
+      {
+       "id": 111971125302,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:38Z",
+       "completedAt": "2026-10-05T20:53:52Z"
+      },
+      {
+       "id": 111971125309,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:18Z",
+       "completedAt": "2026-10-05T20:53:37Z"
+      },
+      {
+       "id": 111971125868,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:48:15Z",
+       "completedAt": "2026-10-05T20:48:54Z"
+      },
+      {
+       "id": 111973055407,
+       "name": "CI passed",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-05T20:53:53Z",
+       "completedAt": "2026-10-05T21:08:55Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37373878148,
+   "branch": "main",
+   "event": "push",
+   "pr": null,
+   "runs": [
+    {
+     "databaseId": 37382450077,
+     "name": "CI",
+     "event": "push",
+     "headSha": "92e9b4ac079786a7eeacb5b06e6a9c299f4fc69f",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T22:26:10Z",
+     "startedAt": "2026-10-05T22:26:10Z",
+     "updatedAt": "2026-10-05T22:27:44Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 112007536048,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T22:26:14Z",
+       "completedAt": "2026-10-05T22:26:23Z"
+      },
+      {
+       "id": 112007536217,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T22:26:13Z",
+       "completedAt": "2026-10-05T22:26:22Z"
+      },
+      {
+       "id": 112007536222,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T22:26:14Z",
+       "completedAt": "2026-10-05T22:26:37Z"
+      },
+      {
+       "id": 112007536250,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T22:26:13Z",
+       "completedAt": "2026-10-05T22:26:32Z"
+      },
+      {
+       "id": 112007536335,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T22:26:13Z",
+       "completedAt": "2026-10-05T22:26:39Z"
+      },
+      {
+       "id": 112007536369,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T22:26:18Z",
+       "completedAt": "2026-10-05T22:27:38Z"
+      },
+      {
+       "id": 112007537336,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-05T22:26:11Z",
+       "completedAt": "2026-10-05T22:26:11Z"
+      },
+      {
+       "id": 112008054888,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T22:27:41Z",
+       "completedAt": "2026-10-05T22:27:44Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37376653962,
+     "name": "CI",
+     "event": "push",
+     "headSha": "952534f1de83fad5dc2e28ab7f80c268aaa0bf3f",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T21:33:44Z",
+     "startedAt": "2026-10-05T21:33:44Z",
+     "updatedAt": "2026-10-05T21:39:06Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111987283643,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:33:49Z",
+       "completedAt": "2026-10-05T21:34:02Z"
+      },
+      {
+       "id": 111987283857,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:33:47Z",
+       "completedAt": "2026-10-05T21:34:05Z"
+      },
+      {
+       "id": 111987283900,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:33:54Z",
+       "completedAt": "2026-10-05T21:35:09Z"
+      },
+      {
+       "id": 111987283902,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:33:47Z",
+       "completedAt": "2026-10-05T21:34:05Z"
+      },
+      {
+       "id": 111987283916,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:38:49Z",
+       "completedAt": "2026-10-05T21:39:00Z"
+      },
+      {
+       "id": 111987283924,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:33:49Z",
+       "completedAt": "2026-10-05T21:34:12Z"
+      },
+      {
+       "id": 111987285000,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-05T21:33:45Z",
+       "completedAt": "2026-10-05T21:33:45Z"
+      },
+      {
+       "id": 111989466332,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:39:03Z",
+       "completedAt": "2026-10-05T21:39:06Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37373878148,
+     "name": "CI",
+     "event": "push",
+     "headSha": "d9219830723f5eb7d7d8717ab8509b53ab418a97",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T21:06:55Z",
+     "startedAt": "2026-10-05T21:06:55Z",
+     "updatedAt": "2026-10-05T21:27:11Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 111977437482,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:07:13Z",
+       "completedAt": "2026-10-05T21:07:23Z"
+      },
+      {
+       "id": 111977437653,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:07:09Z",
+       "completedAt": "2026-10-05T21:07:28Z"
+      },
+      {
+       "id": 111977437867,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-05T21:06:56Z",
+       "completedAt": "2026-10-05T21:21:59Z"
+      },
+      {
+       "id": 111977437875,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:12:29Z",
+       "completedAt": "2026-10-05T21:12:47Z"
+      },
+      {
+       "id": 111977437924,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:12:05Z",
+       "completedAt": "2026-10-05T21:12:35Z"
+      },
+      {
+       "id": 111977438087,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:12:05Z",
+       "completedAt": "2026-10-05T21:12:19Z"
+      },
+      {
+       "id": 111977438993,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-05T21:06:56Z",
+       "completedAt": "2026-10-05T21:06:56Z"
+      },
+      {
+       "id": 111982688416,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:27:07Z",
+       "completedAt": "2026-10-05T21:27:10Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37359648847,
+     "name": "CI",
+     "event": "push",
+     "headSha": "b90e238829ac787df08fbdf25549af22b41df51b",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T18:55:43Z",
+     "startedAt": "2026-10-05T18:55:43Z",
+     "updatedAt": "2026-10-05T18:59:02Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111930732762,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:55:47Z",
+       "completedAt": "2026-10-05T18:55:55Z"
+      },
+      {
+       "id": 111930733128,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:55:46Z",
+       "completedAt": "2026-10-05T18:55:55Z"
+      },
+      {
+       "id": 111930733335,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:55:48Z",
+       "completedAt": "2026-10-05T18:56:03Z"
+      },
+      {
+       "id": 111930733412,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:58:43Z",
+       "completedAt": "2026-10-05T18:58:55Z"
+      },
+      {
+       "id": 111930733438,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:55:50Z",
+       "completedAt": "2026-10-05T18:56:01Z"
+      },
+      {
+       "id": 111930733440,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:55:53Z",
+       "completedAt": "2026-10-05T18:56:30Z"
+      },
+      {
+       "id": 111930735493,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-05T18:55:44Z",
+       "completedAt": "2026-10-05T18:55:43Z"
+      },
+      {
+       "id": 111932077351,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:59:00Z",
+       "completedAt": "2026-10-05T18:59:02Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37356913973,
+     "name": "CI",
+     "event": "push",
+     "headSha": "d931787318e02bda6e32ce58d5772d5d3f19343c",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T18:34:05Z",
+     "startedAt": "2026-10-05T18:34:05Z",
+     "updatedAt": "2026-10-05T18:34:47Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111921542211,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:34:09Z",
+       "completedAt": "2026-10-05T18:34:20Z"
+      },
+      {
+       "id": 111921542364,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:34:09Z",
+       "completedAt": "2026-10-05T18:34:23Z"
+      },
+      {
+       "id": 111921542531,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:34:09Z",
+       "completedAt": "2026-10-05T18:34:21Z"
+      },
+      {
+       "id": 111921542648,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:34:09Z",
+       "completedAt": "2026-10-05T18:34:22Z"
+      },
+      {
+       "id": 111921542696,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:34:15Z",
+       "completedAt": "2026-10-05T18:34:40Z"
+      },
+      {
+       "id": 111921542879,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:34:09Z",
+       "completedAt": "2026-10-05T18:34:23Z"
+      },
+      {
+       "id": 111921788691,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:34:43Z",
+       "completedAt": "2026-10-05T18:34:46Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37353156257,
+     "name": "CI",
+     "event": "push",
+     "headSha": "954423bddc45d170af566a16843f54164076db62",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T18:04:07Z",
+     "startedAt": "2026-10-05T18:04:07Z",
+     "updatedAt": "2026-10-05T18:04:38Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111908784791,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:04:10Z",
+       "completedAt": "2026-10-05T18:04:19Z"
+      },
+      {
+       "id": 111908785194,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:04:12Z",
+       "completedAt": "2026-10-05T18:04:25Z"
+      },
+      {
+       "id": 111908785288,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:04:10Z",
+       "completedAt": "2026-10-05T18:04:25Z"
+      },
+      {
+       "id": 111908785319,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:04:11Z",
+       "completedAt": "2026-10-05T18:04:21Z"
+      },
+      {
+       "id": 111908785402,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:04:11Z",
+       "completedAt": "2026-10-05T18:04:19Z"
+      },
+      {
+       "id": 111908785491,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:04:15Z",
+       "completedAt": "2026-10-05T18:04:32Z"
+      },
+      {
+       "id": 111908952135,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T18:04:34Z",
+       "completedAt": "2026-10-05T18:04:37Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37352444996,
+     "name": "CI",
+     "event": "push",
+     "headSha": "063473453dea72397420f3f30baff8c80386302a",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T17:58:28Z",
+     "startedAt": "2026-10-05T17:58:28Z",
+     "updatedAt": "2026-10-05T17:59:14Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111906379885,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:58:32Z",
+       "completedAt": "2026-10-05T17:58:39Z"
+      },
+      {
+       "id": 111906380218,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:58:32Z",
+       "completedAt": "2026-10-05T17:58:42Z"
+      },
+      {
+       "id": 111906380264,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:58:32Z",
+       "completedAt": "2026-10-05T17:58:44Z"
+      },
+      {
+       "id": 111906380455,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:58:32Z",
+       "completedAt": "2026-10-05T17:58:47Z"
+      },
+      {
+       "id": 111906380469,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:58:32Z",
+       "completedAt": "2026-10-05T17:58:44Z"
+      },
+      {
+       "id": 111906380498,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:58:40Z",
+       "completedAt": "2026-10-05T17:59:05Z"
+      },
+      {
+       "id": 111906636626,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:59:10Z",
+       "completedAt": "2026-10-05T17:59:13Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37352287851,
+     "name": "CI",
+     "event": "push",
+     "headSha": "d0ce53f1a0106b296ec5ca23cccb001d3235a307",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T17:57:13Z",
+     "startedAt": "2026-10-05T17:57:13Z",
+     "updatedAt": "2026-10-05T17:57:58Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111905846651,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:57:16Z",
+       "completedAt": "2026-10-05T17:57:26Z"
+      },
+      {
+       "id": 111905846888,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:57:16Z",
+       "completedAt": "2026-10-05T17:57:29Z"
+      },
+      {
+       "id": 111905847267,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:57:17Z",
+       "completedAt": "2026-10-05T17:57:29Z"
+      },
+      {
+       "id": 111905847368,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:57:17Z",
+       "completedAt": "2026-10-05T17:57:30Z"
+      },
+      {
+       "id": 111905847548,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:57:25Z",
+       "completedAt": "2026-10-05T17:57:51Z"
+      },
+      {
+       "id": 111905847629,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:57:17Z",
+       "completedAt": "2026-10-05T17:57:29Z"
+      },
+      {
+       "id": 111906108615,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:57:54Z",
+       "completedAt": "2026-10-05T17:57:57Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37351897835,
+     "name": "CI",
+     "event": "push",
+     "headSha": "ffc6535ef17002d197a200e9bd86bc0143fa5eca",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T17:54:10Z",
+     "startedAt": "2026-10-05T17:54:10Z",
+     "updatedAt": "2026-10-05T17:54:51Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111904531847,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:54:14Z",
+       "completedAt": "2026-10-05T17:54:23Z"
+      },
+      {
+       "id": 111904532018,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:54:14Z",
+       "completedAt": "2026-10-05T17:54:21Z"
+      },
+      {
+       "id": 111904532096,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:54:14Z",
+       "completedAt": "2026-10-05T17:54:28Z"
+      },
+      {
+       "id": 111904532135,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:54:21Z",
+       "completedAt": "2026-10-05T17:54:42Z"
+      },
+      {
+       "id": 111904532144,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:54:14Z",
+       "completedAt": "2026-10-05T17:54:29Z"
+      },
+      {
+       "id": 111904532200,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:54:14Z",
+       "completedAt": "2026-10-05T17:54:27Z"
+      },
+      {
+       "id": 111904760174,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:54:46Z",
+       "completedAt": "2026-10-05T17:54:51Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37351737304,
+     "name": "CI",
+     "event": "push",
+     "headSha": "5fd7ad3e356fbfa1cd51a75d9bca3a5eae11c9ef",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T17:52:52Z",
+     "startedAt": "2026-10-05T17:52:52Z",
+     "updatedAt": "2026-10-05T17:53:50Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111903980356,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:52:55Z",
+       "completedAt": "2026-10-05T17:53:02Z"
+      },
+      {
+       "id": 111903980536,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:52:55Z",
+       "completedAt": "2026-10-05T17:53:07Z"
+      },
+      {
+       "id": 111903980616,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:53:01Z",
+       "completedAt": "2026-10-05T17:53:27Z"
+      },
+      {
+       "id": 111903980617,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:53:31Z",
+       "completedAt": "2026-10-05T17:53:43Z"
+      },
+      {
+       "id": 111903980624,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:52:55Z",
+       "completedAt": "2026-10-05T17:53:08Z"
+      },
+      {
+       "id": 111903980636,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:52:55Z",
+       "completedAt": "2026-10-05T17:53:04Z"
+      },
+      {
+       "id": 111904336671,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:53:46Z",
+       "completedAt": "2026-10-05T17:53:49Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37351441097,
+     "name": "CI",
+     "event": "push",
+     "headSha": "36b7b23c8d140b71a26d3df0349ea0ef51bd900f",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T17:50:31Z",
+     "startedAt": "2026-10-05T17:50:31Z",
+     "updatedAt": "2026-10-05T17:51:09Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111902985065,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:50:35Z",
+       "completedAt": "2026-10-05T17:50:47Z"
+      },
+      {
+       "id": 111902985102,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:50:35Z",
+       "completedAt": "2026-10-05T17:50:48Z"
+      },
+      {
+       "id": 111902985139,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:50:35Z",
+       "completedAt": "2026-10-05T17:50:45Z"
+      },
+      {
+       "id": 111902985297,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:50:35Z",
+       "completedAt": "2026-10-05T17:50:47Z"
+      },
+      {
+       "id": 111902985332,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:50:40Z",
+       "completedAt": "2026-10-05T17:50:58Z"
+      },
+      {
+       "id": 111902985358,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:50:36Z",
+       "completedAt": "2026-10-05T17:50:47Z"
+      },
+      {
+       "id": 111903166233,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:51:01Z",
+       "completedAt": "2026-10-05T17:51:03Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37351172045,
+     "name": "CI",
+     "event": "push",
+     "headSha": "8848a8bbb825ffea7c6f414097474f32b97c0d10",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T17:48:22Z",
+     "startedAt": "2026-10-05T17:48:22Z",
+     "updatedAt": "2026-10-05T17:48:50Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111902084736,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:48:25Z",
+       "completedAt": "2026-10-05T17:48:34Z"
+      },
+      {
+       "id": 111902084913,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:48:26Z",
+       "completedAt": "2026-10-05T17:48:37Z"
+      },
+      {
+       "id": 111902085096,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:48:26Z",
+       "completedAt": "2026-10-05T17:48:35Z"
+      },
+      {
+       "id": 111902085214,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:48:30Z",
+       "completedAt": "2026-10-05T17:48:43Z"
+      },
+      {
+       "id": 111902085261,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:48:26Z",
+       "completedAt": "2026-10-05T17:48:34Z"
+      },
+      {
+       "id": 111902085295,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:48:26Z",
+       "completedAt": "2026-10-05T17:48:37Z"
+      },
+      {
+       "id": 111902223888,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:48:46Z",
+       "completedAt": "2026-10-05T17:48:49Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37350922737,
+     "name": "CI",
+     "event": "push",
+     "headSha": "28cc6abbde32f9e8e64757019efa05b8a8c4c801",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T17:46:22Z",
+     "startedAt": "2026-10-05T17:46:22Z",
+     "updatedAt": "2026-10-05T17:46:50Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 111901247531,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:46:25Z",
+       "completedAt": "2026-10-05T17:46:37Z"
+      },
+      {
+       "id": 111901247866,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:46:25Z",
+       "completedAt": "2026-10-05T17:46:37Z"
+      },
+      {
+       "id": 111901247911,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:46:26Z",
+       "completedAt": "2026-10-05T17:46:35Z"
+      },
+      {
+       "id": 111901247958,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:46:26Z",
+       "completedAt": "2026-10-05T17:46:35Z"
+      },
+      {
+       "id": 111901247984,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:46:26Z",
+       "completedAt": "2026-10-05T17:46:33Z"
+      },
+      {
+       "id": 111901248044,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:46:32Z",
+       "completedAt": "2026-10-05T17:46:43Z"
+      },
+      {
+       "id": 111901395000,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T17:46:46Z",
+       "completedAt": "2026-10-05T17:46:49Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37374240464,
+   "branch": "feat/bayan",
+   "event": "pull_request",
+   "pr": {
+    "number": 12,
+    "createdAt": "2026-10-05T20:48:00Z",
+    "closedAt": "2026-10-05T21:33:41Z"
+   },
+   "runs": [
+    {
+     "databaseId": 37374240464,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "e2b026ceee2a7d9a251dcb187b463fad203ea7bb",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T21:10:37Z",
+     "startedAt": "2026-10-05T21:10:37Z",
+     "updatedAt": "2026-10-05T21:25:53Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 111978643823,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:10:45Z",
+       "completedAt": "2026-10-05T21:10:51Z"
+      },
+      {
+       "id": 111978643965,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:10:50Z",
+       "completedAt": "2026-10-05T21:11:16Z"
+      },
+      {
+       "id": 111978644030,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:20:46Z",
+       "completedAt": "2026-10-05T21:20:53Z"
+      },
+      {
+       "id": 111978644044,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-05T21:10:38Z",
+       "completedAt": "2026-10-05T21:25:41Z"
+      },
+      {
+       "id": 111978644084,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:15:51Z",
+       "completedAt": "2026-10-05T21:16:20Z"
+      },
+      {
+       "id": 111978644158,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:15:55Z",
+       "completedAt": "2026-10-05T21:16:23Z"
+      },
+      {
+       "id": 111978644337,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-05T21:10:38Z",
+       "completedAt": "2026-10-05T21:25:41Z"
+      },
+      {
+       "id": 111984062339,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T21:25:49Z",
+       "completedAt": "2026-10-05T21:25:52Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37371978989,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "be552d0a80806850058a2255d7ec059677fb2cb1",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-05T20:48:04Z",
+     "startedAt": "2026-10-05T20:48:04Z",
+     "updatedAt": "2026-10-05T21:08:56Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 111971124782,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:29Z",
+       "completedAt": "2026-10-05T20:53:43Z"
+      },
+      {
+       "id": 111971125105,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:25Z",
+       "completedAt": "2026-10-05T20:53:29Z"
+      },
+      {
+       "id": 111971125157,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:21Z",
+       "completedAt": "2026-10-05T20:53:36Z"
+      },
+      {
+       "id": 111971125183,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:20Z",
+       "completedAt": "2026-10-05T20:53:40Z"
+      },
+      {
+       "id": 111971125302,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:38Z",
+       "completedAt": "2026-10-05T20:53:52Z"
+      },
+      {
+       "id": 111971125309,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:53:18Z",
+       "completedAt": "2026-10-05T20:53:37Z"
+      },
+      {
+       "id": 111971125868,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-05T20:48:15Z",
+       "completedAt": "2026-10-05T20:48:54Z"
+      },
+      {
+       "id": 111973055407,
+       "name": "CI passed",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-05T20:53:53Z",
+       "completedAt": "2026-10-05T21:08:55Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37521330971,
+   "branch": "feat/lawha-figma",
+   "event": "pull_request",
+   "pr": {
+    "number": 19,
+    "createdAt": "2026-10-06T19:45:15Z",
+    "closedAt": "2026-10-06T19:55:13Z"
+   },
+   "runs": [
+    {
+     "databaseId": 37521606211,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "a8a7bdab9b9aaba85e5714722a4b50c4ab890228",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-06T19:48:02Z",
+     "startedAt": "2026-10-06T19:48:02Z",
+     "updatedAt": "2026-10-06T19:50:24Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 112468168809,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:48:05Z",
+       "completedAt": "2026-10-06T19:48:17Z"
+      },
+      {
+       "id": 112468169216,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:48:06Z",
+       "completedAt": "2026-10-06T19:48:14Z"
+      },
+      {
+       "id": 112468169228,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:48:06Z",
+       "completedAt": "2026-10-06T19:48:12Z"
+      },
+      {
+       "id": 112468169259,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:48:06Z",
+       "completedAt": "2026-10-06T19:48:34Z"
+      },
+      {
+       "id": 112468169290,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:48:17Z",
+       "completedAt": "2026-10-06T19:50:17Z"
+      },
+      {
+       "id": 112468169327,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:48:07Z",
+       "completedAt": "2026-10-06T19:49:15Z"
+      },
+      {
+       "id": 112468169341,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:48:06Z",
+       "completedAt": "2026-10-06T19:48:26Z"
+      },
+      {
+       "id": 112468169477,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:48:07Z",
+       "completedAt": "2026-10-06T19:48:43Z"
+      },
+      {
+       "id": 112469003863,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:50:20Z",
+       "completedAt": "2026-10-06T19:50:23Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37521330971,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "e44c71236ff5255cb99ea1fee4138ebe10c53676",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-06T19:45:21Z",
+     "startedAt": "2026-10-06T19:45:21Z",
+     "updatedAt": "2026-10-06T19:47:14Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 112467195552,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:45:24Z",
+       "completedAt": "2026-10-06T19:45:39Z"
+      },
+      {
+       "id": 112467196047,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-06T19:45:30Z",
+       "completedAt": "2026-10-06T19:47:05Z"
+      },
+      {
+       "id": 112467196051,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:45:25Z",
+       "completedAt": "2026-10-06T19:45:33Z"
+      },
+      {
+       "id": 112467196159,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:45:25Z",
+       "completedAt": "2026-10-06T19:45:30Z"
+      },
+      {
+       "id": 112467196170,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:45:25Z",
+       "completedAt": "2026-10-06T19:46:44Z"
+      },
+      {
+       "id": 112467196199,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:45:25Z",
+       "completedAt": "2026-10-06T19:45:47Z"
+      },
+      {
+       "id": 112467196336,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:45:24Z",
+       "completedAt": "2026-10-06T19:46:00Z"
+      },
+      {
+       "id": 112467196367,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-06T19:45:25Z",
+       "completedAt": "2026-10-06T19:45:57Z"
+      },
+      {
+       "id": 112467827565,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-06T19:47:10Z",
+       "completedAt": "2026-10-06T19:47:13Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37680489309,
+   "branch": "lane-a",
+   "event": "pull_request",
+   "pr": {
+    "number": 95,
+    "createdAt": "2026-10-07T20:14:18Z",
+    "closedAt": "2026-10-07T20:42:55Z"
+   },
+   "runs": [
+    {
+     "databaseId": 37683464971,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "3737c36537060b013c1b7c4d5bcf85baafd753cd",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T20:37:49Z",
+     "startedAt": "2026-10-07T20:37:49Z",
+     "updatedAt": "2026-10-07T20:37:51Z",
+     "conclusion": "cancelled",
+     "jobs": []
+    },
+    {
+     "databaseId": 37683465067,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "3737c36537060b013c1b7c4d5bcf85baafd753cd",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T20:37:49Z",
+     "startedAt": "2026-10-07T20:37:49Z",
+     "updatedAt": "2026-10-07T20:37:51Z",
+     "conclusion": "cancelled",
+     "jobs": []
+    },
+    {
+     "databaseId": 37683465702,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "3737c36537060b013c1b7c4d5bcf85baafd753cd",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T20:37:49Z",
+     "startedAt": "2026-10-07T20:37:49Z",
+     "updatedAt": "2026-10-07T20:42:04Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 113005198702,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:37:59Z",
+       "completedAt": "2026-10-07T20:38:05Z"
+      },
+      {
+       "id": 113005198958,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:37:59Z",
+       "completedAt": "2026-10-07T20:38:32Z"
+      },
+      {
+       "id": 113005199098,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:37:59Z",
+       "completedAt": "2026-10-07T20:38:04Z"
+      },
+      {
+       "id": 113005199135,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:37:59Z",
+       "completedAt": "2026-10-07T20:38:14Z"
+      },
+      {
+       "id": 113005199138,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:38:07Z",
+       "completedAt": "2026-10-07T20:40:02Z"
+      },
+      {
+       "id": 113005199139,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:38:00Z",
+       "completedAt": "2026-10-07T20:38:05Z"
+      },
+      {
+       "id": 113005199153,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:37:59Z",
+       "completedAt": "2026-10-07T20:38:30Z"
+      },
+      {
+       "id": 113005199170,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:37:59Z",
+       "completedAt": "2026-10-07T20:38:37Z"
+      },
+      {
+       "id": 113005267113,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:38:08Z",
+       "completedAt": "2026-10-07T20:41:56Z"
+      },
+      {
+       "id": 113006978381,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:41:59Z",
+       "completedAt": "2026-10-07T20:42:03Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37683464022,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "3737c36537060b013c1b7c4d5bcf85baafd753cd",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T20:37:48Z",
+     "startedAt": "2026-10-07T20:37:48Z",
+     "updatedAt": "2026-10-07T20:37:50Z",
+     "conclusion": "cancelled",
+     "jobs": []
+    },
+    {
+     "databaseId": 37683463470,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "3737c36537060b013c1b7c4d5bcf85baafd753cd",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T20:37:48Z",
+     "startedAt": "2026-10-07T20:37:48Z",
+     "updatedAt": "2026-10-07T20:37:56Z",
+     "conclusion": "cancelled",
+     "jobs": [
+      {
+       "id": 113005143829,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-07T20:37:49Z",
+       "completedAt": "2026-10-07T20:37:49Z"
+      },
+      {
+       "id": 113005144196,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-07T20:37:49Z",
+       "completedAt": "2026-10-07T20:37:50Z"
+      },
+      {
+       "id": 113005144219,
+       "name": "change notes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-07T20:37:49Z",
+       "completedAt": "2026-10-07T20:37:49Z"
+      },
+      {
+       "id": 113005144245,
+       "name": "lint",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-07T20:37:49Z",
+       "completedAt": "2026-10-07T20:37:49Z"
+      },
+      {
+       "id": 113005144277,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-07T20:37:49Z",
+       "completedAt": "2026-10-07T20:37:50Z"
+      },
+      {
+       "id": 113005144301,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-07T20:37:49Z",
+       "completedAt": "2026-10-07T20:37:50Z"
+      },
+      {
+       "id": 113005144312,
+       "name": "detect lawha engine changes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-07T20:37:49Z",
+       "completedAt": "2026-10-07T20:37:50Z"
+      },
+      {
+       "id": 113005144332,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-07T20:37:49Z",
+       "completedAt": "2026-10-07T20:37:50Z"
+      },
+      {
+       "id": 113005155984,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-07T20:37:53Z",
+       "completedAt": "2026-10-07T20:37:55Z"
+      },
+      {
+       "id": 113005156795,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-07T20:37:50Z",
+       "completedAt": "2026-10-07T20:37:50Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37682217424,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "3737c36537060b013c1b7c4d5bcf85baafd753cd",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T20:28:10Z",
+     "startedAt": "2026-10-07T20:28:10Z",
+     "updatedAt": "2026-10-07T20:33:55Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 113000875882,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:28:13Z",
+       "completedAt": "2026-10-07T20:28:22Z"
+      },
+      {
+       "id": 113000876127,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:28:13Z",
+       "completedAt": "2026-10-07T20:28:47Z"
+      },
+      {
+       "id": 113000876167,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:28:14Z",
+       "completedAt": "2026-10-07T20:28:20Z"
+      },
+      {
+       "id": 113000876259,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:28:14Z",
+       "completedAt": "2026-10-07T20:28:19Z"
+      },
+      {
+       "id": 113000876339,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:28:14Z",
+       "completedAt": "2026-10-07T20:28:28Z"
+      },
+      {
+       "id": 113000876456,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:28:22Z",
+       "completedAt": "2026-10-07T20:30:14Z"
+      },
+      {
+       "id": 113000876502,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:28:13Z",
+       "completedAt": "2026-10-07T20:28:47Z"
+      },
+      {
+       "id": 113000876695,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:28:14Z",
+       "completedAt": "2026-10-07T20:28:46Z"
+      },
+      {
+       "id": 113000936775,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:28:22Z",
+       "completedAt": "2026-10-07T20:33:48Z"
+      },
+      {
+       "id": 113003384055,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:33:51Z",
+       "completedAt": "2026-10-07T20:33:55Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37680489309,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "3092f4643fe54c98c3bbd58510a3a7a4d5a8e44d",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T20:14:22Z",
+     "startedAt": "2026-10-07T20:14:22Z",
+     "updatedAt": "2026-10-07T20:18:48Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 112994940046,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:14:26Z",
+       "completedAt": "2026-10-07T20:14:29Z"
+      },
+      {
+       "id": 112994940362,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:14:26Z",
+       "completedAt": "2026-10-07T20:14:31Z"
+      },
+      {
+       "id": 112994940378,
+       "name": "lint",
+       "conclusion": "failure",
+       "startedAt": "2026-10-07T20:14:26Z",
+       "completedAt": "2026-10-07T20:14:36Z"
+      },
+      {
+       "id": 112994940439,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:14:26Z",
+       "completedAt": "2026-10-07T20:15:04Z"
+      },
+      {
+       "id": 112994940525,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:14:26Z",
+       "completedAt": "2026-10-07T20:14:41Z"
+      },
+      {
+       "id": 112994940545,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:14:26Z",
+       "completedAt": "2026-10-07T20:14:56Z"
+      },
+      {
+       "id": 112994940581,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:14:31Z",
+       "completedAt": "2026-10-07T20:15:07Z"
+      },
+      {
+       "id": 112994940745,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:14:33Z",
+       "completedAt": "2026-10-07T20:16:38Z"
+      },
+      {
+       "id": 112995001784,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T20:14:34Z",
+       "completedAt": "2026-10-07T20:18:40Z"
+      },
+      {
+       "id": 112996788729,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-07T20:18:43Z",
+       "completedAt": "2026-10-07T20:18:47Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37692808399,
+   "branch": "lane2-c",
+   "event": "pull_request",
+   "pr": {
+    "number": 99,
+    "createdAt": "2026-10-07T21:55:50Z",
+    "closedAt": "2026-10-07T22:18:44Z"
+   },
+   "runs": [
+    {
+     "databaseId": 37694913832,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "b8441132d3e78d2edb91f94412ccc391ed42f244",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T22:14:44Z",
+     "startedAt": "2026-10-07T22:14:44Z",
+     "updatedAt": "2026-10-07T22:17:22Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 113044152313,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:14:49Z",
+       "completedAt": "2026-10-07T22:15:04Z"
+      },
+      {
+       "id": 113044152565,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:14:47Z",
+       "completedAt": "2026-10-07T22:14:51Z"
+      },
+      {
+       "id": 113044152588,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:14:47Z",
+       "completedAt": "2026-10-07T22:15:26Z"
+      },
+      {
+       "id": 113044152723,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:14:47Z",
+       "completedAt": "2026-10-07T22:14:56Z"
+      },
+      {
+       "id": 113044152727,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:14:47Z",
+       "completedAt": "2026-10-07T22:14:52Z"
+      },
+      {
+       "id": 113044152732,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:14:57Z",
+       "completedAt": "2026-10-07T22:17:16Z"
+      },
+      {
+       "id": 113044152802,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:14:48Z",
+       "completedAt": "2026-10-07T22:15:33Z"
+      },
+      {
+       "id": 113044152870,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:14:47Z",
+       "completedAt": "2026-10-07T22:15:42Z"
+      },
+      {
+       "id": 113044200297,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-07T22:14:52Z",
+       "completedAt": "2026-10-07T22:14:52Z"
+      },
+      {
+       "id": 113045082458,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:17:19Z",
+       "completedAt": "2026-10-07T22:17:21Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37693970905,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "dcaa6d3d6a7f3d6a7b3b2767ceac3f34f003b307",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T22:06:14Z",
+     "startedAt": "2026-10-07T22:06:14Z",
+     "updatedAt": "2026-10-07T22:08:22Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 113040831832,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:06:17Z",
+       "completedAt": "2026-10-07T22:06:31Z"
+      },
+      {
+       "id": 113040832191,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:06:18Z",
+       "completedAt": "2026-10-07T22:06:23Z"
+      },
+      {
+       "id": 113040832233,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:06:17Z",
+       "completedAt": "2026-10-07T22:07:01Z"
+      },
+      {
+       "id": 113040832237,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:06:18Z",
+       "completedAt": "2026-10-07T22:07:00Z"
+      },
+      {
+       "id": 113040832239,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:06:22Z",
+       "completedAt": "2026-10-07T22:08:16Z"
+      },
+      {
+       "id": 113040832278,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:06:18Z",
+       "completedAt": "2026-10-07T22:07:04Z"
+      },
+      {
+       "id": 113040832394,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:06:18Z",
+       "completedAt": "2026-10-07T22:06:26Z"
+      },
+      {
+       "id": 113040832516,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:06:18Z",
+       "completedAt": "2026-10-07T22:06:24Z"
+      },
+      {
+       "id": 113040889843,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-07T22:06:23Z",
+       "completedAt": "2026-10-07T22:06:23Z"
+      },
+      {
+       "id": 113041629208,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T22:08:19Z",
+       "completedAt": "2026-10-07T22:08:22Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37692808399,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "ce47defc95035852e51e64177a957c85ce8196d8",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-07T21:55:54Z",
+     "startedAt": "2026-10-07T21:55:54Z",
+     "updatedAt": "2026-10-07T21:58:18Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 113036935545,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T21:55:57Z",
+       "completedAt": "2026-10-07T21:56:03Z"
+      },
+      {
+       "id": 113036935680,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-07T21:55:57Z",
+       "completedAt": "2026-10-07T21:56:40Z"
+      },
+      {
+       "id": 113036935760,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T21:55:58Z",
+       "completedAt": "2026-10-07T21:56:09Z"
+      },
+      {
+       "id": 113036935765,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-07T21:55:57Z",
+       "completedAt": "2026-10-07T21:56:39Z"
+      },
+      {
+       "id": 113036935772,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-07T21:55:57Z",
+       "completedAt": "2026-10-07T21:56:36Z"
+      },
+      {
+       "id": 113036935785,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T21:55:57Z",
+       "completedAt": "2026-10-07T21:56:09Z"
+      },
+      {
+       "id": 113036935820,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T21:55:58Z",
+       "completedAt": "2026-10-07T21:56:04Z"
+      },
+      {
+       "id": 113036935829,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-07T21:56:04Z",
+       "completedAt": "2026-10-07T21:58:11Z"
+      },
+      {
+       "id": 113036993754,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-07T21:56:03Z",
+       "completedAt": "2026-10-07T21:56:03Z"
+      },
+      {
+       "id": 113037795137,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-07T21:58:14Z",
+       "completedAt": "2026-10-07T21:58:17Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37848663222,
+   "branch": "tabib-upstream-133",
+   "event": "pull_request",
+   "pr": {
+    "number": 150,
+    "createdAt": "2026-10-08T21:39:15Z",
+    "closedAt": "2026-10-08T21:49:53Z"
+   },
+   "runs": [
+    {
+     "databaseId": 37849161710,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "56b3d72f3d756ee60e884ef93fb4e02751fdc169",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-08T21:47:02Z",
+     "startedAt": "2026-10-08T21:47:02Z",
+     "updatedAt": "2026-10-08T21:49:45Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 113557489990,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:47:06Z",
+       "completedAt": "2026-10-08T21:47:18Z"
+      },
+      {
+       "id": 113557490273,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:47:06Z",
+       "completedAt": "2026-10-08T21:47:11Z"
+      },
+      {
+       "id": 113557490284,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:47:07Z",
+       "completedAt": "2026-10-08T21:47:24Z"
+      },
+      {
+       "id": 113557490334,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:47:06Z",
+       "completedAt": "2026-10-08T21:47:15Z"
+      },
+      {
+       "id": 113557490392,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:47:12Z",
+       "completedAt": "2026-10-08T21:49:37Z"
+      },
+      {
+       "id": 113557490612,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:47:06Z",
+       "completedAt": "2026-10-08T21:47:45Z"
+      },
+      {
+       "id": 113557490766,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:47:06Z",
+       "completedAt": "2026-10-08T21:47:57Z"
+      },
+      {
+       "id": 113557490810,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:47:07Z",
+       "completedAt": "2026-10-08T21:48:08Z"
+      },
+      {
+       "id": 113557541655,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-08T21:47:12Z",
+       "completedAt": "2026-10-08T21:47:12Z"
+      },
+      {
+       "id": 113558455193,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:49:41Z",
+       "completedAt": "2026-10-08T21:49:45Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37848663222,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "953c8d605caaaa349caf97dbb0a2b89239b0d6bd",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-08T21:42:39Z",
+     "startedAt": "2026-10-08T21:42:39Z",
+     "updatedAt": "2026-10-08T21:44:58Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 113555827522,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:42:42Z",
+       "completedAt": "2026-10-08T21:42:50Z"
+      },
+      {
+       "id": 113555827718,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:42:45Z",
+       "completedAt": "2026-10-08T21:44:51Z"
+      },
+      {
+       "id": 113555827786,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:42:42Z",
+       "completedAt": "2026-10-08T21:43:30Z"
+      },
+      {
+       "id": 113555827868,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:42:42Z",
+       "completedAt": "2026-10-08T21:42:57Z"
+      },
+      {
+       "id": 113555827878,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:42:42Z",
+       "completedAt": "2026-10-08T21:42:47Z"
+      },
+      {
+       "id": 113555827942,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:42:42Z",
+       "completedAt": "2026-10-08T21:43:30Z"
+      },
+      {
+       "id": 113555827976,
+       "name": "lint",
+       "conclusion": "failure",
+       "startedAt": "2026-10-08T21:42:42Z",
+       "completedAt": "2026-10-08T21:42:53Z"
+      },
+      {
+       "id": 113555828065,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:42:42Z",
+       "completedAt": "2026-10-08T21:43:39Z"
+      },
+      {
+       "id": 113555883359,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-08T21:42:47Z",
+       "completedAt": "2026-10-08T21:42:47Z"
+      },
+      {
+       "id": 113556652128,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-08T21:44:54Z",
+       "completedAt": "2026-10-08T21:44:57Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37848294535,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "64e279b1c47eeb4717eeb8cbc2cb746428695c5e",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-08T21:39:19Z",
+     "startedAt": "2026-10-08T21:39:19Z",
+     "updatedAt": "2026-10-08T21:42:12Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 113554612148,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:39:26Z",
+       "completedAt": "2026-10-08T21:39:33Z"
+      },
+      {
+       "id": 113554612411,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:39:26Z",
+       "completedAt": "2026-10-08T21:39:32Z"
+      },
+      {
+       "id": 113554612419,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:39:26Z",
+       "completedAt": "2026-10-08T21:39:30Z"
+      },
+      {
+       "id": 113554612441,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:39:26Z",
+       "completedAt": "2026-10-08T21:40:11Z"
+      },
+      {
+       "id": 113554612473,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:39:26Z",
+       "completedAt": "2026-10-08T21:39:39Z"
+      },
+      {
+       "id": 113554612541,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:39:26Z",
+       "completedAt": "2026-10-08T21:40:14Z"
+      },
+      {
+       "id": 113554612626,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:39:31Z",
+       "completedAt": "2026-10-08T21:42:05Z"
+      },
+      {
+       "id": 113554612681,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:39:26Z",
+       "completedAt": "2026-10-08T21:40:27Z"
+      },
+      {
+       "id": 113554673324,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-08T21:39:33Z",
+       "completedAt": "2026-10-08T21:39:32Z"
+      },
+      {
+       "id": 113555625625,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T21:42:08Z",
+       "completedAt": "2026-10-08T21:42:11Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 37851325185,
+   "branch": "amin/black-release-flow",
+   "event": "pull_request",
+   "pr": {
+    "number": 192,
+    "createdAt": "2026-10-08T22:06:21Z",
+    "closedAt": "2026-10-08T22:48:26Z"
+   },
+   "runs": [
+    {
+     "databaseId": 37852232442,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "9eb5cc31fe994ed0e32ab80612dbdfd62b6dee16",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-08T22:14:47Z",
+     "startedAt": "2026-10-08T22:14:47Z",
+     "updatedAt": "2026-10-08T22:17:12Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 113567730353,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:14:51Z",
+       "completedAt": "2026-10-08T22:15:06Z"
+      },
+      {
+       "id": 113567730753,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:14:51Z",
+       "completedAt": "2026-10-08T22:15:42Z"
+      },
+      {
+       "id": 113567730767,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:14:51Z",
+       "completedAt": "2026-10-08T22:15:02Z"
+      },
+      {
+       "id": 113567730799,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:14:55Z",
+       "completedAt": "2026-10-08T22:17:06Z"
+      },
+      {
+       "id": 113567730800,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:14:51Z",
+       "completedAt": "2026-10-08T22:15:38Z"
+      },
+      {
+       "id": 113567730805,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:14:51Z",
+       "completedAt": "2026-10-08T22:14:56Z"
+      },
+      {
+       "id": 113567730826,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:14:51Z",
+       "completedAt": "2026-10-08T22:14:56Z"
+      },
+      {
+       "id": 113567730952,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:14:51Z",
+       "completedAt": "2026-10-08T22:15:40Z"
+      },
+      {
+       "id": 113567790496,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-08T22:14:57Z",
+       "completedAt": "2026-10-08T22:14:56Z"
+      },
+      {
+       "id": 113568624448,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:17:09Z",
+       "completedAt": "2026-10-08T22:17:11Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 37851325185,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "8a8dca4618c098420b48d322d64d74eb0d1ee850",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-08T22:06:25Z",
+     "startedAt": "2026-10-08T22:06:25Z",
+     "updatedAt": "2026-10-08T22:08:50Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 113564655705,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:06:28Z",
+       "completedAt": "2026-10-08T22:06:40Z"
+      },
+      {
+       "id": 113564655965,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:06:29Z",
+       "completedAt": "2026-10-08T22:07:21Z"
+      },
+      {
+       "id": 113564656036,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:06:28Z",
+       "completedAt": "2026-10-08T22:06:35Z"
+      },
+      {
+       "id": 113564656141,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:06:28Z",
+       "completedAt": "2026-10-08T22:06:32Z"
+      },
+      {
+       "id": 113564656197,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:06:28Z",
+       "completedAt": "2026-10-08T22:06:40Z"
+      },
+      {
+       "id": 113564656229,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:06:34Z",
+       "completedAt": "2026-10-08T22:08:43Z"
+      },
+      {
+       "id": 113564656287,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-08T22:06:28Z",
+       "completedAt": "2026-10-08T22:07:04Z"
+      },
+      {
+       "id": 113564656445,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-08T22:06:28Z",
+       "completedAt": "2026-10-08T22:07:13Z"
+      },
+      {
+       "id": 113564700432,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-08T22:06:33Z",
+       "completedAt": "2026-10-08T22:06:32Z"
+      },
+      {
+       "id": 113565496724,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-08T22:08:46Z",
+       "completedAt": "2026-10-08T22:08:50Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38074925299,
+   "branch": "haris-bench-false-alarms",
+   "event": "pull_request",
+   "pr": {
+    "number": 349,
+    "createdAt": "2026-10-10T18:13:37Z",
+    "closedAt": "2026-10-10T18:48:25Z"
+   },
+   "runs": [
+    {
+     "databaseId": 38075426912,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "12cb6d4232a55d2698b3d66d501eb42e58b68c10",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-10T18:21:09Z",
+     "startedAt": "2026-10-10T18:21:09Z",
+     "updatedAt": "2026-10-10T18:24:20Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 114281279605,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:21:12Z",
+       "completedAt": "2026-10-10T18:21:29Z"
+      },
+      {
+       "id": 114281279797,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:21:12Z",
+       "completedAt": "2026-10-10T18:21:18Z"
+      },
+      {
+       "id": 114281279813,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:21:12Z",
+       "completedAt": "2026-10-10T18:21:18Z"
+      },
+      {
+       "id": 114281279823,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:21:17Z",
+       "completedAt": "2026-10-10T18:21:23Z"
+      },
+      {
+       "id": 114281279845,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:21:12Z",
+       "completedAt": "2026-10-10T18:22:12Z"
+      },
+      {
+       "id": 114281279856,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:21:12Z",
+       "completedAt": "2026-10-10T18:22:08Z"
+      },
+      {
+       "id": 114281279933,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:21:16Z",
+       "completedAt": "2026-10-10T18:24:08Z"
+      },
+      {
+       "id": 114281279980,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:21:12Z",
+       "completedAt": "2026-10-10T18:21:58Z"
+      },
+      {
+       "id": 114281309739,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:21:20Z",
+       "completedAt": "2026-10-10T18:24:13Z"
+      },
+      {
+       "id": 114281872713,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:24:16Z",
+       "completedAt": "2026-10-10T18:24:19Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 38074924944,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "44df48890e511b695ee44ff0950e7f3fd662c72a",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-10T18:13:41Z",
+     "startedAt": "2026-10-10T18:13:41Z",
+     "updatedAt": "2026-10-10T18:13:49Z",
+     "conclusion": "cancelled",
+     "jobs": [
+      {
+       "id": 114279801772,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T18:13:42Z",
+       "completedAt": "2026-10-10T18:13:42Z"
+      },
+      {
+       "id": 114279801878,
+       "name": "detect lawha engine changes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T18:13:42Z",
+       "completedAt": "2026-10-10T18:13:42Z"
+      },
+      {
+       "id": 114279801944,
+       "name": "lint",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T18:13:42Z",
+       "completedAt": "2026-10-10T18:13:42Z"
+      },
+      {
+       "id": 114279802043,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T18:13:42Z",
+       "completedAt": "2026-10-10T18:13:42Z"
+      },
+      {
+       "id": 114279802087,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T18:13:42Z",
+       "completedAt": "2026-10-10T18:13:42Z"
+      },
+      {
+       "id": 114279802089,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T18:13:42Z",
+       "completedAt": "2026-10-10T18:13:42Z"
+      },
+      {
+       "id": 114279802112,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T18:13:42Z",
+       "completedAt": "2026-10-10T18:13:42Z"
+      },
+      {
+       "id": 114279802405,
+       "name": "change notes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T18:13:42Z",
+       "completedAt": "2026-10-10T18:13:42Z"
+      },
+      {
+       "id": 114279805198,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T18:13:43Z",
+       "completedAt": "2026-10-10T18:13:42Z"
+      },
+      {
+       "id": 114279805617,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-10T18:13:45Z",
+       "completedAt": "2026-10-10T18:13:48Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 38074925299,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "44df48890e511b695ee44ff0950e7f3fd662c72a",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-10T18:13:41Z",
+     "startedAt": "2026-10-10T18:13:41Z",
+     "updatedAt": "2026-10-10T18:17:32Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 114279826186,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:13:51Z",
+       "completedAt": "2026-10-10T18:13:57Z"
+      },
+      {
+       "id": 114279826409,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:13:52Z",
+       "completedAt": "2026-10-10T18:14:51Z"
+      },
+      {
+       "id": 114279826411,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:13:52Z",
+       "completedAt": "2026-10-10T18:14:01Z"
+      },
+      {
+       "id": 114279826434,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:13:52Z",
+       "completedAt": "2026-10-10T18:14:09Z"
+      },
+      {
+       "id": 114279826444,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:13:51Z",
+       "completedAt": "2026-10-10T18:14:41Z"
+      },
+      {
+       "id": 114279826450,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-10T18:13:59Z",
+       "completedAt": "2026-10-10T18:17:25Z"
+      },
+      {
+       "id": 114279826461,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:13:51Z",
+       "completedAt": "2026-10-10T18:13:55Z"
+      },
+      {
+       "id": 114279826525,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:13:52Z",
+       "completedAt": "2026-10-10T18:14:55Z"
+      },
+      {
+       "id": 114279854713,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T18:14:00Z",
+       "completedAt": "2026-10-10T18:16:59Z"
+      },
+      {
+       "id": 114280540146,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-10T18:17:28Z",
+       "completedAt": "2026-10-10T18:17:32Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38080011497,
+   "branch": "haris-350-351-343",
+   "event": "pull_request",
+   "pr": {
+    "number": 356,
+    "createdAt": "2026-10-10T19:29:33Z",
+    "closedAt": "2026-10-10T20:11:35Z"
+   },
+   "runs": [
+    {
+     "databaseId": 38080350503,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "2028b674afe87c5bf35bb68e53b0c992ea92e1b8",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-10T19:34:38Z",
+     "startedAt": "2026-10-10T19:34:38Z",
+     "updatedAt": "2026-10-10T19:37:51Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 114295802236,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:34:40Z",
+       "completedAt": "2026-10-10T19:34:53Z"
+      },
+      {
+       "id": 114295802427,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:34:41Z",
+       "completedAt": "2026-10-10T19:35:50Z"
+      },
+      {
+       "id": 114295802438,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:34:41Z",
+       "completedAt": "2026-10-10T19:34:44Z"
+      },
+      {
+       "id": 114295802444,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:34:41Z",
+       "completedAt": "2026-10-10T19:34:48Z"
+      },
+      {
+       "id": 114295802513,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:34:41Z",
+       "completedAt": "2026-10-10T19:34:47Z"
+      },
+      {
+       "id": 114295802548,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:34:45Z",
+       "completedAt": "2026-10-10T19:37:31Z"
+      },
+      {
+       "id": 114295802572,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:34:41Z",
+       "completedAt": "2026-10-10T19:35:52Z"
+      },
+      {
+       "id": 114295802591,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:34:41Z",
+       "completedAt": "2026-10-10T19:35:33Z"
+      },
+      {
+       "id": 114295821988,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:34:47Z",
+       "completedAt": "2026-10-10T19:37:45Z"
+      },
+      {
+       "id": 114296401108,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:37:48Z",
+       "completedAt": "2026-10-10T19:37:50Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 38080011497,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "2c131710f710e8f9eab958987c63dec82a938679",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-10T19:29:37Z",
+     "startedAt": "2026-10-10T19:29:37Z",
+     "updatedAt": "2026-10-10T19:33:09Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 114294836073,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:29:47Z",
+       "completedAt": "2026-10-10T19:29:50Z"
+      },
+      {
+       "id": 114294836155,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-10T19:29:51Z",
+       "completedAt": "2026-10-10T19:33:02Z"
+      },
+      {
+       "id": 114294836161,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:29:47Z",
+       "completedAt": "2026-10-10T19:29:58Z"
+      },
+      {
+       "id": 114294836163,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:29:46Z",
+       "completedAt": "2026-10-10T19:29:58Z"
+      },
+      {
+       "id": 114294836186,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:29:47Z",
+       "completedAt": "2026-10-10T19:29:53Z"
+      },
+      {
+       "id": 114294836222,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-10T19:29:46Z",
+       "completedAt": "2026-10-10T19:30:40Z"
+      },
+      {
+       "id": 114294836258,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-10T19:29:47Z",
+       "completedAt": "2026-10-10T19:31:00Z"
+      },
+      {
+       "id": 114294836260,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-10T19:29:47Z",
+       "completedAt": "2026-10-10T19:30:56Z"
+      },
+      {
+       "id": 114294855238,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-10T19:29:52Z",
+       "completedAt": "2026-10-10T19:32:39Z"
+      },
+      {
+       "id": 114295490259,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-10T19:33:05Z",
+       "completedAt": "2026-10-10T19:33:08Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 38080010745,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "2c131710f710e8f9eab958987c63dec82a938679",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-10T19:29:36Z",
+     "startedAt": "2026-10-10T19:29:36Z",
+     "updatedAt": "2026-10-10T19:29:44Z",
+     "conclusion": "cancelled",
+     "jobs": [
+      {
+       "id": 114294813121,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T19:29:37Z",
+       "completedAt": "2026-10-10T19:29:37Z"
+      },
+      {
+       "id": 114294813224,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T19:29:37Z",
+       "completedAt": "2026-10-10T19:29:37Z"
+      },
+      {
+       "id": 114294813230,
+       "name": "change notes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T19:29:37Z",
+       "completedAt": "2026-10-10T19:29:37Z"
+      },
+      {
+       "id": 114294813231,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T19:29:37Z",
+       "completedAt": "2026-10-10T19:29:37Z"
+      },
+      {
+       "id": 114294813236,
+       "name": "lint",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T19:29:37Z",
+       "completedAt": "2026-10-10T19:29:37Z"
+      },
+      {
+       "id": 114294813243,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T19:29:37Z",
+       "completedAt": "2026-10-10T19:29:37Z"
+      },
+      {
+       "id": 114294813244,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T19:29:37Z",
+       "completedAt": "2026-10-10T19:29:37Z"
+      },
+      {
+       "id": 114294813254,
+       "name": "detect lawha engine changes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T19:29:37Z",
+       "completedAt": "2026-10-10T19:29:37Z"
+      },
+      {
+       "id": 114294816178,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-10T19:29:41Z",
+       "completedAt": "2026-10-10T19:29:44Z"
+      },
+      {
+       "id": 114294816948,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-10T19:29:38Z",
+       "completedAt": "2026-10-10T19:29:38Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38118645076,
+   "branch": "hafiz-v2-heldout",
+   "event": "pull_request",
+   "pr": {
+    "number": 376,
+    "createdAt": "2026-10-11T06:37:00Z",
+    "closedAt": "2026-10-11T07:03:41Z"
+   },
+   "runs": [
+    {
+     "databaseId": 38119092962,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "6da0f41d47251c2446e5017a146fb16b5d19be60",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-11T06:45:23Z",
+     "startedAt": "2026-10-11T06:45:23Z",
+     "updatedAt": "2026-10-11T06:49:00Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 114409924735,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:45:26Z",
+       "completedAt": "2026-10-11T06:45:47Z"
+      },
+      {
+       "id": 114409924814,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:45:26Z",
+       "completedAt": "2026-10-11T06:45:32Z"
+      },
+      {
+       "id": 114409924862,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:45:27Z",
+       "completedAt": "2026-10-11T06:45:37Z"
+      },
+      {
+       "id": 114409924865,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:45:27Z",
+       "completedAt": "2026-10-11T06:45:32Z"
+      },
+      {
+       "id": 114409924902,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:45:26Z",
+       "completedAt": "2026-10-11T06:46:55Z"
+      },
+      {
+       "id": 114409924955,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:45:31Z",
+       "completedAt": "2026-10-11T06:48:53Z"
+      },
+      {
+       "id": 114409924957,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:45:26Z",
+       "completedAt": "2026-10-11T06:46:53Z"
+      },
+      {
+       "id": 114409925009,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:45:27Z",
+       "completedAt": "2026-10-11T06:46:54Z"
+      },
+      {
+       "id": 114409948536,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:45:35Z",
+       "completedAt": "2026-10-11T06:48:44Z"
+      },
+      {
+       "id": 114410465896,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:48:56Z",
+       "completedAt": "2026-10-11T06:49:00Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 38118644976,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "ab0b6fd41c1b156f2ba317c2e5891467d9eeee4f",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-11T06:37:04Z",
+     "startedAt": "2026-10-11T06:37:04Z",
+     "updatedAt": "2026-10-11T06:37:12Z",
+     "conclusion": "cancelled",
+     "jobs": [
+      {
+       "id": 114408607649,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T06:37:04Z",
+       "completedAt": "2026-10-11T06:37:05Z"
+      },
+      {
+       "id": 114408607723,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T06:37:04Z",
+       "completedAt": "2026-10-11T06:37:05Z"
+      },
+      {
+       "id": 114408607738,
+       "name": "lint",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T06:37:04Z",
+       "completedAt": "2026-10-11T06:37:05Z"
+      },
+      {
+       "id": 114408607748,
+       "name": "change notes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T06:37:04Z",
+       "completedAt": "2026-10-11T06:37:05Z"
+      },
+      {
+       "id": 114408607753,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T06:37:04Z",
+       "completedAt": "2026-10-11T06:37:05Z"
+      },
+      {
+       "id": 114408607756,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T06:37:04Z",
+       "completedAt": "2026-10-11T06:37:05Z"
+      },
+      {
+       "id": 114408607783,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T06:37:04Z",
+       "completedAt": "2026-10-11T06:37:05Z"
+      },
+      {
+       "id": 114408607875,
+       "name": "detect lawha engine changes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T06:37:04Z",
+       "completedAt": "2026-10-11T06:37:05Z"
+      },
+      {
+       "id": 114408610206,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T06:37:08Z",
+       "completedAt": "2026-10-11T06:37:12Z"
+      },
+      {
+       "id": 114408610810,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T06:37:05Z",
+       "completedAt": "2026-10-11T06:37:05Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 38118645076,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "ab0b6fd41c1b156f2ba317c2e5891467d9eeee4f",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-11T06:37:04Z",
+     "startedAt": "2026-10-11T06:37:04Z",
+     "updatedAt": "2026-10-11T06:41:41Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 114408628282,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:37:15Z",
+       "completedAt": "2026-10-11T06:37:24Z"
+      },
+      {
+       "id": 114408628386,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T06:37:23Z",
+       "completedAt": "2026-10-11T06:41:36Z"
+      },
+      {
+       "id": 114408628390,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:37:15Z",
+       "completedAt": "2026-10-11T06:37:29Z"
+      },
+      {
+       "id": 114408628437,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T06:37:15Z",
+       "completedAt": "2026-10-11T06:38:47Z"
+      },
+      {
+       "id": 114408628443,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:37:15Z",
+       "completedAt": "2026-10-11T06:37:18Z"
+      },
+      {
+       "id": 114408628459,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T06:37:15Z",
+       "completedAt": "2026-10-11T06:38:47Z"
+      },
+      {
+       "id": 114408628472,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:37:15Z",
+       "completedAt": "2026-10-11T06:37:19Z"
+      },
+      {
+       "id": 114408628488,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T06:37:15Z",
+       "completedAt": "2026-10-11T06:38:43Z"
+      },
+      {
+       "id": 114408645626,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T06:37:21Z",
+       "completedAt": "2026-10-11T06:40:16Z"
+      },
+      {
+       "id": 114409329232,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T06:41:39Z",
+       "completedAt": "2026-10-11T06:41:41Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 38121081352,
+   "branch": "haris-bench-relabel",
+   "event": "pull_request",
+   "pr": {
+    "number": 378,
+    "createdAt": "2026-10-11T07:21:14Z",
+    "closedAt": "2026-10-11T07:47:58Z"
+   },
+   "runs": [
+    {
+     "databaseId": 38121561091,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "370a6482febbe8d7a25bad8ccc4152d441a871d0",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-11T07:29:55Z",
+     "startedAt": "2026-10-11T07:29:55Z",
+     "updatedAt": "2026-10-11T07:33:41Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 114417181821,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:29:57Z",
+       "completedAt": "2026-10-11T07:30:06Z"
+      },
+      {
+       "id": 114417181969,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:29:58Z",
+       "completedAt": "2026-10-11T07:30:10Z"
+      },
+      {
+       "id": 114417181976,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:29:58Z",
+       "completedAt": "2026-10-11T07:30:05Z"
+      },
+      {
+       "id": 114417181999,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:29:58Z",
+       "completedAt": "2026-10-11T07:30:05Z"
+      },
+      {
+       "id": 114417182012,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:29:57Z",
+       "completedAt": "2026-10-11T07:31:29Z"
+      },
+      {
+       "id": 114417182019,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:29:58Z",
+       "completedAt": "2026-10-11T07:31:28Z"
+      },
+      {
+       "id": 114417182101,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:30:06Z",
+       "completedAt": "2026-10-11T07:33:35Z"
+      },
+      {
+       "id": 114417182127,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:29:58Z",
+       "completedAt": "2026-10-11T07:31:03Z"
+      },
+      {
+       "id": 114417210833,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:30:08Z",
+       "completedAt": "2026-10-11T07:33:02Z"
+      },
+      {
+       "id": 114417801480,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:33:38Z",
+       "completedAt": "2026-10-11T07:33:40Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 38121080705,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "cad8943497f96367b4c7b3f86493ac8a2406487c",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-11T07:21:18Z",
+     "startedAt": "2026-10-11T07:21:18Z",
+     "updatedAt": "2026-10-11T07:21:26Z",
+     "conclusion": "cancelled",
+     "jobs": [
+      {
+       "id": 114415766212,
+       "name": "lint",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T07:21:18Z",
+       "completedAt": "2026-10-11T07:21:19Z"
+      },
+      {
+       "id": 114415766310,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T07:21:18Z",
+       "completedAt": "2026-10-11T07:21:19Z"
+      },
+      {
+       "id": 114415766323,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T07:21:18Z",
+       "completedAt": "2026-10-11T07:21:19Z"
+      },
+      {
+       "id": 114415766352,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T07:21:18Z",
+       "completedAt": "2026-10-11T07:21:19Z"
+      },
+      {
+       "id": 114415766355,
+       "name": "detect lawha engine changes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T07:21:18Z",
+       "completedAt": "2026-10-11T07:21:19Z"
+      },
+      {
+       "id": 114415766384,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T07:21:18Z",
+       "completedAt": "2026-10-11T07:21:19Z"
+      },
+      {
+       "id": 114415766389,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T07:21:18Z",
+       "completedAt": "2026-10-11T07:21:19Z"
+      },
+      {
+       "id": 114415766430,
+       "name": "change notes",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T07:21:18Z",
+       "completedAt": "2026-10-11T07:21:19Z"
+      },
+      {
+       "id": 114415769239,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T07:21:22Z",
+       "completedAt": "2026-10-11T07:21:25Z"
+      },
+      {
+       "id": 114415769591,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-11T07:21:19Z",
+       "completedAt": "2026-10-11T07:21:19Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 38121081352,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "cad8943497f96367b4c7b3f86493ac8a2406487c",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-11T07:21:18Z",
+     "startedAt": "2026-10-11T07:21:18Z",
+     "updatedAt": "2026-10-11T07:26:08Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 114415786764,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:21:28Z",
+       "completedAt": "2026-10-11T07:21:43Z"
+      },
+      {
+       "id": 114415786818,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:21:28Z",
+       "completedAt": "2026-10-11T07:21:37Z"
+      },
+      {
+       "id": 114415786855,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:21:29Z",
+       "completedAt": "2026-10-11T07:21:35Z"
+      },
+      {
+       "id": 114415786869,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:21:28Z",
+       "completedAt": "2026-10-11T07:21:32Z"
+      },
+      {
+       "id": 114415786888,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T07:21:28Z",
+       "completedAt": "2026-10-11T07:22:41Z"
+      },
+      {
+       "id": 114415786949,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T07:21:33Z",
+       "completedAt": "2026-10-11T07:25:36Z"
+      },
+      {
+       "id": 114415787035,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T07:21:29Z",
+       "completedAt": "2026-10-11T07:22:54Z"
+      },
+      {
+       "id": 114415787124,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T07:21:29Z",
+       "completedAt": "2026-10-11T07:22:46Z"
+      },
+      {
+       "id": 114415805719,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-11T07:21:35Z",
+       "completedAt": "2026-10-11T07:26:02Z"
+      },
+      {
+       "id": 114416551213,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-11T07:26:05Z",
+       "completedAt": "2026-10-11T07:26:08Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39156533066,
+   "branch": "feat/394-reliability-concurrent-writes-corrupted-",
+   "event": "pull_request",
+   "pr": {
+    "number": 409,
+    "createdAt": "2026-10-18T18:57:25Z",
+    "closedAt": "2026-10-18T20:55:22Z"
+   },
+   "runs": [
+    {
+     "databaseId": 39159756501,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "fc1583587998a18cc3a80896a54d71fc54905f38",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-18T19:39:22Z",
+     "startedAt": "2026-10-18T19:39:22Z",
+     "updatedAt": "2026-10-18T19:43:38Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 117770388063,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T19:39:26Z",
+       "completedAt": "2026-10-18T19:39:32Z"
+      },
+      {
+       "id": 117770388244,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T19:39:26Z",
+       "completedAt": "2026-10-18T19:39:33Z"
+      },
+      {
+       "id": 117770388288,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T19:39:26Z",
+       "completedAt": "2026-10-18T19:40:58Z"
+      },
+      {
+       "id": 117770388300,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T19:39:33Z",
+       "completedAt": "2026-10-18T19:43:32Z"
+      },
+      {
+       "id": 117770388308,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T19:39:26Z",
+       "completedAt": "2026-10-18T19:39:39Z"
+      },
+      {
+       "id": 117770388334,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T19:39:26Z",
+       "completedAt": "2026-10-18T19:39:29Z"
+      },
+      {
+       "id": 117770388340,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T19:39:26Z",
+       "completedAt": "2026-10-18T19:41:06Z"
+      },
+      {
+       "id": 117770388371,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T19:39:26Z",
+       "completedAt": "2026-10-18T19:41:02Z"
+      },
+      {
+       "id": 117770421465,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-18T19:39:32Z",
+       "completedAt": "2026-10-18T19:39:32Z"
+      },
+      {
+       "id": 117771320288,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T19:43:34Z",
+       "completedAt": "2026-10-18T19:43:37Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 39156533066,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "aa102db429a207ea64b839b2e2174a693583747d",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-18T18:57:27Z",
+     "startedAt": "2026-10-18T18:57:27Z",
+     "updatedAt": "2026-10-18T19:01:44Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 117760799447,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T18:57:31Z",
+       "completedAt": "2026-10-18T18:57:47Z"
+      },
+      {
+       "id": 117760799543,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T18:57:31Z",
+       "completedAt": "2026-10-18T18:57:38Z"
+      },
+      {
+       "id": 117760799563,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T18:57:31Z",
+       "completedAt": "2026-10-18T18:58:38Z"
+      },
+      {
+       "id": 117760799589,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T18:57:31Z",
+       "completedAt": "2026-10-18T18:58:47Z"
+      },
+      {
+       "id": 117760799595,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T18:57:31Z",
+       "completedAt": "2026-10-18T18:57:38Z"
+      },
+      {
+       "id": 117760799616,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-18T18:57:36Z",
+       "completedAt": "2026-10-18T19:01:39Z"
+      },
+      {
+       "id": 117760799630,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T18:58:01Z",
+       "completedAt": "2026-10-18T18:58:05Z"
+      },
+      {
+       "id": 117760799663,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T18:57:31Z",
+       "completedAt": "2026-10-18T18:58:52Z"
+      },
+      {
+       "id": 117760930385,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-18T18:58:05Z",
+       "completedAt": "2026-10-18T18:58:05Z"
+      },
+      {
+       "id": 117761730495,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-18T19:01:42Z",
+       "completedAt": "2026-10-18T19:01:44Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 39162564002,
+   "branch": "fix/394-stores-barq-bayan-manar-tabib-amin",
+   "event": "pull_request",
+   "pr": {
+    "number": 411,
+    "createdAt": "2026-10-18T20:16:34Z",
+    "closedAt": "2026-10-18T21:18:26Z"
+   },
+   "runs": [
+    {
+     "databaseId": 39166307342,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "2c1158f48ad8c6263141ae4c784b3c7bf6c56a98",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-18T21:05:55Z",
+     "startedAt": "2026-10-18T21:05:55Z",
+     "updatedAt": "2026-10-18T21:10:09Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 117789853528,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T21:05:59Z",
+       "completedAt": "2026-10-18T21:06:12Z"
+      },
+      {
+       "id": 117789853542,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T21:05:58Z",
+       "completedAt": "2026-10-18T21:06:08Z"
+      },
+      {
+       "id": 117789853572,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T21:05:59Z",
+       "completedAt": "2026-10-18T21:06:05Z"
+      },
+      {
+       "id": 117789853600,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T21:06:05Z",
+       "completedAt": "2026-10-18T21:10:01Z"
+      },
+      {
+       "id": 117789853625,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T21:05:59Z",
+       "completedAt": "2026-10-18T21:07:40Z"
+      },
+      {
+       "id": 117789853646,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T21:05:59Z",
+       "completedAt": "2026-10-18T21:07:21Z"
+      },
+      {
+       "id": 117789853659,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T21:05:59Z",
+       "completedAt": "2026-10-18T21:06:05Z"
+      },
+      {
+       "id": 117789853722,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T21:05:59Z",
+       "completedAt": "2026-10-18T21:07:42Z"
+      },
+      {
+       "id": 117789891803,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-18T21:06:05Z",
+       "completedAt": "2026-10-18T21:06:05Z"
+      },
+      {
+       "id": 117790762465,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T21:10:04Z",
+       "completedAt": "2026-10-18T21:10:08Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 39162564002,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "17a91b6686fad9cb0ec18e38ee1428b2b425791b",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-18T20:16:38Z",
+     "startedAt": "2026-10-18T20:16:38Z",
+     "updatedAt": "2026-10-18T20:21:09Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 117778748349,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T20:16:41Z",
+       "completedAt": "2026-10-18T20:16:47Z"
+      },
+      {
+       "id": 117778748458,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T20:16:42Z",
+       "completedAt": "2026-10-18T20:17:00Z"
+      },
+      {
+       "id": 117778748471,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T20:16:41Z",
+       "completedAt": "2026-10-18T20:18:24Z"
+      },
+      {
+       "id": 117778748474,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T20:16:41Z",
+       "completedAt": "2026-10-18T20:17:58Z"
+      },
+      {
+       "id": 117778748502,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T20:16:49Z",
+       "completedAt": "2026-10-18T20:21:02Z"
+      },
+      {
+       "id": 117778748535,
+       "name": "change notes",
+       "conclusion": "failure",
+       "startedAt": "2026-10-18T20:16:42Z",
+       "completedAt": "2026-10-18T20:16:48Z"
+      },
+      {
+       "id": 117778748537,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T20:16:42Z",
+       "completedAt": "2026-10-18T20:16:49Z"
+      },
+      {
+       "id": 117778748622,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-18T20:16:42Z",
+       "completedAt": "2026-10-18T20:18:23Z"
+      },
+      {
+       "id": 117778781881,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-18T20:16:48Z",
+       "completedAt": "2026-10-18T20:16:47Z"
+      },
+      {
+       "id": 117779749443,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-18T20:21:05Z",
+       "completedAt": "2026-10-18T20:21:08Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40636741673,
+   "branch": "fix/416-lawha-scorer",
+   "event": "pull_request",
+   "pr": {
+    "number": 422,
+    "createdAt": "2026-10-28T05:13:37Z",
+    "closedAt": "2026-10-28T07:09:58Z"
+   },
+   "runs": [
+    {
+     "databaseId": 40636741673,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "b26ca4aea0d2d615e0cbdcff8ad08989d9f8d130",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T05:13:41Z",
+     "startedAt": "2026-10-28T05:13:41Z",
+     "updatedAt": "2026-10-28T05:17:13Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 122645341568,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:13:45Z",
+       "completedAt": "2026-10-28T05:13:51Z"
+      },
+      {
+       "id": 122645341855,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:13:45Z",
+       "completedAt": "2026-10-28T05:15:15Z"
+      },
+      {
+       "id": 122645341872,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:13:45Z",
+       "completedAt": "2026-10-28T05:15:28Z"
+      },
+      {
+       "id": 122645341873,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:13:45Z",
+       "completedAt": "2026-10-28T05:14:02Z"
+      },
+      {
+       "id": 122645341911,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:13:45Z",
+       "completedAt": "2026-10-28T05:17:07Z"
+      },
+      {
+       "id": 122645341931,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:13:45Z",
+       "completedAt": "2026-10-28T05:13:53Z"
+      },
+      {
+       "id": 122645341956,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:13:45Z",
+       "completedAt": "2026-10-28T05:15:32Z"
+      },
+      {
+       "id": 122645342049,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:13:45Z",
+       "completedAt": "2026-10-28T05:13:50Z"
+      },
+      {
+       "id": 122645389744,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:13:54Z",
+       "completedAt": "2026-10-28T05:16:47Z"
+      },
+      {
+       "id": 122646436149,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:17:10Z",
+       "completedAt": "2026-10-28T05:17:12Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40636864922,
+   "branch": "fix/417-misleading-messages",
+   "event": "pull_request",
+   "pr": {
+    "number": 423,
+    "createdAt": "2026-10-28T05:14:38Z",
+    "closedAt": "2026-10-28T07:10:15Z"
+   },
+   "runs": [
+    {
+     "databaseId": 40636864922,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "abe5cca8498e14435631092d9bd693d4ee753045",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T05:14:56Z",
+     "startedAt": "2026-10-28T05:14:56Z",
+     "updatedAt": "2026-10-28T05:21:03Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 122646206632,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:16:28Z",
+       "completedAt": "2026-10-28T05:16:35Z"
+      },
+      {
+       "id": 122646206724,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:16:27Z",
+       "completedAt": "2026-10-28T05:16:33Z"
+      },
+      {
+       "id": 122646206745,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:16:27Z",
+       "completedAt": "2026-10-28T05:16:42Z"
+      },
+      {
+       "id": 122646206764,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:16:27Z",
+       "completedAt": "2026-10-28T05:17:50Z"
+      },
+      {
+       "id": 122646206780,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:16:28Z",
+       "completedAt": "2026-10-28T05:16:37Z"
+      },
+      {
+       "id": 122646206803,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:16:28Z",
+       "completedAt": "2026-10-28T05:20:56Z"
+      },
+      {
+       "id": 122646206809,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:16:27Z",
+       "completedAt": "2026-10-28T05:17:36Z"
+      },
+      {
+       "id": 122646206822,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:16:28Z",
+       "completedAt": "2026-10-28T05:18:07Z"
+      },
+      {
+       "id": 122646266803,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T05:16:36Z",
+       "completedAt": "2026-10-28T05:16:35Z"
+      },
+      {
+       "id": 122647629537,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:20:59Z",
+       "completedAt": "2026-10-28T05:21:03Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 40636839052,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "195a6a7cf788a4d8ea444c1514c9c98ead10406f",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T05:14:41Z",
+     "startedAt": "2026-10-28T05:14:41Z",
+     "updatedAt": "2026-10-28T05:16:25Z",
+     "conclusion": "cancelled",
+     "jobs": [
+      {
+       "id": 122645652892,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:14:44Z",
+       "completedAt": "2026-10-28T05:15:00Z"
+      },
+      {
+       "id": 122645653041,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:14:44Z",
+       "completedAt": "2026-10-28T05:16:14Z"
+      },
+      {
+       "id": 122645653066,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:14:44Z",
+       "completedAt": "2026-10-28T05:15:53Z"
+      },
+      {
+       "id": 122645653071,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:14:44Z",
+       "completedAt": "2026-10-28T05:14:54Z"
+      },
+      {
+       "id": 122645653074,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:14:44Z",
+       "completedAt": "2026-10-28T05:14:49Z"
+      },
+      {
+       "id": 122645653094,
+       "name": "change notes",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:14:44Z",
+       "completedAt": "2026-10-28T05:14:49Z"
+      },
+      {
+       "id": 122645653127,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:14:45Z",
+       "completedAt": "2026-10-28T05:16:18Z"
+      },
+      {
+       "id": 122645653176,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:14:45Z",
+       "completedAt": "2026-10-28T05:15:56Z"
+      },
+      {
+       "id": 122645694653,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T05:14:49Z",
+       "completedAt": "2026-10-28T05:14:49Z"
+      },
+      {
+       "id": 122646171670,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:16:21Z",
+       "completedAt": "2026-10-28T05:16:24Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40637541953,
+   "branch": "fix/412-prof-non-utf8",
+   "event": "pull_request",
+   "pr": {
+    "number": 426,
+    "createdAt": "2026-10-28T05:21:26Z",
+    "closedAt": "2026-10-28T07:10:15Z"
+   },
+   "runs": [
+    {
+     "databaseId": 40637541953,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "6e76ef6f99885a2196f36b270054819c1d38f19e",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T05:21:42Z",
+     "startedAt": "2026-10-28T05:21:42Z",
+     "updatedAt": "2026-10-28T05:26:55Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 122648338567,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:23:17Z",
+       "completedAt": "2026-10-28T05:23:24Z"
+      },
+      {
+       "id": 122648338912,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:17Z",
+       "completedAt": "2026-10-28T05:24:56Z"
+      },
+      {
+       "id": 122648338913,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:23:17Z",
+       "completedAt": "2026-10-28T05:23:34Z"
+      },
+      {
+       "id": 122648338916,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:23:16Z",
+       "completedAt": "2026-10-28T05:23:21Z"
+      },
+      {
+       "id": 122648338926,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:17Z",
+       "completedAt": "2026-10-28T05:25:05Z"
+      },
+      {
+       "id": 122648338946,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:18Z",
+       "completedAt": "2026-10-28T05:26:48Z"
+      },
+      {
+       "id": 122648338965,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:18Z",
+       "completedAt": "2026-10-28T05:24:55Z"
+      },
+      {
+       "id": 122648338988,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:23:17Z",
+       "completedAt": "2026-10-28T05:23:26Z"
+      },
+      {
+       "id": 122648397094,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T05:23:24Z",
+       "completedAt": "2026-10-28T05:23:24Z"
+      },
+      {
+       "id": 122649469290,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:26:51Z",
+       "completedAt": "2026-10-28T05:26:54Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 40637520202,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "2c5ed4e85ae0a6571a5bc371ba58aaec9470f8be",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T05:21:29Z",
+     "startedAt": "2026-10-28T05:21:29Z",
+     "updatedAt": "2026-10-28T05:23:14Z",
+     "conclusion": "cancelled",
+     "jobs": [
+      {
+       "id": 122647799298,
+       "name": "change notes",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:21:33Z",
+       "completedAt": "2026-10-28T05:21:41Z"
+      },
+      {
+       "id": 122647799363,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:33Z",
+       "completedAt": "2026-10-28T05:23:06Z"
+      },
+      {
+       "id": 122647799396,
+       "name": "lint",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:33Z",
+       "completedAt": "2026-10-28T05:21:45Z"
+      },
+      {
+       "id": 122647799439,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:33Z",
+       "completedAt": "2026-10-28T05:21:50Z"
+      },
+      {
+       "id": 122647799458,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:21:33Z",
+       "completedAt": "2026-10-28T05:21:39Z"
+      },
+      {
+       "id": 122647799481,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:33Z",
+       "completedAt": "2026-10-28T05:23:04Z"
+      },
+      {
+       "id": 122647799513,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:33Z",
+       "completedAt": "2026-10-28T05:23:04Z"
+      },
+      {
+       "id": 122647799543,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:33Z",
+       "completedAt": "2026-10-28T05:23:05Z"
+      },
+      {
+       "id": 122647850165,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T05:21:39Z",
+       "completedAt": "2026-10-28T05:21:39Z"
+      },
+      {
+       "id": 122648298210,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:09Z",
+       "completedAt": "2026-10-28T05:23:13Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40637588940,
+   "branch": "fix/413-siyaq-rotation",
+   "event": "pull_request",
+   "pr": {
+    "number": 427,
+    "createdAt": "2026-10-28T05:21:51Z",
+    "closedAt": "2026-10-28T07:11:16Z"
+   },
+   "runs": [
+    {
+     "databaseId": 40637588940,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "f00772205bbd895346bedb47c56e6d01cca025a5",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T05:22:10Z",
+     "startedAt": "2026-10-28T05:22:10Z",
+     "updatedAt": "2026-10-28T05:28:14Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 122648467582,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:40Z",
+       "completedAt": "2026-10-28T05:28:06Z"
+      },
+      {
+       "id": 122648467631,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:23:40Z",
+       "completedAt": "2026-10-28T05:23:47Z"
+      },
+      {
+       "id": 122648467639,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:40Z",
+       "completedAt": "2026-10-28T05:25:32Z"
+      },
+      {
+       "id": 122648467652,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:23:40Z",
+       "completedAt": "2026-10-28T05:23:51Z"
+      },
+      {
+       "id": 122648467678,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:23:41Z",
+       "completedAt": "2026-10-28T05:23:58Z"
+      },
+      {
+       "id": 122648467709,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:40Z",
+       "completedAt": "2026-10-28T05:25:01Z"
+      },
+      {
+       "id": 122648467717,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:23:40Z",
+       "completedAt": "2026-10-28T05:23:45Z"
+      },
+      {
+       "id": 122648467818,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:41Z",
+       "completedAt": "2026-10-28T05:25:28Z"
+      },
+      {
+       "id": 122648524129,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T05:23:48Z",
+       "completedAt": "2026-10-28T05:23:47Z"
+      },
+      {
+       "id": 122649863473,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:28:09Z",
+       "completedAt": "2026-10-28T05:28:13Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 40637562734,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "b2d98231ddde767f6fd464fbd584586575823d3f",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T05:21:55Z",
+     "startedAt": "2026-10-28T05:21:55Z",
+     "updatedAt": "2026-10-28T05:23:37Z",
+     "conclusion": "cancelled",
+     "jobs": [
+      {
+       "id": 122647932254,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:21:58Z",
+       "completedAt": "2026-10-28T05:22:03Z"
+      },
+      {
+       "id": 122647932509,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:59Z",
+       "completedAt": "2026-10-28T05:22:14Z"
+      },
+      {
+       "id": 122647932536,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:59Z",
+       "completedAt": "2026-10-28T05:23:31Z"
+      },
+      {
+       "id": 122647932549,
+       "name": "change notes",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:21:58Z",
+       "completedAt": "2026-10-28T05:22:04Z"
+      },
+      {
+       "id": 122647932550,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:59Z",
+       "completedAt": "2026-10-28T05:23:30Z"
+      },
+      {
+       "id": 122647932572,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:59Z",
+       "completedAt": "2026-10-28T05:23:31Z"
+      },
+      {
+       "id": 122647932578,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:21:59Z",
+       "completedAt": "2026-10-28T05:23:25Z"
+      },
+      {
+       "id": 122647932634,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:21:58Z",
+       "completedAt": "2026-10-28T05:22:08Z"
+      },
+      {
+       "id": 122647974067,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T05:22:04Z",
+       "completedAt": "2026-10-28T05:22:03Z"
+      },
+      {
+       "id": 122648433151,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:23:33Z",
+       "completedAt": "2026-10-28T05:23:37Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40638280567,
+   "branch": "fix/414-config-types",
+   "event": "pull_request",
+   "pr": {
+    "number": 428,
+    "createdAt": "2026-10-28T05:29:00Z",
+    "closedAt": "2026-10-28T07:13:26Z"
+   },
+   "runs": [
+    {
+     "databaseId": 40638280567,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "5fa78e30934b83a1173dcbdfd640a8f8c8794d33",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T05:29:21Z",
+     "startedAt": "2026-10-28T05:29:21Z",
+     "updatedAt": "2026-10-28T05:35:05Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 122650676246,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:30:50Z",
+       "completedAt": "2026-10-28T05:30:55Z"
+      },
+      {
+       "id": 122650676377,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:30:50Z",
+       "completedAt": "2026-10-28T05:32:26Z"
+      },
+      {
+       "id": 122650676395,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:30:50Z",
+       "completedAt": "2026-10-28T05:30:54Z"
+      },
+      {
+       "id": 122650676435,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:30:50Z",
+       "completedAt": "2026-10-28T05:30:58Z"
+      },
+      {
+       "id": 122650676480,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:30:50Z",
+       "completedAt": "2026-10-28T05:31:07Z"
+      },
+      {
+       "id": 122650676485,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:30:51Z",
+       "completedAt": "2026-10-28T05:34:57Z"
+      },
+      {
+       "id": 122650676515,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:30:50Z",
+       "completedAt": "2026-10-28T05:32:37Z"
+      },
+      {
+       "id": 122650676532,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:30:50Z",
+       "completedAt": "2026-10-28T05:32:28Z"
+      },
+      {
+       "id": 122650715268,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T05:30:55Z",
+       "completedAt": "2026-10-28T05:30:54Z"
+      },
+      {
+       "id": 122651936580,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:35:01Z",
+       "completedAt": "2026-10-28T05:35:04Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 40638256966,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "a801a221d34f32ad6a7eb693709cd5517e595a25",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T05:29:04Z",
+     "startedAt": "2026-10-28T05:29:04Z",
+     "updatedAt": "2026-10-28T05:30:47Z",
+     "conclusion": "cancelled",
+     "jobs": [
+      {
+       "id": 122650159183,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:29:08Z",
+       "completedAt": "2026-10-28T05:29:16Z"
+      },
+      {
+       "id": 122650159399,
+       "name": "change notes",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:29:08Z",
+       "completedAt": "2026-10-28T05:29:13Z"
+      },
+      {
+       "id": 122650159420,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:29:08Z",
+       "completedAt": "2026-10-28T05:30:37Z"
+      },
+      {
+       "id": 122650159444,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:29:09Z",
+       "completedAt": "2026-10-28T05:30:40Z"
+      },
+      {
+       "id": 122650159448,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T05:29:07Z",
+       "completedAt": "2026-10-28T05:29:12Z"
+      },
+      {
+       "id": 122650159471,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:29:08Z",
+       "completedAt": "2026-10-28T05:30:24Z"
+      },
+      {
+       "id": 122650159478,
+       "name": "claude plugin validate",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:29:08Z",
+       "completedAt": "2026-10-28T05:29:25Z"
+      },
+      {
+       "id": 122650159539,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T05:29:08Z",
+       "completedAt": "2026-10-28T05:30:39Z"
+      },
+      {
+       "id": 122650195098,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T05:29:12Z",
+       "completedAt": "2026-10-28T05:29:12Z"
+      },
+      {
+       "id": 122650639407,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T05:30:43Z",
+       "completedAt": "2026-10-28T05:30:46Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40713865917,
+   "branch": "docs/399-benchmark-results",
+   "event": "pull_request",
+   "pr": {
+    "number": 435,
+    "createdAt": "2026-10-28T15:14:02Z",
+    "closedAt": "2026-10-28T15:49:23Z"
+   },
+   "runs": [
+    {
+     "databaseId": 40714975770,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "c3ab872322b76b6274c68169052d66aa947142cc",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T15:20:40Z",
+     "startedAt": "2026-10-28T15:20:40Z",
+     "updatedAt": "2026-10-28T15:25:04Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 122910071309,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:20:43Z",
+       "completedAt": "2026-10-28T15:20:52Z"
+      },
+      {
+       "id": 122910071681,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:20:43Z",
+       "completedAt": "2026-10-28T15:20:58Z"
+      },
+      {
+       "id": 122910071792,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:20:45Z",
+       "completedAt": "2026-10-28T15:20:52Z"
+      },
+      {
+       "id": 122910071837,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:20:43Z",
+       "completedAt": "2026-10-28T15:22:13Z"
+      },
+      {
+       "id": 122910071876,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:20:43Z",
+       "completedAt": "2026-10-28T15:20:48Z"
+      },
+      {
+       "id": 122910071964,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:20:44Z",
+       "completedAt": "2026-10-28T15:22:25Z"
+      },
+      {
+       "id": 122910072233,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:20:50Z",
+       "completedAt": "2026-10-28T15:22:18Z"
+      },
+      {
+       "id": 122910072308,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:20:44Z",
+       "completedAt": "2026-10-28T15:24:55Z"
+      },
+      {
+       "id": 122910147414,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:20:51Z",
+       "completedAt": "2026-10-28T15:23:56Z"
+      },
+      {
+       "id": 122912668923,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:24:59Z",
+       "completedAt": "2026-10-28T15:25:04Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 40713865917,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "c3ab872322b76b6274c68169052d66aa947142cc",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T15:14:06Z",
+     "startedAt": "2026-10-28T15:14:06Z",
+     "updatedAt": "2026-10-28T15:19:15Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 122906118553,
+       "name": "change notes",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T15:14:10Z",
+       "completedAt": "2026-10-28T15:14:15Z"
+      },
+      {
+       "id": 122906119160,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:14:10Z",
+       "completedAt": "2026-10-28T15:15:38Z"
+      },
+      {
+       "id": 122906119173,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:14:10Z",
+       "completedAt": "2026-10-28T15:14:17Z"
+      },
+      {
+       "id": 122906119268,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:14:10Z",
+       "completedAt": "2026-10-28T15:14:24Z"
+      },
+      {
+       "id": 122906119305,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:14:11Z",
+       "completedAt": "2026-10-28T15:19:08Z"
+      },
+      {
+       "id": 122906119325,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:14:10Z",
+       "completedAt": "2026-10-28T15:14:23Z"
+      },
+      {
+       "id": 122906119444,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:14:10Z",
+       "completedAt": "2026-10-28T15:15:36Z"
+      },
+      {
+       "id": 122906119495,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:14:10Z",
+       "completedAt": "2026-10-28T15:15:41Z"
+      },
+      {
+       "id": 122906222303,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:14:20Z",
+       "completedAt": "2026-10-28T15:17:26Z"
+      },
+      {
+       "id": 122909137264,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-28T15:19:11Z",
+       "completedAt": "2026-10-28T15:19:14Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40720966770,
+   "branch": "main",
+   "event": "push",
+   "pr": null,
+   "runs": [
+    {
+     "databaseId": 40720966770,
+     "name": "CI",
+     "event": "push",
+     "headSha": "4f7a4cb1e0ea1b3315fba28a2572914dde75c562",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T15:56:11Z",
+     "startedAt": "2026-10-28T15:56:11Z",
+     "updatedAt": "2026-10-28T16:11:21Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 122931416756,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:56:15Z",
+       "completedAt": "2026-10-28T15:56:29Z"
+      },
+      {
+       "id": 122931417016,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:56:15Z",
+       "completedAt": "2026-10-28T15:57:42Z"
+      },
+      {
+       "id": 122931417240,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:56:15Z",
+       "completedAt": "2026-10-28T15:57:48Z"
+      },
+      {
+       "id": 122931417254,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:56:16Z",
+       "completedAt": "2026-10-28T15:58:09Z"
+      },
+      {
+       "id": 122931417345,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:56:15Z",
+       "completedAt": "2026-10-28T15:56:35Z"
+      },
+      {
+       "id": 122931417425,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-10-28T15:56:12Z",
+       "completedAt": "2026-10-28T16:11:15Z"
+      },
+      {
+       "id": 122931417564,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:56:15Z",
+       "completedAt": "2026-10-28T15:58:51Z"
+      },
+      {
+       "id": 122931420740,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T15:56:13Z",
+       "completedAt": "2026-10-28T15:56:12Z"
+      },
+      {
+       "id": 122931508723,
+       "name": "detect lawha engine changes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T15:56:22Z",
+       "completedAt": "2026-10-28T15:56:12Z"
+      },
+      {
+       "id": 122940325654,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T16:11:18Z",
+       "completedAt": "2026-10-28T16:11:20Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 40719832344,
+     "name": "CI",
+     "event": "push",
+     "headSha": "363255cb31b0762358726583efacd4376bf03e7a",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T15:49:24Z",
+     "startedAt": "2026-10-28T15:49:24Z",
+     "updatedAt": "2026-10-28T15:55:57Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 122927383667,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:49:27Z",
+       "completedAt": "2026-10-28T15:50:43Z"
+      },
+      {
+       "id": 122927383714,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:49:27Z",
+       "completedAt": "2026-10-28T15:55:50Z"
+      },
+      {
+       "id": 122927383735,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:49:28Z",
+       "completedAt": "2026-10-28T15:51:11Z"
+      },
+      {
+       "id": 122927383753,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:49:28Z",
+       "completedAt": "2026-10-28T15:50:58Z"
+      },
+      {
+       "id": 122927383945,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:49:28Z",
+       "completedAt": "2026-10-28T15:49:37Z"
+      },
+      {
+       "id": 122927384141,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:49:29Z",
+       "completedAt": "2026-10-28T15:54:19Z"
+      },
+      {
+       "id": 122927384347,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:49:28Z",
+       "completedAt": "2026-10-28T15:52:59Z"
+      },
+      {
+       "id": 122927385395,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T15:49:25Z",
+       "completedAt": "2026-10-28T15:49:25Z"
+      },
+      {
+       "id": 122927386704,
+       "name": "detect lawha engine changes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T15:49:25Z",
+       "completedAt": "2026-10-28T15:49:25Z"
+      },
+      {
+       "id": 122931198894,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:55:53Z",
+       "completedAt": "2026-10-28T15:55:57Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 40715171071,
+     "name": "CI",
+     "event": "push",
+     "headSha": "bce4176fd63b6f07726e4365124aaf43095e49ec",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T15:21:48Z",
+     "startedAt": "2026-10-28T15:21:48Z",
+     "updatedAt": "2026-10-28T15:27:17Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 122910770017,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:21:52Z",
+       "completedAt": "2026-10-28T15:22:01Z"
+      },
+      {
+       "id": 122910770544,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:21:52Z",
+       "completedAt": "2026-10-28T15:23:46Z"
+      },
+      {
+       "id": 122910770560,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:21:54Z",
+       "completedAt": "2026-10-28T15:27:10Z"
+      },
+      {
+       "id": 122910770878,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:21:52Z",
+       "completedAt": "2026-10-28T15:23:36Z"
+      },
+      {
+       "id": 122910770998,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:21:53Z",
+       "completedAt": "2026-10-28T15:23:43Z"
+      },
+      {
+       "id": 122910771155,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:21:52Z",
+       "completedAt": "2026-10-28T15:22:06Z"
+      },
+      {
+       "id": 122910771419,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:21:52Z",
+       "completedAt": "2026-10-28T15:24:47Z"
+      },
+      {
+       "id": 122910772770,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T15:21:49Z",
+       "completedAt": "2026-10-28T15:21:49Z"
+      },
+      {
+       "id": 122910773779,
+       "name": "detect lawha engine changes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T15:21:50Z",
+       "completedAt": "2026-10-28T15:21:49Z"
+      },
+      {
+       "id": 122914045553,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:27:13Z",
+       "completedAt": "2026-10-28T15:27:16Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 40712290347,
+     "name": "CI",
+     "event": "push",
+     "headSha": "d71346a57d4458bb3ec24629e4ba13263db15596",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-28T15:04:44Z",
+     "startedAt": "2026-10-28T15:04:44Z",
+     "updatedAt": "2026-10-28T15:10:09Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 122900477870,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:04:48Z",
+       "completedAt": "2026-10-28T15:05:11Z"
+      },
+      {
+       "id": 122900478244,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:04:48Z",
+       "completedAt": "2026-10-28T15:05:03Z"
+      },
+      {
+       "id": 122900478297,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:04:48Z",
+       "completedAt": "2026-10-28T15:06:09Z"
+      },
+      {
+       "id": 122900478302,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:04:47Z",
+       "completedAt": "2026-10-28T15:06:34Z"
+      },
+      {
+       "id": 122900478377,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:04:49Z",
+       "completedAt": "2026-10-28T15:10:02Z"
+      },
+      {
+       "id": 122900478436,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:04:48Z",
+       "completedAt": "2026-10-28T15:06:32Z"
+      },
+      {
+       "id": 122900479364,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:04:48Z",
+       "completedAt": "2026-10-28T15:07:36Z"
+      },
+      {
+       "id": 122900479862,
+       "name": "detect lawha engine changes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T15:04:45Z",
+       "completedAt": "2026-10-28T15:04:44Z"
+      },
+      {
+       "id": 122900480399,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-28T15:04:45Z",
+       "completedAt": "2026-10-28T15:04:44Z"
+      },
+      {
+       "id": 122903663448,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-28T15:10:05Z",
+       "completedAt": "2026-10-28T15:10:08Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40891569256,
+   "branch": "main",
+   "event": "push",
+   "pr": null,
+   "runs": [
+    {
+     "databaseId": 40891569256,
+     "name": "CI",
+     "event": "push",
+     "headSha": "a26d2d7d67f5fcbd287b23cab6bfc0b3fa55e489",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-29T14:27:00Z",
+     "startedAt": "2026-10-29T14:27:00Z",
+     "updatedAt": "2026-10-29T14:31:58Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 123509472174,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:27:03Z",
+       "completedAt": "2026-10-29T14:27:15Z"
+      },
+      {
+       "id": 123509472617,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:27:03Z",
+       "completedAt": "2026-10-29T14:28:47Z"
+      },
+      {
+       "id": 123509472693,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:27:05Z",
+       "completedAt": "2026-10-29T14:31:50Z"
+      },
+      {
+       "id": 123509472765,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:27:04Z",
+       "completedAt": "2026-10-29T14:27:14Z"
+      },
+      {
+       "id": 123509472875,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:27:04Z",
+       "completedAt": "2026-10-29T14:28:55Z"
+      },
+      {
+       "id": 123509473026,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:27:03Z",
+       "completedAt": "2026-10-29T14:28:30Z"
+      },
+      {
+       "id": 123509473060,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "failure",
+       "startedAt": "2026-10-29T14:27:04Z",
+       "completedAt": "2026-10-29T14:30:02Z"
+      },
+      {
+       "id": 123509474607,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-29T14:27:01Z",
+       "completedAt": "2026-10-29T14:27:00Z"
+      },
+      {
+       "id": 123509474664,
+       "name": "detect lawha engine changes",
+       "conclusion": "skipped",
+       "startedAt": "2026-10-29T14:27:01Z",
+       "completedAt": "2026-10-29T14:27:00Z"
+      },
+      {
+       "id": 123512366595,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-29T14:31:54Z",
+       "completedAt": "2026-10-29T14:31:58Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 40894665389,
+   "branch": "manar-431-short-descriptions",
+   "event": "pull_request",
+   "pr": {
+    "number": 440,
+    "createdAt": "2026-10-29T14:45:23Z",
+    "closedAt": "2026-10-29T15:24:34Z"
+   },
+   "runs": [
+    {
+     "databaseId": 40895753795,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "4f8458db00bde134a1a83a69ef27aff0694c232a",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-29T14:51:59Z",
+     "startedAt": "2026-10-29T14:51:59Z",
+     "updatedAt": "2026-10-29T14:55:31Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 123524262066,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:52:04Z",
+       "completedAt": "2026-10-29T14:52:19Z"
+      },
+      {
+       "id": 123524262232,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:52:03Z",
+       "completedAt": "2026-10-29T14:53:45Z"
+      },
+      {
+       "id": 123524262252,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:52:03Z",
+       "completedAt": "2026-10-29T14:53:51Z"
+      },
+      {
+       "id": 123524262372,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:52:04Z",
+       "completedAt": "2026-10-29T14:55:24Z"
+      },
+      {
+       "id": 123524262400,
+       "name": "change notes",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:52:04Z",
+       "completedAt": "2026-10-29T14:52:11Z"
+      },
+      {
+       "id": 123524262440,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:52:03Z",
+       "completedAt": "2026-10-29T14:53:42Z"
+      },
+      {
+       "id": 123524262442,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:52:03Z",
+       "completedAt": "2026-10-29T14:52:10Z"
+      },
+      {
+       "id": 123524262644,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:52:04Z",
+       "completedAt": "2026-10-29T14:52:10Z"
+      },
+      {
+       "id": 123524360710,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:52:13Z",
+       "completedAt": "2026-10-29T14:55:13Z"
+      },
+      {
+       "id": 123526275995,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:55:27Z",
+       "completedAt": "2026-10-29T14:55:30Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 40894665389,
+     "name": "CI",
+     "event": "pull_request",
+     "headSha": "f26376620389044bd0f684980a4e34c4a44287d2",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-10-29T14:45:27Z",
+     "startedAt": "2026-10-29T14:45:27Z",
+     "updatedAt": "2026-10-29T14:50:51Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 123520378239,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:45:35Z",
+       "completedAt": "2026-10-29T14:45:50Z"
+      },
+      {
+       "id": 123520378511,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:45:30Z",
+       "completedAt": "2026-10-29T14:47:18Z"
+      },
+      {
+       "id": 123520378704,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:45:31Z",
+       "completedAt": "2026-10-29T14:47:00Z"
+      },
+      {
+       "id": 123520378708,
+       "name": "detect lawha engine changes",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:45:30Z",
+       "completedAt": "2026-10-29T14:45:35Z"
+      },
+      {
+       "id": 123520378853,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:45:31Z",
+       "completedAt": "2026-10-29T14:50:44Z"
+      },
+      {
+       "id": 123520378887,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:45:31Z",
+       "completedAt": "2026-10-29T14:47:21Z"
+      },
+      {
+       "id": 123520379065,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:45:31Z",
+       "completedAt": "2026-10-29T14:45:40Z"
+      },
+      {
+       "id": 123520379168,
+       "name": "change notes",
+       "conclusion": "failure",
+       "startedAt": "2026-10-29T14:45:31Z",
+       "completedAt": "2026-10-29T14:45:36Z"
+      },
+      {
+       "id": 123520454188,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-10-29T14:45:38Z",
+       "completedAt": "2026-10-29T14:48:38Z"
+      },
+      {
+       "id": 123523516412,
+       "name": "CI passed",
+       "conclusion": "failure",
+       "startedAt": "2026-10-29T14:50:47Z",
+       "completedAt": "2026-10-29T14:50:50Z"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 52457027330,
+   "branch": "main",
+   "event": "push",
+   "pr": null,
+   "runs": [
+    {
+     "databaseId": 52457027330,
+     "name": "CI",
+     "event": "push",
+     "headSha": "461d8124ffba56cc40eb8c3a2aa4a3414777398a",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-12-29T05:31:02Z",
+     "startedAt": "2026-12-29T05:31:02Z",
+     "updatedAt": "2026-12-29T05:46:15Z",
+     "conclusion": "failure",
+     "jobs": [
+      {
+       "id": 162276611738,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T05:31:09Z",
+       "completedAt": "2026-12-29T05:31:23Z"
+      },
+      {
+       "id": 162276611886,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T05:31:09Z",
+       "completedAt": "2026-12-29T05:33:52Z"
+      },
+      {
+       "id": 162276611957,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "cancelled",
+       "startedAt": "2026-12-29T05:31:03Z",
+       "completedAt": "2026-12-29T05:46:05Z"
+      },
+      {
+       "id": 162276612010,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T05:31:09Z",
+       "completedAt": "2026-12-29T05:31:18Z"
+      },
+      {
+       "id": 162276612028,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T05:31:09Z",
+       "completedAt": "2026-12-29T05:32:45Z"
+      },
+      {
+       "id": 162276612034,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T05:31:09Z",
+       "completedAt": "2026-12-29T05:32:46Z"
+      },
+      {
+       "id": 162276612171,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T05:31:10Z",
+       "completedAt": "2026-12-29T05:33:09Z"
+      },
+      {
+       "id": 162276613986,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-12-29T05:31:03Z",
+       "completedAt": "2026-12-29T05:31:03Z"
+      },
+      {
+       "id": 162276614372,
+       "name": "detect lawha engine changes",
+       "conclusion": "skipped",
+       "startedAt": "2026-12-29T05:31:03Z",
+       "completedAt": "2026-12-29T05:31:03Z"
+      },
+      {
+       "id": 162283019134,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T05:46:11Z",
+       "completedAt": "2026-12-29T05:46:14Z"
+      }
+     ]
+    },
+    {
+     "databaseId": 52442616480,
+     "name": "CI",
+     "event": "push",
+     "headSha": "f7fea8c3e9db0f3978575ffd36ef955fa3a6b2db",
+     "workflowDatabaseId": 375515382,
+     "createdAt": "2026-12-29T03:39:12Z",
+     "startedAt": "2026-12-29T03:39:12Z",
+     "updatedAt": "2026-12-29T03:44:21Z",
+     "conclusion": "success",
+     "jobs": [
+      {
+       "id": 162229153232,
+       "name": "test (py3.12, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T03:39:20Z",
+       "completedAt": "2026-12-29T03:41:13Z"
+      },
+      {
+       "id": 162229153585,
+       "name": "test (py3.13, macos-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T03:39:17Z",
+       "completedAt": "2026-12-29T03:44:12Z"
+      },
+      {
+       "id": 162229153685,
+       "name": "test (py3.10, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T03:39:20Z",
+       "completedAt": "2026-12-29T03:41:01Z"
+      },
+      {
+       "id": 162229153710,
+       "name": "lint",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T03:39:27Z",
+       "completedAt": "2026-12-29T03:39:38Z"
+      },
+      {
+       "id": 162229153746,
+       "name": "test (py3.14, ubuntu-latest)",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T03:39:19Z",
+       "completedAt": "2026-12-29T03:40:52Z"
+      },
+      {
+       "id": 162229153754,
+       "name": "lawha engine (build + browser tests)",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T03:39:20Z",
+       "completedAt": "2026-12-29T03:42:10Z"
+      },
+      {
+       "id": 162229153760,
+       "name": "claude plugin validate",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T03:39:28Z",
+       "completedAt": "2026-12-29T03:39:46Z"
+      },
+      {
+       "id": 162229155415,
+       "name": "detect lawha engine changes",
+       "conclusion": "skipped",
+       "startedAt": "2026-12-29T03:39:13Z",
+       "completedAt": "2026-12-29T03:39:13Z"
+      },
+      {
+       "id": 162229155814,
+       "name": "change notes",
+       "conclusion": "skipped",
+       "startedAt": "2026-12-29T03:39:13Z",
+       "completedAt": "2026-12-29T03:39:13Z"
+      },
+      {
+       "id": 162231256603,
+       "name": "CI passed",
+       "conclusion": "success",
+       "startedAt": "2026-12-29T03:44:18Z",
+       "completedAt": "2026-12-29T03:44:21Z"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
