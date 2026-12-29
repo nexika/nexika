@@ -3,15 +3,18 @@
 The log is untrusted text (anyone can open a pull request): it is only matched against fixed
 patterns here, never run or followed. GitHub's logs and GitLab's job traces are read alike. Parsers cover
 tests (pytest, unittest, jest and vitest, Node's test runner and borp, Playwright, go test and gotestsum,
-dotnet test, cargo test, JUnit XML printed in the log), builds and types (tsc, mypy, rustc and rustdoc,
-cargo, esbuild, the Go compiler, tstyche and tsd), lint (ruff, pylint, pyflakes, eslint, also behind
-GitHub's problem matcher, clippy, golangci-lint, cargo-sort, cargo-deny, commitlint, pre-commit hooks,
-formatter checks), documentation checks (markdownlint and rumdl, lychee, linkinator), coverage thresholds, a
-conftest pytest could not import, merge conflicts, out-of-date generated files, a step's or an action's own
-message, and crashes (a segmentation fault, a Go panic). Signals cover time limits (not a test's own
-timeout), running out of memory, crashes, the network and GitHub's own service errors, package mirrors and
-download sites, rate limits, the runner, credentials, a CI setup that cannot work (including a link checker
-refused by a site) and dependency resolution.
+dotnet test, cargo test, Gradle's and Maven Surefire's JUnit tests, minitest, PHPUnit, JUnit XML printed in
+the log), builds and types (tsc, mypy, rustc and rustdoc, cargo, esbuild, the Go compiler, javac and kotlinc
+also through Maven, gcc, clang and MSVC, configure, PHP's parse and fatal errors, PHPStan, tstyche and tsd),
+lint (ruff, pylint, pyflakes, eslint, also behind GitHub's problem matcher, clippy, golangci-lint,
+cargo-sort, cargo-deny, commitlint, pre-commit hooks, formatter checks and spotless), documentation checks
+(markdownlint and rumdl, lychee, linkinator), coverage thresholds, a conftest pytest could not import, merge
+conflicts, out-of-date generated files (also a job that prints a git diff), a failed Gradle task, a step's
+or an action's own message, and crashes (a segmentation fault, a Go panic). Signals cover time limits (not
+a test's own timeout), running out of memory, crashes, the network (a git clone cut off too) and GitHub's
+own service errors, package mirrors and download sites, rate limits (HTTP 429), the runner (its clock
+too), credentials, a CI setup that cannot work (including a link checker refused by a site) and
+dependency resolution (a native gem that does not build).
 """
 from __future__ import annotations
 
@@ -31,7 +34,8 @@ MAX_LINES = 200_000
 SIGNALS = [
     # The job's or a step's time limit, not a test's own ("'test timed out after 30000ms'", #253).
     ("timeout", re.compile(r"(?i)exceeded the maximum execution time|(?:job|step|action) .{0,40}timed out|"
-                           r"deadline exceeded")),
+                           r"deadline exceeded|"
+                           r"execution took longer than \S+ seconds")),   # GitLab's job time limit (#472)
     # "Killed" only as the shell or the kernel says it, never inside a test's own message.
     ("oom", re.compile(r"(?i)exit code 137\b|^\s*Killed\s*$|line \d+:\s+\d+ Killed\b|Killed process \d+|"
                        r"heap out of memory|\bMemoryError\b|OOMKilled|cannot allocate memory")),
@@ -42,16 +46,23 @@ SIGNALS = [
                            r"Failed to resolve action download info|\bHTTP 50[0234]\b|"
                            r"^##\[error\](?:Service Unavailable|Internal Server Error|Bad Gateway|"
                            r"Gateway Time-?out)\s*$|"
-                           r"failed to download .{0,60}Status code: 5\d\d\b")),
+                           r"failed to download .{0,60}Status code: 5\d\d\b|"
+                           # A git clone cut off by the network (#472).
+                           r"\bfatal: early EOF\b|unexpected disconnect while reading sideband packet|"
+                           r"\bRPC failed; curl \d+")),
     # A package mirror (yum, dnf, apt) that will not download, or a setup action's download site that answers
     # with an HTML page where it expected data (#361). The 403 alone is not one: it may never lift (#254).
     ("download", re.compile(r"(?i)Failed to download metadata for repo\b|Cannot download repomd\.xml|"
                             r"^E: (?:Failed to fetch|Unable to fetch some archives)\b|"
                             r"^##\[error\].{0,120}Unexpected token '<',\s*\"<(?:html|!DOCTYPE)")),
-    ("rate_limit", re.compile(r"(?i)rate limit exceeded|429 Too Many Requests|secondary rate limit")),
+    # Gradle's "Received status code 429 from server", Composer's "... (HTTP/2 429 )" (#472).
+    ("rate_limit", re.compile(r"(?i)rate limit exceeded|429 Too Many Requests|secondary rate limit|"
+                              r"\bstatus code 429\b|\bHTTP/[\d.]+ 429\b")),
     ("runner", re.compile(r"(?i)runner has received a shutdown signal|lost communication with the server|"
                           r"was not acquired by runner|"
-                          r"no space left on device|hosted runner encountered an error")),
+                          r"no space left on device|hosted runner encountered an error|"
+                          # Autoconf's sanity check: the runner's clock is behind the checkout's files (#472).
+                          r"newly created file is older than distributed files|Check your system clock")),
     ("auth", re.compile(r"(?i)bad credentials|401 Unauthorized|403 Forbidden|input required and not supplied|"
                         r"permission denied \(publickey\)|resource not accessible by integration")),
     # A workflow that cannot work as written: a re-run fails the same way (#127).
@@ -74,7 +85,10 @@ SIGNALS = [
                               # the package, not the 'code ETARGET' / 'code E404' before it.
                               r"npm (?:ERR!|error) (?:notarget No matching version|404 Not Found - GET|"
                               r"404 .{0,120}is not in (?:this|the npm) registry)|"
-                              r"unable to resolve dependency|no solution found when resolving")),
+                              r"unable to resolve dependency|no solution found when resolving|"
+                              # A gem whose native extension does not build on this job (#472).
+                              r"Gem::Ext::BuildError|An error occurred while installing \S+ \([^)]*\), and "
+                              r"Bundler cannot continue")),
 ]
 
 SIGNALS_BY_KIND = dict(SIGNALS)
@@ -209,10 +223,10 @@ def conftest(lines: list[str]) -> list[dict]:
 REFORMAT = re.compile(r"^(would reformat|Would reformat:) (\S+)$")
 PRETTIER_FILE = re.compile(r"^\[warn\] (\S+)$")
 PRETTIER_END = re.compile(r"^\[warn\] Code style issues found")
-# The checkout on GitHub's runners (Linux, Windows), in a Docker action, and on GitLab's
-# (/builds/group/project).
+# The checkout on GitHub's runners (Linux, Windows), in a Docker action, on GitLab's (/builds/group/project),
+# and in OSS-Fuzz's build container (/src/project, #472).
 CHECKOUT = re.compile(r"^(?:.*?/work/[^/]+/[^/]+/|[A-Za-z]:/a/[^/]+/[^/]+/|/github/workspace/|"
-                      r"/builds/[^/]+/[^/]+/)")
+                      r"/builds/[^/]+/[^/]+/|/src/[^/]+/)")
 SAFE_PATH = re.compile(r"^[\w.@+-][\w./@+-]*$")   # it ends up in a command: nothing else gets through
 FORMAT_COMMANDS = {"black": "black", "ruff-format": "ruff format", "prettier": "prettier --write"}
 
@@ -302,7 +316,7 @@ def step_message(lines: list[str]) -> list[dict]:
             if not said or SETUP_ACTION.match(header[0]) or LINK_STATUS.match(said):
                 continue
             if signalled is None:   # a sign of trouble outside the code explains the action's error
-                signalled = any(pattern.search(line) for line in lines for _, pattern in SIGNALS)
+                signalled = _signalled(lines)
             if not signalled:
                 found.append(_failure("step", "check", message=said))
             continue
@@ -957,6 +971,380 @@ def commitlint(lines: list[str]) -> list[dict]:
     return found
 
 
+# ------------------------------------------------------------------ Java and Kotlin (#472)
+JVM_SOURCE = r"\S+?\.(?:java|kt|kts|scala|groovy)"
+# Maven: javac's "[ERROR] /x/A.java:[324,41] message", its Kotlin plugin's "[ERROR] /x/A.kt: (3, 1) message".
+# javac outside Maven (Gradle): "/x/A.java:12: error: message"; kotlinc: "e: file:///x/A.kt:7:5 message".
+MAVEN_COMPILE = re.compile(r"^\[ERROR\] (" + JVM_SOURCE + r"):\s?(?:\[(\d+),\d+\]|\((\d+), ?\d+\)) (.+?)\s*$")
+JAVAC = re.compile(r"^(\S+?\.java):(\d+): error: (.+?)\s*$")
+KOTLINC = re.compile(r"^e: (?:file://)?(\S+?\.kts?)(?::(\d+):\d+|: \((\d+), \d+\):) (.+?)\s*$")
+COMPILERS = {"java": "javac", "kt": "kotlinc", "kts": "kotlinc", "scala": "scalac", "groovy": "groovyc"}
+
+
+# A library's or a tool's own files: not the checkout's, wherever they are.
+SOURCE_FOREIGN = re.compile(r"(?:^|/)(?:site-packages|dist-packages|node_modules|\.cargo/registry|go/pkg/mod|"
+                            r"vendor/bundle|hostedtoolcache)/")
+
+
+def _source(path: str) -> str:
+    """A source file of the checkout, relative to it; '' for another (a library's, the system's) or an unsafe
+    one."""
+    path = _checkout_path(path)
+    return path if SAFE_PATH.match(path) and not SOURCE_FOREIGN.search(path) else ""
+
+
+def _jvm_error(line: str) -> tuple[str, str, str] | None:
+    """(path, line, message) of a JVM compiler's error line, else None."""
+    if m := MAVEN_COMPILE.match(line):
+        return m.group(1), m.group(2) or m.group(3), m.group(4)
+    if m := JAVAC.match(line):
+        return m.group(1), m.group(2), m.group(3)
+    if m := KOTLINC.match(line):
+        return m.group(1), m.group(2) or m.group(3), m.group(4)
+    return None
+
+
+def jvm_compile(lines: list[str]) -> list[dict]:
+    """The JVM compilers' errors at their place: Maven's, javac's and kotlinc's. Warnings are not."""
+    found = []
+    for line in lines:
+        if (error := _jvm_error(line)) and (file := _source(error[0])):
+            compiler = COMPILERS[file.rsplit(".", 1)[1]]
+            found.append(_failure(compiler, "build", "", file, int(error[1]), error[2]))
+    return found
+
+
+# A frame of a JVM stack: "at app//pkg.Class.method(File.kt:12)"; a Kotlin test's name may have spaces.
+JVM_FRAME = re.compile(r"^\s*at (?:[\w.@-]+/+)?([\w.$]+)\.([^.(][^(]*)"
+                       r"\((\w+\.(?:java|kt|scala|groovy)):(\d+)\)")
+# Gradle's test logging: "Http2Test[jvm] > truncatedDataPaddingIsNotReported()[jvm] FAILED", the class first.
+GRADLE_TEST = re.compile(r"^\s*([\w.$]+(?:\[[\w-]+\])? > .+?) FAILED\s*$")
+TARGET = re.compile(r"\[[A-Za-z][\w-]*\]$")   # a Kotlin multiplatform target after a name: "[jvm]"
+
+
+def _jvm_place(body: list[str], owner: str) -> tuple[str, int]:
+    """The frame of the test's own class (its simple name), as 'pkg/path/File.kt' and its line."""
+    for line in body:
+        if (m := JVM_FRAME.match(line)) and m.group(1).rsplit(".", 1)[-1].split("$")[0] == owner:
+            path = "/".join(m.group(1).split(".")[:-1] + [m.group(3)])
+            if SAFE_PATH.match(path):
+                return path, int(m.group(4))
+    return "", 0
+
+
+def _indented_body(lines: list[str], i: int, limit: int = 80) -> list[str]:
+    """The indented lines after line i: a test's message and stack."""
+    body = []
+    for line in lines[i + 1:i + 1 + limit]:
+        if not line.strip() or not line[:1].isspace():
+            break
+        body.append(line)
+    return body
+
+
+def gradle_tests(lines: list[str]) -> list[dict]:
+    """Gradle's failed tests ('Class > test FAILED'): the exception under each, the frame of its class."""
+    found = []
+    for i, line in enumerate(lines):
+        if not (m := GRADLE_TEST.match(line)):
+            continue
+        names = [TARGET.sub("", part.strip()) for part in m.group(1).split(" > ")]
+        owner = names[0].rsplit(".", 1)[-1]
+        body = _indented_body(lines, i)
+        file, number = _jvm_place(body, owner)
+        message = body[0].strip() if body else ""
+        found.append(_failure("junit", "tests", " > ".join([owner, *names[1:]]), file, number, message))
+    return found
+
+
+# Maven Surefire: "[ERROR] pkg.FooTest.testBar -- Time elapsed: 0.01 s <<< FAILURE!" (3.x) or
+# "[ERROR] testBar(pkg.FooTest)  Time elapsed: 0.01 sec  <<< ERROR!" (2.x), then the exception and its stack;
+# its summary: "[ERROR]   FooTest.testBar:42 message" under "[ERROR] Failures:" or "[ERROR] Errors:".
+SUREFIRE_CASE = re.compile(r"^\[ERROR\] (?:([\w.$]+)\.(\w+)|(\w+)\(([\w.$]+)\))(?:\[[^\]]*\])?\s+(?:--\s+)?"
+                           r"Time elapsed:.*<<< (?:FAILURE|ERROR)!\s*$")
+SUREFIRE_HEAD = re.compile(r"^\[ERROR\] (?:Failures|Errors):\s*$")
+SUREFIRE_ROW = re.compile(r"^\[ERROR\]\s{2,}([\w$]+)(?:>[\w$]+)*\.(\w+)(?:\[[^\]]*\])?:(\d+)\s*(.*?)\s*$")
+
+
+def surefire(lines: list[str]) -> list[dict]:
+    """Surefire's failed tests at the frame of their class; from its summary when the log has no case."""
+    found: dict[str, dict] = {}
+    for i, line in enumerate(lines):
+        if not (m := SUREFIRE_CASE.match(line)):
+            continue
+        owner, method = (m.group(1), m.group(2)) if m.group(1) else (m.group(4), m.group(3))
+        simple = owner.rsplit(".", 1)[-1]
+        body = []
+        for x in lines[i + 1:i + 80]:
+            if not x.strip() or x.startswith("["):
+                break
+            body.append(x)
+        file, number = _jvm_place(body, simple)
+        test = f"{simple}.{method}"
+        message = body[0].strip() if body else ""
+        found.setdefault(test, _failure("surefire", "tests", test, file, number, message))
+    in_summary = False
+    for line in lines:
+        if SUREFIRE_HEAD.match(line):
+            in_summary = True
+        elif in_summary and (m := SUREFIRE_ROW.match(line)):
+            test = f"{m.group(1)}.{m.group(2)}"
+            if test not in found:
+                found[test] = _failure("surefire", "tests", test, line=int(m.group(3)), message=m.group(4))
+        else:
+            in_summary = False
+    return list(found.values())
+
+
+# A unified diff's hunk: "@@ -436,7 +436,7 @@"; the first line it changes is after its context lines.
+HUNK = re.compile(r"^@@ -\d+(?:,\d+)? \+(\d+)(?:,\d+)? @@")
+
+
+def _first_change(start: int, body: list[str]) -> int:
+    """The new file's line of a hunk's first change: its start plus the context lines before the change."""
+    for offset, line in enumerate(body):
+        if line[:1] in ("+", "-") or HUNK.match(line) or DIFF_FILE.match(line):
+            return start + offset if line[:1] in ("+", "-") else start
+    return start
+
+
+SPOTLESS_TASK = re.compile(r"^> Task (:\S*spotless\w*) FAILED\s*$")
+SPOTLESS_FILES = re.compile(r"The following files had format violations:\s*$")
+SPOTLESS_FILE = re.compile(r"^\s+([\w.@+-][\w./@+-]*\.\w+)\s*$")
+
+
+def spotless(lines: list[str]) -> list[dict]:
+    """The files spotless would reformat, each at the first line its diff changes (spotless prints the
+    diff's spaces as '·')."""
+    found = []
+    task = next((m.group(1) for line in lines if (m := SPOTLESS_TASK.match(line))), "spotless")
+    for i, line in enumerate(lines):
+        if not SPOTLESS_FILES.search(line):
+            continue
+        file = ""
+        for j in range(i + 1, min(len(lines), i + 400)):
+            bare = lines[j].strip()
+            if m := SPOTLESS_FILE.match(lines[j]):
+                file = m.group(1)
+                found.append(_failure("spotless", "lint", task, file, message="format violations"))
+            elif (h := HUNK.match(bare)) and file and not found[-1]["line"]:
+                body = [x.strip().replace("·", " ") for x in lines[j + 1:j + 40]]
+                found[-1]["line"] = _first_change(int(h.group(1)), body)
+            elif bare and not bare.startswith(("@@", "+", "-", "·")):
+                break   # the end of the list: "Run './gradlew spotlessApply' to fix these violations."
+    return found
+
+
+GRADLE_TASK = re.compile(r"^> Task (:\S+) FAILED\s*$")
+
+
+def gradle_tasks(lines: list[str]) -> list[dict]:
+    """Gradle's failed tasks ('> Task :app:apiCheck FAILED'), for a log where nothing names more."""
+    return [_failure("gradle", "build", m.group(1), message=line.strip())
+            for line in lines if (m := GRADLE_TASK.match(line))]
+
+
+# ------------------------------------------------------------------ Ruby (#472)
+# minitest: "  1) Failure:", then "Class#test_name [test/x_test.rb:51]:" and the message; "  2) Error:", then
+# "Class#test_name:", the exception and its backtrace.
+MINITEST_FAILURE = re.compile(r"^([A-Z][\w:]*#.+?) \[(\S+?\.rb):(\d+)\]:\s*$")
+MINITEST_ERROR = re.compile(r"^\s*\d+\) Error:\s*$")
+MINITEST_TEST = re.compile(r"^([A-Z][\w:]*#.+?):\s*$")
+RUBY_FRAME = re.compile(r"^\s*(\S+?\.rb):(\d+):in ")
+RUBY_FOREIGN = re.compile(r"(?:^|/)(?:vendor/bundle|gems|ruby/\d[\w.+]*)/|^/(?:usr|opt)/")
+RUBY_TEST_FILE = re.compile(r"(?:^|/)(?:test_\w*|\w*_(?:test|spec))\.rb$")
+
+
+def _ruby_place(body: list[str]) -> tuple[str, int]:
+    """The backtrace's first frame in a test file of the checkout, else its first frame in the checkout."""
+    mine = []
+    for line in body:
+        if (m := RUBY_FRAME.match(line)) and not RUBY_FOREIGN.search(m.group(1)) \
+                and (file := _source(m.group(1))):
+            mine.append((file, int(m.group(2))))
+    return next((p for p in mine if RUBY_TEST_FILE.search(p[0])), mine[0] if mine else ("", 0))
+
+
+def _minitest_error(lines: list[str], i: int) -> dict | None:
+    """The error whose '  2) Error:' header is at line i: its test, exception, and place in the tests."""
+    if i + 1 >= len(lines) or not (m := MINITEST_TEST.match(lines[i + 1].strip())):
+        return None
+    body = []
+    for x in lines[i + 2:i + 80]:
+        if not x.strip() or MINITEST_ERROR.match(x) or MINITEST_FAILURE.match(x.strip()):
+            break
+        body.append(x)
+    file, number = _ruby_place(body)
+    return _failure("minitest", "tests", m.group(1), file, number, body[0].strip() if body else "")
+
+
+def minitest(lines: list[str]) -> list[dict]:
+    """minitest's failures at the place it names, and its errors at their backtrace's frame in the tests."""
+    found = []
+    for i, line in enumerate(lines):
+        if m := MINITEST_FAILURE.match(line.strip()):
+            file = _source(m.group(2))
+            message = next((x.strip() for x in lines[i + 1:i + 4] if x.strip()), "")
+            found.append(_failure("minitest", "tests", m.group(1), file, int(m.group(3)) if file else 0,
+                                  message))
+        elif MINITEST_ERROR.match(line) and (error := _minitest_error(lines, i)):
+            found.append(error)
+    return found
+
+
+# ------------------------------------------------------------------ PHP (#472)
+PHP_ERROR = re.compile(r"^(?:PHP )?(?:Parse|Fatal) error:\s+(.+?) in (\S+?\.php)(?: on line |:)(\d+)\s*$")
+PHP_LINT = re.compile(r"^Errors parsing (\S+?\.php)\s*$")   # php -l
+
+
+def php_errors(lines: list[str]) -> list[dict]:
+    """PHP's parse and fatal errors at their place, and the files `php -l` could not parse."""
+    found: dict[str, dict] = {}
+    for line in lines:
+        if (m := PHP_ERROR.match(line.strip())) and (file := _source(m.group(2))):
+            found.setdefault(f"{file}:{m.group(3)}", _failure("php", "build", "", file, int(m.group(3)),
+                                                               m.group(1)))
+        elif (m := PHP_LINT.match(line.strip())) and (file := _source(m.group(1))):
+            if not any(f["file"] == file for f in found.values()):
+                found[file] = _failure("php", "build", "", file, message=line.strip())
+    return list(found.values())
+
+
+# PHPUnit: "There were 2 failures:", then "1) Ns\Class::method", its message and its stack ("/x/a.php:103");
+# "--" between sections. A section whose header the log lost is read as failures, unless a "--" came first.
+PHPUNIT_HEAD = re.compile(r"^There (?:was|were) \d+ (\w+)")
+PHPUNIT_ENTRY = re.compile(r"^\d+\) ([A-Za-z_\\][\w\\]*)::(\w+)")
+PHPUNIT_PLACE = re.compile(r"^(\S+?\.php):(\d+)\s*$")
+PHPUNIT_END = re.compile(r"^(?:--$|FAILURES!|ERRORS!|OK \(|Tests: \d+)")
+
+
+def _phpunit_entry(lines: list[str], i: int, owner: str, method: str) -> dict:
+    """The test at line i: its message, and the frame of its stack in its own file."""
+    body = []
+    for x in lines[i + 1:i + 200]:
+        bare = x.strip()
+        if PHPUNIT_ENTRY.match(bare) or PHPUNIT_END.match(bare) or PHPUNIT_HEAD.match(bare):
+            break
+        body.append(bare)
+    own = owner.rsplit("\\", 1)[-1] + ".php"
+    places = [(file, int(m.group(2))) for x in body
+              if (m := PHPUNIT_PLACE.match(x)) and (file := _source(m.group(1)))]
+    file, number = next((p for p in places if p[0].rsplit("/", 1)[-1] == own), ("", 0))
+    return _failure("phpunit", "tests", f"{owner}::{method}", file, number, next((x for x in body if x), ""))
+
+
+def phpunit(lines: list[str]) -> list[dict]:
+    """PHPUnit's failures and errors (not its skipped, risky or incomplete tests), at the stack's frame in
+    the test's own file."""
+    found = []
+    section = "failures"
+    for i, line in enumerate(lines):
+        bare = line.strip()
+        if m := PHPUNIT_HEAD.match(bare):
+            section = m.group(1)
+        elif bare == "--":
+            section = ""
+        elif (m := PHPUNIT_ENTRY.match(bare)) and section in ("failure", "failures", "error", "errors"):
+            found.append(_phpunit_entry(lines, i, m.group(1), m.group(2)))
+    return found
+
+
+# PHPStan's table: "  Line   src/A.php" between rules, then a row per error: "  181    message".
+PHPSTAN_FOUND = re.compile(r"\[ERROR\] Found \d+ errors?")
+PHPSTAN_FILE = re.compile(r"^\s*Line\s{2,}(\S+?\.php)\s*$")
+PHPSTAN_RULE = re.compile(r"^\s*-{3,}\s+-{3,}\s*$")
+PHPSTAN_ROW = re.compile(r"^\s*(\d+)\s{2,}(\S.*?)\s*$")
+
+
+def phpstan(lines: list[str]) -> list[dict]:
+    """PHPStan's errors per file and line; a file whose rows the log lost, without a line, with the
+    GitHub annotation before it as its message."""
+    if not any(PHPSTAN_FOUND.search(line) for line in lines):
+        return []
+    found = []
+    for i, line in enumerate(lines):
+        if not (m := PHPSTAN_FILE.match(line)) or not (file := _source(m.group(1))):
+            continue
+        rows, rules = [], 0
+        for x in lines[i + 1:i + 400]:
+            if PHPSTAN_RULE.match(x):
+                rules += 1
+                if rules == 2:
+                    break
+            elif (r := PHPSTAN_ROW.match(x)) and rules == 1:
+                rows.append(_failure("phpstan", "lint", "", file, int(r.group(1)), r.group(2)))
+            elif PHPSTAN_FILE.match(x):
+                break
+        annotation = lines[i - 2] if i >= 2 else ""   # the GitHub annotation above the table's top rule
+        said = annotation.removeprefix("##[error]").strip() if annotation.startswith("##[error]") else ""
+        found += rows or [_failure("phpstan", "lint", "", file, message=said or "PHPStan error")]
+    return found
+
+
+# ------------------------------------------------------------------ C and C++ (#472)
+C_SOURCE = r"\S+?\.(?:c|cc|cpp|cxx|c\+\+|h|hh|hpp|hxx|m|mm|inl|ipp|tcc)"
+# gcc and clang: "file.c:L:C: error: message" (a warning made an error ends in "[-Werror=name]").
+CC_ERROR = re.compile(r"^(" + C_SOURCE + r"):(\d+):(?:\d+:)? (?:fatal )?error: (.+?)\s*$")
+WERROR = re.compile(r"\s*\[-Werror=([\w+=-]+)\]$")
+# MSVC: "file.cc(12,5): error C2065: message [project.vcxproj]".
+MSVC_ERROR = re.compile(r"^(" + C_SOURCE + r")\((\d+)(?:,\d+)?\): (?:fatal )?error (C\d+): (.+?)"
+                        r"(?: \[[^\]]+\])?\s*$")
+
+
+def c_compiler(lines: list[str]) -> list[dict]:
+    """gcc's, clang's and MSVC's errors in the checkout's files (not a system header's, nor a dependency's
+    build that a tool prints behind its own prefix)."""
+    found = []
+    for line in lines:
+        bare = line.strip().replace("\\", "/")
+        if m := CC_ERROR.match(bare):
+            flag = WERROR.search(m.group(3))
+            framework, test, message = "cc", f"-Werror={flag.group(1)}" if flag else "", m.group(3)
+        elif m := MSVC_ERROR.match(bare):
+            framework, test, message = "msvc", m.group(3), m.group(4)
+        else:
+            continue
+        if file := _source(m.group(1)):
+            found.append(_failure(framework, "build", test, file, int(m.group(2)), message))
+    return found
+
+
+CONFIGURE = re.compile(r"^configure: error: (.+?)\s*$")
+
+
+def configure(lines: list[str]) -> list[dict]:
+    """configure's error, unless a sign of trouble outside the code explains it (a runner's clock)."""
+    return [_failure("configure", "build", "configure", message=m.group(1)) for line in lines
+            if (m := CONFIGURE.match(line.strip())) and not any(p.search(line) for _, p in SIGNALS)]
+
+
+def git_diff(lines: list[str]) -> list[dict]:
+    """The files of a `git diff` a GitLab job printed before it failed (its script ran a formatter or a
+    generator, then `git diff --exit-code`), each at the first line its first hunk changes. For a log where
+    nothing names more. Not in a GitHub log: there the step's script is in the log, and generated() reads a
+    diff only when the script checks it (#174)."""
+    if any(STEP_START.match(line) for line in lines):
+        return []
+    found = []
+    for i, line in enumerate(lines):
+        if not (m := DIFF_FILE.match(line)) or not SAFE_PATH.match(m.group(1)):
+            continue
+        for j in range(i + 1, min(len(lines), i + 8)):
+            if DIFF_FILE.match(lines[j]):
+                break
+            if h := HUNK.match(lines[j]):   # a diff with a change, not a header alone
+                found.append(_failure("git-diff", "generated", "", m.group(1),
+                                      _first_change(int(h.group(1)), lines[j + 1:j + 40]),
+                                      "the job's checkout differs from the commit after its script ran"))
+                break
+    return found
+
+
+def _signalled(lines: list[str]) -> bool:
+    """A sign of trouble outside the code is in the log: it explains a failure nothing else names."""
+    return any(pattern.search(line) for line in lines for _, pattern in SIGNALS)
+
+
 # A test runner's own time limit for one test (#253): node:test, jest, pytest-timeout.
 TEST_TIMEOUT = re.compile(r"test timed out after \d|Exceeded timeout of \d|^(?:Failed: )?Timeout >\s?\d")
 
@@ -1089,12 +1477,24 @@ def failures(lines: list[str]) -> list[dict]:
     found += rust(lines)
     found += esbuild(lines)
     found += commitlint(lines)
+    found += jvm_compile(lines)
+    found += gradle_tests(lines)
+    found += surefire(lines)
+    found += spotless(lines)
+    found += minitest(lines)
+    found += php_errors(lines)
+    found += phpunit(lines)
+    found += phpstan(lines)
+    found += c_compiler(lines)
+    found += configure(lines)
     if not any(f["framework"] == "go" for f in found):   # a panic in a test is that test's failure
         found += go_panic(lines)
     for block in junit_blocks(lines):
         found += junit_xml(block)
     if not found:   # nothing a tool reports: the step's own words, when its script printed them
         found += step_message(lines)
+    if not found and not _signalled(lines):   # what failed, when nothing outside the code explains it
+        found += gradle_tasks(lines) or git_diff(lines)
     if not found and (crashed := crash(lines)):
         found.append(crashed)  # the tests stopped with the process; nothing else names the failure
     seen, unique = set(), []

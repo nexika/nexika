@@ -56,7 +56,7 @@ and catch regressions. They are not proof of how Nexika does on other people's w
 | Result | Why it is internal |
 |---|---|
 | haris stops all 799 harmful commands at its standard setting and asks about 9 of 545 ordinary ones ([haris](#haris-harmful-commands-stopped-and-false-alarms)). | We wrote and labelled the cases, under haris's own policy, many while fixing haris. |
-| tabib names the right kind of failure for 167 of the 170 CI runs it was built and tested on, but for only 12 of 50 runs from six projects it had never seen; the draft pass line is 90%. Fixed against those 50 (#463), it gets 48 of them right, but only 1 of 49 runs from a second set of seven new projects (Java, Kotlin, Ruby, PHP, C) ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the 170 runs, and since #463 on #448's 50 as well. We labelled every run by hand. |
+| tabib names the right kind of failure for 167 of the 170 CI runs it was built and tested on, but for only 12 of 50 runs from six projects it had never seen; the draft pass line is 90%. Fixed against those 50 (#463), it gets 48 of them right, but only 1 of 49 runs from a second set of seven new projects (Java, Kotlin, Ruby, PHP, C); fixed against those too (#472), 34 of 49 ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the 170 runs, since #463 on #448's 50 and since #472 on #465's 49 as well. We labelled every run by hand. |
 | After a restart told only "carry on with the plan", Claude finished the open work in 3 of 3 runs with hafiz and 0 of 3 without ([hafiz](#hafiz-continuing-after-a-break)). | Our own tasks, and 3 runs per arm. |
 | Blind judges preferred lawha's page to Anthropic's frontend-design skill 6 times out of 6 ([lawha](#lawha-design-to-code-and-brief-to-page)). | The judges were Claude models using lawha's own judge instructions. |
 | Of the doc sections siyaq loads for 100 prompts, 28% help with the prompt (22% on 40 held-out prompts); the draft pass line is 70%, so prompt matching is now opt-in ([siyaq](#siyaq-the-right-docs-for-a-prompt)). | Nexika's own docs, and prompts we wrote and labelled. |
@@ -278,7 +278,7 @@ Relaxed stops fewer harmful commands by design: 742 of 799 (92.9%) on 28 Oct. A 
 a code bug, a flaky test, the infrastructure and a dependency. It also checks that tabib names the
 right failing test, file and line.
 
-**How.** 220 real failed CI runs from twelve public projects on GitHub and GitLab, each labelled by hand. tabib's own triage
+**How.** 269 real failed CI runs from nineteen public projects on GitHub and GitLab, each labelled by hand. tabib's own triage
 runs on a stored, redacted copy of each log. No model is called, and it runs offline in seconds. CI
 fails if a run tabib got right before is now wrong.
 
@@ -322,11 +322,21 @@ minitest, PHPUnit or PHPStan, or C builds, and misses infrastructure failures su
 wrong clock. The fixes in #463 fit the projects they were made on and do not carry over to new ecosystems.
 AutoMapper's 8 runs were left out for its license before tabib ran, so the set is one short of 50.
 
+**After #472.** tabib was then fixed against these 49 runs, with readers for Maven and javac, Gradle, Surefire,
+kotlinc, spotless, minitest, PHP's errors, PHPUnit, PHPStan, gcc, clang and MSVC, configure and a printed
+`git diff`, and with HTTP 429, a runner's clock, GitLab's time limit and a cut-off clone as infrastructure: 34
+of 49 kinds right (69.4%), the right failures for 21 of 34, and no change on the other 220 runs. Four costly
+mistakes remain, all on judgement labels: one test failing on one JDK that the labels call flaky from other
+runs (3 okhttp runs) and a Windows ASan crash (graphviz). **The 49 runs are no longer unseen**: the 2.0%
+before the fix is the honest estimate for a new ecosystem, until a third set is collected
+([details](tabib/README.md)).
+
 **Limits.**
 - tabib was fixed against the 150 trial runs, so 98.7% there shows how well it fits logs it has seen.
 - The 20 held-out runs were the honest estimate for a new project. Since then, tabib was fixed against
   express's 8 runs, so only click's 12 are still held out. The 50 unseen runs were the honest estimate until
-  #463 fixed tabib against them; a fresh set of projects is needed for the next one.
+  #463 fixed tabib against them, and the second set's 49 until #472; a fresh set of projects is needed for
+  the next one.
 - Several runs share one cause (17 flask runs fail on the same deprecation), so the per-project table
   matters more than the total.
 - The model step of `/tabib:diagnose` is not measured: it needs a model and the project's code.
@@ -446,7 +456,8 @@ need a note. It runs offline in under a second. CI fails if a release or PR judg
 | ≥ 80% of triage labels accepted unchanged | no record of triage proposals exists | not measured |
 
 The 12 pairs labelled `no-changelog` changed only docs. amin keeps no record of what triage proposed, and no
-triage run was found in 157 session transcripts, so the triage half cannot be measured yet.
+triage run was found in 157 session transcripts, so the triage half cannot be measured. On 29 Dec 2026 the
+maintainer chose not to add such a record, so it stays unmeasured.
 
 **Limits.**
 - amin judged its own work: `amin prepare` chose these versions and CI checked every PR's note, so the result
@@ -456,8 +467,10 @@ triage run was found in 157 session transcripts, so the triage half cannot be me
 
 ## Not measured yet
 
-- **prof, bayan, mizan and amin** have no benchmark. Their criteria are drafted in #391; prof's test
-  with real learners is #398.
+- **prof and bayan** have no benchmark yet. Their criteria are drafted in #391; prof's test with real
+  learners is #398, and bayan's blind reader test is #461.
+- **amin's triage** is not measured: amin keeps no record of what triage proposes, and on 29 Dec 2026 the
+  maintainer chose not to add one.
 - **barq** was measured only as part of an arm of the agent benchmark (pilot 2), where it did not move
   the solve rate beyond noise. Whether its savings keep the outcome is not measured (#452).
 - **manar** measures sites with `/manar:visibility`, but there are no results on real sites over time
