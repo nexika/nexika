@@ -17,26 +17,78 @@ python3 benchmarks/mizan/bench.py --save-baseline  # after collecting again, or 
 
 It runs offline in about a second: nothing is fetched, no command runs and no model is called (0 tokens).
 
-## Results (29 Dec 2026, mizan 0.4.1)
+## Results (29 Dec 2026: mizan 0.4.1, and after #471)
 
 | Draft pass line | Result | |
 |---|---|---|
 | A failed CI run shows within 2 minutes | 24 of 24 real failed runs; median 50 s, max 71 s after the run ended | met, on replayed sessions (see below) |
-| A context warning before auto-compact | 0 of 9 auto-compactions | **not met** |
+| A context warning before auto-compact at the size limit | mizan 0.4.1: 0 of 3. After #471: **3 of 3**, 10 to 38 minutes before | met after #471, **as fit, not proof** (see below) |
 
-**Context: mizan never warned.** In all 9 auto-compactions the band read `Context fresh` (21% to 37%) at the last
-reply before it. mizan's levels are a share of the context window, which Claude Code reports as 1,000,000 tokens
-for these sessions. Claude Code compacted far below that, in two ways:
+**Context: mizan 0.4.1 never warned.** In all 9 auto-compactions the band read `Context fresh` (21% to 37%) at the
+last reply before it. mizan's levels were a share of the context window, which Claude Code reports as 1,000,000
+tokens for these sessions. Claude Code compacted far below that, in two ways:
 
 - **At a size limit (3 of 9):** a reply a few seconds before, at 365,000 to 368,000 tokens (about 37% of the
-  window). mizan turns mid at 40% and full at 75%, so it never got there.
+  window). mizan turned mid at 40% and full at 75%, so it never got there.
 - **After a long pause (6 of 9):** about 55 minutes after the last reply, with nobody working, at 211,000 to 256,000
   tokens (21% to 26%).
 
-No session that never compacted went above 30% (22 sessions), so today's thresholds also gave no false alarm.
-The report tries other thresholds on the same sessions (tuned on what they are scored on, so only a hint):
-`context_mid` 20% and `context_full` 30% warn before all 9, the red "full" before the 3 at the limit, and in 1 of
-the 22 sessions that never compacted.
+**After #471** the level is a share of the way to the point where Claude Code auto-compacts (`compaction.py`,
+the rule below), with mid at 85% and full at 90% of the way:
+
+| | mizan 0.4.1 | After #471 |
+|---|---|---|
+| Warned (mid or full) before a compaction at the size limit | 0 of 3 | 3 of 3: 38, 29 and 10 minutes before |
+| Full (red, the `/clear` offer) before it | 0 of 3 | 3 of 3: 34, 21 and 7 minutes before |
+| After an hour away: warned | 0 of 6 | 0 of 6 (not counted, see below) |
+| After an hour away: `/mizan` named idle compaction at the last reply | – | 6 of 6 |
+| Sessions that never compacted but warned | 0 of 22 | 0 of 22 (highest: 80% of the way) |
+
+**This is fit, not proof.** The rule and its thresholds were chosen after looking at these 9 compactions. The
+point itself comes from Claude Code's documentation, not from this data, and the data agrees with it (365,000 to
+368,000 tokens against a documented "about 367K"). But mid at 85% was picked so that the one quiet session that
+went to 295,000 tokens (80% of the way) does not warn: with mid at 80%, it would (the report's table of other
+thresholds). A fresh check needs sessions recorded after this change, collected with the same rule (`collect.py
+context --since <the day it ships>`), and scored without moving the thresholds.
+
+**Idle compaction is reported apart.** Claude Code compacts a conversation of 200,000 tokens or more about an hour
+after its last request, before its one-hour prompt cache expires. The person has stepped away, so a warning in the
+band would reach nobody, and the compaction costs them nothing they were about to use: the next message sends a
+summary instead of the whole conversation. These 6 are counted apart and not as misses. Instead, once the context
+passes the idle size, `/mizan` says that stepping away for an hour will compact it.
+
+### Claude Code's rule
+
+Documented (code.claude.com docs, read 29 Dec 2026; Claude Code 2.1.358 here):
+
+- On current models with a native 1M window, the default `auto` auto-compact window "is 400K, so your session
+  compacts near 400K tokens", and "On `auto` at 400K, compaction runs at about 367K tokens". After `/autocompact
+  1M`, "compaction runs at about 967K tokens". Models without a 1M window compact at their context limit (the
+  200K boundary). ([model-config](https://code.claude.com/docs/en/model-config#default-auto-compact-thresholds))
+- `CLAUDE_CODE_AUTO_COMPACT_WINDOW` sets the window (100,000 or more) and beats `--autocompact` and the
+  `autoCompactWindow` setting; `/autocompact` saves a size per model in `modelSettings`;
+  `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE` compacts earlier within the window and, on native 1M models, "makes the default
+  window 1M"; `DISABLE_AUTO_COMPACT` or `autoCompactEnabled: false` turn it off.
+  ([env-vars](https://code.claude.com/docs/en/env-vars), [settings-reference](https://code.claude.com/docs/en/settings-reference))
+- Idle compaction (`idleCompaction`, on by default) needs the one-hour prompt cache TTL, a context of at least
+  200,000 tokens (`CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS`, never below 100,000) and "about an hour" since the last
+  request. Claude Code's changelog: "a 200K+ token conversation left idle for about 54 minutes is compacted before
+  its one-hour prompt cache expires". ([settings-reference](https://code.claude.com/docs/en/settings-reference#idlecompaction),
+  [CHANGELOG](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md))
+- The status line's `used_percentage` is, since v2.1.336, "`total_input_tokens` as a percentage of your
+  auto-compact window" in a local session. ([statusline](https://code.claude.com/docs/en/statusline))
+
+Inferred, not documented:
+
+- The point sits 33,000 tokens under the window (400K → about 367K and 1M → about 967K), and mizan assumes the same
+  gap for every window (200K → about 167K).
+- Every session here ran on `auto` at 400K: their 3 compactions at the limit came at 365,000 to 368,000 tokens, and
+  the 6 after a pause at 211,000 to 256,000 tokens 54 to 55 minutes after the last reply, which is what the docs
+  describe. Transcripts do not record the auto-compact window.
+- The mod gives mizan a share of the whole window (mizan's status files hold 28% for 283,606 tokens of 1M), so mizan
+  works the point out itself there; it can't see the model, so a size saved per model counts only when every saved
+  size agrees. Docs name cases that compact later than 400K on `auto` (a system prompt over 180K, a session resumed
+  past 400K); mizan does not know about them and would warn early.
 
 **CI: within 2 minutes, on replayed sessions.** No real session had a CI failure on its branch while it was open
 (counts below), so each of this repo's 24 failed runs since 1 Oct is replayed with a session opened on its branch
@@ -55,8 +107,10 @@ closes and mizan reads the run list instead.
 
 `cases/context.json` holds one timeline per session: seconds since the session started, the context tokens of each
 reply (input plus cache read plus cache written, as the request held them), and each compaction with its trigger
-and size. mizan's own level function, `snapshot.context_level`, reads each reply's share of the window with mizan's
-default settings (a temporary `MIZAN_HOME`). A warning is the band turning mid (yellow) or full (red, when mizan
+and size. mizan's own context function, `snapshot.context_view`, reads each reply as a share of the way to
+auto-compact with mizan's default settings (a temporary `MIZAN_HOME`), no environment and no Claude Code settings:
+the defaults these sessions ran with. "mizan 0.4.1" replays the old rule, a share of the window with mid at 40%
+and full at 75%. A warning is the band turning mid (yellow) or full (red, when mizan
 saves the handoff and offers `/clear`). "How early" is from the first reply that turned it, since the compaction
 before, to the compaction.
 
@@ -128,6 +182,6 @@ python3 benchmarks/mizan/bench.py --save-baseline
   branch. It measures mizan's polling and parsing on real run timelines, not whether the person looked.
 - 24 runs from one repo whose CI takes 2 to 20 minutes. A slower or faster CI changes what "started elsewhere"
   costs, since it decides whether a run starts and ends between two slow polls.
-- 9 compactions from 5 sessions of one person, on one model and one window. Claude Code decides when to compact,
-  and that may change with its version.
+- 9 compactions from 5 sessions of one person, on one model and one window; only 3 at the size limit. Claude Code
+  decides when to compact, and that may change with its version (the `auto` window is tuned per model).
 - The status line fallback is not replayed: it updates only when Claude Code redraws it, not every 15 seconds.

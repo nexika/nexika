@@ -25,13 +25,28 @@ In Arabic (`"lang": "ar"`, or an Arabic system locale):
 | **CI** | the branch's checks: passed, failed with the job's name, or running with how long so far and about how long is left (`CI running 3m · ~4m left`, from its recent runs) (checked every 90 s, 45 s while running, four times less often after 10 minutes with nothing new); with tabib, the kind of failure (`tabib: only py3.10`, `tabib: flaky?`) and a **Why?** button |
 | **Pages** | with lawha, its latest check of the project's pages at this commit: `lawha ✓ 6 widths`, or `lawha: 3 to fix` with a **Fix** button |
 | **RAM, Disk** | in use, yellow from 85 %, red from 95 % with a notice |
-| **Context** | fresh under 40 %, mid 40-75 %, full above 75 % (`context_mid` and `context_full` move them) |
+| **Context** | how far the conversation is on its way to Claude Code's auto-compact: fresh under 85 %, mid 85-90 %, full above 90 % (`context_mid` and `context_full` move them; see below) |
 | **Cost** | this session in dollars; with a daily budget set, today's total across sessions |
 | **Agent** | the running agent and its task, `+n more` when several run |
 | **Task** | where Claude stands in its task list, like `3/7: Writing tests`; without one, its agents are the list (started since your last message, done when they finish) |
 | **haris** | its profile, or `haris watching` in watch mode |
 
 `/mizan` opens the details in a pane; `/mizan proof` opens itqan's proof.
+
+## How far to auto-compact
+
+Claude Code compacts a conversation long before its window is full: on a 1M-token window, by default near
+400K, at about 367,000 tokens. So mizan's percentage is a share of the way to that point, not of the window.
+It finds the point from, in order: the share Claude Code's status line reports (it counts against the
+auto-compact window since Claude Code 2.1.336), `CLAUDE_CODE_AUTO_COMPACT_WINDOW` (also from a settings
+file's `env` block), an `autoCompactWindow` in Claude Code's settings (also per model, as `/autocompact` saves
+it), and Claude Code's default (400K for a 1M window, else the model's window). It then sits about 33,000 tokens under that window, and earlier with
+`CLAUDE_AUTOCOMPACT_PCT_OVERRIDE`. With auto-compact off (`DISABLE_AUTO_COMPACT`, `autoCompactEnabled:
+false`) it is a share of the window again. `/mizan` shows the point and where it came from.
+
+Claude Code also compacts a conversation of 200,000 tokens or more (`CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS`)
+about an hour after its last reply, before its prompt cache expires (`idleCompaction`). Nobody is there to
+read a warning then, so mizan only says so in `/mizan` once the context has passed that size.
 
 ## When the context fills
 
@@ -92,12 +107,13 @@ With it, the Stop hook refreshes the handoff at mid and, at full, saves it and t
 `~/.claude/nexika/mizan/config.json` (yours to edit; haris keeps Claude out of it):
 
 ```json
-{ "lang": "auto", "daily_budget_usd": 0, "network": true, "context_mid": 40, "context_full": 75 }
+{ "lang": "auto", "daily_budget_usd": 0, "network": true, "context_mid": 85, "context_full": 90 }
 ```
 
 - `lang`: `auto` (Arabic for an Arabic locale), `en` or `ar`. `MIZAN_LANG` overrides it.
 - `daily_budget_usd`: off at `0`; set, the cost turns yellow at 80 % and red at 100 % of it.
-- `context_mid`, `context_full`: where the context turns mid and full (the handoff and the `/clear` offer follow them).
+- `context_mid`, `context_full`: where the context turns mid and full, as a share of the way to auto-compact
+  (the handoff and the `/clear` offer follow them). Up to mizan 0.4.1 they were a share of the window (40 and 75).
 - `network`: `false` stops the gh and glab reads (`MIZAN_OFFLINE=1` too).
 
 ## The Nexika family

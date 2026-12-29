@@ -35,23 +35,32 @@ def _session(points, compactions, window=1_000_000):
 
 
 def test_a_warning_before_auto_compact_counts_with_how_early_it_came():
-    # 30 % at 100 s, 45 % (mid) at 200 s, 80 % (full) at 300 s, auto-compact at 400 s
-    session = _session([[100, 300_000], [200, 450_000], [300, 800_000]], [(400, 800_000)])
+    # #471: a share of the way to auto-compact, near 367K on a 1M window. 82 % at 100 s (fresh),
+    # 87 % (mid) at 200 s, 93 % (full) at 300 s, auto-compact at 400 s
+    session = _session([[100, 300_000], [200, 320_000], [300, 340_000]], [(400, 368_000)])
     [found] = bench.replay_context(session)["compactions"]
     assert found["warned"] and found["full"]
     assert found["lead_s"] == 200 and found["full_lead_s"] == 100
-    assert found["level"] == "full" and found["percent"] == 80
+    assert found["level"] == "full" and found["percent"] == 93
 
 
 def test_no_warning_when_auto_compact_comes_while_the_context_reads_fresh():
     session = _session([[100, 100_000], [200, 230_000]], [(250, 232_000)])
     [found] = bench.replay_context(session)["compactions"]
     assert not found["warned"] and found["lead_s"] is None and found["level"] == "fresh"
-    assert found["percent"] == 23
+    assert found["percent"] == 63
+
+
+def test_before_471_the_level_was_a_share_of_the_window():
+    session = _session([[100, 300_000], [200, 360_000]], [(202, 368_000)])
+    [before] = bench.replay_context(session, rule="before")["compactions"]
+    [after] = bench.replay_context(session)["compactions"]
+    assert (before["percent"], before["level"], before["warned"]) == (36, "fresh", False)
+    assert (after["percent"], after["level"], after["warned"]) == (98, "full", True)
 
 
 def test_each_compaction_only_counts_the_warnings_since_the_one_before():
-    session = _session([[100, 500_000], [300, 50_000], [400, 200_000]], [(200, 500_000), (500, 210_000)])
+    session = _session([[100, 340_000], [300, 50_000], [400, 200_000]], [(200, 340_000), (500, 210_000)])
     first, second = bench.replay_context(session)["compactions"]
     assert first["warned"] and not second["warned"]
 
@@ -59,21 +68,29 @@ def test_each_compaction_only_counts_the_warnings_since_the_one_before():
 def test_the_thresholds_come_from_mizans_own_settings():
     session = _session([[100, 200_000]], [(150, 200_000)])
     assert not bench.replay_context(session)["compactions"][0]["warned"]
-    assert bench.replay_context(session, mid=15, full=75)["compactions"][0]["warned"]
+    assert bench.replay_context(session, mid=50, full=90)["compactions"][0]["warned"]
+
+
+def test_the_replay_ignores_this_machines_claude_code_settings(monkeypatch):
+    monkeypatch.setenv("CLAUDE_CODE_AUTO_COMPACT_WINDOW", "1M")
+    session = _session([[100, 340_000]], [(102, 368_000)])
+    assert bench.replay_context(session)["compactions"][0]["full"]
 
 
 def test_a_compaction_after_an_hour_with_no_reply_is_told_apart_from_one_at_the_limit():
-    session = _session([[100, 360_000], [200, 200_000]], [(102, 368_000), (200 + 3300, 210_000)])
+    session = _session([[100, 360_000], [200, 230_000]], [(102, 368_000), (200 + 3300, 230_000)])
     at_limit, idle = bench.replay_context(session)["compactions"]
     assert at_limit["kind"] == "limit" and at_limit["idle_s"] == 2
     assert idle["kind"] == "idle" and idle["idle_s"] == 3300
+    # the pane said idle compaction applies (200K or more) at the last reply before it
+    assert idle["idle_noted"]
 
 
 def test_what_if_tries_other_thresholds_on_the_same_sessions():
     sessions = [_session([[100, 300_000], [200, 360_000]], [(202, 368_000)]),
                 _session([[100, 290_000]], [])]
-    [found] = bench.what_if(sessions, [(25, 33)])
-    assert found == {"mid": 25, "full": 33, "warned": 1, "compactions": 1, "leads_s": [102],
+    [found] = bench.what_if(sessions, [(70, 95)])
+    assert found == {"mid": 70, "full": 95, "warned": 1, "compactions": 1, "leads_s": [102],
                      "full_warned": 1, "quiet_warned": 1, "quiet": 1}
 
 
@@ -137,6 +154,11 @@ def test_the_report_has_what_the_issue_asks_for(report):
     # the honest count of real sessions with a CI failure on their branch while they were open
     assert set(ci["sessions"]) >= {"sessions", "with_branch", "failures_while_open"}
     assert report["pass_line"]["context"]["needed"] == 0.9
+    # #471: the pass line counts the compactions at the size limit; the ones after an hour away are
+    # reported apart, since nobody is there to see a warning
+    assert set(ctx["kinds"]) == {"limit", "idle"}
+    assert report["pass_line"]["context"]["counts"] == "limit"
+    assert ctx["before"]["warned"] <= ctx["warned"] and "kinds" in ctx["before"]
 
 
 def test_no_case_the_baseline_got_right_is_now_worse(report):
@@ -159,7 +181,8 @@ def test_a_slower_case_and_a_lost_warning_are_reported(report):
 def test_markdown_shows_both_pass_lines(report):
     text = bench.markdown(report)
     assert "| A failed CI run shows within 2 minutes |" in text
-    assert "| A context warning before auto-compact |" in text
+    assert "| A context warning before auto-compact at the size limit |" in text
+    assert "mizan 0.4.1" in text and "After an hour away" in text
 
 
 ALLOWED_CONTEXT = {"rule", "collected", "window_source", "counts", "sessions", "id", "window", "end",

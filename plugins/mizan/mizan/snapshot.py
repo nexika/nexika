@@ -2,8 +2,9 @@
 
 The input is what only the session knows (context, cost, running agents, tasks), either from the
 mod or from Claude Code's status line JSON; mizan adds git, gh/glab (cached), the device, and what
-the other plugins published (haris, itqan, tabib, lawha, amin, manar, barq, prof). Context levels:
-fresh under 40 %, mid 40-75 %, full above 75 % (context_mid and context_full in config.json move them).
+the other plugins published (haris, itqan, tabib, lawha, amin, manar, barq, prof). The context level is a
+share of the way to where Claude Code auto-compacts (#471, compaction.py): fresh under 85 %, mid 85-90 %, full
+above 90 % (context_mid and context_full in config.json move them).
 """
 from __future__ import annotations
 
@@ -12,7 +13,7 @@ import math
 import os
 import time
 
-from . import __version__, config, device, family, forge, gitinfo, i18n, render, status, tasks
+from . import __version__, compaction, config, device, family, forge, gitinfo, i18n, render, status, tasks
 
 SCHEMA = "nexika.mizan/1"
 MOD_FRESH = 120  # seconds: the mod publishes every 15 s while it runs
@@ -47,11 +48,39 @@ def normalize(raw: dict) -> dict:
                             "tokens": window.get("total_input_tokens"),
                             "window": window.get("context_window_size")},
                 "cost": {"usd": cost.get("total_cost_usd")}, "agents": [], "tasks": None,
-                "source": "statusline"}
+                "source": "statusline", "model": str((raw.get("model") or {}).get("id") or "")}
     return {"session": raw.get("session", ""), "transcript": raw.get("transcript", ""),
             "cwd": raw.get("cwd", ""), "context": raw.get("context") or {}, "cost": raw.get("cost") or {},
             "agents": raw.get("agents") or [], "tasks": raw.get("tasks"),
-            "source": raw.get("source") or "mod"}
+            "source": raw.get("source") or "mod", "model": str(raw.get("model") or "")}
+
+
+def context_view(given: dict, model: str = "", cwd: str = "", env: dict | None = None,
+                 settings: list[dict] | None = None) -> dict:
+    """The context as mizan shows it: `percent` and `level` are a share of the way to auto-compact when
+    the point can be estimated, else of the window, else the share the host reported. env and settings
+    default to this process's environment and Claude Code's settings files for cwd."""
+    given = given if isinstance(given, dict) else {}
+    percent, tokens, window = (_number(given.get(k)) for k in ("percent", "tokens", "window"))
+    if percent is None and tokens is None:
+        return {"percent": None}
+    if tokens is None and window:
+        tokens = percent * window / 100   # the mod's share of the window, back to tokens
+    if settings is None:
+        settings = compaction.read_settings(cwd, dict(os.environ) if env is None else env)
+    if env is None:   # Claude Code applies the settings' env blocks; its own environment wins
+        env = {**compaction.settings_env(settings), **os.environ}
+    found = compaction.estimate(tokens, window, percent, model=model, env=env, settings=settings)
+    if tokens is not None and found["compact_at"]:
+        shown = tokens / found["compact_at"] * 100
+    elif tokens is not None and window:
+        shown = tokens / window * 100
+    else:
+        shown = percent if percent is not None else 0.0
+    return {"percent": round(shown), "tokens": tokens, "window": int(window) if window else None,
+            "window_percent": round(tokens / window * 100) if tokens is not None and window else None,
+            "level": context_level(shown), "levels": list(config.thresholds()), "given_percent": percent,
+            **found}
 
 
 def today() -> str:
@@ -151,12 +180,7 @@ def build(raw: dict, publish: bool = False) -> dict:
     pr = prs.get("branch_pr") if prs.get("state") == "ok" else None
     if pr and pr.get("author"):
         info = {**info, "creator": pr["author"], "creator_source": "pr"}
-    percent = _number((p["context"] or {}).get("percent"))
-    context = {"percent": None}
-    if percent is not None:
-        context = {"percent": round(percent), "tokens": _number(p["context"].get("tokens")),
-                   "window": _number(p["context"].get("window")), "level": context_level(percent)}
-        context["window"] = int(context["window"]) if context["window"] else None
+    context = context_view(p["context"], p["model"], cwd)
     running = p["agents"]
     if isinstance(p["tasks"], dict):
         items = p["tasks"].get("items")
@@ -225,6 +249,10 @@ def latest_payload(cwd: str) -> dict:
     if not found:
         return {"cwd": cwd, "source": "cli"}
     s = max(found, key=lambda s: s.get("updated", 0))
-    return {"session": s.get("session", ""), "cwd": cwd, "context": s.get("context") or {},
+    stored = s.get("context") if isinstance(s.get("context"), dict) else {}
+    # the share the host gave, not the one mizan showed: read again, it must mean the same (#471)
+    given = {"percent": stored.get("given_percent", stored.get("percent")), "tokens": stored.get("tokens"),
+             "window": stored.get("window")}
+    return {"session": s.get("session", ""), "cwd": cwd, "context": given,
             "cost": {"usd": s.get("cost_usd")}, "agents": s.get("agents") or [], "tasks": s.get("tasks"),
             "transcript": s.get("transcript", ""), "source": "cli"}

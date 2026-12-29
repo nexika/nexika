@@ -396,25 +396,29 @@ early.
 
 **How.** Offline replay, with no model and no network. Context: 27 real sessions from the maintainer's machine
 (every interactive session from 30 Nov to 28 Dec 2026), stored as timelines of token counts only, no text. mizan's
-own level function reads each reply. CI: this repo's 24 failed runs since 1 Oct, replayed with a session open on
+own context function reads each reply. CI: this repo's 24 failed runs since 1 Oct, replayed with a session open on
 the branch. mizan's own cache and refresh code runs every 15 seconds, with gh answered from the stored runs. CI
 fails if a case gets worse.
 
-**Results.** Measured on 29 Dec 2026 with mizan 0.4.1.
+**Results.** Measured on 29 Dec 2026, mizan 0.4.1 and after #471.
 
 | Draft pass line | Result | |
 |---|---|---|
 | A failed CI run shows within 2 minutes | 24 of 24 (median 50 s, max 71 s) when the commit was pushed from the session; 22 of 24 when the run was started elsewhere | met, on replayed sessions |
-| A context warning before auto-compact, in at least 90% of cases | 0 of 9 | not met |
+| A context warning before auto-compact at the size limit, in at least 90% of cases | 0 of 3 with mizan 0.4.1; **3 of 3** after #471, 10 to 38 minutes before | met after #471, **as fit, not proof** |
 
-mizan's levels are a share of the context window (mid at 40%, full at 75%), and Claude Code reports a
-1,000,000-token window for these sessions. It compacted them at 21% to 37% of it: 3 times at about 367,000 tokens
-while working, and 6 times about 55 minutes after the last reply. The band read "fresh" before every one.
+Claude Code compacted these sessions far below their 1,000,000-token window: 3 times at about 367,000 tokens while
+working (its documented default for a 1M window), and 6 times about 55 minutes after the last reply (its idle
+compaction, from 200,000 tokens). mizan 0.4.1's levels were a share of the window, so the band read "fresh" before
+every one. Since #471 they are a share of the way to the auto-compact point. The 6 idle compactions come while
+nobody is there, so they are reported apart, not counted. No session that never compacted warned, before or after
+(22). The new rule was made after looking at these 9 compactions, so the 3 of 3 shows it fits them; a fresh check
+needs sessions recorded after the change.
 
 **Limits.**
 - No real session had a CI failure on its branch while it was open: this repo had no failed run in those 30 days,
   and the sessions in it did not record their branch. The CI result is on replayed sessions.
-- 9 compactions from 5 sessions of one person, one model and one window.
+- 9 compactions from 5 sessions of one person, one model and one window; only 3 at the size limit.
 - When Claude Code compacts is its own choice, and it may change with its version.
 ## amin: versions and change notes in this repo's releases
 

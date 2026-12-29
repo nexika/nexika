@@ -233,6 +233,35 @@ def _family(found: dict, lang: str) -> list[dict]:
     return lines
 
 
+def token_count(value) -> str:
+    return f"{int(value):,}" if value else "?"
+
+
+def _context_lines(context: dict, lang: str) -> list[dict]:
+    """How far to auto-compact (#471), the window behind it, the levels, and idle compaction."""
+    level = t(f"d_level_{context['level']}", lang)
+    window = token_count(context.get("window"))
+    if context.get("compact_at"):
+        lines = [seg(t("d_context_way", lang, p=context["percent"], at=token_count(context["compact_at"]),
+                       source=t(f"d_src_{context.get('source') or 'auto'}", lang), level=level)),
+                 seg(t("d_context_window", lang, tokens=token_count(context.get("tokens")), window=window,
+                       p=context.get("window_percent")), "dim")]
+    elif context.get("source") == "off":
+        lines = [seg(t("d_context_off", lang, p=context["percent"], window=window, level=level))]
+    else:
+        lines = [seg(t("d_context", lang, p=context["percent"], window=window, level=level))]
+    mid, full = (round(v) for v in (context.get("levels") or (85, 90)))
+    lines.append(seg(t("d_levels", lang, mid=mid, full=full), "dim"))
+    if context["level"] in ("mid", "full"):
+        lines.append(seg(t(f"d_context_{context['level']}", lang), "warn"))
+    idle = context.get("idle_at")
+    if idle:
+        past = (context.get("tokens") or 0) >= idle
+        key, tone = ("d_idle_now", "info") if past else ("d_idle", "dim")
+        lines.append(seg(t(key, lang, idle=token_count(idle)), tone))
+    return lines
+
+
 def detail(snap: dict, lang: str) -> list[dict]:
     sections = []
     git = snap.get("git") or {}
@@ -315,11 +344,7 @@ def detail(snap: dict, lang: str) -> list[dict]:
 
     context = snap.get("context") or {}
     if context.get("percent") is not None:
-        lines = [seg(t("d_context", lang, p=context["percent"], window=context.get("window") or "?",
-                       level=t(f"d_level_{context['level']}", lang))), seg(t("d_levels", lang), "dim")]
-        if context["level"] in ("mid", "full"):
-            lines.append(seg(t(f"d_context_{context['level']}", lang), "warn"))
-        sections.append(_section(t("t_context", lang), lines))
+        sections.append(_section(t("t_context", lang), _context_lines(context, lang)))
     cost = snap.get("cost") or {}
     if cost.get("usd") is not None:
         lines = [seg(t("d_cost", lang, usd=money(cost["usd"]))),

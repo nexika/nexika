@@ -9,8 +9,10 @@ warning comes before auto-compact.
     python3 benchmarks/mizan/bench.py --save-baseline  record today's results as the baseline
 
 Context: each stored session is a timeline of context tokens per reply and its compactions
-(cases/context.json, no text). mizan's own level function (snapshot.context_level, with its settings)
-reads every reply's percentage of the window; a warning is the band turning mid or full.
+(cases/context.json, no text). mizan's own context function (snapshot.context_view, with its settings
+and none of this machine's Claude Code settings) reads every reply as a share of the way to
+auto-compact; a warning is the band turning mid or full. "before" replays mizan 0.4.1's rule (a share
+of the window, mid 40 %, full 75 %) for comparison (#471).
 
 CI: each stored case is a real failed run of this repo with the runs, jobs and pull request around it
 (cases/ci.json). A session is replayed on that branch: the mod's 15-second tick reads mizan's cache
@@ -47,7 +49,8 @@ WARNING = ("mid", "full")  # the band's context turns yellow at mid, red at full
 IDLE_COMPACT = 10 * 60     # no reply this long before an auto-compact: it came while nobody was working
 NO_RUNS_SHA = "0" * 40     # the local commit before the branch's first stored run: no CI of its own
 # other thresholds tried on the same sessions, for the maintainer: tuned on what they are scored on
-WHAT_IF = ((20, 30), (25, 33), (30, 35))
+WHAT_IF = ((70, 85), (80, 90), (85, 90), (85, 95))
+BEFORE = (40, 75)          # mizan 0.4.1 (#466): mid and full as a share of the window
 BUCKET = {"success": "pass", "failure": "fail", "timed_out": "fail", "startup_failure": "fail",
           "cancelled": "cancel", "skipped": "skipping", "neutral": "skipping"}
 
@@ -83,41 +86,59 @@ def mizan_home(settings: dict | None = None):
 
 # ------------------------------------------------------------------ context
 
-def replay_context(session: dict, mid: float | None = None, full: float | None = None) -> dict:
+def _levels(session: dict, rule: str) -> list[tuple[float, float, str, dict]]:
+    """(t, tokens, level, context) per reply. after: mizan's own context_view, with no environment and no
+    Claude Code settings (the defaults these sessions ran with). before: mizan 0.4.1's share of the window."""
+    window = session["window"]
+    out = []
+    for t, tokens in session["points"]:
+        if rule == "before":
+            percent = tokens / window * 100
+            level = "full" if percent > BEFORE[1] else "mid" if percent >= BEFORE[0] else "fresh"
+            out.append((t, tokens, level, {"percent": round(percent), "idle_at": None}))
+        else:
+            found = snapshot.context_view({"tokens": tokens, "window": window}, env={}, settings=[])
+            out.append((t, tokens, found["level"], found))
+    return out
+
+
+def replay_context(session: dict, mid: float | None = None, full: float | None = None,
+                   rule: str = "after") -> dict:
     """For each compaction: the level the band showed at the last reply before it, and whether (and how
     long before) it turned mid or full since the compaction before. mid and full override mizan's
-    defaults as its settings file would."""
+    defaults as its settings file would; rule "before" replays mizan 0.4.1 (a share of the window)."""
     settings = {k: v for k, v in (("context_mid", mid), ("context_full", full)) if v is not None}
     window = session["window"]
     with mizan_home(settings):
-        levels = [(t, tokens, snapshot.context_level(tokens / window * 100))
-                  for t, tokens in session["points"]]
+        levels = _levels(session, rule)
     rows, after = [], float("-inf")
     for index, c in enumerate(session["compactions"]):
         seen = [p for p in levels if after < p[0] < c["t"]]
         after = c["t"]
-        warn = next((t for t, _, level in seen if level in WARNING), None)
-        red = next((t for t, _, level in seen if level == "full"), None)
-        last = seen[-1] if seen else (c["t"], 0, "fresh")
+        warn = next((t for t, _, level, _ in seen if level in WARNING), None)
+        red = next((t for t, _, level, _ in seen if level == "full"), None)
+        last = seen[-1] if seen else (c["t"], 0, "fresh", {"percent": 0, "idle_at": None})
+        idle_at = last[3].get("idle_at")
         rows.append({"id": f"{session['id']}:{index}", "trigger": c["trigger"],
                      "pre_tokens": c["pre_tokens"], "pre_percent": round(c["pre_tokens"] / window * 100, 1),
-                     "percent": round(last[1] / window * 100), "level": last[2],
+                     "percent": last[3]["percent"], "level": last[2],
                      "warned": warn is not None, "lead_s": None if warn is None else c["t"] - warn,
                      "full": red is not None, "full_lead_s": None if red is None else c["t"] - red,
                      "idle_s": c["t"] - seen[-1][0] if seen else None,
+                     "idle_noted": bool(idle_at) and last[1] >= idle_at,
                      "kind": "idle" if seen and c["t"] - seen[-1][0] >= IDLE_COMPACT else "limit"})
-    top = max(levels, key=lambda p: p[1], default=(0, 0, "fresh"))
-    return {"compactions": rows, "max_percent": round(top[1] / window * 100), "max_level": top[2],
-            "warned_ever": any(level in WARNING for _, _, level in levels)}
+    top = max(levels, key=lambda p: p[1], default=(0, 0, "fresh", {"percent": 0}))
+    return {"compactions": rows, "max_percent": top[3]["percent"], "max_level": top[2],
+            "warned_ever": any(level in WARNING for _, _, level, _ in levels)}
 
 
 def what_if(sessions: list[dict], pairs: list[tuple[float, float]]) -> list[dict]:
-    """The same sessions with other mid and full thresholds: warnings before auto-compact, and how many
-    sessions that never compacted would have warned anyway."""
+    """The same sessions with other mid and full thresholds: warnings before auto-compact at the size limit,
+    and how many sessions that never compacted would have warned anyway."""
     out = []
     for mid, full in pairs:
         found = [replay_context(s, mid=mid, full=full) for s in sessions]
-        rows = [r for f in found for r in f["compactions"] if r["trigger"] == "auto"]
+        rows = [r for f in found for r in f["compactions"] if r["trigger"] == "auto" and r["kind"] == "limit"]
         quiet = [f for f, s in zip(found, sessions, strict=True) if not s["compactions"]]
         out.append({"mid": mid, "full": full, "warned": sum(r["warned"] for r in rows),
                     "compactions": len(rows),
@@ -303,15 +324,36 @@ def percentile(values: list[float], share: float) -> float:
     return values[min(len(values) - 1, int(len(values) * share))] if values else 0
 
 
-def run() -> dict:
-    context, ci = load("context.json"), load("ci.json")
+def summarize_context(sessions: list[dict], rule: str) -> dict:
+    """Warnings before auto-compact under one rule. The pass line counts the compactions at the size
+    limit: one after an hour with no reply came while nobody was there to see a warning (#471)."""
     rows, quiet = [], []
-    for session in context["sessions"]:
-        found = replay_context(session)
+    for session in sessions:
+        found = replay_context(session, rule=rule)
         rows += [r for r in found["compactions"] if r["trigger"] == "auto"]
         if not session["compactions"]:
             quiet.append(found)
-    warned = [r for r in rows if r["warned"]]
+    limit = [r for r in rows if r["kind"] == "limit"]
+    warned = [r for r in limit if r["warned"]]
+    return {"compactions": len(rows), "limit": len(limit), "warned": len(warned),
+            "warned_all": sum(r["warned"] for r in rows), "full": sum(r["full"] for r in limit),
+            "share": round(len(warned) / len(limit), 4) if limit else 0,
+            "leads_s": sorted(r["lead_s"] for r in warned),
+            "full_leads_s": sorted(r["full_lead_s"] for r in limit if r["full"]),
+            "kinds": {kind: {"compactions": sum(r["kind"] == kind for r in rows),
+                             "warned": sum(r["kind"] == kind and r["warned"] for r in rows),
+                             "idle_noted": sum(r["kind"] == kind and r["idle_noted"] for r in rows)}
+                      for kind in ("limit", "idle")},
+            "without_compaction": len(quiet),
+            "warned_without_compaction": sum(q["warned_ever"] for q in quiet),
+            "max_percent_without_compaction": max((q["max_percent"] for q in quiet), default=0),
+            "rows": rows}
+
+
+def run() -> dict:
+    context, ci = load("context.json"), load("ci.json")
+    after = summarize_context(context["sessions"], "after")
+    before = summarize_context(context["sessions"], "before")
     ci_rows = [replay_ci(case, ci["gh_seconds"]) for case in ci["cases"]]
     shown = [r["latency_s"] for r in ci_rows if r["shown"]]
     elsewhere = [replay_ci(case, ci["gh_seconds"], pushed_here=False) for case in ci["cases"]]
@@ -319,20 +361,12 @@ def run() -> dict:
     for row, other in zip(ci_rows, elsewhere, strict=True):
         row["elsewhere_s"] = other["latency_s"]
     return {
-        "context": {"sessions": len(context["sessions"]), "compactions": len(rows), "warned": len(warned),
-                    "full": sum(r["full"] for r in rows),
-                    "share": round(len(warned) / len(rows), 4) if rows else 0,
-                    "leads_s": sorted(r["lead_s"] for r in warned),
-                    "pre_percent": sorted(r["pre_percent"] for r in rows),
-                    "kinds": {kind: {"compactions": sum(r["kind"] == kind for r in rows),
-                                     "warned": sum(r["kind"] == kind and r["warned"] for r in rows)}
-                              for kind in ("limit", "idle")},
+        "context": {"sessions": len(context["sessions"]), **after,
+                    "pre_percent": sorted(r["pre_percent"] for r in after["rows"]),
+                    "before": {k: v for k, v in before.items() if k != "rows"},
                     "what_if": what_if(context["sessions"], list(WHAT_IF)),
-                    "without_compaction": len(quiet),
-                    "warned_without_compaction": sum(q["warned_ever"] for q in quiet),
-                    "max_percent_without_compaction": max((q["max_percent"] for q in quiet), default=0),
                     "counts": context["counts"], "rule": context["rule"],
-                    "window_source": context["window_source"], "rows": rows},
+                    "window_source": context["window_source"]},
         "ci": {"cases": len(ci_rows), "shown": len(shown), "within": sum(s <= PASS_LINE_S for s in shown),
                "pass_line_s": PASS_LINE_S,
                "median_s": statistics.median(shown) if shown else 0, "p95_s": percentile(shown, 0.95),
@@ -346,8 +380,8 @@ def run() -> dict:
                "rows": ci_rows},
         "pass_line": {"ci": {"seconds": PASS_LINE_S, "met": bool(ci_rows) and all(
                           r["shown"] and r["latency_s"] <= PASS_LINE_S for r in ci_rows)},
-                      "context": {"needed": CONTEXT_NEEDED, "met": bool(rows) and
-                                  len(warned) / len(rows) >= CONTEXT_NEEDED}},
+                      "context": {"needed": CONTEXT_NEEDED, "counts": "limit",
+                                  "met": bool(after["limit"]) and after["share"] >= CONTEXT_NEEDED}},
         "tokens": 0,
     }
 
@@ -384,6 +418,13 @@ def seconds(value) -> str:
     return "never" if value is None else f"{value:+d} s"
 
 
+def _leads(part: dict) -> str:
+    if not part["leads_s"]:
+        return "–"
+    return (", ".join(minutes(v) for v in part["leads_s"]) + "; "
+            + (", ".join(minutes(v) for v in part["full_leads_s"]) or "–"))
+
+
 def markdown(report: dict) -> str:
     ctx, ci, line = report["context"], report["ci"], report["pass_line"]
     yes = {True: "**met**", False: "**not met**"}
@@ -392,8 +433,10 @@ def markdown(report: dict) -> str:
              f"| A failed CI run shows within 2 minutes | {pct(ci['within'], ci['cases'])}; median "
              f"{ci['median_s']:.0f} s, p95 {ci['p95_s']:.0f} s, max {ci['max_s']:.0f} s | "
              f"{yes[line['ci']['met']]} |",
-             f"| A context warning before auto-compact | {pct(ctx['warned'], ctx['compactions'])} "
-             f"(at least {CONTEXT_NEEDED:.0%} needed) | {yes[line['context']['met']]} |",
+             f"| A context warning before auto-compact at the size limit | "
+             f"{pct(ctx['warned'], ctx['limit'])} "
+             f"(at least {CONTEXT_NEEDED:.0%} needed; mizan 0.4.1: "
+             f"{pct(ctx['before']['warned'], ctx['before']['limit'])}) | {yes[line['context']['met']]} |",
              "", "## CI", "",
              f"Replayed on {ci['cases']} real failed runs (gh answered from the stored runs; one gh call "
              f"takes {ci['gh_seconds']} s, measured when collected). Shown before the whole run ended (a "
@@ -414,9 +457,29 @@ def markdown(report: dict) -> str:
         lines.append(f"| {r['id']} | {r['event']} | {'yes' if r['pr'] else 'no'} | "
                      f"{'yes' if r['seen_running'] else 'no'} | {r['refreshes']} | "
                      f"{seconds(r['latency_s'])} | {seconds(r['jobs_s'])} | {seconds(r['elsewhere_s'])} |")
+    before, kinds = ctx["before"], ctx["kinds"]
     lines += ["", "## Context", "",
               f"{ctx['sessions']} sessions, {ctx['compactions']} auto-compactions. Window: "
               f"{ctx['window_source']}", "",
+              "| | mizan 0.4.1 (share of the window, mid 40 %, full 75 %) | Now (share of the way to "
+              "auto-compact) |", "|---|---|---|",
+              f"| Warned before auto-compact at the size limit | "
+              f"{pct(before['warned'], before['limit'])} | {pct(ctx['warned'], ctx['limit'])} |",
+              f"| Full (red, the /clear offer) before it | {pct(before['full'], before['limit'])} | "
+              f"{pct(ctx['full'], ctx['limit'])} |",
+              f"| How early (warning; full) | {_leads(before)} | {_leads(ctx)} |",
+              f"| After an hour away: warned | "
+              f"{pct(before['kinds']['idle']['warned'], kinds['idle']['compactions'])} | "
+              f"{pct(kinds['idle']['warned'], kinds['idle']['compactions'])} |",
+              f"| After an hour away: the pane named idle compaction at the last reply | – | "
+              f"{pct(kinds['idle']['idle_noted'], kinds['idle']['compactions'])} |",
+              f"| Sessions that never compacted but warned | "
+              f"{pct(before['warned_without_compaction'], before['without_compaction'])} | "
+              f"{pct(ctx['warned_without_compaction'], ctx['without_compaction'])} (highest: "
+              f"{ctx['max_percent_without_compaction']}% of the way) |", "",
+              f"A compaction with no reply in the {IDLE_COMPACT // 60} minutes before it is Claude Code's "
+              "idle compaction (about an hour after the last request, from 200,000 tokens): it comes while "
+              "nobody is there to read a warning, so it is reported here, not in the pass line.", "",
               "| Compaction | Kind | Tokens before | % of window | Band at last reply | "
               "Warned (mid or full) | How early | Full | How early |",
               "|---|---|---|---|---|---|---|---|---|"]
@@ -425,18 +488,10 @@ def markdown(report: dict) -> str:
                      f"{r['level']} {r['percent']}% | "
                      f"{'yes' if r['warned'] else 'no'} | {minutes(r['lead_s'])} | "
                      f"{'yes' if r['full'] else 'no'} | {minutes(r['full_lead_s'])} |")
-    kinds = ctx["kinds"]
-    lines += ["", f"At the size limit (a reply less than {IDLE_COMPACT // 60} minutes before): "
-              f"{pct(kinds['limit']['warned'], kinds['limit']['compactions'])} warned. After a long pause "
-              f"(no reply for {IDLE_COMPACT // 60} minutes or more, nobody working): "
-              f"{pct(kinds['idle']['warned'], kinds['idle']['compactions'])} warned.", "",
-              f"Sessions that never compacted: {ctx['without_compaction']}; the band warned in "
-              f"{ctx['warned_without_compaction']} of them (their highest context: "
-              f"{ctx['max_percent_without_compaction']}% of the window).", "",
-              "### Other thresholds on the same sessions", "",
+    lines += ["", "### Other thresholds on the same sessions", "",
               "Tried on the sessions they are scored on, so not a measure of how they would do "
               "elsewhere.", "",
-              "| context_mid / context_full | Warned before auto-compact | Full before it | "
+              "| context_mid / context_full | Warned before auto-compact at the limit | Full before it | "
               "How early (median) | Sessions that never compacted but warned |", "|---|---|---|---|---|"]
     for w in ctx["what_if"]:
         lead = statistics.median(w["leads_s"]) if w["leads_s"] else None

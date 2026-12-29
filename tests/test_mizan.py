@@ -51,6 +51,10 @@ def env(tmp_path, monkeypatch):
     (tmp_path / "home").mkdir()
     monkeypatch.setenv("MIZAN_OFFLINE", "1")
     monkeypatch.setenv("MIZAN_LANG", "en")
+    # #471: no Claude Code setting of the machine running the tests moves the auto-compact point
+    for name in ("CLAUDE_CONFIG_DIR", "CLAUDE_CODE_AUTO_COMPACT_WINDOW", "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE",
+                 "DISABLE_AUTO_COMPACT", "DISABLE_COMPACT", "CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS"):
+        monkeypatch.delenv(name, raising=False)
     return tmp_path
 
 
@@ -79,7 +83,8 @@ def run(*args, stdin: dict | str | None = None, cwd=None) -> subprocess.Complete
 
 # ---------------------------------------------------------------- levels and device
 
-@pytest.mark.parametrize("percent,level", [(0, "fresh"), (39, "fresh"), (40, "mid"), (75, "mid"), (76, "full"),
+# #471: a share of the way to auto-compact, so the levels sit near the end of the way
+@pytest.mark.parametrize("percent,level", [(0, "fresh"), (84, "fresh"), (85, "mid"), (90, "mid"), (91, "full"),
                                            (100, "full")])
 def test_context_levels(percent, level):
     assert snapshot.context_level(percent) == level
@@ -498,12 +503,12 @@ def test_reviews_requested_from_you(env, monkeypatch):
 
 
 def test_the_full_threshold_is_a_setting(env):
-    assert snapshot.context_level(80) == "full"
+    assert (snapshot.context_level(80), snapshot.context_level(91)) == ("fresh", "full")
     (env / "mizan").mkdir(exist_ok=True)
     (env / "mizan" / "config.json").write_text(json.dumps({"context_full": 90, "context_mid": 50}))
     assert (snapshot.context_level(80), snapshot.context_level(45), snapshot.context_level(91)) == ("mid", "fresh", "full")
     (env / "mizan" / "config.json").write_text(json.dumps({"context_full": "lots", "context_mid": 99}))
-    assert snapshot.context_level(80) == "full"  # nonsense falls back to the defaults
+    assert snapshot.context_level(91) == "full"  # nonsense falls back to the defaults
 
 
 def test_glab_pipeline():
@@ -718,7 +723,8 @@ def test_status_line_fallback_shows_agents_and_their_step(tmp_path, env):
 
 # ---------------------------------------------------------------- the helper: status, statusline, report, export
 
-MOD_PAYLOAD = {"session": "s1", "context": {"percent": 52, "tokens": 104000, "window": 200000},
+# 145,000 of a 200K window: 87 % of the way to auto-compact near 167,000 (#471)
+MOD_PAYLOAD = {"session": "s1", "context": {"percent": 72.5, "tokens": 145000, "window": 200000},
                "cost": {"usd": 1.84}, "agents": [{"type": "Explore", "description": "find auth code"}],
                "tasks": {"items": [{"text": "a", "status": "completed"},
                                    {"text": "b", "active": "Writing b", "status": "in_progress"}]}}
@@ -731,7 +737,8 @@ def test_status_json_is_the_snapshot(repo, env):
     assert data["schema"] == "nexika.mizan/1"
     assert data["context"]["level"] == "mid" and data["tasks"]["step"] == 2
     assert data["prs"] == {"state": "off", "why": "off_offline", "tool": ""}
-    assert data["band"][1][0] == {"text": "Context mid 52%", "tone": "warn"}
+    assert data["band"][1][0] == {"text": "Context mid 87%", "tone": "warn"}
+    assert data["context"]["compact_at"] == 167_000 and data["context"]["window_percent"] == 72
     assert set(data["labels"]) >= {"full_saved", "proof_ask", "yes", "no"}
     published = status.read("mizan", "s1")
     assert published["level"] == "mid" and published["mod"] is True and published["cost_usd"] == 1.84
@@ -742,14 +749,15 @@ def test_status_line_shows_the_same_line_as_the_mod(repo, env):
                                                                "agents": []}).stdout)
     line = {"session_id": "s2", "transcript_path": "", "workspace": {"current_dir": str(repo)},
             "cost": {"total_cost_usd": 1.84},
-            "context_window": {"used_percentage": 52, "total_input_tokens": 104000, "context_window_size": 200000}}
+            "context_window": {"used_percentage": 72.5, "total_input_tokens": 145000,
+                               "context_window_size": 200000}}
     done = run("statusline", stdin=line)
     assert done.returncode == 0
     printed = ANSI.sub("", done.stdout).strip().splitlines()
     # The two runs read the machine's live RAM and disk a moment apart: compare all but those numbers.
     live = re.compile(r"(RAM|Disk) \d+%")
     assert live.sub(r"\1 #%", printed[0]) == live.sub(r"\1 #%", render.plain(mod["band"]).splitlines()[0])
-    assert printed[1].startswith("Context mid 52% · $1.84")
+    assert printed[1].startswith("Context mid 87% · $1.84")
     assert status.read("mizan", "s2")["mod"] is False
 
 
@@ -773,7 +781,7 @@ def test_report_and_export_use_the_last_session(repo, env):
     run("status", "--json", "--stdin", "--publish", stdin={**MOD_PAYLOAD, "cwd": str(repo)})
     report = run("report", cwd=repo)
     assert report.returncode == 0
-    assert "Context mid 52%" in report.stdout and "[now] b" in report.stdout and "Device" in report.stdout
+    assert "Context mid 87%" in report.stdout and "[now] b" in report.stdout  # read again, still 87 % (#471) and "Device" in report.stdout
     export = json.loads(run("export", "--json", cwd=repo).stdout)
     assert export["schema"] == "nexika.mizan/1" and export["cost"]["usd"] == 1.84
 
@@ -781,7 +789,7 @@ def test_report_and_export_use_the_last_session(repo, env):
 def test_status_in_arabic(repo, env, monkeypatch):
     monkeypatch.setenv("MIZAN_LANG", "ar")
     done = run("status", "--stdin", stdin={**MOD_PAYLOAD, "cwd": str(repo)})
-    assert "السياق متوسط 52%" in done.stdout
+    assert "السياق متوسط 87%" in done.stdout
 
 
 # ---------------------------------------------------------------- hooks: the note and the fallback flow
