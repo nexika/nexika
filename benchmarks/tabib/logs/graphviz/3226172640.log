@@ -1,0 +1,204 @@
+windows-cmake-x64-asan-debug-build	build	2026-12-21T03:40:43.554853Z 01O fatal: Unable to persist credentials with the 'wincredman' credential store.
+windows-cmake-x64-asan-debug-build	build	2026-12-21T03:40:43.554875Z 01O See https://aka.ms/gcm/credstores for more information.
+windows-cmake-x64-asan-debug-build	build	2026-12-21T03:40:44.874752Z 00O section_end:1797824444:cleanup_file_variables
+windows-cmake-x64-asan-debug-build	build	[0K
+windows-cmake-x64-asan-debug-build	build	2026-12-21T03:43:19.699440Z 00O [31;1mERROR: Job failed: exit status 1[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T02:44:48.650192Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T02:44:48.650213Z 00O [0K  on k8s.saas-windows-medium-amd64.runners-manager.gitlab.com ZNnc_lWgg, system ID: r_EHRmViPzcxD6[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T02:44:48.650216Z 00O [0K  UUID: 01a03ddc-5dd5-70ed-b776-7775649708ae[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T03:30:33.464256Z 01O Built:        2026-08-19T08:58:54Z
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T03:30:33.464257Z 01O OS/Arch:      windows/amd64
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T03:30:33.464257Z 01O [32;1mUploading artifacts...[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T03:30:33.464257Z 01O Runtime platform                                  [0;m  arch[0;m=amd64 os[0;m=windows pid[0;m=4648 revision[0;m=9cbf0074 version[0;m=19.3.0
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T03:30:33.464258Z 01O [0;33mWARNING: report.xml: no matching files. Ensure that the artifact path is relative to the working directory (C:\GitLab-Runner\builds\graphviz\graphviz)[0;m 
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T03:30:33.464259Z 01O [31;1mERROR: No files to upload                         [0;m 
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T03:30:33.464259Z 01O Runtime platform                                  [0;m  arch[0;m=amd64 os[0;m=windows pid[0;m=4720 revision[0;m=9cbf0074 version[0;m=19.3.0
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T03:30:33.464260Z 01O metrics.txt: found 1 matching artifact files and directories[0;m 
+windows-cmake-Win32-asan-debug-build	build	2026-12-21T03:30:33.464260Z 01O Uploading artifacts as "metrics" to coordinator... 201 Created[0;m  correlation_id[0;m=b10a41f02d254928b49bf9a564cc1b91 id[0;m=19167308889 status[0;m=201 token[0;m=76_pZ-EK8
+windows-cygwin-build-using-autogen	build	2026-12-21T02:55:41.780397Z 01O connection error: 12029 fetching https://mirrors.kernel.org/sourceware/cygwin/x86_64/setup.zst.sig
+windows-cygwin-build-using-autogen	build	2026-12-21T02:55:46.712922Z 01O mbox note: Unable to get https://mirrors.kernel.org/sourceware/cygwin/x86_64/setup.zst.sig from <https://mirrors.kernel.org/sourceware/cygwin/>
+windows-cygwin-build-using-autogen	build	2026-12-21T02:55:46.712929Z 01O unattended_mode is set at mbox: returning default value
+windows-cygwin-build-using-autogen	build	2026-12-21T02:56:28.321649Z 01O connection error: 12002 fetching https://mirrors.kernel.org/sourceware/cygwin/x86_64/setup.zst.sig
+windows-cygwin-build-using-autogen	build	2026-12-21T02:56:47.814289Z 01O mbox note: Unable to get https://mirrors.kernel.org/sourceware/cygwin/x86_64/setup.zst.sig from <https://mirrors.kernel.org/sourceware/cygwin/>
+windows-cygwin-build-using-autogen	build	2026-12-21T02:56:47.814320Z 01O unattended_mode is set at mbox: returning default value
+windows-cygwin-build-using-autogen	build	2026-12-21T03:00:34.076839Z 01O connection error: 12029 fetching https://mirrors.kernel.org/sourceware/cygwin/x86_64/setup.zst
+windows-cygwin-build-using-autogen	build	2026-12-21T03:00:43.481997Z 01O mbox note: This setup is version 2.937, but setup.ini claims version 2.941 is available.
+windows-cygwin-build-using-autogen	build	2026-12-21T03:00:43.482003Z 01O You might want to upgrade to get the latest features and bug fixes.
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968043Z 01O In file included from dthash.c:3:
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968044Z 01O ../../lib/cdt/dthdr.h:25:29: warning: conversion to 'unsigned int' from 'int' may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968045Z 01O    25 | #define HINDEX(n,h)     ((h)&((n)-1))
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968046Z 01O dthash.c:42:38: note: in expansion of macro 'HINDEX'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968046Z 01O    42 |                         if((is = s + HINDEX(n,t->hash)) == hs)
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968046Z 01O       |                                      ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968048Z 01O dthash.c:127:45: note: in expansion of macro 'HINDEX'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968049Z 01O   127 |                         s = dt->data.htab + HINDEX(dt->data.ntab, hsh);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968049Z 01O       |                                             ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968051Z 01O dthash.c:135:55: note: in expansion of macro 'HINDEX'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968051Z 01O   135 |                                 *(s = dt->data.htab + HINDEX(dt->data.ntab, hsh));
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968051Z 01O       |                                                       ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968053Z 01O dthash.c:192:37: note: in expansion of macro 'HINDEX'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968053Z 01O   192 |                 s = dt->data.htab + HINDEX(dt->data.ntab, hsh);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:08.968054Z 01O       |                                     ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:15.022653Z 01O In file included from dtrenew.c:3:
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:15.022654Z 01O dtrenew.c: In function 'dtrenew':
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:15.022655Z 01O ../../lib/cdt/dthdr.h:25:29: warning: conversion to 'unsigned int' from 'int' may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:15.022689Z 01O dtrenew.c:37:37: note: in expansion of macro 'HINDEX'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:15.022690Z 01O    37 |         {       s = dt->data.htab + HINDEX(dt->data.ntab, e->hash);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:14:15.022690Z 01O       |                                     ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:29.115684Z 01O In file included from sfcvt.c:14:
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:29.115685Z 01O ../../lib/sfio/sfhdr.h:126:25: warning: conversion from 'long double' to 'double' may change value [-Wfloat-conversion]
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:29.115686Z 01O   126 | #define _Sfneg10        (_Sftable.sf_neg10)
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:29.115687Z 01O sfcvt.c:58:29: note: in expansion of macro '_Sfneg10'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:29.115687Z 01O    58 |                     dval *= _Sfneg10[v];
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:29.115687Z 01O       |                             ^~~~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690837Z 01O In file included from sfprint.c:15:
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690844Z 01O sfprint.c: In function 'sfprint':
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690845Z 01O ../../lib/sfio/sfhdr.h:87:22: warning: cast discards 'const' qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690849Z 01O sfprint.c:141:25: note: in expansion of macro 'FMTSET'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690849Z 01O   141 |                         FMTSET(ft, form, LEFTP, 0, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690850Z 01O       |                         ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690853Z 01O sfprint.c:210:13: note: in expansion of macro 'FMTSET'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690853Z 01O   210 |             FMTSET(ft, form, '.', dot, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690854Z 01O       |             ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690856Z 01O sfprint.c:251:17: note: in expansion of macro 'FMTSET'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690857Z 01O   251 |                 FMTSET(ft, form, 'I', sizeof(int), 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690858Z 01O       |                 ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690860Z 01O sfprint.c:315:9: note: in expansion of macro 'FMTSET'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690861Z 01O   315 |         FMTSET(ft, form, fmt, size, flags, width, precis, base, t_str, n_str);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690862Z 01O       |         ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690900Z 01O sfprint.c:593:37: note: in expansion of macro '_Sfdec'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690901Z 01O   593 |                             *--sp = _Sfdec[(base <<= 1) + 1];
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690901Z 01O       |                                     ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690902Z 01O sfprint.c:594:37: note: in expansion of macro '_Sfdec'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690903Z 01O   594 |                             *--sp = _Sfdec[base];
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:33.690903Z 01O       |                                     ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972063Z 01O In file included from sfvscanf.c:16:
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972071Z 01O sfvscanf.c: In function 'sfvscanf':
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972073Z 01O ../../lib/sfio/sfhdr.h:87:22: warning: cast discards 'const' qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972076Z 01O sfvscanf.c:170:25: note: in expansion of macro 'FMTSET'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972077Z 01O   170 |                         FMTSET(ft, form, LEFTP, 0, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972077Z 01O       |                         ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972079Z 01O sfvscanf.c:196:17: note: in expansion of macro 'FMTSET'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972079Z 01O   196 |                 FMTSET(ft, form, '.', dot, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972079Z 01O       |                 ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972081Z 01O sfvscanf.c:237:17: note: in expansion of macro 'FMTSET'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972081Z 01O   237 |                 FMTSET(ft, form, 'I', sizeof(int), 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972082Z 01O       |                 ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972083Z 01O sfvscanf.c:299:9: note: in expansion of macro 'FMTSET'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972083Z 01O   299 |         FMTSET(ft, form, fmt, size, flags, width, 0, base, t_str, n_str);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:16:39.972084Z 01O       |         ^~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:18:24.800913Z 01O In file included from ../../lib/util/gv_math.h:7,
+windows-cygwin-build-using-autogen	build	2026-12-21T03:18:24.800913Z 01O                  from ortho.c:38:
+windows-cygwin-build-using-autogen	build	2026-12-21T03:18:24.800914Z 01O ortho.c: In function 'is_parallel':
+windows-cygwin-build-using-autogen	build	2026-12-21T03:18:24.800914Z 01O ortho.c:789:24: warning: comparing floating-point with '==' or '!=' is unsafe [-Wfloat-equal]
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:55.112078Z 01O In file included from ../../lib/expr/expr.h:30,
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:55.112080Z 01O                  from ../../lib/expr/exlib.h:120,
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:55.112080Z 01O                  from exexpr.c:20:
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:55.112081Z 01O exexpr.c: In function 'exexpr':
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:55.112081Z 01O ../../lib/cdt/cdt.h:184:49: warning: cast discards 'const' qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:55.112083Z 01O exexpr.c:27:44: note: in expansion of macro 'dtmatch'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:55.112083Z 01O    27 |                 Exid_t *const sym = name ? dtmatch(ex->symbols, name) : &ex->main;
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:55.112084Z 01O       |                                            ^~~~~~~
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:57.678784Z 01O In file included from extoken.c:19:
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:57.678792Z 01O extoken.c: In function 'lex':
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:57.678793Z 01O ../../lib/expr/exlib.h:127:123: warning: conversion from 'int' to 'char' may change value [-Wconversion]
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:57.678797Z 01O extoken.c:302:25: note: in expansion of macro 'putcontext'
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:57.678798Z 01O   302 |                         putcontext(ex, c);
+windows-cygwin-build-using-autogen	build	2026-12-21T03:19:57.678799Z 01O       |                         ^~~~~~~~~~
+windows-cygwin-build	build	2026-12-21T03:14:41.973986Z 01O dthash.c:42:38: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-21T03:14:41.973987Z 01O    42 |                         if((is = s + HINDEX(n,t->hash)) == hs)
+windows-cygwin-build	build	2026-12-21T03:14:41.973988Z 01O       |                                      ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:14:41.973991Z 01O dthash.c:127:45: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-21T03:14:41.973992Z 01O   127 |                         s = dt->data.htab + HINDEX(dt->data.ntab, hsh);
+windows-cygwin-build	build	2026-12-21T03:14:41.973993Z 01O       |                                             ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:14:41.973996Z 01O dthash.c:135:55: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-21T03:14:41.974025Z 01O   135 |                                 *(s = dt->data.htab + HINDEX(dt->data.ntab, hsh));
+windows-cygwin-build	build	2026-12-21T03:14:41.974026Z 01O       |                                                       ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:14:41.974029Z 01O dthash.c:192:37: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-21T03:14:41.974030Z 01O   192 |                 s = dt->data.htab + HINDEX(dt->data.ntab, hsh);
+windows-cygwin-build	build	2026-12-21T03:14:41.974030Z 01O       |                                     ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:14:46.252392Z 01O dtrenew.c:37:37: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-21T03:14:46.252393Z 01O    37 |         {       s = dt->data.htab + HINDEX(dt->data.ntab, e->hash);
+windows-cygwin-build	build	2026-12-21T03:14:46.252393Z 01O       |                                     ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:33.863402Z 01O sfcvt.c:58:29: note: in expansion of macro ‘_Sfneg10’
+windows-cygwin-build	build	2026-12-21T03:16:33.863402Z 01O    58 |                     dval *= _Sfneg10[v];
+windows-cygwin-build	build	2026-12-21T03:16:33.863403Z 01O       |                             ^~~~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:38.010344Z 01O sfprint.c:141:25: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-21T03:16:38.010345Z 01O   141 |                         FMTSET(ft, form, LEFTP, 0, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-21T03:16:38.010346Z 01O       |                         ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:38.010348Z 01O sfprint.c:210:13: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-21T03:16:38.010349Z 01O   210 |             FMTSET(ft, form, '.', dot, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-21T03:16:38.010349Z 01O       |             ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:38.010352Z 01O sfprint.c:251:17: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-21T03:16:38.010353Z 01O   251 |                 FMTSET(ft, form, 'I', sizeof(int), 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-21T03:16:38.010353Z 01O       |                 ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:38.010356Z 01O sfprint.c:315:9: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-21T03:16:38.010356Z 01O   315 |         FMTSET(ft, form, fmt, size, flags, width, precis, base, t_str, n_str);
+windows-cygwin-build	build	2026-12-21T03:16:38.010357Z 01O       |         ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:38.010390Z 01O sfprint.c:593:37: note: in expansion of macro ‘_Sfdec’
+windows-cygwin-build	build	2026-12-21T03:16:38.010391Z 01O   593 |                             *--sp = _Sfdec[(base <<= 1) + 1];
+windows-cygwin-build	build	2026-12-21T03:16:38.010391Z 01O       |                                     ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:38.010394Z 01O sfprint.c:594:37: note: in expansion of macro ‘_Sfdec’
+windows-cygwin-build	build	2026-12-21T03:16:38.010395Z 01O   594 |                             *--sp = _Sfdec[base];
+windows-cygwin-build	build	2026-12-21T03:16:38.010395Z 01O       |                                     ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:43.631088Z 01O sfvscanf.c:170:25: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-21T03:16:43.631089Z 01O   170 |                         FMTSET(ft, form, LEFTP, 0, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-21T03:16:43.631089Z 01O       |                         ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:43.631091Z 01O sfvscanf.c:196:17: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-21T03:16:43.631091Z 01O   196 |                 FMTSET(ft, form, '.', dot, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-21T03:16:43.631091Z 01O       |                 ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:43.631093Z 01O sfvscanf.c:237:17: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-21T03:16:43.631093Z 01O   237 |                 FMTSET(ft, form, 'I', sizeof(int), 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-21T03:16:43.631094Z 01O       |                 ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:16:43.631095Z 01O sfvscanf.c:299:9: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-21T03:16:43.631096Z 01O   299 |         FMTSET(ft, form, fmt, size, flags, width, 0, base, t_str, n_str);
+windows-cygwin-build	build	2026-12-21T03:16:43.631096Z 01O       |         ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:19:26.107571Z 01O exexpr.c:27:44: note: in expansion of macro ‘dtmatch’
+windows-cygwin-build	build	2026-12-21T03:19:26.107572Z 01O    27 |                 Exid_t *const sym = name ? dtmatch(ex->symbols, name) : &ex->main;
+windows-cygwin-build	build	2026-12-21T03:19:26.107572Z 01O       |                                            ^~~~~~~
+windows-cygwin-build	build	2026-12-21T03:19:28.231035Z 01O extoken.c:302:25: note: in expansion of macro ‘putcontext’
+windows-cygwin-build	build	2026-12-21T03:19:28.231036Z 01O   302 |                         putcontext(ex, c);
+windows-cygwin-build	build	2026-12-21T03:19:28.231036Z 01O       |                         ^~~~~~~~~~
+windows-cygwin-build	build	2026-12-21T03:20:50.009502Z 01O In file included from ../../lib/cgraph/cgraph.h:32,
+windows-cygwin-build	build	2026-12-21T03:20:50.009520Z 01O                  from ../../lib/common/types.h:33,
+windows-cygwin-build	build	2026-12-21T03:20:50.009521Z 01O                  from ../../lib/common/render.h:28,
+windows-cygwin-build	build	2026-12-21T03:20:50.009522Z 01O                  from psusershape.c:16:
+windows-cygwin-build	build	2026-12-21T03:20:50.009523Z 01O psusershape.c: In function ‘user_init’:
+windows-cygwin-build	build	2026-12-21T03:20:50.009525Z 01O ../../lib/cdt/cdt.h:184:49: warning: cast discards ‘const’ qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build	build	2026-12-21T03:20:50.009527Z 01O psusershape.c:49:23: note: in expansion of macro ‘dtmatch’
+windows-cygwin-build	build	2026-12-21T03:20:50.009528Z 01O    49 |     usershape_t *us = dtmatch(EPSF_contents, str);
+windows-cygwin-build	build	2026-12-21T03:20:50.009529Z 01O       |                       ^~~~~~~
+windows-cygwin-build	build	2026-12-21T03:21:05.378806Z 01O In file included from ../../lib/util/unreachable.h:5,
+windows-cygwin-build	build	2026-12-21T03:21:05.378807Z 01O                  from shapes.c:29:
+windows-cygwin-build	build	2026-12-21T03:21:05.378808Z 01O shapes.c: In function ‘poly_init’:
+windows-cygwin-build	build	2026-12-21T03:21:05.378808Z 01O shapes.c:2336:29: warning: comparing floating-point with ‘==’ or ‘!=’ is unsafe [-Wfloat-equal]
+windows-cygwin-build	build	2026-12-21T03:22:08.908619Z 01O In file included from ../../lib/util/alloc.h:17,
+windows-cygwin-build	build	2026-12-21T03:22:08.908620Z 01O                  from xlabels.c:23:
+windows-cygwin-build	build	2026-12-21T03:22:08.908620Z 01O xlabels.c: In function ‘lblenclosing’:
+windows-cygwin-build	build	2026-12-21T03:22:08.908621Z 01O xlabels.c:165:22: warning: comparing floating-point with ‘==’ or ‘!=’ is unsafe [-Wfloat-equal]
+windows-cygwin-build	build	2026-12-21T03:22:45.306644Z 01O In file included from gvconfig.c:25:
+windows-cygwin-build	build	2026-12-21T03:22:45.306651Z 01O In function ‘agxbput_n’,
+windows-cygwin-build	build	2026-12-21T03:22:45.306652Z 01O     inlined from ‘agxbput’ at ../../lib/util/agxbuf.h:291:10,
+windows-cygwin-build	build	2026-12-21T03:22:45.306653Z 01O     inlined from ‘gvconfig_libdir’ at gvconfig.c:312:5:
+windows-cygwin-build	build	2026-12-21T03:22:45.306654Z 01O ../../lib/util/agxbuf.h:276:5: warning: ‘memcpy’ forming offset [32, 102] is out of the bounds [0, 32] of object ‘libdir’ with type ‘agxbuf’ [-Warray-bounds=]
+windows-cygwin-build	build	2026-12-21T03:22:45.306655Z 01O   276 |     memcpy(&xb->store[len], s, ssz);
+windows-cygwin-build	build	2026-12-21T03:22:45.306684Z 01O gvconfig.c:281:10: note: ‘libdir’ declared here
+windows-cygwin-build	build	2026-12-21T03:22:45.306684Z 01O   281 |   agxbuf libdir = {0};
+windows-cygwin-build	build	2026-12-21T03:22:45.306685Z 01O       |          ^~~~~~
+windows-cygwin-build	build	2026-12-21T03:22:51.581203Z 01O                  from ../../lib/common/globals.h:18,
+windows-cygwin-build	build	2026-12-21T03:22:51.581204Z 01O                  from gvusershape.c:13:
+windows-cygwin-build	build	2026-12-21T03:22:51.581205Z 01O gvusershape.c: In function ‘gvusershape_find’:
+windows-cygwin-build	build	2026-12-21T03:22:51.581206Z 01O ../../lib/cdt/cdt.h:184:49: warning: cast discards ‘const’ qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build	build	2026-12-21T03:22:51.581208Z 01O gvusershape.c:702:10: note: in expansion of macro ‘dtmatch’
+windows-cygwin-build	build	2026-12-21T03:22:51.581209Z 01O   702 |   return dtmatch(ImageDict, name);
+windows-cygwin-build	build	2026-12-21T03:22:51.581209Z 01O       |          ^~~~~~~
+windows-cygwin-build	build	2026-12-21T03:23:21.444500Z 01O In file included from ../../lib/sparse/general.h:26,
+windows-cygwin-build	build	2026-12-21T03:23:21.444510Z 01O                  from lab.c:13:
+windows-cygwin-build	build	2026-12-21T03:23:21.444511Z 01O lab.c: In function ‘color_blend_rgb2lab’:
+windows-cygwin-build	build	2026-12-21T03:23:21.444513Z 01O ../../lib/common/arith.h:33:36: warning: conversion to ‘size_t’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-21T03:23:21.444516Z 01O lab.c:229:30: note: in expansion of macro ‘MAX’
+windows-cygwin-build	build	2026-12-21T03:23:21.444517Z 01O   229 |   color_lab *lab = gv_calloc(MAX(nc, 1), sizeof(color_lab));
+windows-cygwin-build	build	2026-12-21T03:23:21.444517Z 01O       |                              ^~~
+windows-cygwin-build	build	2026-12-21T03:23:21.444520Z 01O lab.c:241:29: note: in expansion of macro ‘MAX’
+windows-cygwin-build	build	2026-12-21T03:23:21.444521Z 01O   241 |   double *dists = gv_calloc(MAX(1, nc), sizeof(double));
+windows-cygwin-build	build	2026-12-21T03:23:21.444549Z 01O       |                             ^~~

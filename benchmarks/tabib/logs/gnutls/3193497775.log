@@ -1,0 +1,63 @@
+fedora-abicoverage/build	build	2026-12-14T01:32:13.333359Z 00O [0KRunning with gitlab-runner 19.5.2 (66ad5002)[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:13.333373Z 00O [0K  on asosedki-alpha-runner-project oMp_5Hnht, system ID: s_45655da4675b[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:13.333374Z 00O [0K  UUID: 019f378a-5aa2-791f-9de9-9d57545ce619[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:13.333377Z 00O [0K  feature flags: FF_NETWORK_PER_BUILD:true[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:13.333394Z 00O [0K[36;1mResolving secrets[0;m[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:13.333554Z 00O section_start:1797211933:prepare_executor
+fedora-abicoverage/build	build	[0K
+fedora-abicoverage/build	build	2026-12-14T01:32:13.333556Z 00O+[0K[36;1mPreparing the "docker" executor[0;m[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:13.450174Z 00O [0KUsing Docker executor with image registry.gitlab.com/gnutls/build-images:buildenv-fedora43 ...[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:14.876741Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/gnutls/build-images:buildenv-fedora43[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:14.877258Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:14.877264Z 00O [0KPulling docker image registry.gitlab.com/gnutls/build-images:buildenv-fedora43 ...[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:46.345455Z 00O [0KUsing docker image sha256:c17d687b1440c58193e2bd51650e279b0dd209321eed063134a03e6f3839527d for registry.gitlab.com/gnutls/build-images:buildenv-fedora43 with digest registry.gitlab.com/gnutls/build-images@sha256:742a9b43dda8a54a1af3d48148988d2ba465964bda199fdaf2b72b62a29589c1 ...[0;m
+fedora-abicoverage/build	build	2026-12-14T01:32:46.345465Z 00O section_end:1797211966:prepare_executor
+fedora-abicoverage/build	build	[0K
+fedora-abicoverage/build	build	2026-12-14T01:33:59.839790Z 00O+[0K[36;1mRestoring cache[0;m[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:00.291873Z 01O [32;1mChecking cache for fedora-abicoverage/build-ver47-10-protected...[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:00.334012Z 01E No URL provided, cache will not be downloaded from shared cache server. Instead a local version of cache will be extracted.[0;m 
+fedora-abicoverage/build	build	2026-12-14T01:34:00.334027Z 01E [0;33mWARNING: Cache file does not exist                [0;m 
+fedora-abicoverage/build	build	2026-12-14T01:34:00.334905Z 01O [0;33mFailed to extract cache[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:00.396576Z 00O section_end:1797212040:restore_cache
+fedora-abicoverage/build	build	[0K
+fedora-abicoverage/build	build	2026-12-14T01:34:00.397126Z 00O+section_start:1797212040:download_artifacts
+fedora-abicoverage/build	build	2026-12-14T01:34:03.814110Z 01O [32;1m$ if test -e stamp.pre-bootstrap; then # collapsed multi-line command[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:49.743522Z 01O [32;1m$ CFLAGS="-g -Og" dash ./configure --disable-gcc-warnings --cache-file $CCACHE_FILE  --prefix=/usr --libdir=/usr/lib64 --enable-code-coverage --disable-maintainer-mode --disable-doc --with-pkcs12-iter-count=10000[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:49.801908Z 01O configure: loading site script /usr/share/config.site
+fedora-abicoverage/build	build	2026-12-14T01:34:49.803493Z 01O configure: creating cache /builds/gnutls/gnutls/cache/config.cache
+fedora-abicoverage/build	build	2026-12-14T01:34:49.808702Z 01O checking build system type... x86_64-pc-linux-gnu
+fedora-abicoverage/build	build	2026-12-14T01:34:49.850742Z 01O checking host system type... x86_64-pc-linux-gnu
+fedora-abicoverage/build	build	2026-12-14T01:34:49.850756Z 01O checking for a BSD-compatible install... /usr/bin/install -c
+fedora-abicoverage/build	build	2026-12-14T01:34:49.855484Z 01O checking whether sleep supports fractional seconds... yes
+fedora-abicoverage/build	build	2026-12-14T01:34:49.856914Z 01O checking filesystem timestamp resolution... 0.01
+fedora-abicoverage/build	build	2026-12-14T01:34:49.924750Z 01O checking whether build environment is sane... no
+fedora-abicoverage/build	build	2026-12-14T01:34:49.950606Z 01E configure: error: newly created file is older than distributed files!
+fedora-abicoverage/build	build	2026-12-14T01:34:49.950608Z 01E Check your system clock
+fedora-abicoverage/build	build	2026-12-14T01:34:50.049706Z 00O section_end:1797212090:step_script
+fedora-abicoverage/build	build	[0K
+fedora-abicoverage/build	build	2026-12-14T01:34:50.050116Z 00O+section_start:1797212090:after_script
+fedora-abicoverage/build	build	[0K
+fedora-abicoverage/build	build	2026-12-14T01:34:50.050122Z 00O+[0K[36;1mRunning after_script[0;m[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:50.289518Z 01O [32;1mRunning after script...[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:50.289542Z 01O [32;1m$ mkdir -p cache[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:50.290516Z 01O [32;1m$ export CCACHE_BASEDIR=${PWD}[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:50.290519Z 01O [32;1m$ export CCACHE_DIR=${PWD}/cache[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:50.290520Z 01O [32;1m$ export CCACHE_FILE=${CCACHE_DIR}/config.cache[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:50.290520Z 01O [32;1m$ export CC="ccache $COMPILER"[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:50.290521Z 01O [32;1m$ ccache -s[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:50.293393Z 01O Cacheable calls:      0 /   2 ( 0.00%)
+fedora-abicoverage/build	build	2026-12-14T01:34:50.293394Z 01O   Hits:               0
+fedora-abicoverage/build	build	2026-12-14T01:34:50.293395Z 01O     Direct:           0
+fedora-abicoverage/build	build	2026-12-14T01:34:50.293395Z 01O     Preprocessed:     0
+fedora-abicoverage/build	build	2026-12-14T01:34:50.293396Z 01O   Misses:             0
+fedora-abicoverage/build	build	2026-12-14T01:34:50.293396Z 01O Uncacheable calls:    2 /   2 (100.0%)
+fedora-abicoverage/build	build	2026-12-14T01:34:50.293397Z 01O Local storage:
+fedora-abicoverage/build	build	2026-12-14T01:34:50.293397Z 01O   Cache size (GiB): 0.0 / 5.0 ( 0.00%)
+fedora-abicoverage/build	build	2026-12-14T01:34:50.356332Z 00O section_end:1797212090:after_script
+fedora-abicoverage/build	build	[0K
+fedora-abicoverage/build	build	2026-12-14T01:34:50.357391Z 00O+section_start:1797212090:cleanup_file_variables
+fedora-abicoverage/build	build	[0K
+fedora-abicoverage/build	build	2026-12-14T01:34:50.357397Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+fedora-abicoverage/build	build	2026-12-14T01:34:50.824219Z 00O section_end:1797212090:cleanup_file_variables
+fedora-abicoverage/build	build	[0K
+fedora-abicoverage/build	build	2026-12-14T01:34:51.147369Z 00O [31;1mERROR: Job failed: exit code 1[0;m

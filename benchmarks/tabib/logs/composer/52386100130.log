@@ -1,0 +1,121 @@
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.6539541Z No syntax errors detected in src/Composer/Package/Archiver/ArchiveManager.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.6911469Z No syntax errors detected in src/Composer/Package/Archiver/ArchivableFilesFinder.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.7289048Z No syntax errors detected in src/Composer/Package/Archiver/GitExcludeFilter.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.7659342Z No syntax errors detected in src/Composer/Package/Archiver/ArchivableFilesFilter.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.8040944Z No syntax errors detected in src/Composer/Package/Archiver/ZipArchiver.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.8419681Z No syntax errors detected in src/Composer/Package/Archiver/BaseExcludeFilter.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.8792120Z No syntax errors detected in src/Composer/Package/Archiver/PharArchiver.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.9168180Z No syntax errors detected in src/Composer/Package/RootPackageInterface.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.9551523Z No syntax errors detected in src/Composer/Package/PackageInterface.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:48.9929943Z No syntax errors detected in src/Composer/Package/CompletePackage.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.0308740Z No syntax errors detected in src/Composer/Package/Package.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.0682435Z No syntax errors detected in src/Composer/Package/Dumper/ArrayDumper.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.1082418Z No syntax errors detected in src/Composer/Package/CompletePackageInterface.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.1469297Z No syntax errors detected in src/Composer/Package/BasePackage.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.1851158Z No syntax errors detected in src/Composer/Package/CompleteAliasPackage.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.2236007Z No syntax errors detected in src/Composer/Package/Comparer/Comparer.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.2627048Z No syntax errors detected in src/Composer/Package/Locker.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.3003595Z No syntax errors detected in src/Composer/Package/RootAliasPackage.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.3381666Z No syntax errors detected in src/Composer/Package/Version/VersionParser.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.3762639Z No syntax errors detected in src/Composer/Package/Version/StabilityFilter.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.4145747Z No syntax errors detected in src/Composer/Package/Version/VersionBumper.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.4528758Z No syntax errors detected in src/Composer/Package/Version/VersionGuesser.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.4910517Z No syntax errors detected in src/Composer/Package/Version/VersionSelector.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.5287233Z No syntax errors detected in src/Composer/Package/RootPackage.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.5663488Z No syntax errors detected in src/Composer/Package/AliasPackage.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.6032831Z No syntax errors detected in src/Composer/Script/ScriptEvents.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.6402840Z No syntax errors detected in src/Composer/Script/Event.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.6779191Z No syntax errors detected in src/Composer/Downloader/VcsDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.7155374Z No syntax errors detected in src/Composer/Downloader/HgDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.7533334Z No syntax errors detected in src/Composer/Downloader/MaxFileSizeExceededException.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.7918388Z No syntax errors detected in src/Composer/Downloader/PathDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.8297731Z No syntax errors detected in src/Composer/Downloader/TransportException.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.8679194Z No syntax errors detected in src/Composer/Downloader/ChangeReportInterface.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.9050677Z No syntax errors detected in src/Composer/Downloader/XzDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.9424765Z No syntax errors detected in src/Composer/Downloader/PharDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:49.9798358Z No syntax errors detected in src/Composer/Downloader/VcsCapableDownloaderInterface.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.0182879Z No syntax errors detected in src/Composer/Downloader/ZipDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.0582054Z No syntax errors detected in src/Composer/Downloader/GitDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.0974159Z No syntax errors detected in src/Composer/Downloader/FossilDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.1362314Z No syntax errors detected in src/Composer/Downloader/TarDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.1738173Z No syntax errors detected in src/Composer/Downloader/RarDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.2116274Z No syntax errors detected in src/Composer/Downloader/FilesystemException.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.2499179Z No syntax errors detected in src/Composer/Downloader/FileDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.2878094Z No syntax errors detected in src/Composer/Downloader/DownloaderInterface.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.3254676Z No syntax errors detected in src/Composer/Downloader/DownloadManager.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.3622575Z No syntax errors detected in src/Composer/Downloader/PerforceDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.4003058Z No syntax errors detected in src/Composer/Downloader/ArchiveDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.4380767Z No syntax errors detected in src/Composer/Downloader/GzipDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.4752857Z No syntax errors detected in src/Composer/Downloader/SvnDownloader.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.5127581Z No syntax errors detected in src/Composer/Downloader/DvcsDownloaderInterface.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.5508254Z No syntax errors detected in src/Composer/Question/StrictConfirmationQuestion.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.5885545Z No syntax errors detected in src/Composer/IO/BaseIO.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.6259452Z No syntax errors detected in src/Composer/IO/BufferIO.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.6631867Z No syntax errors detected in src/Composer/IO/IOInterface.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.7003756Z No syntax errors detected in src/Composer/IO/NullIO.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.7388439Z No syntax errors detected in src/Composer/IO/ConsoleIO.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.7773275Z No syntax errors detected in src/Composer/Composer.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.8173782Z No syntax errors detected in src/Composer/Cache.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.8563896Z No syntax errors detected in src/bootstrap.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.8949748Z No syntax errors detected in tests/Composer/Test/Filter/PlatformRequirementFilter/IgnoreListPlatformRequirementFilterTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.9339474Z No syntax errors detected in tests/Composer/Test/Filter/PlatformRequirementFilter/IgnoreAllPlatformRequirementFilterTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:50.9723676Z No syntax errors detected in tests/Composer/Test/Filter/PlatformRequirementFilter/PlatformRequirementFilterFactoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.0106934Z No syntax errors detected in tests/Composer/Test/Filter/PlatformRequirementFilter/IgnoreNothingPlatformRequirementFilterTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.0487392Z No syntax errors detected in tests/Composer/Test/Repository/InstalledRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.0882182Z No syntax errors detected in tests/Composer/Test/Repository/PlatformRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.1276847Z No syntax errors detected in tests/Composer/Test/Repository/ArtifactRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.1663853Z No syntax errors detected in tests/Composer/Test/Repository/FilesystemRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.2054125Z No syntax errors detected in tests/Composer/Test/Repository/VcsRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.2439989Z No syntax errors detected in tests/Composer/Test/Repository/FilterRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.2820779Z No syntax errors detected in tests/Composer/Test/Repository/RepositoryManagerTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.3199391Z No syntax errors detected in tests/Composer/Test/Repository/Vcs/GitDriverTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.3583125Z No syntax errors detected in tests/Composer/Test/Repository/Vcs/HgDriverTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.3966931Z No syntax errors detected in tests/Composer/Test/Repository/Vcs/ForgejoDriverTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.4355115Z No syntax errors detected in tests/Composer/Test/Repository/Vcs/GitLabDriverTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.4737281Z No syntax errors detected in tests/Composer/Test/Repository/Vcs/GitHubDriverTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.5118068Z No syntax errors detected in tests/Composer/Test/Repository/Vcs/GitBitbucketDriverTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.5496174Z No syntax errors detected in tests/Composer/Test/Repository/Vcs/SvnDriverTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.5877948Z No syntax errors detected in tests/Composer/Test/Repository/Vcs/PerforceDriverTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.6253507Z No syntax errors detected in tests/Composer/Test/Repository/Vcs/FossilDriverTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.6635337Z No syntax errors detected in tests/Composer/Test/Repository/ArrayRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.7019316Z No syntax errors detected in tests/Composer/Test/Repository/RepositorySetTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.7402676Z No syntax errors detected in tests/Composer/Test/Repository/CompositeRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.7790394Z No syntax errors detected in tests/Composer/Test/Repository/RepositoryFactoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.8181696Z No syntax errors detected in tests/Composer/Test/Repository/ComposerRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.8565013Z No syntax errors detected in tests/Composer/Test/Repository/PathRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.8949268Z No syntax errors detected in tests/Composer/Test/Repository/RepositoryUtilsTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.9333688Z No syntax errors detected in tests/Composer/Test/Repository/Fixtures/installed_complex.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:51.9717471Z No syntax errors detected in tests/Composer/Test/Repository/Fixtures/installed_relative.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.0099234Z No syntax errors detected in tests/Composer/Test/Repository/Fixtures/installed.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.0478188Z No syntax errors detected in tests/Composer/Test/CacheTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.0876041Z No syntax errors detected in tests/Composer/Test/InstalledVersionsTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.1285880Z No syntax errors detected in tests/Composer/Test/Platform/VersionTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.1683111Z No syntax errors detected in tests/Composer/Test/Platform/HhvmDetectorTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.2073132Z No syntax errors detected in tests/Composer/Test/Platform/RuntimeTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.2461013Z No syntax errors detected in tests/Composer/Test/Util/HttpDownloaderTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.2841784Z 
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.2843311Z Parse error: syntax error, unexpected 'array' (T_ARRAY), expecting function (T_FUNCTION) or const (T_CONST) in tests/Composer/Test/Util/SafeBareRepositoryTest.php on line 27
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.2844672Z Errors parsing tests/Composer/Test/Util/SafeBareRepositoryTest.php
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.2922027Z ##[error]Process completed with exit code 255.
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.3050226Z Post job cleanup.
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.3053772Z ##[start-action display=Cache Composer dependencies;id=__89638ac4-4b91-4b18-b652-dddd1ca692cb.__actions_cache]
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.3056827Z ##[end-action id=__89638ac4-4b91-4b18-b652-dddd1ca692cb.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.3122638Z Post job cleanup.
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4020129Z [command]/usr/bin/git version
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4062638Z git version 2.56.1
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4098504Z Temporarily overriding HOME='/home/runner/work/_temp/225815de-5a65-43b5-bbed-158913dc26f3' before making global git config changes
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4100212Z Adding repository directory to the temporary git global config as a safe directory
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4104764Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/composer/composer
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4137695Z Removing SSH command configuration
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4144011Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4180150Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4452393Z Removing HTTP extra header
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4457395Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4492297Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4753818Z Removing includeIf entries pointing to credentials config files
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4760361Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.4794338Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Lint (7.2)	UNKNOWN STEP	2026-12-28T21:09:52.5193449Z Cleaning up orphan processes
+
+Lint (nightly)	annotation	The strategy configuration was canceled because "tests._7_2" failed
+Lint (nightly)	annotation	The operation was canceled.

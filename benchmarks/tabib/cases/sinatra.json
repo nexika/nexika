@@ -1,0 +1,1409 @@
+{
+ "project": "sinatra/sinatra",
+ "license": "MIT",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen (#465)",
+ "source": "https://github.com/sinatra/sinatra",
+ "skipped": [
+  {
+   "id": 45733832893,
+   "why": "gh run view 45733832893 -R sinatra/sinatra --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 45733304828,
+   "why": "gh run view 45733304828 -R sinatra/sinatra --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 44159781977,
+   "why": "gh run view 44159781977 -R sinatra/sinatra --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 44140219232,
+   "why": "gh run view 44140219232 -R sinatra/sinatra --log-failed: failed to get run log: log not found"
+  }
+ ],
+ "runs": [
+  {
+   "id": 52310206277,
+   "workflow": "Testing",
+   "event": "pull_request",
+   "branch": "host-authorization-rails-like",
+   "sha": "03fd66fa21c72c03868eefdee339014c54278df4",
+   "created": "2026-12-28T13:59:48Z",
+   "jobs": [
+    {
+     "name": "rack-protection (3.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.2, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (jruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (3.4, rack head)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session head, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (ruby-head, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.3, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.0.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack head, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (3.1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "2.7\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.2\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (3.4, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.1.0-preview1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.3\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (truffleruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.1.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "ruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "4.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "4.1.0-preview1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma head, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk <2.7.0)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "truffleruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.1.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (2.7, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/sinatra/52310206277.log",
+   "expected": {
+    "kind": [
+     "dependency"
+    ],
+    "failures": [
+     {
+      "test": "CommonMarkerTest#test_renders_markdown_files_in_views_path_0",
+      "file": "test/markdown_test.rb",
+      "line": 51
+     },
+     {
+      "test": "CommonMarkerTest#test_renders_inline_markdown_strings_0",
+      "file": "test/markdown_test.rb",
+      "line": 38
+     }
+    ],
+    "cause": {
+     "fix": "#2211",
+     "points": [
+      "test/markdown_test.rb"
+     ]
+    }
+   },
+   "label": "all 11 sinatra jobs fail the same 2 markdown tests because commonmarker 3.x turned header_ids off by default: expected \"<h1 id=\\\"hiya\\\">Hiya<a href=...\" got \"<h1>Hiya</h1>\"; unrelated to the host-authorization PR (same failure on other PRs)"
+  },
+  {
+   "id": 52307460538,
+   "workflow": "Testing",
+   "event": "pull_request",
+   "branch": "host-authorization-rails-like",
+   "sha": "e32bfb013e38b22a80be343fc70ae88423ae74b3",
+   "created": "2026-12-28T13:43:25Z",
+   "jobs": [
+    {
+     "name": "rack-protection (3.2, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (truffleruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.1.0-preview1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (2.7, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session head, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (ruby-head, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.1.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (jruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.3\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (3.3, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack head)",
+     "conclusion": "success"
+    },
+    {
+     "name": "4.1.0-preview1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma head, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (3.4, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.0.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack head, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "2.7\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.2\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk <2.7.0)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "4.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.1.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "truffleruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "ruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/sinatra/52307460538.log",
+   "expected": {
+    "kind": [
+     "dependency"
+    ],
+    "failures": [
+     {
+      "test": "CommonMarkerTest#test_renders_markdown_files_in_views_path_0",
+      "file": "test/markdown_test.rb",
+      "line": 51
+     },
+     {
+      "test": "CommonMarkerTest#test_renders_inline_markdown_strings_0",
+      "file": "test/markdown_test.rb",
+      "line": 38
+     }
+    ],
+    "cause": {
+     "fix": "#2211",
+     "points": [
+      "test/markdown_test.rb"
+     ]
+    }
+   },
+   "label": "all 11 sinatra jobs fail the same 2 CommonMarkerTest tests: commonmarker 3.x renders \"<h1>Hiya</h1>\" without the heading anchor the test expects; not caused by the PR"
+  },
+  {
+   "id": 52304765175,
+   "workflow": "Testing",
+   "event": "pull_request",
+   "branch": "host-authorization-rails-like",
+   "sha": "5102de7cb999a8e20d64a3cbf05e70771650a40b",
+   "created": "2026-12-28T13:27:22Z",
+   "jobs": [
+    {
+     "name": "rack-protection (3.4, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.2, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (ruby-head, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.1.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (2.7, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.0.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.2\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (3.4, rack head)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.3\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "4.1.0-preview1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.3, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (truffleruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack head, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (4.1.0-preview1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "4.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (jruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma head, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.1.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "2.7\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk <2.7.0)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "truffleruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session head, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "ruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk stable)",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/sinatra/52304765175.log",
+   "expected": {
+    "kind": [
+     "dependency"
+    ],
+    "failures": [
+     {
+      "test": "CommonMarkerTest#test_renders_markdown_files_in_views_path_0",
+      "file": "test/markdown_test.rb",
+      "line": 51
+     },
+     {
+      "test": "CommonMarkerTest#test_renders_inline_markdown_strings_0",
+      "file": "test/markdown_test.rb",
+      "line": 38
+     }
+    ],
+    "cause": {
+     "fix": "#2211",
+     "points": [
+      "test/markdown_test.rb"
+     ]
+    }
+   },
+   "label": "all 11 sinatra jobs fail the same 2 CommonMarkerTest tests: commonmarker 3.x renders \"<h1>Hello From Markdown</h1>\" without the heading anchor the test expects; not caused by the PR"
+  },
+  {
+   "id": 51222701785,
+   "workflow": "Testing",
+   "event": "pull_request",
+   "branch": "fix-uri-empty-path-info",
+   "sha": "df3d684bc513dff0a588a5c88f018ded93847d53",
+   "created": "2026-12-23T01:53:28Z",
+   "jobs": [
+    {
+     "name": "rack-protection (jruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.1.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack head)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.3, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.0.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (2.7, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (4.1.0-preview1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.2, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.3\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (truffleruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "2.7\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (ruby-head, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.2\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "truffleruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session head, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "ruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "4.1.0-preview1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk <2.7.0)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma head, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "4.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.1.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack head, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "jruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/sinatra/51222701785.log",
+   "expected": {
+    "kind": [
+     "dependency"
+    ],
+    "failures": [
+     {
+      "test": "CommonMarkerTest#test_renders_markdown_files_in_views_path_0",
+      "file": "test/markdown_test.rb",
+      "line": 51
+     },
+     {
+      "test": "CommonMarkerTest#test_renders_inline_markdown_strings_0",
+      "file": "test/markdown_test.rb",
+      "line": 38
+     }
+    ],
+    "cause": {
+     "fix": "#2211",
+     "points": [
+      "test/markdown_test.rb"
+     ]
+    }
+   },
+   "label": "10 sinatra jobs fail the same 2 CommonMarkerTest tests (commonmarker 3.x dropped default heading anchors: got \"<h1>Hiya</h1>\"); the 'Rack head' job was cancelled; not caused by the PATH_INFO PR"
+  },
+  {
+   "id": 44076360790,
+   "workflow": "Testing",
+   "event": "push",
+   "branch": "mustermann-4-capture-names",
+   "sha": "2308667d4787beb7f9bfbeb733f0a3b82fdb952d",
+   "created": "2026-11-17T11:42:02Z",
+   "jobs": [
+    {
+     "name": "rack-protection (3.4, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.2, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.1.0-preview1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.3\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (jruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (2.7, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.3, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.1.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack head)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (ruby-head, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.1.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma head, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (4.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack head, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.0.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (truffleruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "truffleruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.2\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "4.1.0-preview1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session head, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "2.7\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "ruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk <2.7.0)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "4.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/sinatra/44076360790.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "CompileTest#test_does_not_compile_Foo_0",
+      "file": "test/compile_test.rb",
+      "line": 24
+     },
+     {
+      "test": "CompileTest#test_does_not_compile_a_a_0",
+      "file": "test/compile_test.rb",
+      "line": 24
+     },
+     {
+      "test": "CompileTest#test_does_not_compile_captures_0",
+      "file": "test/compile_test.rb",
+      "line": 24
+     }
+    ]
+   },
+   "label": "branch commit 'Allow Mustermann 4' (gemspecs) installs mustermann 4.0.1, which accepts invalid capture names, so the guard tests from #2200 fail: \"Pattern \\\"/:Foo\\\" compiles but it should not. Mustermann::CompileError expected but nothing was raised.\" (11 jobs)",
+   "uncertain": "the bug is in mustermann 4.0.x (sinatra/mustermann#162), exposed by the branch's own dependency bump; dependency first, code second is a judgement"
+  },
+  {
+   "id": 44069249861,
+   "workflow": "Testing",
+   "event": "push",
+   "branch": "mustermann-4-capture-names-2",
+   "sha": "652d41d43134af17b172d8fddbe976bf9cfeb856",
+   "created": "2026-11-17T10:55:18Z",
+   "jobs": [
+    {
+     "name": "rack-protection (3.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.2, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.3, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (4.1.0-preview1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.0.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (2.7, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (ruby-head, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.1.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack head)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (truffleruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (jruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "2.7\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "ruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.1.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session head, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.2\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack head, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "4.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "truffleruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma head, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk <2.7.0)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "4.1.0-preview1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.3\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/sinatra/44069249861.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "CompileTest#test_does_not_compile_Foo_0",
+      "file": "test/compile_test.rb",
+      "line": 24
+     },
+     {
+      "test": "CompileTest#test_does_not_compile_a_a_0",
+      "file": "test/compile_test.rb",
+      "line": 24
+     },
+     {
+      "test": "CompileTest#test_does_not_compile_captures_0",
+      "file": "test/compile_test.rb",
+      "line": 24
+     }
+    ]
+   },
+   "label": "branch adds the capture-name tests plus 'Allow Mustermann 4'; mustermann 4.0.1 gets installed and accepts /:Foo, /:a/:a and /:captures: \"Mustermann::CompileError expected but nothing was raised.\" (11 jobs, 3 failures each)",
+   "uncertain": "same as 44076360790: a mustermann 4.0.x bug exposed by the branch's dependency bump; dependency vs code is a judgement"
+  },
+  {
+   "id": 43971595021,
+   "workflow": "Testing",
+   "event": "pull_request",
+   "branch": "ci-ruby-4.1.0-preview1",
+   "sha": "0955861377cab9fb9b9721082e6664f76a02a818",
+   "created": "2026-11-16T22:35:58Z",
+   "jobs": [
+    {
+     "name": "rack-protection (truffleruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (jruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "rack-protection (3.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.2, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.3, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.0.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack head)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.1.0-preview1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (ruby-head, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.1.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (2.7, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "4.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "4.1.0-preview1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.3\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack head, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "ruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma head, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk <2.7.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.2\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session head, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "2.7\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.1.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/sinatra/43971595021.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "matrix"
+    ],
+    "failures": [],
+    "cause": {
+     "fix": "055fa776",
+     "points": [
+      "Gemfile"
+     ]
+    }
+   },
+   "label": "Ruby 3.1 only: bundle install compiles commonmarker 2.0.2 from source and its bundled oniguruma fails under the runner's newer GCC: \"An error occurred while installing commonmarker (2.0.2), and Bundler cannot continue\" / \"Gem::Ext::BuildError: ERROR: Failed to build gem native extension\"; fixed by pinning commonmarker 2.0.1 on Ruby 3.1"
+  },
+  {
+   "id": 43971583876,
+   "workflow": "Testing",
+   "event": "push",
+   "branch": "ci-ruby-4.1.0-preview1",
+   "sha": "0955861377cab9fb9b9721082e6664f76a02a818",
+   "created": "2026-11-16T22:35:54Z",
+   "jobs": [
+    {
+     "name": "rack-protection (3.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.0, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.2, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (jruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack head)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.0.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (ruby-head, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (4.1.0-preview1, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.3, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "4.1.0-preview1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (2.7, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "2.7\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.3\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.1\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.0.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack ~>3.1.0, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (3.4, rack ~>3.1.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "4.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk <2.7.0)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma stable, Tilt head, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.2\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.0\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session head, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "rack-protection (truffleruby, rack stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack head, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "truffleruby\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "ruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jruby-head\n(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    },
+    {
+     "name": "3.4\n(Rack stable, Rack::Session stable, Puma head, Tilt stable, Zeitwerk stable)",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/sinatra/43971583876.log",
+   "expected": {
+    "kind": [
+     "dependency",
+     "matrix"
+    ],
+    "failures": [],
+    "cause": {
+     "fix": "055fa776",
+     "points": [
+      "Gemfile"
+     ]
+    }
+   },
+   "label": "push run of the same commit as 43971595021, same failure: Ruby 3.1 job cannot build commonmarker 2.0.2's native extension (oniguruma 'error: initialization' under GCC 15), \"Failed to build gem native extension\"; all other Ruby versions passed"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	﻿2026-12-28T21:09:26.8970219Z Current runner version: '2.338.2'
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8991307Z ##[group]Runner Image Provisioner
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8992093Z Hosted Compute Agent
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8992573Z Version: 20261207.648
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8993369Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8994019Z Build Date: 2026-12-07T12:11:09Z
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8994570Z Worker ID: {b71bf690-d9e6-488b-8f02-7d2179c5438e}
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8995918Z Region: eastus2
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8996643Z Cloud: Azure
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8997228Z ##[endgroup]
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8999151Z ##[group]Operating System
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.8999752Z Ubuntu
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.9000274Z 26.04.1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.9000899Z LTS
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:26.9001368Z ##[endgroup]
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:28.7916222Z with:
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:28.7916933Z   coverage: none
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:28.7917713Z   extensions: intl, zip
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:28.7919352Z   ini-values: memory_limit=-1, phar.readonly=0, error_reporting=E_ALL, display_errors=On, display_startup_errors=On
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:28.7921292Z   php-version: 7.2
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:28.7922091Z   tools: composer:snapshot
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:28.7922957Z   ini-file: production
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.3247366Z ^[[90;1m==> ^[[0m^[[37;1mAdd php.ini values^[[0m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.3330094Z ^[[32;1m✓ ^[[0m^[[34;1mmemory_limit=-1 ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.3331203Z ^[[32;1m✓ ^[[0m^[[34;1mphar.readonly=0 ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.3332369Z ^[[32;1m✓ ^[[0m^[[34;1merror_reporting=E_ALL ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.3333552Z ^[[32;1m✓ ^[[0m^[[34;1mdisplay_errors=On ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.3334748Z ^[[32;1m✓ ^[[0m^[[34;1mdisplay_startup_errors=On ^[[0m^[[90;1mAdded to php.ini^[[0m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.3335321Z 
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.3335828Z ^[[90;1m==> ^[[0m^[[37;1mSponsor setup-php^[[0m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.3336710Z ^[[32;1m✓ ^[[0m^[[34;1msetup-php ^[[0m^[[90;1mhttps://setup-php.com/sponsor^[[0m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.4004070Z env:
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.4004377Z   COMPOSER_FLAGS: --ansi --no-interaction --no-progress --prefer-dist
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.4004744Z   COMPOSER_UPDATE_FLAGS: 
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.4004992Z   COMPOSER_PROCESS_TIMEOUT: 0
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.4005239Z   COMPOSER_NO_INTERACTION: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.4005493Z   COMPOSER_NO_AUDIT: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:31.4005717Z ##[endgroup]
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:33.7191606Z env:
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:33.7191859Z   COMPOSER_FLAGS: --ansi --no-interaction --no-progress --prefer-dist
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:33.7192164Z   COMPOSER_UPDATE_FLAGS: 
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:33.7192359Z   COMPOSER_PROCESS_TIMEOUT: 0
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:33.7192565Z   COMPOSER_NO_INTERACTION: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:33.7192768Z   COMPOSER_NO_AUDIT: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:33.7192947Z ##[endgroup]
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0023108Z env:
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0023360Z   COMPOSER_FLAGS: --ansi --no-interaction --no-progress --prefer-dist
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0023660Z   COMPOSER_UPDATE_FLAGS: 
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0023868Z   COMPOSER_PROCESS_TIMEOUT: 0
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0024084Z   COMPOSER_NO_INTERACTION: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0024279Z   COMPOSER_NO_AUDIT: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0024458Z ##[endgroup]
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0168843Z env:
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0169098Z   COMPOSER_FLAGS: --ansi --no-interaction --no-progress --prefer-dist
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0169419Z   COMPOSER_UPDATE_FLAGS: 
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0169624Z   COMPOSER_PROCESS_TIMEOUT: 0
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0169838Z   COMPOSER_NO_INTERACTION: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0170040Z   COMPOSER_NO_AUDIT: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0170297Z   COMPOSER_BINARY: /home/runner/work/composer/composer/bin/composer
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0302393Z env:
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0302641Z   COMPOSER_FLAGS: --ansi --no-interaction --no-progress --prefer-dist
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0302940Z   COMPOSER_UPDATE_FLAGS: 
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0303138Z   COMPOSER_PROCESS_TIMEOUT: 0
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0303349Z   COMPOSER_NO_INTERACTION: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0303687Z   COMPOSER_NO_AUDIT: 1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:34.0303949Z   COMPOSER_BINARY: /home/runner/work/composer/composer/bin/composer
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1581658Z   - Installing ^[[32mphpunit/php-token-stream^[[39m (^[[33m3.1.3^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1617646Z   - Installing ^[[32mphpunit/php-text-template^[[39m (^[[33m1.2.1^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1653527Z   - Installing ^[[32mphpunit/php-file-iterator^[[39m (^[[33m2.0.6^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1657232Z   - Installing ^[[32mphpunit/php-code-coverage^[[39m (^[[33m7.0.17^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1659922Z   - Installing ^[[32mphpunit/php-timer^[[39m (^[[33m2.1.4^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1662914Z   - Installing ^[[32msebastian/recursion-context^[[39m (^[[33m3.0.4^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1665484Z   - Installing ^[[32msebastian/exporter^[[39m (^[[33m3.1.9^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1668057Z   - Installing ^[[32msebastian/diff^[[39m (^[[33m3.0.6^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1670539Z   - Installing ^[[32msebastian/comparator^[[39m (^[[33m3.0.7^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1673599Z   - Installing ^[[32msebastian/object-reflector^[[39m (^[[33m1.1.3^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1675723Z   - Installing ^[[32msebastian/global-state^[[39m (^[[33m3.0.6^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1678007Z   - Installing ^[[32msebastian/object-enumerator^[[39m (^[[33m3.0.5^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1680252Z   - Installing ^[[32msebastian/resource-operations^[[39m (^[[33m2.0.3^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1683489Z   - Installing ^[[32msebastian/type^[[39m (^[[33m1.1.5^[[39m): Extracting archive
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.1696920Z   - Installing ^[[32msymfony/phpunit-bridge^[[39m (^[[33m8.5.99^[[39m): Symlinking from ../../../../vendor/symfony/phpunit-bridge
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.6993276Z ^[[32m2 package suggestions were added by new dependencies, use `composer suggest` to see details.^[[39m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.6994821Z ^[[32mGenerating optimized autoload files^[[39m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.7687737Z ^[[32m19 packages you are using are looking for funding.^[[39m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.7688303Z ^[[32mUse the `composer fund` command to find out more!^[[39m
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.9761405Z PHP Parse error:  syntax error, unexpected 'array' (T_ARRAY), expecting function (T_FUNCTION) or const (T_CONST) in /home/runner/work/composer/composer/tests/Composer/Test/Util/SafeBareRepositoryTest.php on line 27
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.9762405Z 
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.9763885Z Parse error: syntax error, unexpected 'array' (T_ARRAY), expecting function (T_FUNCTION) or const (T_CONST) in /home/runner/work/composer/composer/tests/Composer/Test/Util/SafeBareRepositoryTest.php on line 27
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:37.9893335Z ##[error]Process completed with exit code 255.
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0007067Z Post job cleanup.
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0670290Z [command]/usr/bin/git version
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0704324Z git version 2.56.1
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0725721Z Copying '/home/runner/.gitconfig' to '/home/runner/work/_temp/569d251c-3c69-4c24-915a-dcf81ba77c52/.gitconfig'
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0732724Z Temporarily overriding HOME='/home/runner/work/_temp/569d251c-3c69-4c24-915a-dcf81ba77c52' before making global git config changes
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0733888Z Adding repository directory to the temporary git global config as a safe directory
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0736575Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/composer/composer
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0764992Z Removing SSH command configuration
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0769504Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.0797990Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.1028314Z Removing HTTP extra header
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.1032665Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.1064320Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.1292527Z Removing includeIf entries pointing to credentials config files
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.1297516Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.1324391Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+CI (7.2, locked, ubuntu-latest, false)	UNKNOWN STEP	2026-12-28T21:09:38.1664017Z Cleaning up orphan processes
+
+CI (8.5, windows-latest, locked, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.5, windows-latest, locked, false)	annotation	The operation was canceled.
+CI (8.5, macos-latest, locked, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.5, macos-latest, locked, false)	annotation	The operation was canceled.
+CI (8.5, macos-latest, locked, false)	annotation	Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+CI (7.2, lowest, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (7.2, lowest, ubuntu-latest, false)	annotation	Process completed with exit code 255.
+CI (8.6, highest-ignore, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.6, highest-ignore, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.6, lowest-ignore, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.6, lowest-ignore, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.4, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.4, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.5, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.5, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.3, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.3, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.5, highest, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.5, highest, ubuntu-latest, false)	annotation	The process '/usr/bin/git' failed with exit code 128
+CI (8.5, highest, ubuntu-latest, false)	annotation	not a git repository (or any of the parent directories): .git
+CI (8.5, highest, ubuntu-latest, false)	annotation	--local can only be used inside a git repository
+CI (8.5, highest, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.2, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.2, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.1, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.1, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.3, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (7.3, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.0, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (8.0, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.4, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (7.4, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.2, highest, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._7_2_locked_ubuntu-latest" failed
+CI (7.2, highest, ubuntu-latest, false)	annotation	The operation was canceled.

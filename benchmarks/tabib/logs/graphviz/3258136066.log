@@ -1,0 +1,329 @@
+windows-cygwin-build	build	2026-12-29T02:58:48.272017Z 01O In file included from dthash.c:3:
+windows-cygwin-build	build	2026-12-29T02:58:48.272018Z 01O ../../lib/cdt/dthdr.h:25:29: warning: conversion to ‘unsigned int’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T02:58:48.272019Z 01O    25 | #define HINDEX(n,h)     ((h)&((n)-1))
+windows-cygwin-build	build	2026-12-29T02:58:48.272020Z 01O dthash.c:42:38: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-29T02:58:48.272020Z 01O    42 |                         if((is = s + HINDEX(n,t->hash)) == hs)
+windows-cygwin-build	build	2026-12-29T02:58:48.272021Z 01O       |                                      ^~~~~~
+windows-cygwin-build	build	2026-12-29T02:58:48.272023Z 01O dthash.c:127:45: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-29T02:58:48.272023Z 01O   127 |                         s = dt->data.htab + HINDEX(dt->data.ntab, hsh);
+windows-cygwin-build	build	2026-12-29T02:58:48.272024Z 01O       |                                             ^~~~~~
+windows-cygwin-build	build	2026-12-29T02:58:48.272053Z 01O dthash.c:135:55: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-29T02:58:48.272054Z 01O   135 |                                 *(s = dt->data.htab + HINDEX(dt->data.ntab, hsh));
+windows-cygwin-build	build	2026-12-29T02:58:48.272054Z 01O       |                                                       ^~~~~~
+windows-cygwin-build	build	2026-12-29T02:58:48.272056Z 01O dthash.c:192:37: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-29T02:58:48.272056Z 01O   192 |                 s = dt->data.htab + HINDEX(dt->data.ntab, hsh);
+windows-cygwin-build	build	2026-12-29T02:58:48.272057Z 01O       |                                     ^~~~~~
+windows-cygwin-build	build	2026-12-29T02:58:52.747529Z 01O In file included from dtrenew.c:3:
+windows-cygwin-build	build	2026-12-29T02:58:52.747531Z 01O dtrenew.c: In function ‘dtrenew’:
+windows-cygwin-build	build	2026-12-29T02:58:52.747532Z 01O ../../lib/cdt/dthdr.h:25:29: warning: conversion to ‘unsigned int’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T02:58:52.747536Z 01O dtrenew.c:37:37: note: in expansion of macro ‘HINDEX’
+windows-cygwin-build	build	2026-12-29T02:58:52.747537Z 01O    37 |         {       s = dt->data.htab + HINDEX(dt->data.ntab, e->hash);
+windows-cygwin-build	build	2026-12-29T02:58:52.747538Z 01O       |                                     ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:44.583076Z 01O In file included from sfcvt.c:14:
+windows-cygwin-build	build	2026-12-29T03:00:44.583077Z 01O ../../lib/sfio/sfhdr.h:126:25: warning: conversion from ‘long double’ to ‘double’ may change value [-Wfloat-conversion]
+windows-cygwin-build	build	2026-12-29T03:00:44.583100Z 01O   126 | #define _Sfneg10        (_Sftable.sf_neg10)
+windows-cygwin-build	build	2026-12-29T03:00:44.583102Z 01O sfcvt.c:58:29: note: in expansion of macro ‘_Sfneg10’
+windows-cygwin-build	build	2026-12-29T03:00:44.583102Z 01O    58 |                     dval *= _Sfneg10[v];
+windows-cygwin-build	build	2026-12-29T03:00:44.583103Z 01O       |                             ^~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:48.845088Z 01O In file included from sfprint.c:15:
+windows-cygwin-build	build	2026-12-29T03:00:48.845096Z 01O sfprint.c: In function ‘sfprint’:
+windows-cygwin-build	build	2026-12-29T03:00:48.845098Z 01O ../../lib/sfio/sfhdr.h:87:22: warning: cast discards ‘const’ qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build	build	2026-12-29T03:00:48.845101Z 01O sfprint.c:141:25: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-29T03:00:48.845102Z 01O   141 |                         FMTSET(ft, form, LEFTP, 0, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-29T03:00:48.845102Z 01O       |                         ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:48.845105Z 01O sfprint.c:210:13: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-29T03:00:48.845106Z 01O   210 |             FMTSET(ft, form, '.', dot, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-29T03:00:48.845106Z 01O       |             ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:48.845109Z 01O sfprint.c:251:17: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-29T03:00:48.845109Z 01O   251 |                 FMTSET(ft, form, 'I', sizeof(int), 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-29T03:00:48.845110Z 01O       |                 ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:48.845112Z 01O sfprint.c:315:9: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-29T03:00:48.845113Z 01O   315 |         FMTSET(ft, form, fmt, size, flags, width, precis, base, t_str, n_str);
+windows-cygwin-build	build	2026-12-29T03:00:48.845114Z 01O       |         ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:48.845173Z 01O sfprint.c:593:37: note: in expansion of macro ‘_Sfdec’
+windows-cygwin-build	build	2026-12-29T03:00:48.845174Z 01O   593 |                             *--sp = _Sfdec[(base <<= 1) + 1];
+windows-cygwin-build	build	2026-12-29T03:00:48.845175Z 01O       |                                     ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:48.845178Z 01O sfprint.c:594:37: note: in expansion of macro ‘_Sfdec’
+windows-cygwin-build	build	2026-12-29T03:00:48.845178Z 01O   594 |                             *--sp = _Sfdec[base];
+windows-cygwin-build	build	2026-12-29T03:00:48.845179Z 01O       |                                     ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:54.950978Z 01O In file included from sfvscanf.c:16:
+windows-cygwin-build	build	2026-12-29T03:00:54.950983Z 01O sfvscanf.c: In function ‘sfvscanf’:
+windows-cygwin-build	build	2026-12-29T03:00:54.950985Z 01O ../../lib/sfio/sfhdr.h:87:22: warning: cast discards ‘const’ qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build	build	2026-12-29T03:00:54.950987Z 01O sfvscanf.c:170:25: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-29T03:00:54.950987Z 01O   170 |                         FMTSET(ft, form, LEFTP, 0, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-29T03:00:54.950988Z 01O       |                         ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:54.950989Z 01O sfvscanf.c:196:17: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-29T03:00:54.950990Z 01O   196 |                 FMTSET(ft, form, '.', dot, 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-29T03:00:54.950990Z 01O       |                 ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:54.950992Z 01O sfvscanf.c:237:17: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-29T03:00:54.950992Z 01O   237 |                 FMTSET(ft, form, 'I', sizeof(int), 0, 0, 0, 0, NULL, 0);
+windows-cygwin-build	build	2026-12-29T03:00:54.950992Z 01O       |                 ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:00:54.950994Z 01O sfvscanf.c:299:9: note: in expansion of macro ‘FMTSET’
+windows-cygwin-build	build	2026-12-29T03:00:54.950994Z 01O   299 |         FMTSET(ft, form, fmt, size, flags, width, 0, base, t_str, n_str);
+windows-cygwin-build	build	2026-12-29T03:00:54.950995Z 01O       |         ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:02:19.252654Z 01O In file included from ../../lib/util/gv_math.h:7,
+windows-cygwin-build	build	2026-12-29T03:02:19.252654Z 01O                  from ortho.c:38:
+windows-cygwin-build	build	2026-12-29T03:02:19.252654Z 01O ortho.c: In function ‘is_parallel’:
+windows-cygwin-build	build	2026-12-29T03:02:19.252655Z 01O ortho.c:789:24: warning: comparing floating-point with ‘==’ or ‘!=’ is unsafe [-Wfloat-equal]
+windows-cygwin-build	build	2026-12-29T03:03:51.540495Z 01O In file included from ../../lib/expr/expr.h:30,
+windows-cygwin-build	build	2026-12-29T03:03:51.540496Z 01O                  from ../../lib/expr/exlib.h:120,
+windows-cygwin-build	build	2026-12-29T03:03:51.540497Z 01O                  from exexpr.c:20:
+windows-cygwin-build	build	2026-12-29T03:03:51.540498Z 01O exexpr.c: In function ‘exexpr’:
+windows-cygwin-build	build	2026-12-29T03:03:51.540499Z 01O ../../lib/cdt/cdt.h:184:49: warning: cast discards ‘const’ qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build	build	2026-12-29T03:03:51.540501Z 01O exexpr.c:27:44: note: in expansion of macro ‘dtmatch’
+windows-cygwin-build	build	2026-12-29T03:03:51.540501Z 01O    27 |                 Exid_t *const sym = name ? dtmatch(ex->symbols, name) : &ex->main;
+windows-cygwin-build	build	2026-12-29T03:03:51.540502Z 01O       |                                            ^~~~~~~
+windows-cygwin-build	build	2026-12-29T03:03:53.986917Z 01O In file included from extoken.c:19:
+windows-cygwin-build	build	2026-12-29T03:03:53.986924Z 01O extoken.c: In function ‘lex’:
+windows-cygwin-build	build	2026-12-29T03:03:53.986926Z 01O ../../lib/expr/exlib.h:127:123: warning: conversion from ‘int’ to ‘char’ may change value [-Wconversion]
+windows-cygwin-build	build	2026-12-29T03:03:53.986929Z 01O extoken.c:302:25: note: in expansion of macro ‘putcontext’
+windows-cygwin-build	build	2026-12-29T03:03:53.986929Z 01O   302 |                         putcontext(ex, c);
+windows-cygwin-build	build	2026-12-29T03:03:53.986930Z 01O       |                         ^~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:05:28.330412Z 01O In file included from ../../lib/cgraph/cgraph.h:32,
+windows-cygwin-build	build	2026-12-29T03:05:28.330419Z 01O                  from ../../lib/common/types.h:33,
+windows-cygwin-build	build	2026-12-29T03:05:28.330421Z 01O                  from ../../lib/common/render.h:28,
+windows-cygwin-build	build	2026-12-29T03:05:28.330421Z 01O                  from psusershape.c:16:
+windows-cygwin-build	build	2026-12-29T03:05:28.330422Z 01O psusershape.c: In function ‘user_init’:
+windows-cygwin-build	build	2026-12-29T03:05:28.330423Z 01O ../../lib/cdt/cdt.h:184:49: warning: cast discards ‘const’ qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build	build	2026-12-29T03:05:28.330424Z 01O psusershape.c:49:23: note: in expansion of macro ‘dtmatch’
+windows-cygwin-build	build	2026-12-29T03:05:28.330425Z 01O    49 |     usershape_t *us = dtmatch(EPSF_contents, str);
+windows-cygwin-build	build	2026-12-29T03:05:28.330425Z 01O       |                       ^~~~~~~
+windows-cygwin-build	build	2026-12-29T03:05:46.327587Z 01O In file included from ../../lib/util/unreachable.h:5,
+windows-cygwin-build	build	2026-12-29T03:05:46.327587Z 01O                  from shapes.c:30:
+windows-cygwin-build	build	2026-12-29T03:05:46.327588Z 01O shapes.c: In function ‘poly_init’:
+windows-cygwin-build	build	2026-12-29T03:05:46.327588Z 01O shapes.c:2316:29: warning: comparing floating-point with ‘==’ or ‘!=’ is unsafe [-Wfloat-equal]
+windows-cygwin-build	build	2026-12-29T03:06:59.643340Z 01O In file included from ../../lib/util/alloc.h:17,
+windows-cygwin-build	build	2026-12-29T03:06:59.643341Z 01O                  from xlabels.c:23:
+windows-cygwin-build	build	2026-12-29T03:06:59.643342Z 01O xlabels.c: In function ‘lblenclosing’:
+windows-cygwin-build	build	2026-12-29T03:06:59.643342Z 01O xlabels.c:165:22: warning: comparing floating-point with ‘==’ or ‘!=’ is unsafe [-Wfloat-equal]
+windows-cygwin-build	build	2026-12-29T03:07:41.592887Z 01O In file included from gvconfig.c:25:
+windows-cygwin-build	build	2026-12-29T03:07:41.592893Z 01O In function ‘agxbput_n’,
+windows-cygwin-build	build	2026-12-29T03:07:41.592895Z 01O     inlined from ‘agxbput’ at ../../lib/util/agxbuf.h:291:10,
+windows-cygwin-build	build	2026-12-29T03:07:41.592896Z 01O     inlined from ‘gvconfig_libdir’ at gvconfig.c:312:5:
+windows-cygwin-build	build	2026-12-29T03:07:41.592897Z 01O ../../lib/util/agxbuf.h:276:5: warning: ‘memcpy’ forming offset [32, 102] is out of the bounds [0, 32] of object ‘libdir’ with type ‘agxbuf’ [-Warray-bounds=]
+windows-cygwin-build	build	2026-12-29T03:07:41.592898Z 01O   276 |     memcpy(&xb->store[len], s, ssz);
+windows-cygwin-build	build	2026-12-29T03:07:41.592899Z 01O gvconfig.c:281:10: note: ‘libdir’ declared here
+windows-cygwin-build	build	2026-12-29T03:07:41.592900Z 01O   281 |   agxbuf libdir = {0};
+windows-cygwin-build	build	2026-12-29T03:07:41.592900Z 01O       |          ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:07:49.348820Z 01O                  from ../../lib/common/globals.h:18,
+windows-cygwin-build	build	2026-12-29T03:07:49.348822Z 01O                  from gvusershape.c:13:
+windows-cygwin-build	build	2026-12-29T03:07:49.348823Z 01O gvusershape.c: In function ‘gvusershape_find’:
+windows-cygwin-build	build	2026-12-29T03:07:49.348824Z 01O ../../lib/cdt/cdt.h:184:49: warning: cast discards ‘const’ qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build	build	2026-12-29T03:07:49.348827Z 01O gvusershape.c:702:10: note: in expansion of macro ‘dtmatch’
+windows-cygwin-build	build	2026-12-29T03:07:49.348828Z 01O   702 |   return dtmatch(ImageDict, name);
+windows-cygwin-build	build	2026-12-29T03:07:49.348828Z 01O       |          ^~~~~~~
+windows-cygwin-build	build	2026-12-29T03:08:25.868036Z 01O In file included from ../../lib/sparse/general.h:26,
+windows-cygwin-build	build	2026-12-29T03:08:25.868043Z 01O                  from lab.c:13:
+windows-cygwin-build	build	2026-12-29T03:08:25.868044Z 01O lab.c: In function ‘color_blend_rgb2lab’:
+windows-cygwin-build	build	2026-12-29T03:08:25.868046Z 01O ../../lib/common/arith.h:33:36: warning: conversion to ‘size_t’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T03:08:25.868048Z 01O lab.c:229:30: note: in expansion of macro ‘MAX’
+windows-cygwin-build	build	2026-12-29T03:08:25.868048Z 01O   229 |   color_lab *lab = gv_calloc(MAX(nc, 1), sizeof(color_lab));
+windows-cygwin-build	build	2026-12-29T03:08:25.868049Z 01O       |                              ^~~
+windows-cygwin-build	build	2026-12-29T03:08:25.868051Z 01O lab.c:241:29: note: in expansion of macro ‘MAX’
+windows-cygwin-build	build	2026-12-29T03:08:25.868077Z 01O   241 |   double *dists = gv_calloc(MAX(1, nc), sizeof(double));
+windows-cygwin-build	build	2026-12-29T03:08:25.868078Z 01O       |                             ^~~
+windows-cygwin-build	build	2026-12-29T03:09:19.478244Z 01O In file included from ../../lib/common/types.h:33,
+windows-cygwin-build	build	2026-12-29T03:09:19.478252Z 01O                  from ../../lib/common/render.h:28,
+windows-cygwin-build	build	2026-12-29T03:09:19.478254Z 01O                  from ../../lib/dotgen/dot.h:13,
+windows-cygwin-build	build	2026-12-29T03:09:19.478254Z 01O                  from fastgr.c:13:
+windows-cygwin-build	build	2026-12-29T03:09:19.478284Z 01O fastgr.c: In function ‘new_virtual_edge’:
+windows-cygwin-build	build	2026-12-29T03:09:19.478286Z 01O ../../lib/cgraph/cgraph.h:991:30: warning: array subscript -1 is outside array bounds of ‘void[128]’ [-Warray-bounds=]
+windows-cygwin-build	build	2026-12-29T03:09:19.478288Z 01O ../../lib/cgraph/cgraph.h:995:19: note: in expansion of macro ‘AGHEAD’
+windows-cygwin-build	build	2026-12-29T03:09:19.478289Z 01O   995 | #define aghead(e) AGHEAD(e)
+windows-cygwin-build	build	2026-12-29T03:09:19.478290Z 01O       |                   ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:09:19.478290Z 01O fastgr.c:122:9: note: in expansion of macro ‘aghead’
+windows-cygwin-build	build	2026-12-29T03:09:19.478291Z 01O   122 |     if (aghead(e) == aghead(orig))
+windows-cygwin-build	build	2026-12-29T03:09:19.478292Z 01O       |         ^~~~~~
+windows-cygwin-build	build	2026-12-29T03:09:19.478292Z 01O In file included from ../../lib/util/agxbuf.h:45,
+windows-cygwin-build	build	2026-12-29T03:09:19.478293Z 01O                  from ../../lib/common/render.h:24:
+windows-cygwin-build	build	2026-12-29T03:09:19.478293Z 01O In function ‘gv_calloc’,
+windows-cygwin-build	build	2026-12-29T03:09:19.478294Z 01O     inlined from ‘gv_alloc’ at ../../lib/util/alloc.h:47:52,
+windows-cygwin-build	build	2026-12-29T03:09:19.478294Z 01O     inlined from ‘new_virtual_edge’ at fastgr.c:102:22:
+windows-cygwin-build	build	2026-12-29T03:09:19.478295Z 01O ../../lib/util/alloc.h:36:13: note: at offset -64 into object of size 128 allocated by ‘calloc’
+windows-cygwin-build	build	2026-12-29T03:09:19.478296Z 01O    36 |   void *p = calloc(nmemb, size);
+windows-cygwin-build	build	2026-12-29T03:09:19.478297Z 01O       |             ^~~~~~~~~~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:09:27.139261Z 01O In file included from ../../lib/common/utils.h:19,
+windows-cygwin-build	build	2026-12-29T03:09:27.139262Z 01O                  from mincross.c:22:
+windows-cygwin-build	build	2026-12-29T03:09:27.139262Z 01O mincross.c: In function ‘realFillRanks’:
+windows-cygwin-build	build	2026-12-29T03:09:27.139263Z 01O ../../lib/common/types.h:523:47: warning: conversion to ‘size_t’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T03:09:27.139264Z 01O mincross.c:968:25: note: in expansion of macro ‘ND_rank’
+windows-cygwin-build	build	2026-12-29T03:09:27.139265Z 01O   968 |     bitarray_set(ranks, ND_rank(n), true);
+windows-cygwin-build	build	2026-12-29T03:09:27.139265Z 01O       |                         ^~~~~~~
+windows-cygwin-build	build	2026-12-29T03:09:37.053075Z 01O In file included from ../../lib/common/render.h:28,
+windows-cygwin-build	build	2026-12-29T03:09:37.053081Z 01O                  from ../../lib/dotgen/dot.h:13,
+windows-cygwin-build	build	2026-12-29T03:09:37.053082Z 01O                  from position.c:23:
+windows-cygwin-build	build	2026-12-29T03:09:37.053083Z 01O position.c: In function ‘allocate_aux_edges’:
+windows-cygwin-build	build	2026-12-29T03:09:37.053084Z 01O ../../lib/common/types.h:270:26: warning: conversion to ‘size_t’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T03:09:37.053086Z 01O position.c:216:5: note: in expansion of macro ‘alloc_elist’
+windows-cygwin-build	build	2026-12-29T03:09:37.053086Z 01O   216 |     alloc_elist(n_in + 3, ND_in(n));
+windows-cygwin-build	build	2026-12-29T03:09:37.053086Z 01O       |     ^~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:09:37.053090Z 01O position.c:310:14: note: in expansion of macro ‘ED_minlen’
+windows-cygwin-build	build	2026-12-29T03:09:37.053090Z 01O   310 |         m0 = ED_minlen(e) * GD_nodesep(g) + width;
+windows-cygwin-build	build	2026-12-29T03:09:37.053091Z 01O       |              ^~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:09:37.053091Z 01O In file included from ../../lib/common/geom.h:21,
+windows-cygwin-build	build	2026-12-29T03:09:37.053092Z 01O                  from ../../lib/common/geomprocs.h:30,
+windows-cygwin-build	build	2026-12-29T03:09:37.053092Z 01O                  from position.c:21:
+windows-cygwin-build	build	2026-12-29T03:09:37.053092Z 01O ../../lib/common/arith.h:33:19: warning: conversion from ‘double’ to ‘int’ may change value [-Wfloat-conversion]
+windows-cygwin-build	build	2026-12-29T03:09:37.053093Z 01O    33 | #define MAX(a, b) ((a) > (b) ? (a) : (b))
+windows-cygwin-build	build	2026-12-29T03:09:37.053094Z 01O position.c:316:16: note: in expansion of macro ‘MAX’
+windows-cygwin-build	build	2026-12-29T03:09:37.053094Z 01O   316 |           m0 = MAX(m0, width + GD_nodesep(g) + ROUND(ED_dist(e)));
+windows-cygwin-build	build	2026-12-29T03:09:37.053094Z 01O       |                ^~~
+windows-cygwin-build	build	2026-12-29T03:09:42.652596Z 01O                  from rank.c:27:
+windows-cygwin-build	build	2026-12-29T03:09:42.652597Z 01O rank.c: In function ‘make_new_cluster’:
+windows-cygwin-build	build	2026-12-29T03:09:42.652599Z 01O ../../lib/common/types.h:389:52: warning: conversion to ‘size_t’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T03:09:42.652602Z 01O rank.c:233:32: note: in expansion of macro ‘GD_n_cluster’
+windows-cygwin-build	build	2026-12-29T03:09:42.652603Z 01O   233 |       gv_recalloc(GD_clust(g), GD_n_cluster(g), cno + 1, sizeof(graph_t *));
+windows-cygwin-build	build	2026-12-29T03:09:42.652604Z 01O       |                                ^~~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:10:21.222984Z 01O tlayout.c:369:19: note: in expansion of macro ‘FLOOR’
+windows-cygwin-build	build	2026-12-29T03:10:21.222984Z 01O   369 |     addGrid(grid, FLOOR((ND_pos(n))[0] / T_Cell),
+windows-cygwin-build	build	2026-12-29T03:10:21.222984Z 01O       |                   ^~~~~
+windows-cygwin-build	build	2026-12-29T03:10:21.222986Z 01O tlayout.c:370:13: note: in expansion of macro ‘FLOOR’
+windows-cygwin-build	build	2026-12-29T03:10:21.222986Z 01O   370 |             FLOOR((ND_pos(n))[1] / T_Cell), n);
+windows-cygwin-build	build	2026-12-29T03:10:21.222987Z 01O       |             ^~~~~
+windows-cygwin-build	build	2026-12-29T03:10:44.916804Z 01O                  from ../../lib/neatogen/neato.h:32,
+windows-cygwin-build	build	2026-12-29T03:10:44.916805Z 01O                  from neatoinit.c:22:
+windows-cygwin-build	build	2026-12-29T03:10:44.916806Z 01O neatoinit.c: In function ‘add_cluster’:
+windows-cygwin-build	build	2026-12-29T03:10:44.916807Z 01O ../../lib/common/types.h:389:52: warning: conversion to ‘size_t’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T03:10:44.916809Z 01O neatoinit.c:438:44: note: in expansion of macro ‘GD_n_cluster’
+windows-cygwin-build	build	2026-12-29T03:10:44.916809Z 01O   438 |     GD_clust(g) = gv_recalloc(GD_clust(g), GD_n_cluster(g), cno + 1,
+windows-cygwin-build	build	2026-12-29T03:10:44.916810Z 01O       |                                            ^~~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:10:44.916817Z 01O                  from ../../lib/common/types.h:29:
+windows-cygwin-build	build	2026-12-29T03:10:44.916817Z 01O ../../lib/common/arith.h:28:19: warning: conversion from ‘int’ to ‘short unsigned int’ may change value [-Wconversion]
+windows-cygwin-build	build	2026-12-29T03:10:44.916818Z 01O    28 | #define MIN(a, b) ((a) < (b) ? (a) : (b))
+windows-cygwin-build	build	2026-12-29T03:10:44.916819Z 01O neatoinit.c:600:24: note: in expansion of macro ‘MIN’
+windows-cygwin-build	build	2026-12-29T03:10:44.916819Z 01O   600 |     GD_odim(g->root) = MIN(outdim, Ndim);
+windows-cygwin-build	build	2026-12-29T03:10:44.916819Z 01O       |                        ^~~
+windows-cygwin-build	build	2026-12-29T03:10:44.916873Z 01O neatoinit.c:813:47: note: in expansion of macro ‘ED_factor’
+windows-cygwin-build	build	2026-12-29T03:10:44.916874Z 01O   813 |                     graph[i].eweights[idx] += ED_factor(ep);
+windows-cygwin-build	build	2026-12-29T03:10:44.916874Z 01O       |                                               ^~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:10:44.916880Z 01O neatoinit.c:824:35: note: in expansion of macro ‘ED_factor’
+windows-cygwin-build	build	2026-12-29T03:10:44.916881Z 01O   824 |                     *eweights++ = ED_factor(ep);
+windows-cygwin-build	build	2026-12-29T03:10:44.916882Z 01O       |                                   ^~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:10:44.916884Z 01O neatoinit.c:826:32: note: in expansion of macro ‘ED_dist’
+windows-cygwin-build	build	2026-12-29T03:10:44.916885Z 01O   826 |                     *ewgts++ = ED_dist(ep);
+windows-cygwin-build	build	2026-12-29T03:10:44.916886Z 01O       |                                ^~~~~~~
+windows-cygwin-build	build	2026-12-29T03:10:51.847784Z 01O legal.c:200:30: note: in expansion of macro ‘EQ_PT’
+windows-cygwin-build	build	2026-12-29T03:10:51.847785Z 01O   200 |         (vft.x == avft.x && !EQ_PT(vft, p) && !EQ_PT(avft, p)) ||
+windows-cygwin-build	build	2026-12-29T03:10:51.847785Z 01O       |                              ^~~~~
+windows-cygwin-build	build	2026-12-29T03:10:51.847795Z 01O legal.c:200:48: note: in expansion of macro ‘EQ_PT’
+windows-cygwin-build	build	2026-12-29T03:10:51.847796Z 01O   200 |         (vft.x == avft.x && !EQ_PT(vft, p) && !EQ_PT(avft, p)) ||
+windows-cygwin-build	build	2026-12-29T03:10:51.847797Z 01O       |                                                ^~~~~
+windows-cygwin-build	build	2026-12-29T03:10:51.847806Z 01O legal.c:201:30: note: in expansion of macro ‘EQ_PT’
+windows-cygwin-build	build	2026-12-29T03:10:51.847807Z 01O   201 |         (vsd.x == avsd.x && !EQ_PT(vsd, p) && !EQ_PT(avsd, p)))
+windows-cygwin-build	build	2026-12-29T03:10:51.847808Z 01O       |                              ^~~~~
+windows-cygwin-build	build	2026-12-29T03:10:51.847814Z 01O legal.c:201:48: note: in expansion of macro ‘EQ_PT’
+windows-cygwin-build	build	2026-12-29T03:10:51.847815Z 01O   201 |         (vsd.x == avsd.x && !EQ_PT(vsd, p) && !EQ_PT(avsd, p)))
+windows-cygwin-build	build	2026-12-29T03:10:51.847816Z 01O       |                                                ^~~~~
+windows-cygwin-build	build	2026-12-29T03:11:04.719017Z 01O                  from neatosplines.c:26:
+windows-cygwin-build	build	2026-12-29T03:11:04.719018Z 01O neatosplines.c: In function ‘ellipse_tangent_slope’:
+windows-cygwin-build	build	2026-12-29T03:11:04.719020Z 01O neatosplines.c:272:14: warning: comparing floating-point with ‘==’ or ‘!=’ is unsafe [-Wfloat-equal]
+windows-cygwin-build	build	2026-12-29T03:11:04.719022Z 01O                  from neatosplines.c:17:
+windows-cygwin-build	build	2026-12-29T03:11:04.719022Z 01O neatosplines.c: In function ‘_neato_set_aspect’:
+windows-cygwin-build	build	2026-12-29T03:11:04.719023Z 01O ../../lib/common/types.h:354:18: warning: comparing floating-point with ‘==’ or ‘!=’ is unsafe [-Wfloat-equal]
+windows-cygwin-build	build	2026-12-29T03:11:04.719024Z 01O neatosplines.c:1040:13: note: in expansion of macro ‘GD_bb’
+windows-cygwin-build	build	2026-12-29T03:11:04.719024Z 01O  1040 |         if (GD_bb(g).LL.x || GD_bb(g).LL.y) {
+windows-cygwin-build	build	2026-12-29T03:11:04.719025Z 01O       |             ^~~~~
+windows-cygwin-build	build	2026-12-29T03:11:37.410910Z 01O closest.c:78:35: note: in expansion of macro ‘EQ’
+windows-cygwin-build	build	2026-12-29T03:11:37.410911Z 01O    78 |   (LT(h->data[i],h->data[j]) || ((EQ(h->data[i],h->data[j])) && (rand()%2)))
+windows-cygwin-build	build	2026-12-29T03:11:37.410912Z 01O       |                                   ^~
+windows-cygwin-build	build	2026-12-29T03:11:37.410912Z 01O closest.c:85:33: note: in expansion of macro ‘greaterPriority’
+windows-cygwin-build	build	2026-12-29T03:11:37.410936Z 01O    85 |         if (insideHeap(h, l) && greaterPriority(h, l, i))
+windows-cygwin-build	build	2026-12-29T03:11:37.410937Z 01O       |                                 ^~~~~~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:11:37.410940Z 01O closest.c:89:33: note: in expansion of macro ‘greaterPriority’
+windows-cygwin-build	build	2026-12-29T03:11:37.410940Z 01O    89 |         if (insideHeap(h, r) && greaterPriority(h, r, largest))
+windows-cygwin-build	build	2026-12-29T03:11:37.410940Z 01O       |                                 ^~~~~~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:11:37.410943Z 01O closest.c:144:21: note: in expansion of macro ‘greaterPriority’
+windows-cygwin-build	build	2026-12-29T03:11:37.410944Z 01O   144 |     while (i > 0 && greaterPriority(h, i, parent(i))) {
+windows-cygwin-build	build	2026-12-29T03:11:37.410944Z 01O       |                     ^~~~~~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:11:41.634442Z 01O                  from constraint.c:16:
+windows-cygwin-build	build	2026-12-29T03:11:41.634442Z 01O constraint.c: In function ‘mkConstraintG’:
+windows-cygwin-build	build	2026-12-29T03:11:41.634442Z 01O ../../lib/common/types.h:270:26: warning: conversion to ‘size_t’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T03:11:41.634444Z 01O constraint.c:309:13: note: in expansion of macro ‘alloc_elist’
+windows-cygwin-build	build	2026-12-29T03:11:41.634444Z 01O   309 |             alloc_elist(lcnt, ND_in(n));
+windows-cygwin-build	build	2026-12-29T03:11:41.634445Z 01O       |             ^~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:11:41.634446Z 01O constraint.c:312:21: note: in expansion of macro ‘alloc_elist’
+windows-cygwin-build	build	2026-12-29T03:11:41.634478Z 01O   312 |                     alloc_elist(2 * (cnt - 1), ND_out(prev));
+windows-cygwin-build	build	2026-12-29T03:11:41.634479Z 01O       |                     ^~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:11:41.634480Z 01O constraint.c:314:21: note: in expansion of macro ‘alloc_elist’
+windows-cygwin-build	build	2026-12-29T03:11:41.634481Z 01O   314 |                     alloc_elist(cnt - lcnt - 1, ND_out(prev));
+windows-cygwin-build	build	2026-12-29T03:11:41.634481Z 01O       |                     ^~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:11:45.300932Z 01O In file included from ../../lib/common/globals.h:21,
+windows-cygwin-build	build	2026-12-29T03:11:45.300933Z 01O                  from ../../lib/common/render.h:31,
+windows-cygwin-build	build	2026-12-29T03:11:45.300933Z 01O                  from ../../lib/neatogen/neato.h:32,
+windows-cygwin-build	build	2026-12-29T03:11:45.300933Z 01O                  from ../../lib/neatogen/defs.h:17,
+windows-cygwin-build	build	2026-12-29T03:11:45.300934Z 01O                  from ../../lib/neatogen/digcola.h:20,
+windows-cygwin-build	build	2026-12-29T03:11:45.300934Z 01O                  from quad_prog_solve.c:13:
+windows-cygwin-build	build	2026-12-29T03:11:45.300935Z 01O quad_prog_solve.c:392:54: warning: conversion to ‘long unsigned int’ from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T03:11:45.300935Z 01O   392 |                     ordering[i] = LIST_GET(&block, i - (size_t)left);
+windows-cygwin-build	build	2026-12-29T03:11:45.300936Z 01O ../../lib/util/list.h:198:45: note: in definition of macro ‘LIST_GET’
+windows-cygwin-build	build	2026-12-29T03:11:45.300936Z 01O   198 |   ((list)->base[gv_list_get_((list)->impl, (index))])
+windows-cygwin-build	build	2026-12-29T03:11:45.300937Z 01O       |                                             ^~~~~
+windows-cygwin-build	build	2026-12-29T03:12:04.138680Z 01O multispline.c:667:9: note: in expansion of macro ‘EQPT’
+windows-cygwin-build	build	2026-12-29T03:12:04.138680Z 01O   667 |     if (EQPT(q, nxt) || EQPT(q, prv) ){
+windows-cygwin-build	build	2026-12-29T03:12:04.138681Z 01O       |         ^~~~
+windows-cygwin-build	build	2026-12-29T03:12:04.138685Z 01O multispline.c:667:25: note: in expansion of macro ‘EQPT’
+windows-cygwin-build	build	2026-12-29T03:12:04.138685Z 01O   667 |     if (EQPT(q, nxt) || EQPT(q, prv) ){
+windows-cygwin-build	build	2026-12-29T03:12:04.138686Z 01O       |                         ^~~~
+windows-cygwin-build	build	2026-12-29T03:12:04.138689Z 01O In file included from multispline.c:1094:
+windows-cygwin-build	build	2026-12-29T03:12:04.138689Z 01O ../../lib/neatogen/fPQ.h: In function ‘PQgen’:
+windows-cygwin-build	build	2026-12-29T03:12:04.138690Z 01O ../../lib/neatogen/fPQ.h:39:27: warning: conversion to ‘size_t’ {aka ‘long unsigned int’} from ‘int’ may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T03:12:07.051566Z 01O     inlined from ‘makeMultiSpline’ at multispline.c:1183:5:
+windows-cygwin-build	build	2026-12-29T03:12:07.051567Z 01O ../../lib/neatogen/fPQ.h:40:15: warning: array subscript 0 is outside array bounds of ‘void[0]’ [-Warray-bounds=]
+windows-cygwin-build	build	2026-12-29T03:12:07.051599Z 01O    40 |     pq->pq[0] = guard;
+windows-cygwin-build	build	2026-12-29T03:12:07.051602Z 01O                  from ../../lib/common/render.h:24,
+windows-cygwin-build	build	2026-12-29T03:12:07.051603Z 01O                  from ../../lib/neatogen/multispline.h:13,
+windows-cygwin-build	build	2026-12-29T03:12:07.051603Z 01O                  from multispline.c:16:
+windows-cygwin-build	build	2026-12-29T03:12:07.051603Z 01O In function ‘gv_calloc’,
+windows-cygwin-build	build	2026-12-29T03:12:07.051604Z 01O     inlined from ‘PQgen’ at ../../lib/neatogen/fPQ.h:39:14,
+windows-cygwin-build	build	2026-12-29T03:12:07.051604Z 01O     inlined from ‘makeMultiSpline’ at multispline.c:1183:5:
+windows-cygwin-build	build	2026-12-29T03:12:07.051605Z 01O ../../lib/util/alloc.h:36:13: note: object of size 0 allocated by ‘calloc’
+windows-cygwin-build	build	2026-12-29T03:12:07.051605Z 01O    36 |   void *p = calloc(nmemb, size);
+windows-cygwin-build	build	2026-12-29T03:12:07.051606Z 01O       |             ^~~~~~~~~~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:12:18.431542Z 01O                  from ../../lib/neatogen/dijkstra.h:20,
+windows-cygwin-build	build	2026-12-29T03:12:18.431543Z 01O                  from sgd.c:6:
+windows-cygwin-build	build	2026-12-29T03:12:18.431543Z 01O sgd.c: In function ‘extract_adjacency’:
+windows-cygwin-build	build	2026-12-29T03:12:18.431544Z 01O ../../lib/common/types.h:602:20: warning: conversion from ‘double’ to ‘float’ may change value [-Wfloat-conversion]
+windows-cygwin-build	build	2026-12-29T03:12:18.431546Z 01O sgd.c:71:33: note: in expansion of macro ‘ED_dist’
+windows-cygwin-build	build	2026-12-29T03:12:18.431547Z 01O    71 |       graph->weights[n_edges] = ED_dist(ep);
+windows-cygwin-build	build	2026-12-29T03:12:18.431547Z 01O       |                                 ^~~~~~~
+windows-cygwin-build	build	2026-12-29T03:12:33.199372Z 01O                  from ../../lib/common/types.h:29,
+windows-cygwin-build	build	2026-12-29T03:12:33.199372Z 01O                  from ../../lib/common/render.h:28,
+windows-cygwin-build	build	2026-12-29T03:12:33.199373Z 01O                  from ../../lib/sfdpgen/sfdp.h:15,
+windows-cygwin-build	build	2026-12-29T03:12:33.199373Z 01O                  from sfdpinit.c:15:
+windows-cygwin-build	build	2026-12-29T03:12:33.199373Z 01O ../../lib/common/arith.h:28:19: warning: conversion from ‘int’ to ‘short unsigned int’ may change value [-Wconversion]
+windows-cygwin-build	build	2026-12-29T03:12:33.199374Z 01O    28 | #define MIN(a, b) ((a) < (b) ? (a) : (b))
+windows-cygwin-build	build	2026-12-29T03:12:33.199375Z 01O sfdpinit.c:58:26: note: in expansion of macro ‘MIN’
+windows-cygwin-build	build	2026-12-29T03:12:33.199375Z 01O    58 |     GD_odim(agroot(g)) = MIN(outdim, Ndim);
+windows-cygwin-build	build	2026-12-29T03:12:33.199376Z 01O       |                          ^~~
+windows-cygwin-build	build	2026-12-29T03:13:02.104360Z 01O In file included from ../common/colxlate.c:26,
+windows-cygwin-build	build	2026-12-29T03:13:02.104367Z 01O                  from actions.c:734:
+windows-cygwin-build	build	2026-12-29T03:13:02.104369Z 01O ../../lib/common/colorprocs.h:27:9: warning: "COLORPROCS_API" redefined
+windows-cygwin-build	build	2026-12-29T03:13:02.104370Z 01O    27 | #define COLORPROCS_API __declspec(dllimport)
+windows-cygwin-build	build	2026-12-29T03:13:02.104371Z 01O actions.c:732:9: note: this is the location of the previous definition
+windows-cygwin-build	build	2026-12-29T03:13:02.104371Z 01O   732 | #define COLORPROCS_API static UNUSED
+windows-cygwin-build	build	2026-12-29T03:13:02.104372Z 01O       |         ^~~~~~~~~~~~~~
+windows-cygwin-build	build	2026-12-29T03:13:07.696901Z 01O In file included from compile.c:18:
+windows-cygwin-build	build	2026-12-29T03:13:07.696901Z 01O compile.c: In function ‘keyval’:
+windows-cygwin-build	build	2026-12-29T03:13:07.696932Z 01O ../../lib/cgraph/cgraph.h:220:19: warning: conversion to ‘long long int’ from ‘IDTYPE’ {aka ‘long unsigned int’} may change the sign of the result [-Wsign-conversion]
+windows-cygwin-build	build	2026-12-29T03:13:07.696934Z 01O compile.c:2169:17: note: in expansion of macro ‘AGID’
+windows-cygwin-build	build	2026-12-29T03:13:07.696934Z 01O  2169 |     v.integer = AGID(int2ptr(v.integer));
+windows-cygwin-build	build	2026-12-29T03:13:07.696935Z 01O       |                 ^~~~
+windows-cygwin-build	build	2026-12-29T03:17:56.204464Z 01O                  from convert.h:24,
+windows-cygwin-build	build	2026-12-29T03:17:56.204465Z 01O                  from gxl2gv.c:19:
+windows-cygwin-build	build	2026-12-29T03:17:56.204465Z 01O gxl2gv.c: In function ‘mapLookup’:
+windows-cygwin-build	build	2026-12-29T03:17:56.204466Z 01O ../../lib/cdt/cdt.h:184:49: warning: cast discards ‘const’ qualifier from pointer target type [-Wcast-qual]
+windows-cygwin-build	build	2026-12-29T03:17:56.204468Z 01O gxl2gv.c:139:19: note: in expansion of macro ‘dtmatch’
+windows-cygwin-build	build	2026-12-29T03:17:56.204469Z 01O   139 |   namev_t *objp = dtmatch(nm, name);
+windows-cygwin-build	build	2026-12-29T03:17:56.204469Z 01O       |                   ^~~~~~~
+windows-cygwin-build	build	2026-12-29T03:20:06.679331Z 01O gmlscan.c:1594:17: note: in expansion of macro ‘YY_INPUT’
+windows-cygwin-build	build	2026-12-29T03:20:06.679331Z 01O  1594 |                 YY_INPUT( (&YY_CURRENT_BUFFER_LVALUE->yy_ch_buf[number_to_move]),
+windows-cygwin-build	build	2026-12-29T03:20:06.679332Z 01O       |                 ^~~~~~~~
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-29T03:25:05.155734Z 00O+section_start:1798514705:cleanup_file_variables
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-29T03:25:05.155737Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+windows-cygwin-build	build	2026-12-29T03:29:28.312104Z 01O fatal: Unable to persist credentials with the 'wincredman' credential store.
+windows-cygwin-build	build	2026-12-29T03:29:28.312131Z 01O See https://aka.ms/gcm/credstores for more information.
+windows-cygwin-build	build	2026-12-29T03:29:30.730379Z 00O section_end:1798514970:cleanup_file_variables
+windows-cygwin-build	build	[0K
+windows-cygwin-build	build	2026-12-29T03:31:05.622071Z 00O [31;1mERROR: Job failed: exit status 1[0;m

@@ -1,0 +1,259 @@
+{
+ "project": "fmtlib/fmt",
+ "license": "MIT",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen (#465)",
+ "source": "https://github.com/fmtlib/fmt",
+ "skipped": [
+  {
+   "id": 51970567924,
+   "why": "gh run view 51970567924 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51970567855,
+   "why": "gh run view 51970567855 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51970567942,
+   "why": "gh run view 51970567942 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51970567868,
+   "why": "gh run view 51970567868 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51970567934,
+   "why": "gh run view 51970567934 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51970567905,
+   "why": "gh run view 51970567905 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51970567915,
+   "why": "gh run view 51970567915 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51968358139,
+   "why": "gh run view 51968358139 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51968358078,
+   "why": "gh run view 51968358078 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51968358056,
+   "why": "gh run view 51968358056 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51968358087,
+   "why": "gh run view 51968358087 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51968358070,
+   "why": "gh run view 51968358070 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51968358057,
+   "why": "gh run view 51968358057 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51968358094,
+   "why": "gh run view 51968358094 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51960936407,
+   "why": "gh run view 51960936407 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51960936325,
+   "why": "gh run view 51960936325 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51960936431,
+   "why": "gh run view 51960936431 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51960936368,
+   "why": "gh run view 51960936368 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51960936326,
+   "why": "gh run view 51960936326 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51960936327,
+   "why": "gh run view 51960936327 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51960936374,
+   "why": "gh run view 51960936374 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51943045052,
+   "why": "gh run view 51943045052 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51943045084,
+   "why": "gh run view 51943045084 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51943045047,
+   "why": "gh run view 51943045047 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51943045098,
+   "why": "gh run view 51943045098 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51943045131,
+   "why": "gh run view 51943045131 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51943045050,
+   "why": "gh run view 51943045050 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51943045137,
+   "why": "gh run view 51943045137 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51935365269,
+   "why": "gh run view 51935365269 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51935365186,
+   "why": "gh run view 51935365186 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51935365251,
+   "why": "gh run view 51935365251 -R fmtlib/fmt --log-failed: failed to get run log: log not found"
+  }
+ ],
+ "runs": [
+  {
+   "id": 52137789751,
+   "workflow": "linux",
+   "event": "push",
+   "branch": "fix-32bit-uint128-xor",
+   "sha": "2ab9e3df134fabe16a9e8a49329731418b78a809",
+   "created": "2026-12-27T16:29:11Z",
+   "jobs": [
+    {
+     "name": "g++-4.9 c++11 Release",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "g++-14 c++23 Release Ninja    ASan UBSan",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "clang++-11 c++11 Release",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "g++-11 c++17 Release    -m32",
+     "conclusion": "failure"
+    },
+    {
+     "name": "g++-11 c++17 Debug",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "clang++-11 c++17 Debug    -stdlib=libc++",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "g++-11 c++11 Debug",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "clang++-3.6 c++11 Release",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "g++-4.9 c++11 Debug",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "clang++-11 c++11 Debug",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "g++-13 c++23 Release   Shared",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "g++-11 c++11 Release",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "clang++-3.6 c++11 Debug",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "g++-11 c++14 Debug",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "clang++-14 c++20 Debug",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "g++-11 c++20 Debug",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "clang++-14 c++20 Debug    -stdlib=libc++",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "clang++-20 c++20 Debug Ninja   -stdlib=libc++ ASan UBSan",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "g++-16 c++26 Debug    -freflection",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "clang++-11 c++17 Debug  Fuzz",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/fmt/52137789751.log",
+   "expected": {
+    "kind": [
+     "matrix",
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "include/fmt/core.h",
+      "line": 761
+     },
+     {
+      "file": "include/fmt/format.h",
+      "line": 1184
+     },
+     {
+      "file": "include/fmt/format.h",
+      "line": 2433
+     }
+    ],
+    "cause": {
+     "fix": "5869e31e9c",
+     "points": [
+      "include/fmt/core.h",
+      "include/fmt/format.h"
+     ]
+    }
+   },
+   "label": "The commit added a new 32-bit (-m32) g++-11 job; on 32-bit size_t is unsigned int so -Werror flags \"error: useless cast to type 'unsigned int' [-Werror=useless-cast]\" in core.h/format.h; all other jobs were cancelled by fail-fast",
+   "uncertain": "the sibling jobs were cancelled, not passed, so 'passes elsewhere' is inferred: the useless-cast errors only exist where size_t/ptrdiff_t are 32-bit. The commit itself added the -m32 job, so code is a fair second kind"
+  }
+ ]
+}

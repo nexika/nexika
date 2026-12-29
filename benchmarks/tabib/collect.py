@@ -47,6 +47,8 @@ NAMES_FAILURE = re.compile(
     r"FAILED|FAIL:|--- FAIL|\bERROR: test_|Error:|error\[|error:|Traceback|panic:|AssertionError|✖|✘|"
     r"would reformat|\bFile \"[^\"]+\", line \d+|"
     r"[\w/.-]+\.(?:py|pyi|js|mjs|cjs|ts|tsx|go|rs|rb|java|kt|c|cc|cpp|h|md|toml|ya?ml|json):\d+")
+NOT_A_FAILURE = re.compile(r"\bwarning:|^\s*(?:In file included )?from \S+:\d+[:,]")
+TIMESTAMP = re.compile(r"^\d{4}-\d\d-\d\dT[\d:.]+Z\s*|^\d+[EO]\+?\s")  # GitHub's time, GitLab's stream
 TRIAGE_FIELDS = ("kind", "detail", "confidence", "failures", "evidence", "signals", "errors")
 
 
@@ -88,19 +90,25 @@ def github_runs(repo: str, want: int) -> tuple[list[dict], list[dict]]:
             skipped.append({"id": rid, "why": "no jobs" if not jobs else "empty failed log"})
             continue
         detail = json.loads(sh(["gh", "api", f"repos/{repo}/actions/runs/{rid}"]))
-        head = (detail.get("head_repository") or {}).get("full_name")
         same = json.loads(sh(["gh", "run", "list", "-R", repo, "--commit", r["headSha"], "--json",
                               "workflowName,conclusion,databaseId"]))
         runs.append({
             "id": rid, "workflow": r["workflowName"], "event": r["event"], "branch": r["headBranch"],
             "sha": r["headSha"], "created": r["createdAt"],
             "jobs": [{"name": j["name"], "conclusion": j["conclusion"]} for j in jobs],
-            "github": {"from_fork": bool(head and head != repo),
+            "github": {"from_fork": from_fork(detail),
                        "same_commit_passed": any(s["workflowName"] == r["workflowName"]
                                                  and s["conclusion"] == "success" for s in same)},
             "_log": log,
         })
     return runs, skipped
+
+
+def from_fork(detail: dict) -> bool:
+    """Whether a run's head is another repository. Compared with the run's own repository as GitHub names it
+    now, not the name it was fetched by: a renamed repository (square/okhttp) is not a fork of itself."""
+    head = (detail.get("head_repository") or {}).get("full_name")
+    return bool(head and head != (detail.get("repository") or {}).get("full_name"))
 
 
 GITLAB_FAILED = {"failed"}
@@ -189,17 +197,34 @@ def excerpt(bench, case: dict, whole: str) -> str:
     return text
 
 
+def names_failure(line: str) -> bool:
+    """Whether a line names a failure itself. A compiler warning or an include chain ("In file included
+    from x.c:30", "from y.c:27") only places one: a warning that fails a build prints "error:" too."""
+    if not NAMES_FAILURE.search(line):
+        return False
+    text = line_text(line)
+    return not (NOT_A_FAILURE.search(text) and not re.search(r"\berror\b|FAIL", text))
+
+
+def line_text(line: str) -> str:
+    """A log line without its job, step and timestamp: the same line from two matrix jobs is the same text."""
+    text = line.split("\t", 2)[-1]
+    return TIMESTAMP.sub("", text, count=1)
+
+
 def shrink(bench, case: dict, text: str, want: dict) -> str:
     """Drop blocks of lines, big blocks first, while tabib's triage stays `want`, until under MAX_EXCERPT.
 
     A line that names a failure, and the two lines after it, is never dropped, so a better parser would
-    still find what a person reads there.
+    still find what a person reads there. Of a line that every matrix job repeats, the first copy is kept.
     """
     lines = text.splitlines()
     kept = [True] * len(lines)
-    named = set()
+    named, seen = set(), set()
     for i, line in enumerate(lines):
-        if NAMES_FAILURE.search(line):
+        text = line_text(line)
+        if names_failure(line) and text not in seen:
+            seen.add(text)
             named.update(range(i, i + 3))
 
     def joined(keep):

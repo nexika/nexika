@@ -1,8 +1,8 @@
 # tabib benchmark
 
 When CI fails, does tabib name the right failing test, file and line, and the right kind of failure? This benchmark
-checks tabib on 220 real failed CI runs from twelve public projects on GitHub and GitLab, each with an answer
-labelled by hand. It runs offline in under 15 seconds.
+checks tabib on 269 real failed CI runs from nineteen public projects on GitHub and GitLab, each with an answer
+labelled by hand. It runs offline in under 20 seconds.
 
 ```bash
 python3 benchmarks/tabib/bench.py                  # the report as Markdown
@@ -31,7 +31,49 @@ python3 benchmarks/tabib/bench.py --save-baseline  # after adding cases, or afte
 Each case runs `diagnosis.triage`, tabib's own code, with its GitHub calls answered from the stored case (see
 "What offline leaves out"). No code from the projects runs, nothing is fetched and no model is called.
 
-## Unseen projects (2026-12-29, tabib 0.5.0, #448; fixed in #463)
+## Unseen projects, second set (2026-12-29, tabib 0.5.0 with #463, #465)
+
+#448's 50 runs stopped being unseen when #463 fixed tabib against them, so #465 collected a fresh set: 49 runs
+from seven projects tabib was never fixed against, labelled blind before tabib ran on them. tabib was run once,
+before any fix. The draft pass line is the same: the right kind for at least 90%, and no costly mistake.
+
+| Unseen set, 49 runs | Result | 95% interval | Draft pass line |
+|---|---|---|---|
+| Right kind of failure | 1 = 2.0% | 0.4–10.7% | at least 90% |
+| Right failing test, file and line | 2/34 = 5.9% | 1.6–19.1% | |
+| Cause named, runs with a known fix | 0/19 | | |
+| Costly mistakes | 4 | | 0 |
+
+| Project | Forge, language | Runs | Kind right | Failures right | What tabib misses |
+|---|---|---|---|---|---|
+| google/gson | GitHub, Java (Maven) | 8 | 0 | 0/8 | Maven's `[ERROR] File.java:[324,41]` compile errors: all `unknown` |
+| square/okhttp | GitHub, Kotlin (Gradle) | 8 | 0 | 0/7 | Gradle and JUnit failures; two 6-hour timeouts are `infra` where the labels say a hang the change brought (`code`) |
+| sinatra/sinatra | GitHub, Ruby | 8 | 0 | 0/6 | minitest failures; a native gem that fails to build on one Ruby is `code`, labelled `dependency`/`matrix` |
+| composer/composer | GitHub, PHP | 8 | 0 | 0/5 | PHP parse errors, PHPStan, PHPUnit, and HTTP 429 from GitHub: all `unknown` |
+| fmtlib/fmt | GitHub, C++ | 1 | 0 | 0/1 | gcc's `-Werror` errors in a new 32-bit job |
+| gnutls/gnutls | GitLab, C | 8 | 0 | 0/2 | a self-hosted runner's clock ("Check your system clock"), job time limits: all `unknown` |
+| graphviz/graphviz | GitLab, C | 8 | 1 | 2/5 | Windows runners that stop with no error, a cut-off clone, a flaky ASan crash called `code` |
+
+The costly mistakes are okhttp 51905530397 and 51850536880 (`infra` for timeouts the labels call a hang from the
+change, both labelled with an `uncertain` note), sinatra 51222701785 (`infra` for a dependency change that broke
+tests) and graphviz 3251785272 (`code` for a crash the label calls flaky, also a judgement).
+
+**The result is worse than #448's 24%.** The new set leans on languages tabib has no reader for (Java, Kotlin,
+Ruby, PHP, C) and on infrastructure failures written in words tabib does not know. After #463, tabib fits the
+twelve projects it was fixed against (96% on #448's runs), and that does not carry over to new ecosystems.
+
+How the set was made:
+- The eight projects were chosen before any run was read, for languages and CI tools the earlier sets lack. Each
+  gave its 8 newest failed runs that still had a log (fmt had a log for only 1 of 32).
+- **AutoMapper/AutoMapper was left out** (8 runs, labelled): its license is now the Reciprocal Public License 1.5
+  with terms of access, so the maintainer chose not to store its logs. This was decided before tabib ran. The set
+  is 49 runs, one short of the 50 #465 asked for.
+- Labels were written by four agents blind to tabib. Notes worth knowing: AutoMapper's "Test Report" runs are
+  `workflow_run` runs, whose commit is `main`; okhttp's repository was renamed to lysine-dev/okhttp, which made
+  `collect.py` mark its own pushes as forks (fixed, and the 8 runs re-read from GitHub).
+- #448's six projects now count as `trial`: tabib was fixed against them.
+
+## Unseen projects, first set (2026-12-29, tabib 0.5.0, #448; fixed in #463)
 
 tabib fails on projects it was never fixed against. #448 asked for at least 50 failed runs from such projects,
 labelled by hand before tabib ran on them, with a draft pass line of the right kind for at least 90% and no costly
@@ -158,9 +200,17 @@ What tabib gets wrong:
 | `cases/ghcli.json` | 2 | MIT | 29 Dec 2026, unseen: the newest of 40 failed runs; 38 had no log |
 | `cases/fdroidserver.json` | 10 | AGPL-3.0-or-later | 29 Dec 2026, unseen (GitLab): the 10 newest failed pipelines with a log; 2 had none |
 | `cases/glab.json` | 10 | MIT | 29 Dec 2026, unseen (GitLab): the 10 newest failed pipelines with a log, none skipped |
+| `cases/gson.json` | 8 | Apache-2.0 | 29 Dec 2026, unseen (#465): the 8 newest failed runs with a log, none skipped |
+| `cases/okhttp.json` | 8 | Apache-2.0 | 29 Dec 2026, unseen (#465): the 8 newest failed runs with a log, none skipped |
+| `cases/sinatra.json` | 8 | MIT | 29 Dec 2026, unseen (#465): the 8 newest failed runs with a log; 4 had none |
+| `cases/composer.json` | 8 | MIT | 29 Dec 2026, unseen (#465): the 8 newest failed runs with a log, none skipped |
+| `cases/fmt.json` | 1 | MIT | 29 Dec 2026, unseen (#465): the newest of 32 failed runs; 31 had no log |
+| `cases/gnutls.json` | 8 | GPL-3.0-or-later (LGPL-2.1-or-later library) | 29 Dec 2026, unseen (#465, GitLab): the 8 newest failed pipelines with a log |
+| `cases/graphviz.json` | 8 | EPL-2.0 | 29 Dec 2026, unseen (#465, GitLab): the 8 newest failed pipelines with a log |
 
-The six projects of the unseen set were chosen before any of their runs was read, for languages and forges the
-first six do not cover. Each run in `skipped` is listed in its case file with the reason.
+The projects of each unseen set were chosen before any of their runs was read, for languages and forges the
+earlier sets do not cover. Each run in `skipped` is listed in its case file with the reason. #448's six projects
+(httpx to glab) were unseen when collected and are `trial` since #463 fixed tabib against them.
 
 By label: code 76, dependency 37, setup 30, infra 11, unknown 8 (runs with no jobs and no log), flaky 7, matrix 1
 (as the first accepted kind). Several groups are near repeats of one cause (17 flask runs fail on the same Werkzeug
@@ -199,13 +249,16 @@ its diff, a formatter's "would reformat", coverage tables, Node's `✖` and stac
 
 ### How the logs are stored
 
-Whole logs would be about 40 MB; the excerpts are 2.9 MB. Each log was:
+The whole logs are not stored; the excerpts are 4.7 MB (the test allows 5 MB, raised from 3.5 MB for #465).
+Each log was:
 1. redacted with the shared `secrets.redact` (common/secrets.py), the way tabib redacts a log before reading it;
 2. cut to each step's first lines, the end of each failed step, and the lines near an error, a failed test or a
    signal;
 3. for the few still over 60 KB, shrunk further by dropping blocks of lines. Lines that name a failure (a
    runner's summary line, a `path:line`, an error, a `✖`, a hook id, and the few lines after each) were never
-   dropped, so a better parser would still find what a person reads.
+   dropped, so a better parser would still find what a person reads. Since #465 `collect.py` keeps the first copy
+   of a line every matrix job repeats, and does not count a compiler `warning:` or an include chain
+   (`In file included from x.c:30`) as naming a failure: a warning that fails a build prints `error:` too.
 
 An excerpt was kept only when tabib's triage of it equals its triage of the whole log: the same kind, detail,
 confidence, failures (test, file, line and message), evidence, signals and errors. The test checks that every

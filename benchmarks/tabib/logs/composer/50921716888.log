@@ -1,0 +1,113 @@
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5320643Z /home/runner/work/composer/composer/src/Composer/Repository/ArrayRepository.php:308
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5321369Z /home/runner/work/composer/composer/src/Composer/Repository/ArrayRepository.php:109
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5322040Z /home/runner/work/composer/composer/tests/Composer/Test/Package/Loader/ValidatingArrayLoaderTest.php:1004
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5322430Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5322639Z 4) Composer\Test\Repository\PlatformRepositoryTest::testComposerPlatformVersion
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5323210Z Composer\Platform\Runtime::getConstant('PHP_INT_SIZE', null) was not expected to be called more than 2 times.
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5323582Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5323804Z /home/runner/work/composer/composer/src/Composer/Repository/PlatformRepository.php:172
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5324516Z /home/runner/work/composer/composer/src/Composer/Repository/ArrayRepository.php:308
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5325038Z /home/runner/work/composer/composer/src/Composer/Repository/ArrayRepository.php:109
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5325604Z /home/runner/work/composer/composer/tests/Composer/Test/Repository/PlatformRepositoryTest.php:1421
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5325968Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5326042Z --
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5326139Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5326609Z 1) Composer\Test\Autoload\AutoloadGeneratorTest::testAppendingDoesNotInvokeLegacyAutoload
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5327018Z PHP < 8.0 is required.
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5327143Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5327404Z /home/runner/work/composer/composer/tests/Composer/Test/Autoload/AutoloadGeneratorTest.php:230
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5328010Z /home/runner/work/composer/composer/tests/Composer/Test/Autoload/AutoloadGeneratorTest.php:230
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5328349Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5328566Z 2) Composer\Test\Platform\HhvmDetectorTest::testHHVMVersionWhenExecutingInHHVM
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5328941Z Not running with HHVM
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5329065Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5329300Z /home/runner/work/composer/composer/tests/Composer/Test/Platform/HhvmDetectorTest.php:37
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5329629Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5329945Z 3) Composer\Test\Platform\HhvmDetectorTest::testHHVMVersionWhenExecutingInPHP
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5330311Z HHVM is not installed
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5330426Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5330662Z /home/runner/work/composer/composer/tests/Composer/Test/Platform/HhvmDetectorTest.php:54
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5330981Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5331290Z 4) Composer\Test\Util\FilesystemTest::testOverrideJunctions
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5331615Z Only runs on windows
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5331734Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5331946Z /home/runner/work/composer/composer/tests/Composer/Test/Util/FilesystemTest.php:374
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5332252Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5332489Z 5) Composer\Test\Util\PlatformTest::testAssertPharMetadataSafeThrowsOnPhp7WithoutOptIn
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5332896Z Only relevant on PHP < 8.0
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5333034Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5333253Z /home/runner/work/composer/composer/tests/Composer/Test/Util/PlatformTest.php:367
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5333550Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5333743Z 6) Composer\Test\Util\TarTest::testThrowsOnUnsafePhpVersionWithoutOptIn
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5334136Z Parsing phar/tar metadata is only unsafe on PHP < 8.0
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5334339Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5334538Z /home/runner/work/composer/composer/tests/Composer/Test/Util/TarTest.php:117
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5334823Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5335019Z 7) Composer\Test\Util\ZipTest::testThrowsExceptionIfZipExtensionIsNotLoaded
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5335391Z The PHP zip extension is loaded.
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5335542Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5335728Z /home/runner/work/composer/composer/tests/Composer/Test/Util/ZipTest.php:26
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5336003Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5336158Z ^[[37;41mFAILURES!^[[0m
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5336610Z ^[[37;41mTests: 4416^[[0m^[[37;41m, Assertions: 9926^[[0m^[[37;41m, Failures: 4^[[0m^[[37;41m, Skipped: 7^[[0m^[[37;41m.^[[0m
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5424532Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5424753Z Unsilenced deprecation notices (1)
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5425066Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5425696Z   1x: AuthHelper::addAuthenticationHeader is deprecated since Composer 2.9 use addAuthenticationOptions instead.
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5426680Z     1x in AuthHelperTest::testAddAuthenticationHeaderWithCustomHeaders from Composer\Test\Util
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5427087Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5427206Z Remaining indirect deprecation notices (3012)
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5427414Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5427685Z   3012x: Function spl_object_hash() is deprecated since 8.6, consider using spl_object_id() instead
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5428238Z     3012x in Enumerator::enumerate from SebastianBergmann\ObjectEnumerator
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5428523Z 
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5723646Z ##[error]Process completed with exit code 1.
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.5854758Z Post job cleanup.
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.6629267Z [command]/usr/bin/git version
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.6666876Z git version 2.56.1
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.6727372Z Copying '/home/runner/.gitconfig' to '/home/runner/work/_temp/c82fd10a-6502-44b9-ac53-a1420a43ce8f/.gitconfig'
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.6735996Z Temporarily overriding HOME='/home/runner/work/_temp/c82fd10a-6502-44b9-ac53-a1420a43ce8f' before making global git config changes
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.6737310Z Adding repository directory to the temporary git global config as a safe directory
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.6741804Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/composer/composer
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.6771699Z Removing SSH command configuration
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.6778542Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.6810907Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.7062903Z Removing HTTP extra header
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.7067124Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.7098817Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.7344986Z Removing includeIf entries pointing to credentials config files
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.7350758Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.7379789Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+CI (8.6, highest-ignore, ubuntu-latest, false)	UNKNOWN STEP	2026-12-21T23:08:54.7762346Z Cleaning up orphan processes
+
+CI (7.2, lowest, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (7.2, lowest, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.5, macos-latest, locked, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.5, macos-latest, locked, false)	annotation	The operation was canceled.
+CI (8.5, macos-latest, locked, false)	annotation	Due to capacity constraints, jobs targeting macOS arm64 runners may experience longer queue times.
+CI (7.2, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (7.2, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.2, highest, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (7.2, highest, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.3, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (7.3, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.5, highest, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.5, highest, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.4, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.4, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (7.4, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (7.4, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.5, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.5, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.0, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.0, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.6, lowest-ignore, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.6, lowest-ignore, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.1, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.1, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.3, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.3, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.2, locked, ubuntu-latest, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.2, locked, ubuntu-latest, false)	annotation	The operation was canceled.
+CI (8.5, windows-latest, locked, false)	annotation	The strategy configuration was canceled because "tests._8_6_highest-ignore_ubunt" failed
+CI (8.5, windows-latest, locked, false)	annotation	The operation was canceled.

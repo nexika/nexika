@@ -1,0 +1,55 @@
+commit-check	.pre	2026-08-19T20:53:36.497516Z 00O [0KRunning with gitlab-runner 19.2.0~pre.1355.g471b878c (471b878c)[0;m
+commit-check	.pre	2026-08-19T20:53:36.497525Z 00O [0K  on green-6.saas-linux-small-amd64.runners-manager.gitlab.com/default YKxHNyexq, system ID: s_a201ab37b78a[0;m
+commit-check	.pre	2026-08-19T20:53:36.497557Z 00O [0K  feature flags: FF_USE_FASTZIP:true, FF_USE_GIT_PROACTIVE_AUTH:true, FF_HASH_CACHE_KEYS:true[0;m
+commit-check	.pre	2026-08-19T20:53:36.497580Z 00O [0K[36;1mResolving secrets[0;m[0;m
+commit-check	.pre	2026-08-19T20:53:36.497716Z 00O section_start:1787172816:prepare_executor
+commit-check	.pre	[0K
+commit-check	.pre	2026-08-19T20:53:36.497719Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+commit-check	.pre	2026-08-19T20:53:36.639978Z 00O [0KUsing Docker executor with image registry.gitlab.com/gnutls/build-images:buildenv-alpine-base ...[0;m
+commit-check	.pre	2026-08-19T20:53:40.859827Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/gnutls/build-images:buildenv-alpine-base[0;m
+commit-check	.pre	2026-08-19T20:53:40.860412Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+commit-check	.pre	2026-08-19T20:53:40.860421Z 00O [0KPulling docker image registry.gitlab.com/gnutls/build-images:buildenv-alpine-base ...[0;m
+commit-check	.pre	2026-08-19T20:53:44.034112Z 00O [0KUsing docker image sha256:c8c499b1aeb1e772bc7643a1e76b61d1a6e55d1ea14b3998570f01bfc933de48 for registry.gitlab.com/gnutls/build-images:buildenv-alpine-base with digest registry.gitlab.com/gnutls/build-images@sha256:bc2efe92cb0f2206ccb3a8e8cfa03f4c884cb1babb7dfa5ddde38fa49aea5b0c ...[0;m
+commit-check	.pre	2026-08-19T20:53:44.034232Z 00O section_end:1787172824:prepare_executor
+commit-check	.pre	[0K
+commit-check	.pre	2026-08-19T20:53:44.034360Z 00O+section_start:1787172824:prepare_script
+commit-check	.pre	2026-08-19T20:54:39.525953Z 01O -			ret = gnutls_idna_map((const char *)san->data, san->size,
+commit-check	.pre	2026-08-19T20:54:39.525953Z 01O -					      &xmpp, 0);
+commit-check	.pre	2026-08-19T20:54:39.525954Z 01O +			ret = gnutls_idna_map((const char *)san->data,
+commit-check	.pre	2026-08-19T20:54:39.525954Z 01O +					      san->size, &xmpp, 0);
+commit-check	.pre	2026-08-19T20:54:39.525955Z 01O  			if (ret < 0)
+commit-check	.pre	2026-08-19T20:54:39.525955Z 01O  				return gnutls_assert_val(ret);
+commit-check	.pre	2026-08-19T20:54:39.525956Z 01O  
+commit-check	.pre	2026-08-19T20:54:39.525956Z 01O @@ -119,8 +119,8 @@ int _gnutls_alt_name_assign_virt_type(struct name_st *name, unsigned type,
+commit-check	.pre	2026-08-19T20:54:39.525957Z 01O  			break;
+commit-check	.pre	2026-08-19T20:54:39.525957Z 01O  
+commit-check	.pre	2026-08-19T20:54:39.525957Z 01O  		case GNUTLS_SAN_OTHERNAME_KRB5PRINCIPAL:
+commit-check	.pre	2026-08-19T20:54:39.525958Z 01O -			ret = _gnutls_krb5_principal_to_der((const char *)san->data,
+commit-check	.pre	2026-08-19T20:54:39.525958Z 01O -							    &name->san);
+commit-check	.pre	2026-08-19T20:54:39.525959Z 01O +			ret = _gnutls_krb5_principal_to_der(
+commit-check	.pre	2026-08-19T20:54:39.525959Z 01O +				(const char *)san->data, &name->san);
+commit-check	.pre	2026-08-19T20:54:39.525959Z 01O  			if (ret < 0)
+commit-check	.pre	2026-08-19T20:54:39.525960Z 01O  				return gnutls_assert_val(ret);
+commit-check	.pre	2026-08-19T20:54:39.525960Z 01O  			break;
+commit-check	.pre	2026-08-19T20:54:39.525960Z 01O diff --git a/lib/x509/x509_ext.c b/lib/x509/x509_ext.c
+commit-check	.pre	2026-08-19T20:54:39.525961Z 01O index 3ad80e969..ba5e5459c 100644
+commit-check	.pre	2026-08-19T20:54:39.525961Z 01O --- a/lib/x509/x509_ext.c
+commit-check	.pre	2026-08-19T20:54:39.525962Z 01O +++ b/lib/x509/x509_ext.c
+commit-check	.pre	2026-08-19T20:54:39.525962Z 01O @@ -126,7 +126,8 @@ int gnutls_subject_alt_names_get(gnutls_subject_alt_names_t sans,
+commit-check	.pre	2026-08-19T20:54:39.526177Z 01O   * copy the strings. It expects all the provided input to be already
+commit-check	.pre	2026-08-19T20:54:39.526177Z 01O   * allocated by gnutls. */
+commit-check	.pre	2026-08-19T20:54:39.526178Z 01O  static int subject_alt_names_set(struct name_st **names, unsigned int *size,
+commit-check	.pre	2026-08-19T20:54:39.526178Z 01O -				 unsigned int san_type, const gnutls_datum_t *san,
+commit-check	.pre	2026-08-19T20:54:39.526179Z 01O +				 unsigned int san_type,
+commit-check	.pre	2026-08-19T20:54:39.526179Z 01O +				 const gnutls_datum_t *san,
+commit-check	.pre	2026-08-19T20:54:39.526180Z 01O  				 const char *othername_oid, unsigned raw)
+commit-check	.pre	2026-08-19T20:54:39.526180Z 01O  {
+commit-check	.pre	2026-08-19T20:54:39.526180Z 01O  	void *tmp;
+commit-check	.pre	2026-08-19T20:54:39.737090Z 00O section_end:1787172879:step_script
+commit-check	.pre	[0K
+commit-check	.pre	2026-08-19T20:54:39.737915Z 00O+section_start:1787172879:cleanup_file_variables
+commit-check	.pre	[0K
+commit-check	.pre	2026-08-19T20:54:39.737923Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+commit-check	.pre	2026-08-19T20:54:40.361734Z 00O section_end:1787172880:cleanup_file_variables
+commit-check	.pre	[0K
+commit-check	.pre	2026-08-19T20:54:40.773112Z 00O [31;1mERROR: Job failed: exit code 1[0;m

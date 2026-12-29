@@ -1,0 +1,999 @@
+macos-cmake-test	test	2026-12-26T20:12:29.899112Z 01O [gw0] [ 82%] FAILED tests/test_regression.py::test_698066 
+macos-cmake-test	test	2026-12-26T20:12:29.899113Z 01O tests/test_regression.py::test_698066_2 
+macos-cmake-test	test	2026-12-26T20:12:29.899113Z 01O [gw2] [ 82%] PASSED tests/test_regression.py::test_2640[493] 
+macos-cmake-test	test	2026-12-26T20:12:32.125431Z 01O [gw2] [ 89%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] 
+macos-cmake-test	test	2026-12-26T20:12:32.125434Z 01O tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+macos-cmake-test	test	2026-12-26T20:12:32.275817Z 01O [gw2] [ 89%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+macos-cmake-test	test	2026-12-26T20:12:32.275819Z 01O tests/test_regression.py::test_background_style_reset 
+macos-cmake-test	test	2026-12-26T20:12:32.435716Z 01O [gw2] [ 89%] FAILED tests/test_regression.py::test_background_style_reset 
+macos-cmake-test	test	2026-12-26T20:12:32.435718Z 01O tests/test_regression.py::test_style_leading_parentheses 
+macos-cmake-test	test	2026-12-26T20:12:32.495721Z 01O [gw2] [ 89%] PASSED tests/test_regression.py::test_style_leading_parentheses 
+macos-cmake-test	test	2026-12-26T20:14:09.620781Z 01O tests/test_regression.py:8865: 
+macos-cmake-test	test	2026-12-26T20:14:09.620781Z 01O _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+macos-cmake-test	test	2026-12-26T20:14:09.620782Z 01O tests/gvtest.py:278: in dot
+macos-cmake-test	test	2026-12-26T20:14:09.620782Z 01O     proc = subprocess.run(args, stdout=subprocess.PIPE, check=True, **kwargs)
+macos-cmake-test	test	2026-12-26T20:14:09.620783Z 01O            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+macos-cmake-test	test	2026-12-26T20:14:09.620821Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/Users/gitlab/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+macos-cmake-test	test	2026-12-26T20:14:09.620823Z 01O 
+macos-cmake-test	test	2026-12-26T20:14:09.620823Z 01O ../../../.asdf/installs/python/3.13.7/lib/python3.13/subprocess.py:577: CalledProcessError
+macos-cmake-test	test	2026-12-26T20:14:09.620824Z 01O ----------------------------- Captured stdout call -----------------------------
+macos-cmake-test	test	2026-12-26T20:14:09.620824Z 01O + dot -Tdot /Users/gitlab/builds/graphviz/graphviz/tests/698066.dot
+macos-cmake-test	test	2026-12-26T20:14:09.620834Z 01O tests/test_regression.py:10055: 
+macos-cmake-test	test	2026-12-26T20:14:09.620835Z 01O _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+macos-cmake-test	test	2026-12-26T20:14:09.620835Z 01O tests/gvtest.py:278: in dot
+macos-cmake-test	test	2026-12-26T20:14:10.216992Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+macos-cmake-test	test	2026-12-26T20:14:10.216992Z 01O 
+macos-cmake-test	test	2026-12-26T20:14:10.216993Z 01O ../../../.asdf/installs/python/3.13.7/lib/python3.13/subprocess.py:577: CalledProcessError
+macos-cmake-test	test	2026-12-26T20:14:10.217104Z 01O tests/test_regression.py:10067: 
+macos-cmake-test	test	2026-12-26T20:14:10.217104Z 01O _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+macos-cmake-test	test	2026-12-26T20:14:10.217105Z 01O tests/gvtest.py:278: in dot
+macos-cmake-test	test	2026-12-26T20:14:10.217158Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/Users/gitlab/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+macos-cmake-test	test	2026-12-26T20:14:10.217159Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+macos-cmake-test	test	2026-12-26T20:14:10.217164Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+macos-cmake-test	test	2026-12-26T20:14:10.217165Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+macos-cmake-test	test	2026-12-26T20:14:10.217166Z 01O = 4 failed, 2945 passed, 10 skipped, 273 xfailed, 2 xpassed in 133.26s (0:02:13) =
+macos-cmake-test	test	2026-12-26T20:14:10.217216Z 00O section_end:1798316050:step_script
+macos-cmake-test	test	[0K
+macos-cmake-test	test	2026-12-26T20:14:10.218173Z 00O+section_start:1798316050:upload_artifacts_on_failure
+macos-cmake-test	test	[0K
+macos-cmake-test	test	2026-12-26T20:14:10.218181Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+macos-cmake-test	test	2026-12-26T20:14:11.826159Z 01O [32;1mUploading artifacts...[0;m
+macos-cmake-test	test	2026-12-26T20:14:11.893784Z 01E Runtime platform                                  [0;m  arch[0;m=arm64 os[0;m=darwin pid[0;m=28542 revision[0;m=33227fd4 version[0;m=19.5.3
+macos-cmake-test	test	2026-12-26T20:14:11.908145Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+macos-cmake-test	test	2026-12-26T20:14:12.868258Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=a702c01c9ca0d635-IAD id[0;m=19329007839 status[0;m=201 token[0;m=76__YZDsx
+macos-cmake-test	test	2026-12-26T20:14:12.882740Z 00O section_end:1798316052:upload_artifacts_on_failure
+macos-cmake-test	test	[0K
+macos-cmake-test	test	2026-12-26T20:14:12.883125Z 00O+section_start:1798316052:cleanup_file_variables
+macos-cmake-test	test	[0K
+macos-cmake-test	test	2026-12-26T20:14:12.883130Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+macos-cmake-test	test	2026-12-26T20:14:13.348587Z 00O section_end:1798316053:cleanup_file_variables
+macos-cmake-test	test	[0K
+macos-cmake-test	test	2026-12-26T20:14:14.609834Z 00O [31;1mERROR: Job failed: run exit (exit code: 1): Process exited with status 1[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:44.925073Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:44.925088Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_Acu64XUqpeIB[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:44.925091Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:44.925100Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:44.925139Z 00O [0K[36;1mResolving secrets[0;m[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:44.925348Z 00O section_start:1798315424:prepare_executor
+fedora45-cmake-test	test	[0K
+fedora45-cmake-test	test	2026-12-26T20:03:44.925352Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:45.071838Z 00O [0KUsing Docker executor with image registry.gitlab.com/graphviz/graphviz/fedora45:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:45.071877Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:45.071885Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:45.086919Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:47.242681Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:52.561348Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+fedora45-cmake-test	test	2026-12-26T20:03:52.561364Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+fedora45-cmake-test	test	2026-12-26T20:04:44.610113Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-gv-001.001.gv] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.632730Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173[layout-new edge] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.635232Z 01O tests/test_regression.py::test_173[write-new nodes] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.659302Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-gv-001.001.gv] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.659826Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-xdot-001.002.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.675606Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173[write-new nodes] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.675771Z 01O tests/test_regression.py::test_173[write-new edge] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.702819Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-xdot-001.002.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.703376Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-png-001.003.png] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.713894Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173[write-new edge] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.717094Z 01O tests/test_regression.py::test_173_gvc[circo] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.750433Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-png-001.003.png] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.750918Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-svg-001.004.svg] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.791463Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-svg-001.004.svg] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.792266Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-ps-001.005.ps] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.793442Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173_gvc[circo] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.795676Z 01O tests/test_regression.py::test_173_gvc[dot] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.838015Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-ps-001.005.ps] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.838410Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-cmapx-001.006.cmapx] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.871806Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173_gvc[dot] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.873453Z 01O tests/test_regression.py::test_173_gvc[fdp] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.880894Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-cmapx-001.006.cmapx] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.881039Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=plaintext]}-xdot-002.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.921317Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=plaintext]}-xdot-002.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.921835Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=point]}-xdot-003.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.952357Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173_gvc[fdp] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.952491Z 01O tests/test_regression.py::test_173_gvc[neato] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.963686Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=point]}-xdot-003.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:44.964293Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=box]}-xdot-004.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:45.004306Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=box]}-xdot-004.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:45.004926Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=rect]}-xdot-005.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:45.026652Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173_gvc[neato] 
+fedora45-cmake-test	test	2026-12-26T20:04:45.027563Z 01O tests/test_regression.py::test_173_gvc[osage] 
+fedora45-cmake-test	test	2026-12-26T20:04:45.050277Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=rect]}-xdot-005.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:45.050398Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=rectangle]}-xdot-006.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:45.094431Z 01O [gw0] [  2%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=rectangle]}-xdot-006.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:45.094997Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=ellipse]}-xdot-007.001.xdot] 
+fedora45-cmake-test	test	2026-12-26T20:04:45.106997Z 01O [gw1] [  2%] PASSED tests/test_regression.py::test_173_gvc[osage] 
+fedora45-cmake-test	test	2026-12-26T20:05:11.946506Z 01O [gw0] [ 78%] FAILED tests/test_regression.py::test_698066 
+fedora45-cmake-test	test	2026-12-26T20:05:11.947710Z 01O tests/test_regression.py::test_698066_2 
+fedora45-cmake-test	test	2026-12-26T20:05:11.965909Z 01O [gw0] [ 78%] PASSED tests/test_regression.py::test_698066_2 
+fedora45-cmake-test	test	2026-12-26T20:05:14.364673Z 01O [gw0] [ 82%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] 
+fedora45-cmake-test	test	2026-12-26T20:05:14.366635Z 01O tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+fedora45-cmake-test	test	2026-12-26T20:05:14.544386Z 01O [gw0] [ 82%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+fedora45-cmake-test	test	2026-12-26T20:05:14.547685Z 01O tests/test_regression.py::test_background_style_reset 
+fedora45-cmake-test	test	2026-12-26T20:05:14.742019Z 01O [gw0] [ 82%] FAILED tests/test_regression.py::test_background_style_reset 
+fedora45-cmake-test	test	2026-12-26T20:05:14.744861Z 01O tests/test_regression.py::test_style_leading_parentheses 
+fedora45-cmake-test	test	2026-12-26T20:05:14.762851Z 01O [gw0] [ 82%] PASSED tests/test_regression.py::test_style_leading_parentheses 
+fedora45-cmake-test	test	2026-12-26T20:06:37.728291Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+fedora45-cmake-test	test	2026-12-26T20:06:37.728296Z 01O 
+fedora45-cmake-test	test	2026-12-26T20:06:37.728296Z 01O /usr/lib64/python3.15/subprocess.py:692: CalledProcessError
+fedora45-cmake-test	test	2026-12-26T20:06:37.728297Z 01O ----------------------------- Captured stdout call -----------------------------
+fedora45-cmake-test	test	2026-12-26T20:06:37.728297Z 01O + dot -Tdot /builds/graphviz/graphviz/tests/698066.dot
+fedora45-cmake-test	test	2026-12-26T20:06:37.728430Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+fedora45-cmake-test	test	2026-12-26T20:06:37.728431Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora45-cmake-test	test	2026-12-26T20:06:37.728431Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora45-cmake-test	test	2026-12-26T20:06:37.728432Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora45-cmake-test	test	2026-12-26T20:06:37.728432Z 01O ====== 4 failed, 2961 passed, 4 skipped, 265 xfailed in 114.45s (0:01:54) ======
+fedora45-cmake-test	test	2026-12-26T20:06:37.950081Z 00O section_end:1798315597:step_script
+fedora45-cmake-test	test	[0K
+fedora45-cmake-test	test	2026-12-26T20:06:37.950683Z 00O+section_start:1798315597:upload_artifacts_on_failure
+fedora45-cmake-test	test	[0K
+fedora45-cmake-test	test	2026-12-26T20:06:37.950688Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+fedora45-cmake-test	test	2026-12-26T20:06:38.189340Z 01O [32;1mUploading artifacts...[0;m
+fedora45-cmake-test	test	2026-12-26T20:06:38.235046Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+fedora45-cmake-test	test	2026-12-26T20:06:38.587916Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=b6f4cc48999948f5ab9d386917cdae73 id[0;m=19329007838 status[0;m=201 token[0;m=76_dyM_u3
+fedora45-cmake-test	test	2026-12-26T20:06:38.691095Z 00O section_end:1798315598:upload_artifacts_on_failure
+fedora45-cmake-test	test	[0K
+fedora45-cmake-test	test	2026-12-26T20:06:38.691367Z 00O+section_start:1798315598:cleanup_file_variables
+fedora45-cmake-test	test	[0K
+fedora45-cmake-test	test	2026-12-26T20:06:38.691373Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+fedora45-cmake-test	test	2026-12-26T20:06:38.997237Z 00O section_end:1798315598:cleanup_file_variables
+fedora44-cmake-test	test	2026-12-26T20:07:07.233501Z 01O /usr/lib64/python3.14/subprocess.py:578: CalledProcessError
+fedora44-cmake-test	test	2026-12-26T20:07:07.233501Z 01O ----------------------------- Captured stdout call -----------------------------
+fedora44-cmake-test	test	2026-12-26T20:07:07.233502Z 01O + dot -Tdot /builds/graphviz/graphviz/tests/698066.dot
+fedora44-cmake-test	test	2026-12-26T20:07:07.233620Z 01O         if capture_output:
+fedora44-cmake-test	test	2026-12-26T20:07:07.233620Z 01O             if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+fedora44-cmake-test	test	2026-12-26T20:07:07.233620Z 01O                 raise ValueError('stdout and stderr arguments may not be used '
+fedora44-cmake-test	test	2026-12-26T20:07:07.233621Z 01O                                  'with capture_output.')
+fedora44-cmake-test	test	2026-12-26T20:07:07.233621Z 01O             kwargs['stdout'] = PIPE
+fedora44-cmake-test	test	2026-12-26T20:07:07.233621Z 01O             kwargs['stderr'] = PIPE
+fedora44-cmake-test	test	2026-12-26T20:07:07.233622Z 01O     
+fedora44-cmake-test	test	2026-12-26T20:07:07.233622Z 01O         with Popen(*popenargs, **kwargs) as process:
+fedora44-cmake-test	test	2026-12-26T20:07:07.233622Z 01O             try:
+fedora44-cmake-test	test	2026-12-26T20:07:07.233622Z 01O                 stdout, stderr = process.communicate(input, timeout=timeout)
+fedora44-cmake-test	test	2026-12-26T20:07:07.233627Z 01O             except TimeoutExpired as exc:
+fedora44-cmake-test	test	2026-12-26T20:07:07.233628Z 01O                 process.kill()
+fedora44-cmake-test	test	2026-12-26T20:07:07.233628Z 01O                 if _mswindows:
+fedora44-cmake-test	test	2026-12-26T20:07:07.233628Z 01O                     # Windows accumulates the output in a single blocking
+fedora44-cmake-test	test	2026-12-26T20:07:07.233629Z 01O                     # read() call run on child threads, with the timeout
+fedora44-cmake-test	test	2026-12-26T20:07:07.233629Z 01O                     # being done in a join() on those threads.  communicate()
+fedora44-cmake-test	test	2026-12-26T20:07:07.233629Z 01O                     # _after_ kill() is required to collect that and add it
+fedora44-cmake-test	test	2026-12-26T20:07:07.233630Z 01O                     # to the exception.
+fedora44-cmake-test	test	2026-12-26T20:07:07.233630Z 01O                     exc.stdout, exc.stderr = process.communicate()
+fedora44-cmake-test	test	2026-12-26T20:07:07.233631Z 01O                 else:
+fedora44-cmake-test	test	2026-12-26T20:07:07.233631Z 01O                     # POSIX _communicate already populated the output so
+fedora44-cmake-test	test	2026-12-26T20:07:07.233631Z 01O                     # far into the TimeoutExpired exception.
+fedora44-cmake-test	test	2026-12-26T20:07:07.233632Z 01O                     process.wait()
+fedora44-cmake-test	test	2026-12-26T20:07:07.233632Z 01O                 raise
+fedora44-cmake-test	test	2026-12-26T20:07:07.233632Z 01O             except:  # Including KeyboardInterrupt, communicate handled that.
+fedora44-cmake-test	test	2026-12-26T20:07:07.233632Z 01O                 process.kill()
+fedora44-cmake-test	test	2026-12-26T20:07:07.233633Z 01O                 # We don't call process.wait() as .__exit__ does that for us.
+fedora44-cmake-test	test	2026-12-26T20:07:07.233633Z 01O                 raise
+fedora44-cmake-test	test	2026-12-26T20:07:07.233633Z 01O             retcode = process.poll()
+fedora44-cmake-test	test	2026-12-26T20:07:07.233634Z 01O             if check and retcode:
+fedora44-cmake-test	test	2026-12-26T20:07:07.233634Z 01O >               raise CalledProcessError(retcode, process.args,
+fedora44-cmake-test	test	2026-12-26T20:07:07.233634Z 01O                                          output=stdout, stderr=stderr)
+fedora44-cmake-test	test	2026-12-26T20:07:07.233635Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora44-cmake-test	test	2026-12-26T20:07:07.233635Z 01O 
+fedora44-cmake-test	test	2026-12-26T20:07:07.233635Z 01O /usr/lib64/python3.14/subprocess.py:578: CalledProcessError
+fedora44-cmake-test	test	2026-12-26T20:07:07.233636Z 01O ----------------------------- Captured stdout call -----------------------------
+fedora44-cmake-test	test	2026-12-26T20:07:07.233636Z 01O + dot -Tsvg
+fedora44-cmake-test	test	2026-12-26T20:07:07.233636Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+fedora44-cmake-test	test	2026-12-26T20:07:07.233637Z 01O =========================== short test summary info ============================
+fedora44-cmake-test	test	2026-12-26T20:07:07.233637Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+fedora44-cmake-test	test	2026-12-26T20:07:07.233638Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora44-cmake-test	test	2026-12-26T20:07:07.233639Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora44-cmake-test	test	2026-12-26T20:07:07.233639Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora44-cmake-test	test	2026-12-26T20:07:07.233640Z 01O ====== 4 failed, 2961 passed, 4 skipped, 265 xfailed in 127.84s (0:02:07) ======
+fedora44-cmake-test	test	2026-12-26T20:07:07.456782Z 00O section_end:1798315627:step_script
+fedora44-cmake-test	test	[0K
+fedora44-cmake-test	test	2026-12-26T20:07:07.457511Z 00O+section_start:1798315627:upload_artifacts_on_failure
+fedora44-cmake-test	test	[0K
+fedora44-cmake-test	test	2026-12-26T20:07:07.457516Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+fedora44-cmake-test	test	2026-12-26T20:07:07.716779Z 01O [32;1mUploading artifacts...[0;m
+fedora44-cmake-test	test	2026-12-26T20:07:07.768537Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+fedora44-cmake-test	test	2026-12-26T20:07:08.123843Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=dcaca6148c0945d78d1d6fec43b645bf id[0;m=19329007837 status[0;m=201 token[0;m=76_cFqynT
+fedora44-cmake-test	test	2026-12-26T20:07:08.234067Z 00O section_end:1798315628:upload_artifacts_on_failure
+fedora44-cmake-test	test	[0K
+fedora44-cmake-test	test	2026-12-26T20:07:08.234419Z 00O+section_start:1798315628:cleanup_file_variables
+fedora44-cmake-test	test	[0K
+fedora44-cmake-test	test	2026-12-26T20:07:08.234424Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+fedora44-cmake-test	test	2026-12-26T20:07:08.565965Z 00O section_end:1798315628:cleanup_file_variables
+fedora44-cmake-test	test	[0K
+fedora44-cmake-test	test	2026-12-26T20:07:08.607875Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:14.987070Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:14.987092Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_42UmvcxqiFOa[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:14.987095Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:14.987101Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:14.987130Z 00O [0K[36;1mResolving secrets[0;m[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:14.987282Z 00O section_start:1798315394:prepare_executor
+rocky10-cmake-test	test	[0K
+rocky10-cmake-test	test	2026-12-26T20:03:14.987285Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:15.068461Z 00O [0KUsing Docker executor with image registry.gitlab.com/graphviz/graphviz/rocky10:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:15.068502Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:15.068510Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:15.069055Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:17.048050Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:21.937047Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+rocky10-cmake-test	test	2026-12-26T20:03:21.937060Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+rocky10-cmake-test	test	2026-12-26T20:04:01.937435Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173[layout-new edge] 
+rocky10-cmake-test	test	2026-12-26T20:04:01.937661Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-gv-001.001.gv] 
+rocky10-cmake-test	test	2026-12-26T20:04:01.937940Z 01O tests/test_regression.py::test_173[write-new nodes] 
+rocky10-cmake-test	test	2026-12-26T20:04:01.973629Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-gv-001.001.gv] 
+rocky10-cmake-test	test	2026-12-26T20:04:01.975580Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-xdot-001.002.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:01.975582Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173[write-new nodes] 
+rocky10-cmake-test	test	2026-12-26T20:04:01.975583Z 01O tests/test_regression.py::test_173[write-new edge] 
+rocky10-cmake-test	test	2026-12-26T20:04:01.994445Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-xdot-001.002.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:01.994734Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-png-001.003.png] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.012004Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173[write-new edge] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.014150Z 01O tests/test_regression.py::test_173_gvc[circo] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.050337Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-png-001.003.png] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.050550Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-svg-001.004.svg] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.070680Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-svg-001.004.svg] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.072431Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-ps-001.005.ps] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.105187Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-ps-001.005.ps] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.105338Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-cmapx-001.006.cmapx] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.108947Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173_gvc[circo] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.110327Z 01O tests/test_regression.py::test_173_gvc[dot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.115506Z 01O [gw0] [  1%] XPASS tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-cmapx-001.006.cmapx] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.115507Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=plaintext]}-xdot-002.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.135247Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=plaintext]}-xdot-002.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.136778Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=point]}-xdot-003.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.156358Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=point]}-xdot-003.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.157177Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=box]}-xdot-004.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.177853Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=box]}-xdot-004.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.178340Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=rect]}-xdot-005.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.198776Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=rect]}-xdot-005.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.199430Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173_gvc[dot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.199577Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=rectangle]}-xdot-006.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.200963Z 01O tests/test_regression.py::test_173_gvc[fdp] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.220201Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=rectangle]}-xdot-006.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.220883Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=ellipse]}-xdot-007.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.242010Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=ellipse]}-xdot-007.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.242308Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=circle]}-xdot-008.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:02.259498Z 01O [gw0] [  2%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=circle]}-xdot-008.001.xdot] 
+rocky10-cmake-test	test	2026-12-26T20:04:28.621538Z 01O [gw0] [ 86%] FAILED tests/test_regression.py::test_698066 
+rocky10-cmake-test	test	2026-12-26T20:04:28.623564Z 01O tests/test_regression.py::test_698066_2 
+rocky10-cmake-test	test	2026-12-26T20:04:28.643341Z 01O [gw0] [ 86%] PASSED tests/test_regression.py::test_698066_2 
+rocky10-cmake-test	test	2026-12-26T20:04:31.058045Z 01O [gw0] [ 89%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] 
+rocky10-cmake-test	test	2026-12-26T20:04:31.058249Z 01O tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+rocky10-cmake-test	test	2026-12-26T20:04:31.233791Z 01O [gw0] [ 89%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+rocky10-cmake-test	test	2026-12-26T20:04:31.235154Z 01O tests/test_regression.py::test_background_style_reset 
+rocky10-cmake-test	test	2026-12-26T20:04:31.424612Z 01O [gw0] [ 89%] FAILED tests/test_regression.py::test_background_style_reset 
+rocky10-cmake-test	test	2026-12-26T20:04:31.425346Z 01O tests/test_regression.py::test_style_leading_parentheses 
+rocky10-cmake-test	test	2026-12-26T20:04:31.440439Z 01O [gw0] [ 89%] PASSED tests/test_regression.py::test_style_leading_parentheses 
+rocky10-cmake-test	test	2026-12-26T20:06:54.873425Z 01O /usr/lib64/python3.12/subprocess.py:571: CalledProcessError
+rocky10-cmake-test	test	2026-12-26T20:06:54.873426Z 01O ----------------------------- Captured stdout call -----------------------------
+rocky10-cmake-test	test	2026-12-26T20:06:54.873427Z 01O + dot -Tdot /builds/graphviz/graphviz/tests/698066.dot
+rocky10-cmake-test	test	2026-12-26T20:06:54.972705Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky10-cmake-test	test	2026-12-26T20:06:54.972705Z 01O 
+rocky10-cmake-test	test	2026-12-26T20:06:54.972706Z 01O /usr/lib64/python3.12/subprocess.py:571: CalledProcessError
+rocky10-cmake-test	test	2026-12-26T20:06:54.972706Z 01O ----------------------------- Captured stdout call -----------------------------
+rocky10-cmake-test	test	2026-12-26T20:06:54.972706Z 01O + dot -Tsvg
+rocky10-cmake-test	test	2026-12-26T20:06:54.972707Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+rocky10-cmake-test	test	2026-12-26T20:06:54.972707Z 01O =========================== short test summary info ============================
+rocky10-cmake-test	test	2026-12-26T20:06:54.972708Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+rocky10-cmake-test	test	2026-12-26T20:06:54.972708Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky10-cmake-test	test	2026-12-26T20:06:54.972709Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky10-cmake-test	test	2026-12-26T20:06:54.972710Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky10-cmake-test	test	2026-12-26T20:06:54.972710Z 01O = 4 failed, 2950 passed, 14 skipped, 264 xfailed, 2 xpassed in 174.73s (0:02:54) =
+rocky10-cmake-test	test	2026-12-26T20:06:55.185927Z 00O section_end:1798315615:step_script
+rocky10-cmake-test	test	[0K
+rocky10-cmake-test	test	2026-12-26T20:06:55.186686Z 00O+section_start:1798315615:upload_artifacts_on_failure
+rocky10-cmake-test	test	[0K
+rocky10-cmake-test	test	2026-12-26T20:06:55.186691Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+rocky10-cmake-test	test	2026-12-26T20:06:55.437023Z 01O [32;1mUploading artifacts...[0;m
+rocky10-cmake-test	test	2026-12-26T20:06:55.487596Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+rocky10-cmake-test	test	2026-12-26T20:06:55.803331Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=23dad133335b46bd9068130092470c39 id[0;m=19329007836 status[0;m=201 token[0;m=76_FkFy2L
+rocky10-cmake-test	test	2026-12-26T20:06:55.908990Z 00O section_end:1798315615:upload_artifacts_on_failure
+rocky10-cmake-test	test	[0K
+rocky10-cmake-test	test	2026-12-26T20:06:55.909282Z 00O+section_start:1798315615:cleanup_file_variables
+rocky10-cmake-test	test	[0K
+rocky10-cmake-test	test	2026-12-26T20:06:55.909286Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+rocky10-cmake-test	test	2026-12-26T20:06:56.217819Z 00O section_end:1798315616:cleanup_file_variables
+rocky10-cmake-test	test	[0K
+rocky10-cmake-test	test	2026-12-26T20:06:56.254086Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.780500Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.780514Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_ugWa5YZrYssx[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.780516Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.780523Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.780548Z 00O [0K[36;1mResolving secrets[0;m[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.780705Z 00O section_start:1798315382:prepare_executor
+rocky9-cmake-test	test	[0K
+rocky9-cmake-test	test	2026-12-26T20:03:02.780708Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.860779Z 00O [0KUsing Docker executor with image registry.gitlab.com/graphviz/graphviz/rocky9:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.860830Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.860839Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:02.861487Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:04.050177Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:08.996703Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:08.996716Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+rocky9-cmake-test	test	2026-12-26T20:03:58.162647Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-gv-001.001.gv] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.172988Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173[layout-new edge] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.175515Z 01O tests/test_regression.py::test_173[write-new nodes] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.212869Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-gv-001.001.gv] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.212965Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-xdot-001.002.xdot] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.218827Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173[write-new nodes] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.220179Z 01O tests/test_regression.py::test_173[write-new edge] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.245680Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-xdot-001.002.xdot] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.245774Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-png-001.003.png] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.262897Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173[write-new edge] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.264435Z 01O tests/test_regression.py::test_173_gvc[circo] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.322969Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-png-001.003.png] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.323017Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-svg-001.004.svg] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.356929Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-svg-001.004.svg] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.358592Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-ps-001.005.ps] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.363184Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173_gvc[circo] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.364336Z 01O tests/test_regression.py::test_173_gvc[dot] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.405274Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-ps-001.005.ps] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.405347Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-cmapx-001.006.cmapx] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.415786Z 01O [gw0] [  1%] XPASS tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=none]}-cmapx-001.006.cmapx] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.418062Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=plaintext]}-xdot-002.001.xdot] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.448093Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=plaintext]}-xdot-002.001.xdot] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.448497Z 01O tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=point]}-xdot-003.001.xdot] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.456184Z 01O [gw1] [  1%] PASSED tests/test_regression.py::test_173_gvc[dot] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.458168Z 01O tests/test_regression.py::test_173_gvc[fdp] 
+rocky9-cmake-test	test	2026-12-26T20:03:58.482211Z 01O [gw0] [  1%] XFAIL tests/reference/test_reference.py::test_reference[graph G {a [label="" shape=point]}-xdot-003.001.xdot] 
+rocky9-cmake-test	test	2026-12-26T20:07:08.005660Z 01O /usr/lib64/python3.9/subprocess.py:528: CalledProcessError
+rocky9-cmake-test	test	2026-12-26T20:07:08.005661Z 01O ----------------------------- Captured stdout call -----------------------------
+rocky9-cmake-test	test	2026-12-26T20:07:08.005661Z 01O + dot -Tdot /builds/graphviz/graphviz/tests/698066.dot
+rocky9-cmake-test	test	2026-12-26T20:07:08.102942Z 01O         pass bytes or a string to the subprocess's stdin.  If you use this argument
+rocky9-cmake-test	test	2026-12-26T20:07:08.102944Z 01O         be bytes, and the stdout and stderr will be bytes. If in text mode, any
+rocky9-cmake-test	test	2026-12-26T20:07:08.102944Z 01O         "input" should be a string, and stdout and stderr will be strings decoded
+rocky9-cmake-test	test	2026-12-26T20:07:08.102944Z 01O         according to locale encoding, or by "encoding" if set. Text mode is
+rocky9-cmake-test	test	2026-12-26T20:07:08.102945Z 01O         triggered by setting any of text, encoding, errors or universal_newlines.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102945Z 01O     
+rocky9-cmake-test	test	2026-12-26T20:07:08.102945Z 01O         The other arguments are the same as for the Popen constructor.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102946Z 01O         """
+rocky9-cmake-test	test	2026-12-26T20:07:08.102946Z 01O         if input is not None:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102947Z 01O             if kwargs.get('stdin') is not None:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102947Z 01O                 raise ValueError('stdin and input arguments may not both be used.')
+rocky9-cmake-test	test	2026-12-26T20:07:08.102947Z 01O             kwargs['stdin'] = PIPE
+rocky9-cmake-test	test	2026-12-26T20:07:08.102948Z 01O     
+rocky9-cmake-test	test	2026-12-26T20:07:08.102948Z 01O         if capture_output:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102948Z 01O             if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102949Z 01O                 raise ValueError('stdout and stderr arguments may not be used '
+rocky9-cmake-test	test	2026-12-26T20:07:08.102949Z 01O                                  'with capture_output.')
+rocky9-cmake-test	test	2026-12-26T20:07:08.102949Z 01O             kwargs['stdout'] = PIPE
+rocky9-cmake-test	test	2026-12-26T20:07:08.102950Z 01O             kwargs['stderr'] = PIPE
+rocky9-cmake-test	test	2026-12-26T20:07:08.102950Z 01O     
+rocky9-cmake-test	test	2026-12-26T20:07:08.102950Z 01O         with Popen(*popenargs, **kwargs) as process:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102951Z 01O             try:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102969Z 01O                 stdout, stderr = process.communicate(input, timeout=timeout)
+rocky9-cmake-test	test	2026-12-26T20:07:08.102970Z 01O             except TimeoutExpired as exc:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102970Z 01O                 process.kill()
+rocky9-cmake-test	test	2026-12-26T20:07:08.102970Z 01O                 if _mswindows:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102971Z 01O                     # Windows accumulates the output in a single blocking
+rocky9-cmake-test	test	2026-12-26T20:07:08.102971Z 01O                     # read() call run on child threads, with the timeout
+rocky9-cmake-test	test	2026-12-26T20:07:08.102972Z 01O                     # being done in a join() on those threads.  communicate()
+rocky9-cmake-test	test	2026-12-26T20:07:08.102972Z 01O                     # _after_ kill() is required to collect that and add it
+rocky9-cmake-test	test	2026-12-26T20:07:08.102972Z 01O                     # to the exception.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102973Z 01O                     exc.stdout, exc.stderr = process.communicate()
+rocky9-cmake-test	test	2026-12-26T20:07:08.102973Z 01O                 else:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102973Z 01O                     # POSIX _communicate already populated the output so
+rocky9-cmake-test	test	2026-12-26T20:07:08.102974Z 01O                     # far into the TimeoutExpired exception.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102974Z 01O                     process.wait()
+rocky9-cmake-test	test	2026-12-26T20:07:08.102974Z 01O                 raise
+rocky9-cmake-test	test	2026-12-26T20:07:08.102975Z 01O             except:  # Including KeyboardInterrupt, communicate handled that.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102975Z 01O                 process.kill()
+rocky9-cmake-test	test	2026-12-26T20:07:08.102975Z 01O                 # We don't call process.wait() as .__exit__ does that for us.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102976Z 01O                 raise
+rocky9-cmake-test	test	2026-12-26T20:07:08.102976Z 01O             retcode = process.poll()
+rocky9-cmake-test	test	2026-12-26T20:07:08.102977Z 01O             if check and retcode:
+rocky9-cmake-test	test	2026-12-26T20:07:08.102977Z 01O >               raise CalledProcessError(retcode, process.args,
+rocky9-cmake-test	test	2026-12-26T20:07:08.102977Z 01O                                          output=stdout, stderr=stderr)
+rocky9-cmake-test	test	2026-12-26T20:07:08.102978Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102978Z 01O 
+rocky9-cmake-test	test	2026-12-26T20:07:08.102978Z 01O /usr/lib64/python3.9/subprocess.py:528: CalledProcessError
+rocky9-cmake-test	test	2026-12-26T20:07:08.102979Z 01O ----------------------------- Captured stdout call -----------------------------
+rocky9-cmake-test	test	2026-12-26T20:07:08.102979Z 01O + dot -Tsvg
+rocky9-cmake-test	test	2026-12-26T20:07:08.102980Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+rocky9-cmake-test	test	2026-12-26T20:07:08.102980Z 01O =========================== short test summary info ============================
+rocky9-cmake-test	test	2026-12-26T20:07:08.102980Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102981Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102982Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102982Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky9-cmake-test	test	2026-12-26T20:07:08.102983Z 01O = 4 failed, 2950 passed, 14 skipped, 264 xfailed, 2 xpassed in 191.85s (0:03:11) =
+rocky9-cmake-test	test	2026-12-26T20:07:08.322646Z 00O section_end:1798315628:step_script
+rocky9-cmake-test	test	[0K
+rocky9-cmake-test	test	2026-12-26T20:07:08.323150Z 00O+section_start:1798315628:upload_artifacts_on_failure
+rocky9-cmake-test	test	[0K
+rocky9-cmake-test	test	2026-12-26T20:07:08.323154Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+rocky9-cmake-test	test	2026-12-26T20:07:08.577921Z 01O [32;1mUploading artifacts...[0;m
+rocky9-cmake-test	test	2026-12-26T20:07:08.632787Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+rocky9-cmake-test	test	2026-12-26T20:07:09.042109Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=f849f61ab9e8466082c92a72b6973791 id[0;m=19329007835 status[0;m=201 token[0;m=76_TaN9kZ
+rocky9-cmake-test	test	2026-12-26T20:07:09.145333Z 00O section_end:1798315629:upload_artifacts_on_failure
+rocky9-cmake-test	test	[0K
+rocky9-cmake-test	test	2026-12-26T20:07:09.145657Z 00O+section_start:1798315629:cleanup_file_variables
+rocky9-cmake-test	test	[0K
+rocky8-cmake-test	test	2026-12-26T20:06:29.174318Z 01O /usr/lib64/python3.11/subprocess.py:571: CalledProcessError
+rocky8-cmake-test	test	2026-12-26T20:06:29.174318Z 01O ----------------------------- Captured stdout call -----------------------------
+rocky8-cmake-test	test	2026-12-26T20:06:29.174319Z 01O + dot -Tdot /builds/graphviz/graphviz/tests/698066.dot
+rocky8-cmake-test	test	2026-12-26T20:06:29.272432Z 01O             if check and retcode:
+rocky8-cmake-test	test	2026-12-26T20:06:29.272432Z 01O >               raise CalledProcessError(retcode, process.args,
+rocky8-cmake-test	test	2026-12-26T20:06:29.272433Z 01O                                          output=stdout, stderr=stderr)
+rocky8-cmake-test	test	2026-12-26T20:06:29.272433Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky8-cmake-test	test	2026-12-26T20:06:29.272434Z 01O 
+rocky8-cmake-test	test	2026-12-26T20:06:29.272434Z 01O /usr/lib64/python3.11/subprocess.py:571: CalledProcessError
+rocky8-cmake-test	test	2026-12-26T20:06:29.272434Z 01O ----------------------------- Captured stdout call -----------------------------
+rocky8-cmake-test	test	2026-12-26T20:06:29.272435Z 01O + dot -Tsvg
+rocky8-cmake-test	test	2026-12-26T20:06:29.272435Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+rocky8-cmake-test	test	2026-12-26T20:06:29.272436Z 01O =========================== short test summary info ============================
+rocky8-cmake-test	test	2026-12-26T20:06:29.272436Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+rocky8-cmake-test	test	2026-12-26T20:06:29.272437Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky8-cmake-test	test	2026-12-26T20:06:29.272438Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky8-cmake-test	test	2026-12-26T20:06:29.272439Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+rocky8-cmake-test	test	2026-12-26T20:06:29.272440Z 01O = 4 failed, 2949 passed, 14 skipped, 265 xfailed, 2 xpassed in 165.24s (0:02:45) =
+rocky8-cmake-test	test	2026-12-26T20:06:29.481556Z 00O section_end:1798315589:step_script
+rocky8-cmake-test	test	[0K
+rocky8-cmake-test	test	2026-12-26T20:06:29.482305Z 00O+section_start:1798315589:upload_artifacts_on_failure
+rocky8-cmake-test	test	[0K
+rocky8-cmake-test	test	2026-12-26T20:06:29.482311Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+rocky8-cmake-test	test	2026-12-26T20:06:29.731089Z 01O [32;1mUploading artifacts...[0;m
+rocky8-cmake-test	test	2026-12-26T20:06:29.782950Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+rocky8-cmake-test	test	2026-12-26T20:06:30.364023Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=b18d2de6c9064ca0b6233c91e1ec8640 id[0;m=19329007834 status[0;m=201 token[0;m=76_B--gKq
+rocky8-cmake-test	test	2026-12-26T20:06:30.471658Z 00O section_end:1798315590:upload_artifacts_on_failure
+rocky8-cmake-test	test	[0K
+rocky8-cmake-test	test	2026-12-26T20:06:30.472293Z 00O+section_start:1798315590:cleanup_file_variables
+rocky8-cmake-test	test	[0K
+rocky8-cmake-test	test	2026-12-26T20:06:30.472307Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+rocky8-cmake-test	test	2026-12-26T20:06:30.784459Z 00O section_end:1798315590:cleanup_file_variables
+rocky8-cmake-test	test	[0K
+rocky8-cmake-test	test	2026-12-26T20:06:30.822930Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.211469Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.211488Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_cbJc5qC5Xs1q[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.211490Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.211498Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.211537Z 00O [0K[36;1mResolving secrets[0;m[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.211748Z 00O section_start:1798315366:prepare_executor
+ubuntu-26.10-cmake-test	test	[0K
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.211752Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.312909Z 00O [0KUsing Docker executor with image registry.gitlab.com/graphviz/graphviz/ubuntu-26.10:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.312957Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.312965Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:46.313629Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:51.192905Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:56.195015Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:56.195028Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:56.196139Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:56.196148Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/graphviz/graphviz/ubuntu-26.10:9ee19f20c872db441bf4771efec9b137506bcd3e[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:56.196727Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:02:56.196733Z 00O [0KPulling docker image registry.gitlab.com/graphviz/graphviz/ubuntu-26.10:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:03:25.848797Z 00O [0KUsing docker image sha256:0a1390d5b8bef58d922940a84ce630390142ccacc52717ab3a43aca9a1c349dd for registry.gitlab.com/graphviz/graphviz/ubuntu-26.10:9ee19f20c872db441bf4771efec9b137506bcd3e with digest registry.gitlab.com/graphviz/graphviz/ubuntu-26.10@sha256:129ad21ac2f509f285a80faeaa3db7dd9f86d29f85fc6c4d785a2ef485e57aff ...[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:03:25.848898Z 00O section_end:1798315405:prepare_executor
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725288Z 01O /usr/lib/python3.14/subprocess.py:578: CalledProcessError
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725288Z 01O ----------------------------- Captured stdout call -----------------------------
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725288Z 01O + dot -Tdot /builds/graphviz/graphviz/tests/698066.dot
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725423Z 01O /usr/lib/python3.14/subprocess.py:578: CalledProcessError
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725424Z 01O ----------------------------- Captured stdout call -----------------------------
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725424Z 01O + dot -Tsvg
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725424Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725425Z 01O =========================== short test summary info ============================
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725425Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725426Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725427Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725432Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.725432Z 01O ====== 4 failed, 2960 passed, 5 skipped, 265 xfailed in 139.33s (0:02:19) ======
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.991307Z 00O section_end:1798315566:step_script
+ubuntu-26.10-cmake-test	test	[0K
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.991802Z 00O+section_start:1798315566:upload_artifacts_on_failure
+ubuntu-26.10-cmake-test	test	[0K
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:06.991807Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:07.263368Z 01O [32;1mUploading artifacts...[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:07.317016Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:07.682070Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=c6cc09dd55674dd98d2ef0e2d57408b7 id[0;m=19329007833 status[0;m=201 token[0;m=76_b-CP7i
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:07.788938Z 00O section_end:1798315567:upload_artifacts_on_failure
+ubuntu-26.10-cmake-test	test	[0K
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:07.789227Z 00O+section_start:1798315567:cleanup_file_variables
+ubuntu-26.10-cmake-test	test	[0K
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:07.789233Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:08.118199Z 00O section_end:1798315568:cleanup_file_variables
+ubuntu-26.10-cmake-test	test	[0K
+ubuntu-26.10-cmake-test	test	2026-12-26T20:06:08.152832Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.220607Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.220631Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_MBdETGYwZVpl[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.220634Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.220642Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.220669Z 00O [0K[36;1mResolving secrets[0;m[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.220817Z 00O section_start:1798315404:prepare_executor
+ubuntu-26.04-cmake-test	test	[0K
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.220820Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.300358Z 00O [0KUsing Docker executor with image registry.gitlab.com/graphviz/graphviz/ubuntu-26.04:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.300392Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.300398Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:24.301049Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:25.493714Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:30.397940Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:30.397953Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:30.398817Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:30.398849Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/graphviz/graphviz/ubuntu-26.04:9ee19f20c872db441bf4771efec9b137506bcd3e[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:30.399343Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:30.399349Z 00O [0KPulling docker image registry.gitlab.com/graphviz/graphviz/ubuntu-26.04:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:59.340995Z 00O [0KUsing docker image sha256:f6290e215183ab04a07aa2eaa0f65c7ed5427af9fb9ba29232f46c1b565d44e1 for registry.gitlab.com/graphviz/graphviz/ubuntu-26.04:9ee19f20c872db441bf4771efec9b137506bcd3e with digest registry.gitlab.com/graphviz/graphviz/ubuntu-26.04@sha256:fb321ca4f31fbdf9e1c216c2799f84600075c9d09bd956fafc2ffb4f5646f6ca ...[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:59.341123Z 00O section_end:1798315439:prepare_executor
+ubuntu-26.04-cmake-test	test	[0K
+ubuntu-26.04-cmake-test	test	2026-12-26T20:03:59.341234Z 00O+section_start:1798315439:prepare_script
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:19.918305Z 00O+section_start:1798315459:step_script
+ubuntu-26.04-cmake-test	test	[0K
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:19.918310Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:19.918321Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/graphviz/graphviz/ubuntu-26.04:9ee19f20c872db441bf4771efec9b137506bcd3e[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:19.919199Z 00O [0KUsing docker image sha256:f6290e215183ab04a07aa2eaa0f65c7ed5427af9fb9ba29232f46c1b565d44e1 for registry.gitlab.com/graphviz/graphviz/ubuntu-26.04:9ee19f20c872db441bf4771efec9b137506bcd3e with digest registry.gitlab.com/graphviz/graphviz/ubuntu-26.04@sha256:fb321ca4f31fbdf9e1c216c2799f84600075c9d09bd956fafc2ffb4f5646f6ca ...[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:20.137730Z 01O [32;1m$ export build_system="cmake"[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:20.137754Z 01O [32;1m$ source /opt/virtualenv/bin/activate[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:20.140933Z 01O [32;1m$ ci/test-job-script.sh[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:20.209491Z 01E + '[' debian = debian ']'
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:20.209491Z 01E + apt install ./Packages/ubuntu-26.04-cmake-build/ubuntu_26.04_graphviz-17.0.0~dev.20261226.1958-cmake.deb
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:20.212709Z 01E 
+ubuntu-26.04-cmake-test	test	2026-12-26T20:04:20.212710Z 01E WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041304Z 01O             if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041305Z 01O                 raise ValueError('stdout and stderr arguments may not be used '
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041305Z 01O                                  'with capture_output.')
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041306Z 01O             kwargs['stdout'] = PIPE
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041306Z 01O             kwargs['stderr'] = PIPE
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041306Z 01O     
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041311Z 01O         with Popen(*popenargs, **kwargs) as process:
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041311Z 01O             try:
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041312Z 01O                 stdout, stderr = process.communicate(input, timeout=timeout)
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041312Z 01O             except TimeoutExpired as exc:
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041312Z 01O                 process.kill()
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041313Z 01O                 if _mswindows:
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041313Z 01O                     # Windows accumulates the output in a single blocking
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041313Z 01O                     # read() call run on child threads, with the timeout
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041314Z 01O                     # being done in a join() on those threads.  communicate()
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041314Z 01O                     # _after_ kill() is required to collect that and add it
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041315Z 01O                     # to the exception.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041315Z 01O                     exc.stdout, exc.stderr = process.communicate()
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041315Z 01O                 else:
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041316Z 01O                     # POSIX _communicate already populated the output so
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041316Z 01O                     # far into the TimeoutExpired exception.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041316Z 01O                     process.wait()
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041317Z 01O                 raise
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041317Z 01O             except:  # Including KeyboardInterrupt, communicate handled that.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041317Z 01O                 process.kill()
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041318Z 01O                 # We don't call process.wait() as .__exit__ does that for us.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041318Z 01O                 raise
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041318Z 01O             retcode = process.poll()
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041319Z 01O             if check and retcode:
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041319Z 01O >               raise CalledProcessError(retcode, process.args,
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041319Z 01O                                          output=stdout, stderr=stderr)
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041320Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041320Z 01O 
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041320Z 01O /usr/lib/python3.14/subprocess.py:578: CalledProcessError
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041321Z 01O ----------------------------- Captured stdout call -----------------------------
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041321Z 01O + dot -Tsvg
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041322Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041322Z 01O =========================== short test summary info ============================
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041322Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041323Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041324Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041324Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.041325Z 01O ====== 4 failed, 2960 passed, 5 skipped, 265 xfailed in 127.00s (0:02:06) ======
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.284303Z 00O section_end:1798315588:step_script
+ubuntu-26.04-cmake-test	test	[0K
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.284813Z 00O+section_start:1798315588:upload_artifacts_on_failure
+ubuntu-26.04-cmake-test	test	[0K
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.284818Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.558019Z 01O [32;1mUploading artifacts...[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.612394Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:28.975134Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=45286661c9d44126b739146fb9ea8bbe id[0;m=19329007832 status[0;m=201 token[0;m=76_cMxQyK
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:29.083370Z 00O section_end:1798315589:upload_artifacts_on_failure
+ubuntu-26.04-cmake-test	test	[0K
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:29.083664Z 00O+section_start:1798315589:cleanup_file_variables
+ubuntu-26.04-cmake-test	test	[0K
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:29.083668Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:29.401805Z 00O section_end:1798315589:cleanup_file_variables
+ubuntu-26.04-cmake-test	test	[0K
+ubuntu-26.04-cmake-test	test	2026-12-26T20:06:29.433398Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:03:29.291706Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:03:29.291727Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_RFRi0dvpGVN4[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:03:29.291730Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:03:29.291739Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:03:29.291766Z 00O [0K[36;1mResolving secrets[0;m[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:03:29.291916Z 00O section_start:1798315409:prepare_executor
+ubuntu-24.04-cmake-test	test	[0K
+ubuntu-24.04-cmake-test	test	2026-12-26T20:03:29.291919Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:03:29.367215Z 00O [0KUsing Docker executor with image registry.gitlab.com/graphviz/graphviz/ubuntu-24.04:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:03:29.367257Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.192524Z 01O /usr/lib/python3.12/subprocess.py:571: CalledProcessError
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.192524Z 01O ----------------------------- Captured stdout call -----------------------------
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.192524Z 01O + dot -Tdot /builds/graphviz/graphviz/tests/698066.dot
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291915Z 01O             if check and retcode:
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291916Z 01O >               raise CalledProcessError(retcode, process.args,
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291916Z 01O                                          output=stdout, stderr=stderr)
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291916Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291917Z 01O 
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291917Z 01O /usr/lib/python3.12/subprocess.py:571: CalledProcessError
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291918Z 01O ----------------------------- Captured stdout call -----------------------------
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291918Z 01O + dot -Tsvg
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291918Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291919Z 01O =========================== short test summary info ============================
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291919Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291920Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291921Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291921Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.291922Z 01O = 4 failed, 2959 passed, 8 skipped, 261 xfailed, 2 xpassed in 136.19s (0:02:16) =
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.528313Z 00O section_end:1798315602:step_script
+ubuntu-24.04-cmake-test	test	[0K
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.528838Z 00O+section_start:1798315602:upload_artifacts_on_failure
+ubuntu-24.04-cmake-test	test	[0K
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.528842Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.760104Z 01O [32;1mUploading artifacts...[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:42.805547Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:43.216741Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=7f5e52d3d964495b85f6d2a2ba170925 id[0;m=19329007831 status[0;m=201 token[0;m=76_xLCGPF
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:43.320396Z 00O section_end:1798315603:upload_artifacts_on_failure
+ubuntu-24.04-cmake-test	test	[0K
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:43.320749Z 00O+section_start:1798315603:cleanup_file_variables
+ubuntu-24.04-cmake-test	test	[0K
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:43.320755Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:43.606780Z 00O section_end:1798315603:cleanup_file_variables
+ubuntu-24.04-cmake-test	test	[0K
+ubuntu-24.04-cmake-test	test	2026-12-26T20:06:43.635799Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.912656Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.912672Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_iJuIw9MbZd7X[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.912674Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.912680Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.912709Z 00O [0K[36;1mResolving secrets[0;m[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.912869Z 00O section_start:1798315390:prepare_executor
+ubuntu-22.04-cmake-test	test	[0K
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.912872Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.994669Z 00O [0KUsing Docker executor with image registry.gitlab.com/graphviz/graphviz/ubuntu-22.04:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.994703Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.994709Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:10.995299Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:12.145781Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:17.061751Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:17.061764Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:17.062737Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:17.062748Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/graphviz/graphviz/ubuntu-22.04:9ee19f20c872db441bf4771efec9b137506bcd3e[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:17.063387Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:17.063394Z 00O [0KPulling docker image registry.gitlab.com/graphviz/graphviz/ubuntu-22.04:9ee19f20c872db441bf4771efec9b137506bcd3e ...[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:39.125761Z 00O [0KUsing docker image sha256:0ddff36c9dfc2a8cd6f785aa848a449520f876d56da475e251488093a7728937 for registry.gitlab.com/graphviz/graphviz/ubuntu-22.04:9ee19f20c872db441bf4771efec9b137506bcd3e with digest registry.gitlab.com/graphviz/graphviz/ubuntu-22.04@sha256:634407ee56c5d4c1b9829a895c7be12ea0ae554c164312b3117ba2ba18e5b504 ...[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:39.125846Z 00O section_end:1798315419:prepare_executor
+ubuntu-22.04-cmake-test	test	[0K
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:39.125968Z 00O+section_start:1798315419:prepare_script
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.636015Z 00O+section_start:1798315439:step_script
+ubuntu-22.04-cmake-test	test	[0K
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.636022Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.636036Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/graphviz/graphviz/ubuntu-22.04:9ee19f20c872db441bf4771efec9b137506bcd3e[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.636876Z 00O [0KUsing docker image sha256:0ddff36c9dfc2a8cd6f785aa848a449520f876d56da475e251488093a7728937 for registry.gitlab.com/graphviz/graphviz/ubuntu-22.04:9ee19f20c872db441bf4771efec9b137506bcd3e with digest registry.gitlab.com/graphviz/graphviz/ubuntu-22.04@sha256:634407ee56c5d4c1b9829a895c7be12ea0ae554c164312b3117ba2ba18e5b504 ...[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.846939Z 01O [32;1m$ export build_system="cmake"[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.846967Z 01O [32;1m$ source /opt/virtualenv/bin/activate[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.847246Z 01O [32;1m$ ci/test-job-script.sh[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.892104Z 01E + '[' debian = debian ']'
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.892105Z 01E + apt install ./Packages/ubuntu-22.04-cmake-build/ubuntu_22.04_graphviz-17.0.0~dev.20261226.1958-cmake.deb
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.895234Z 01E 
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.895241Z 01E WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.895242Z 01E 
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.897284Z 01O Reading package lists...
+ubuntu-22.04-cmake-test	test	2026-12-26T20:03:59.910280Z 01O Building dependency tree...
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.559997Z 01O /usr/lib/python3.10/subprocess.py:526: CalledProcessError
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.559998Z 01O ----------------------------- Captured stdout call -----------------------------
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.559998Z 01O + dot -Tdot /builds/graphviz/graphviz/tests/698066.dot
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.564748Z 01O         """Run command with arguments and return a CompletedProcess instance.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.564749Z 01O     
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.564749Z 01O         The returned instance will have attributes args, returncode, stdout and
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.564755Z 01O         will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.564755Z 01O         or pass capture_output=True to capture both.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.564756Z 01O     
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651414Z 01O         If check is True and the exit code was non-zero, it raises a
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651415Z 01O         CalledProcessError. The CalledProcessError object will have the return code
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651415Z 01O         in the returncode attribute, and output & stderr attributes if those streams
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651416Z 01O         were captured.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651416Z 01O     
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651416Z 01O         If timeout is given, and the process takes too long, a TimeoutExpired
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651417Z 01O         exception will be raised.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651417Z 01O     
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651417Z 01O         There is an optional argument "input", allowing you to
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651418Z 01O         pass bytes or a string to the subprocess's stdin.  If you use this argument
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651420Z 01O         be bytes, and the stdout and stderr will be bytes. If in text mode, any
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651420Z 01O         "input" should be a string, and stdout and stderr will be strings decoded
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651420Z 01O         according to locale encoding, or by "encoding" if set. Text mode is
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651421Z 01O         triggered by setting any of text, encoding, errors or universal_newlines.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651421Z 01O     
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651421Z 01O         The other arguments are the same as for the Popen constructor.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651422Z 01O         """
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651422Z 01O         if input is not None:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651422Z 01O             if kwargs.get('stdin') is not None:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651423Z 01O                 raise ValueError('stdin and input arguments may not both be used.')
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651423Z 01O             kwargs['stdin'] = PIPE
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651423Z 01O     
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651424Z 01O         if capture_output:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651424Z 01O             if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651424Z 01O                 raise ValueError('stdout and stderr arguments may not be used '
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651425Z 01O                                  'with capture_output.')
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651425Z 01O             kwargs['stdout'] = PIPE
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651426Z 01O             kwargs['stderr'] = PIPE
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651426Z 01O     
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651426Z 01O         with Popen(*popenargs, **kwargs) as process:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651426Z 01O             try:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651427Z 01O                 stdout, stderr = process.communicate(input, timeout=timeout)
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651427Z 01O             except TimeoutExpired as exc:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651428Z 01O                 process.kill()
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651428Z 01O                 if _mswindows:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651428Z 01O                     # Windows accumulates the output in a single blocking
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651429Z 01O                     # read() call run on child threads, with the timeout
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651429Z 01O                     # being done in a join() on those threads.  communicate()
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651429Z 01O                     # _after_ kill() is required to collect that and add it
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651430Z 01O                     # to the exception.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651430Z 01O                     exc.stdout, exc.stderr = process.communicate()
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651454Z 01O                 else:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651454Z 01O                     # POSIX _communicate already populated the output so
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651454Z 01O                     # far into the TimeoutExpired exception.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651455Z 01O                     process.wait()
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651455Z 01O                 raise
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651455Z 01O             except:  # Including KeyboardInterrupt, communicate handled that.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651456Z 01O                 process.kill()
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651456Z 01O                 # We don't call process.wait() as .__exit__ does that for us.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651456Z 01O                 raise
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651457Z 01O             retcode = process.poll()
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651457Z 01O             if check and retcode:
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651457Z 01O >               raise CalledProcessError(retcode, process.args,
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651458Z 01O                                          output=stdout, stderr=stderr)
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651458Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651459Z 01O 
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651459Z 01O /usr/lib/python3.10/subprocess.py:526: CalledProcessError
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651459Z 01O ----------------------------- Captured stdout call -----------------------------
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651460Z 01O + dot -Tsvg
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651460Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651460Z 01O =========================== short test summary info ============================
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651461Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651462Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651462Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651463Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.651464Z 01O = 4 failed, 2959 passed, 8 skipped, 261 xfailed, 2 xpassed in 173.90s (0:02:53) =
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.863184Z 00O section_end:1798315614:step_script
+ubuntu-22.04-cmake-test	test	[0K
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.863802Z 00O+section_start:1798315614:upload_artifacts_on_failure
+ubuntu-22.04-cmake-test	test	[0K
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:54.863806Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:55.120076Z 01O [32;1mUploading artifacts...[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:55.172279Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:55.520316Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=0382834993614f6b9f56bd4595f113b2 id[0;m=19329007830 status[0;m=201 token[0;m=76_oCs7ag
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:55.626725Z 00O section_end:1798315615:upload_artifacts_on_failure
+ubuntu-22.04-cmake-test	test	[0K
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:55.627004Z 00O+section_start:1798315615:cleanup_file_variables
+ubuntu-22.04-cmake-test	test	[0K
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:55.627008Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+ubuntu-22.04-cmake-test	test	2026-12-26T20:06:55.929858Z 00O section_end:1798315615:cleanup_file_variables
+macos-autotools-test	test	2026-12-26T20:19:35.655399Z 01O [gw2] [ 90%] FAILED tests/test_regression.py::test_background_style_reset 
+macos-autotools-test	test	2026-12-26T20:19:35.655401Z 01O tests/test_regression.py::test_style_leading_parentheses 
+macos-autotools-test	test	2026-12-26T20:19:35.695299Z 01O [gw0] [ 90%] PASSED tests/test_regression.py::test_2900_1[2900.dot] 
+macos-autotools-test	test	2026-12-26T20:19:36.597729Z 01O [gw0] [ 90%] FAILED tests/test_regression.py::test_698066 
+macos-autotools-test	test	2026-12-26T20:19:36.597730Z 01O tests/test_regression.py::test_698066_2 
+macos-autotools-test	test	2026-12-26T20:19:36.616736Z 01O [gw2] [ 90%] XFAIL tests/test_rtest.py::test_graph[arrows-input5-dot-gv-flags5-0] 
+macos-autotools-test	test	2026-12-26T20:20:43.735667Z 01O                                          output=stdout, stderr=stderr)
+macos-autotools-test	test	2026-12-26T20:20:43.735668Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/Users/gitlab/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+macos-autotools-test	test	2026-12-26T20:20:43.735669Z 01O 
+macos-autotools-test	test	2026-12-26T20:20:43.735670Z 01O ../../../.asdf/installs/python/3.13.7/lib/python3.13/subprocess.py:577: CalledProcessError
+macos-autotools-test	test	2026-12-26T20:20:43.735670Z 01O ----------------------------- Captured stdout call -----------------------------
+macos-autotools-test	test	2026-12-26T20:20:43.735671Z 01O + dot -Tdot /Users/gitlab/builds/graphviz/graphviz/tests/698066.dot
+macos-autotools-test	test	2026-12-26T20:20:43.735671Z 01O ---- generated xml file: /Users/gitlab/builds/graphviz/graphviz/report.xml -----
+macos-autotools-test	test	2026-12-26T20:20:43.735672Z 01O =========================== short test summary info ============================
+macos-autotools-test	test	2026-12-26T20:20:43.735673Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+macos-autotools-test	test	2026-12-26T20:20:43.735674Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+macos-autotools-test	test	2026-12-26T20:20:43.735675Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+macos-autotools-test	test	2026-12-26T20:20:43.735676Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/Users/gitlab/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+macos-autotools-test	test	2026-12-26T20:20:43.735677Z 01O = 4 failed, 2938 passed, 15 skipped, 275 xfailed, 2 xpassed in 96.97s (0:01:36) =
+macos-autotools-test	test	2026-12-26T20:20:43.735724Z 00O section_end:1798316443:step_script
+macos-autotools-test	test	[0K
+macos-autotools-test	test	2026-12-26T20:20:43.736678Z 00O+section_start:1798316443:upload_artifacts_on_failure
+macos-autotools-test	test	[0K
+macos-autotools-test	test	2026-12-26T20:20:43.736687Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+macos-autotools-test	test	2026-12-26T20:20:45.309788Z 01O [32;1mUploading artifacts...[0;m
+macos-autotools-test	test	2026-12-26T20:20:45.373794Z 01E Runtime platform                                  [0;m  arch[0;m=arm64 os[0;m=darwin pid[0;m=27855 revision[0;m=33227fd4 version[0;m=19.5.3
+macos-autotools-test	test	2026-12-26T20:20:45.387944Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+macos-autotools-test	test	2026-12-26T20:20:46.283238Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=a702c9b7ca856e77-IAD id[0;m=19329007829 status[0;m=201 token[0;m=76_z_yxAt
+macos-autotools-test	test	2026-12-26T20:20:46.297705Z 00O section_end:1798316446:upload_artifacts_on_failure
+macos-autotools-test	test	[0K
+fedora45-test	test	2026-12-26T20:13:23.290701Z 01O                 raise
+fedora45-test	test	2026-12-26T20:13:23.290701Z 01O             retcode = process.poll()
+fedora45-test	test	2026-12-26T20:13:23.290702Z 01O             if check and retcode:
+fedora45-test	test	2026-12-26T20:13:23.290702Z 01O >               raise CalledProcessError(retcode, process.args,
+fedora45-test	test	2026-12-26T20:13:23.290702Z 01O                                          output=stdout, stderr=stderr)
+fedora45-test	test	2026-12-26T20:13:23.290703Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora45-test	test	2026-12-26T20:13:23.290703Z 01O 
+fedora45-test	test	2026-12-26T20:13:23.290703Z 01O /usr/lib64/python3.15/subprocess.py:692: CalledProcessError
+fedora45-test	test	2026-12-26T20:13:23.290704Z 01O ----------------------------- Captured stdout call -----------------------------
+fedora45-test	test	2026-12-26T20:13:23.290704Z 01O + dot -Tsvg
+fedora45-test	test	2026-12-26T20:13:23.290704Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+fedora45-test	test	2026-12-26T20:13:23.290705Z 01O =========================== short test summary info ============================
+fedora45-test	test	2026-12-26T20:13:23.290705Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+fedora45-test	test	2026-12-26T20:13:23.290706Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora45-test	test	2026-12-26T20:13:23.290707Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora45-test	test	2026-12-26T20:13:23.290707Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora45-test	test	2026-12-26T20:13:23.290708Z 01O ====== 4 failed, 2958 passed, 7 skipped, 265 xfailed in 86.09s (0:01:26) =======
+fedora45-test	test	2026-12-26T20:13:23.608113Z 00O section_end:1798316003:step_script
+fedora45-test	test	[0K
+fedora45-test	test	2026-12-26T20:13:23.608578Z 00O+section_start:1798316003:upload_artifacts_on_failure
+fedora45-test	test	[0K
+fedora45-test	test	2026-12-26T20:13:23.608582Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+fedora45-test	test	2026-12-26T20:13:23.853688Z 01O [32;1mUploading artifacts...[0;m
+fedora45-test	test	2026-12-26T20:13:23.901825Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+fedora45-test	test	2026-12-26T20:13:24.287369Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=4d0b80b7c13e4dd09a22c00ce0b3509a id[0;m=19329007828 status[0;m=201 token[0;m=76_CPSmKh
+fedora45-test	test	2026-12-26T20:13:24.386100Z 00O section_end:1798316004:upload_artifacts_on_failure
+fedora45-test	test	[0K
+fedora45-test	test	2026-12-26T20:13:24.386373Z 00O+section_start:1798316004:cleanup_file_variables
+fedora45-test	test	[0K
+fedora45-test	test	2026-12-26T20:13:24.386378Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+fedora45-test	test	2026-12-26T20:13:24.707136Z 00O section_end:1798316004:cleanup_file_variables
+fedora45-test	test	[0K
+fedora45-test	test	2026-12-26T20:13:24.758378Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+fedora44-test	test	2026-12-26T20:13:32.001958Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora44-test	test	2026-12-26T20:13:32.001959Z 01O 
+fedora44-test	test	2026-12-26T20:13:32.001959Z 01O /usr/lib64/python3.14/subprocess.py:578: CalledProcessError
+fedora44-test	test	2026-12-26T20:13:32.001960Z 01O ----------------------------- Captured stdout call -----------------------------
+fedora44-test	test	2026-12-26T20:13:32.001961Z 01O + dot -Tsvg
+fedora44-test	test	2026-12-26T20:13:32.001961Z 01O ----------- generated xml file: /builds/graphviz/graphviz/report.xml -----------
+fedora44-test	test	2026-12-26T20:13:32.001962Z 01O =========================== short test summary info ============================
+fedora44-test	test	2026-12-26T20:13:32.001963Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' died with <Signals.SIGSEGV: 11>.
+fedora44-test	test	2026-12-26T20:13:32.001964Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora44-test	test	2026-12-26T20:13:32.001965Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora44-test	test	2026-12-26T20:13:32.001966Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' died with <Signals.SIGSEGV: 11>.
+fedora44-test	test	2026-12-26T20:13:32.001967Z 01O ====== 4 failed, 2958 passed, 7 skipped, 265 xfailed in 91.28s (0:01:31) =======
+fedora44-test	test	2026-12-26T20:13:32.265698Z 00O section_end:1798316012:step_script
+fedora44-test	test	[0K
+fedora44-test	test	2026-12-26T20:13:32.266275Z 00O+section_start:1798316012:upload_artifacts_on_failure
+fedora44-test	test	[0K
+fedora44-test	test	2026-12-26T20:13:32.266281Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+fedora44-test	test	2026-12-26T20:13:32.559332Z 01O [32;1mUploading artifacts...[0;m
+fedora44-test	test	2026-12-26T20:13:32.613259Z 01E report.xml: found 1 matching artifact files and directories[0;m 
+fedora44-test	test	2026-12-26T20:13:33.161076Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=2c829d3a55d9424e90178b1f791de282 id[0;m=19329007827 status[0;m=201 token[0;m=76_ih3LAk
+fedora44-test	test	2026-12-26T20:13:33.272423Z 00O section_end:1798316013:upload_artifacts_on_failure
+fedora44-test	test	[0K
+fedora44-test	test	2026-12-26T20:13:33.272718Z 00O+section_start:1798316013:cleanup_file_variables
+fedora44-test	test	[0K
+ubuntu-22.04-test	test	2026-12-26T20:11:45.019230Z 00O+section_start:1798315905:cleanup_file_variables
+ubuntu-22.04-test	test	[0K
+ubuntu-22.04-test	test	2026-12-26T20:11:45.019234Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+ubuntu-22.04-test	test	2026-12-26T20:11:45.370098Z 00O section_end:1798315905:cleanup_file_variables
+ubuntu-22.04-test	test	[0K
+ubuntu-22.04-test	test	2026-12-26T20:11:45.402380Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T19:59:38.388830Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T19:59:38.388848Z 00O [0K  on k8s.saas-windows-medium-amd64.runners-manager.gitlab.com ZNnc_lWgg, system ID: r_5z2HYNhhyoAi[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T19:59:38.388850Z 00O [0K  UUID: 01a03ddc-5dd5-70ed-b776-7775649708ae[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T19:59:38.388855Z 00O [0K  feature flags: FF_USE_POWERSHELL_PATH_RESOLVER:true, FF_USE_JOB_ROUTER:true[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T19:59:38.388887Z 00O [0K[36;1mResolving secrets[0;m[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T19:59:38.389087Z 00O section_start:1798315178:prepare_executor
+windows-cmake-x64-debug-static-build	build	[0K
+windows-cmake-x64-debug-static-build	build	2026-12-26T19:59:38.389091Z 00O+[0K[36;1mPreparing the "custom" executor[0;m[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T19:59:38.394470Z 00O [0KUsing Custom executor with driver autoscaler 0.13.0 (76d4c0a)...[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T19:59:38.398558Z 00O Creating virtual machine for the job...
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:03:06.396953Z 00O Virtual machine created!
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:03:06.398210Z 00O section_end:1798315386:prepare_executor
+windows-cmake-x64-debug-static-build	build	[0K
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:03:06.398344Z 00O+section_start:1798315386:prepare_script
+windows-cmake-x64-debug-static-build	build	[0K
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:03:41.472519Z 01O [32;1mFetching changes...[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:03:41.472526Z 01O Initialized empty Git repository in C:/GitLab-Runner/builds/graphviz/graphviz/.git/
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:03:42.204613Z 01O [32;1mCreated fresh repository.[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:03:49.377183Z 01O fatal: Unable to persist credentials with the 'wincredman' credential store.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:03:49.377191Z 01O See https://aka.ms/gcm/credstores for more information.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:04:14.265466Z 01O [32;1mChecking out 9ee19f20 as detached HEAD (ref is smattr/0f77012a-5399-4a0e-94f4-8981d4ba5d06)...[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:04:21.158727Z 01O git-lfs/3.7.1 (GitHub; windows amd64; go 1.25.1; git b84b3384)
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:04:22.176387Z 01O 
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:04:22.176396Z 01O [32;1mSkipping Git submodules setup[0;m
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:04:22.845167Z 01O fatal: Unable to persist credentials with the 'wincredman' credential store.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:04:22.845175Z 01O See https://aka.ms/gcm/credstores for more information.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290518Z 01O tests\test_regression.py:8865: 
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290518Z 01O _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290519Z 01O tests\gvtest.py:278: in dot
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290519Z 01O     proc = subprocess.run(args, stdout=subprocess.PIPE, check=True, **kwargs)
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290519Z 01O            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290578Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tdot', WindowsPath('C:/GitLab-Runner/builds/graphviz/graphviz/tests/698066.dot')]' returned non-zero exit status 3221226505.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290579Z 01O 
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290579Z 01O C:\Python313\Lib\subprocess.py:579: CalledProcessError
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290580Z 01O ---------------------------- Captured stdout call -----------------------------
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290580Z 01O + dot -Tdot 'C:\GitLab-Runner\builds\graphviz\graphviz\tests\698066.dot'
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290585Z 01O tests\test_regression.py:10055: 
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290585Z 01O _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290586Z 01O tests\gvtest.py:278: in dot
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290622Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' returned non-zero exit status 3221226505.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290623Z 01O 
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290623Z 01O C:\Python313\Lib\subprocess.py:579: CalledProcessError
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290691Z 01O tests\test_regression.py:10067: 
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290691Z 01O _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290692Z 01O tests\gvtest.py:278: in dot
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290732Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', WindowsPath('C:/GitLab-Runner/builds/graphviz/graphviz/tests/698066.dot')]' returned non-zero exit status 3221226505.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290733Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' returned non-zero exit status 3221226505.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290739Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' returned non-zero exit status 3221226505.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290740Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' returned non-zero exit status 3221226505.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290741Z 01O = 4 failed, 2883 passed, 73 skipped, 272 xfailed, 2 xpassed in 1018.41s (0:16:58) =
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290742Z 01O Traceback (most recent call last):
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290742Z 01O   File "C:\GitLab-Runner\builds\graphviz\graphviz\ci\windows_build.py", line 232, in <module>
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290743Z 01O     sys.exit(main(sys.argv))
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290744Z 01O              ~~~~^^^^^^^^^^
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290765Z 01O   File "C:\Python313\Lib\subprocess.py", line 510, in check_returncode
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290766Z 01O     raise CalledProcessError(self.returncode, self.args, self.stdout,
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290767Z 01O                              self.stderr)
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.290767Z 01O subprocess.CalledProcessError: Command '['C:\\Python313\\python.exe', '-m', 'pytest', '-m', 'not slow', '-n', 'auto', '--junit-xml=report.xml', 'ci/tests.py', 'tests']' returned non-zero exit status 1.
+windows-cmake-x64-debug-static-build	build	2026-12-26T20:30:06.294114Z 00O section_end:1798317006:step_script
+windows-cmake-x64-debug-static-build	build	[0K
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:01:32.508179Z 01O [gw0] [ 87%] FAILED tests/test_regression.py::test_698066 
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:01:32.508182Z 01O tests/test_regression.py::test_698066_2 
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:01:38.270555Z 01O [gw0] [ 87%] PASSED tests/test_regression.py::test_698066_2 
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:05:24.009848Z 01O [gw0] [ 91%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] 
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:05:24.009849Z 01O tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:05:31.305853Z 01O [gw0] [ 91%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:05:31.305855Z 01O tests/test_regression.py::test_background_style_reset 
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:05:38.242602Z 01O [gw0] [ 91%] FAILED tests/test_regression.py::test_background_style_reset 
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:05:38.242603Z 01O tests/test_regression.py::test_style_leading_parentheses 
+windows-cmake-x64-asan-debug-build	build	2026-12-26T21:05:40.012430Z 01O [gw1] [ 91%] PASSED tests/test_regression.py::test_2593 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:35:52.038969Z 01O [gw0] [ 77%] FAILED tests/test_regression.py::test_698066 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:35:52.038972Z 01O tests/test_regression.py::test_698066_2 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:35:53.717277Z 01O [gw0] [ 77%] PASSED tests/test_regression.py::test_698066_2 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:38:01.327782Z 01O [gw0] [ 80%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:38:01.327784Z 01O tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:38:04.634670Z 01O [gw0] [ 80%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:38:04.634672Z 01O tests/test_regression.py::test_background_style_reset 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:38:08.255519Z 01O [gw0] [ 80%] FAILED tests/test_regression.py::test_background_style_reset 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:38:08.255520Z 01O tests/test_regression.py::test_style_leading_parentheses 
+windows-cmake-Win32-asan-debug-build	build	2026-12-26T20:38:10.125204Z 01O [gw0] [ 80%] PASSED tests/test_regression.py::test_style_leading_parentheses 
+windows-cmake-Win32-debug-build	build	2026-12-26T20:26:03.390878Z 01O [gw0] [ 83%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] 
+windows-cmake-Win32-debug-build	build	2026-12-26T20:26:03.390880Z 01O tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+windows-cmake-Win32-debug-build	build	2026-12-26T20:26:05.316163Z 01O [gw0] [ 83%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+windows-cmake-Win32-debug-build	build	2026-12-26T20:26:05.316164Z 01O tests/test_regression.py::test_background_style_reset 
+windows-cmake-Win32-debug-build	build	2026-12-26T20:26:06.539882Z 01O [gw1] [ 83%] PASSED tests/test_regression.py::test_2588 
+windows-cmake-Win32-debug-build	build	2026-12-26T20:26:07.647404Z 01O [gw0] [ 83%] FAILED tests/test_regression.py::test_background_style_reset 
+windows-cmake-Win32-debug-build	build	2026-12-26T20:26:07.647435Z 01O tests/test_regression.py::test_style_leading_parentheses 
+windows-cmake-Win32-debug-build	build	2026-12-26T20:26:08.556135Z 01O [gw1] [ 83%] PASSED tests/test_regression.py::test_2591 
+windows-cmake-Win32-release-build	build	2026-12-26T20:25:37.598044Z 01O [gw0] [ 84%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] 
+windows-cmake-Win32-release-build	build	2026-12-26T20:25:37.598046Z 01O tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+windows-cmake-Win32-release-build	build	2026-12-26T20:25:38.849453Z 01O [gw1] [ 84%] PASSED tests/test_regression.py::test_2619_1[2619_1.dot-png-2619_1] 
+windows-cmake-Win32-release-build	build	2026-12-26T20:25:40.127891Z 01O [gw0] [ 84%] FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] 
+windows-cmake-Win32-release-build	build	2026-12-26T20:25:40.127893Z 01O tests/test_regression.py::test_background_style_reset 
+windows-cmake-Win32-release-build	build	2026-12-26T20:25:41.132406Z 01O [gw1] [ 84%] PASSED tests/test_regression.py::test_2619_1[2619_1.dot-png-2619_2] 
+windows-cmake-Win32-release-build	build	2026-12-26T20:25:42.507328Z 01O [gw0] [ 84%] FAILED tests/test_regression.py::test_background_style_reset 
+windows-cmake-Win32-release-build	build	2026-12-26T20:25:42.507329Z 01O tests/test_regression.py::test_style_leading_parentheses 
+windows-cmake-Win32-release-build	build	2026-12-26T20:25:43.654822Z 01O [gw0] [ 84%] PASSED tests/test_regression.py::test_style_leading_parentheses 
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773833Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' returned non-zero exit status 42.
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773833Z 01O 
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773834Z 01O /usr/lib/python3.14/subprocess.py:578: CalledProcessError
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773835Z 01O /builds/graphviz/graphviz/lib/gvc/gvrender.c:491:27: runtime error: null pointer passed as argument 1, which is declared to never be null
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773836Z 01O     #0 0x7b7d3c4524a3 in gvrender_set_style /builds/graphviz/graphviz/lib/gvc/gvrender.c:491
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773836Z 01O     #1 0x7b7d3c4d8b13 in emit_begin_edge /builds/graphviz/graphviz/lib/common/emit.c:2690
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773837Z 01O     #2 0x7b7d3c4e5fe6 in emit_edge /builds/graphviz/graphviz/lib/common/emit.c:3029
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773837Z 01O     #3 0x7b7d3c4f215d in emit_view /builds/graphviz/graphviz/lib/common/emit.c:3504
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773843Z 01O     #4 0x7b7d3c4f4571 in emit_page /builds/graphviz/graphviz/lib/common/emit.c:3600
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773843Z 01O     #5 0x7b7d3c4f61a4 in emit_graph /builds/graphviz/graphviz/lib/common/emit.c:3655
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773843Z 01O     #6 0x7b7d3c502e29 in gvRenderJobs /builds/graphviz/graphviz/lib/common/emit.c:4222
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773844Z 01O     #7 0x56e00ac0faed in main /builds/graphviz/graphviz/cmd/dot/dot.c:74
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773844Z 01O     #8 0x7b7d3b420600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773845Z 01O     #9 0x7b7d3b420717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773894Z 01O E               subprocess.CalledProcessError: Command '['dot', '-Tsvg']' returned non-zero exit status 42.
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773894Z 01O 
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773895Z 01O /usr/lib/python3.14/subprocess.py:578: CalledProcessError
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773897Z 01O     #0 0x790be37174a3 in gvrender_set_style /builds/graphviz/graphviz/lib/gvc/gvrender.c:491
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773897Z 01O     #1 0x790be38c652a in stylenode /builds/graphviz/graphviz/lib/common/shapes.c:514
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773897Z 01O     #2 0x790be391a56f in poly_gencode /builds/graphviz/graphviz/lib/common/shapes.c:2930
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773898Z 01O     #3 0x790be3787907 in emit_node /builds/graphviz/graphviz/lib/common/emit.c:1789
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773898Z 01O     #4 0x790be37b6f7d in emit_view /builds/graphviz/graphviz/lib/common/emit.c:3501
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773899Z 01O     #5 0x790be37b9571 in emit_page /builds/graphviz/graphviz/lib/common/emit.c:3600
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773899Z 01O     #6 0x790be37bb1a4 in emit_graph /builds/graphviz/graphviz/lib/common/emit.c:3655
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773900Z 01O     #7 0x790be37c7e29 in gvRenderJobs /builds/graphviz/graphviz/lib/common/emit.c:4222
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773900Z 01O     #8 0x5a49da3d0aed in main /builds/graphviz/graphviz/cmd/dot/dot.c:74
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773900Z 01O     #9 0x790be26e5600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773901Z 01O     #10 0x790be26e5717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773947Z 01O     #0 0x7a75f9bb54a3 in gvrender_set_style /builds/graphviz/graphviz/lib/gvc/gvrender.c:491
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773948Z 01O     #1 0x7a75f9d6452a in stylenode /builds/graphviz/graphviz/lib/common/shapes.c:514
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773948Z 01O     #2 0x7a75f9db856f in poly_gencode /builds/graphviz/graphviz/lib/common/shapes.c:2930
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773949Z 01O     #3 0x7a75f9c25907 in emit_node /builds/graphviz/graphviz/lib/common/emit.c:1789
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773949Z 01O     #4 0x7a75f9c54f7d in emit_view /builds/graphviz/graphviz/lib/common/emit.c:3501
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773949Z 01O     #5 0x7a75f9c57571 in emit_page /builds/graphviz/graphviz/lib/common/emit.c:3600
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773950Z 01O     #6 0x7a75f9c591a4 in emit_graph /builds/graphviz/graphviz/lib/common/emit.c:3655
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773950Z 01O     #7 0x7a75f9c65e29 in gvRenderJobs /builds/graphviz/graphviz/lib/common/emit.c:4222
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773951Z 01O     #8 0x5b16c2cf1aed in main /builds/graphviz/graphviz/cmd/dot/dot.c:74
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773951Z 01O     #9 0x7a75f8b83600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.773956Z 01O     #10 0x7a75f8b83717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774002Z 01O     #0 0x7e1be5b964a3 in gvrender_set_style /builds/graphviz/graphviz/lib/gvc/gvrender.c:491
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774003Z 01O     #1 0x7e1be5bfba1e in emit_xdot /builds/graphviz/graphviz/lib/common/emit.c:1420
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774003Z 01O     #2 0x7e1be5bfcc31 in emit_background /builds/graphviz/graphviz/lib/common/emit.c:1495
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774003Z 01O     #3 0x7e1be5c380b6 in emit_page /builds/graphviz/graphviz/lib/common/emit.c:3595
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774004Z 01O     #4 0x7e1be5c3a1a4 in emit_graph /builds/graphviz/graphviz/lib/common/emit.c:3655
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774004Z 01O     #5 0x7e1be5c46e29 in gvRenderJobs /builds/graphviz/graphviz/lib/common/emit.c:4222
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774005Z 01O     #6 0x55705e12faed in main /builds/graphviz/graphviz/cmd/dot/dot.c:74
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774005Z 01O     #7 0x7e1be4b64600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774006Z 01O     #8 0x7e1be4b64717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774008Z 01O FAILED tests/test_regression.py::test_698066 - subprocess.CalledProcessError: Command '['dot', '-Tdot', PosixPath('/builds/graphviz/graphviz/tests/698066.dot')]' returned non-zero exit status 42.
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774008Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' returned non-zero exit status 42.
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774009Z 01O FAILED tests/test_regression.py::test_setlinewidth_without_argument[setlinewidth()] - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' returned non-zero exit status 42.
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774010Z 01O FAILED tests/test_regression.py::test_background_style_reset - subprocess.CalledProcessError: Command '['dot', '-Tsvg']' returned non-zero exit status 42.
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:10.774010Z 01O ====== 4 failed, 2960 passed, 5 skipped, 265 xfailed in 462.54s (0:07:42) ======
+ubuntu-26.04-cmake-ASan-build-and-test-including-ctest	build	2026-12-26T20:22:11.111497Z 00O section_end:1798316531:step_script

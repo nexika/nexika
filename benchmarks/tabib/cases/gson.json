@@ -1,0 +1,346 @@
+{
+ "project": "google/gson",
+ "license": "Apache-2.0",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen (#465)",
+ "source": "https://github.com/google/gson",
+ "skipped": [],
+ "runs": [
+  {
+   "id": 52389700379,
+   "workflow": "Check Android compatibility",
+   "event": "pull_request",
+   "branch": "fix-enum-map-serialized-name",
+   "sha": "6ac7a0eaccf4f876637dbae0cb82e6c8b29f2b85",
+   "created": "2026-12-28T21:30:37Z",
+   "jobs": [
+    {
+     "name": "check-android-compatibility",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/gson/52389700379.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+      "line": 324
+     }
+    ],
+    "cause": {
+     "fix": "3e0ac79",
+     "points": [
+      "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java"
+     ]
+    }
+   },
+   "label": "Android compatibility check stops at compile: javac (release 8) rejects the PR's change: MapTypeAdapterFactory.java:[324,41] \"Illegal static declaration in inner class ... modifier 'static' is only allowed in constant variable declarations\""
+  },
+  {
+   "id": 52389700167,
+   "workflow": "Build",
+   "event": "pull_request",
+   "branch": "fix-enum-map-serialized-name",
+   "sha": "6ac7a0eaccf4f876637dbae0cb82e6c8b29f2b85",
+   "created": "2026-12-28T21:30:37Z",
+   "jobs": [
+    {
+     "name": "Verify reproducible build",
+     "conclusion": "failure"
+    },
+    {
+     "name": "GraalVM Native Image test (JDK 21)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Build on JDK 25 (jdk)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Build Gson subset",
+     "conclusion": "success"
+    },
+    {
+     "name": "Build on JDK 11 (jdk)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "GraalVM Native Image test (JDK 25)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Build on JDK 17 (jdk)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Build on JDK 25 (jdk+jmods)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Build on JDK 21 (jdk)",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/gson/52389700167.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+      "line": 324
+     }
+    ],
+    "cause": {
+     "fix": "3e0ac79",
+     "points": [
+      "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java"
+     ]
+    }
+   },
+   "label": "Build: JDK 11, reproducible-build and GraalVM JDK 21 jobs fail on javac (release 8) rejects the PR's change: MapTypeAdapterFactory.java:[324,41] \"Illegal static declaration in inner class ... modifier 'static' is only allowed in constant variable declarations\"; other matrix jobs were cancelled by fail-fast, not failed on their own"
+  },
+  {
+   "id": 52389700265,
+   "workflow": "Check API compatibility",
+   "event": "pull_request",
+   "branch": "fix-enum-map-serialized-name",
+   "sha": "6ac7a0eaccf4f876637dbae0cb82e6c8b29f2b85",
+   "created": "2026-12-28T21:30:37Z",
+   "jobs": [
+    {
+     "name": "check-api-compatibility",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/gson/52389700265.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+      "line": 324
+     }
+    ],
+    "cause": {
+     "fix": "3e0ac79",
+     "points": [
+      "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java"
+     ]
+    }
+   },
+   "label": "API compatibility check: javac (release 8) rejects the PR's change: MapTypeAdapterFactory.java:[324,41] \"Illegal static declaration in inner class ... modifier 'static' is only allowed in constant variable declarations\"; the later \"No files were found ... japicmp/default-cli.html\" upload error is only a consequence"
+  },
+  {
+   "id": 52389700189,
+   "workflow": "CodeQL",
+   "event": "pull_request",
+   "branch": "fix-enum-map-serialized-name",
+   "sha": "6ac7a0eaccf4f876637dbae0cb82e6c8b29f2b85",
+   "created": "2026-12-28T21:30:37Z",
+   "jobs": [
+    {
+     "name": "Analyze (actions)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Analyze (java)",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/gson/52389700189.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+      "line": 324
+     }
+    ],
+    "cause": {
+     "fix": "3e0ac79",
+     "points": [
+      "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java"
+     ]
+    }
+   },
+   "label": "CodeQL Analyze (java) build step fails on javac (release 8) rejects the PR's change: MapTypeAdapterFactory.java:[324,41] \"Illegal static declaration in inner class ... modifier 'static' is only allowed in constant variable declarations\""
+  },
+  {
+   "id": 52389700219,
+   "workflow": "CIFuzz",
+   "event": "pull_request",
+   "branch": "fix-enum-map-serialized-name",
+   "sha": "6ac7a0eaccf4f876637dbae0cb82e6c8b29f2b85",
+   "created": "2026-12-28T21:30:37Z",
+   "jobs": [
+    {
+     "name": "Fuzzing",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/gson/52389700219.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+      "line": 324
+     }
+    ],
+    "cause": {
+     "fix": "3e0ac79",
+     "points": [
+      "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java"
+     ]
+    }
+   },
+   "label": "CIFuzz (OSS-Fuzz build) fails on javac (release 8) rejects the PR's change: MapTypeAdapterFactory.java:[324,41] \"Illegal static declaration in inner class ... modifier 'static' is only allowed in constant variable declarations\""
+  },
+  {
+   "id": 52387164072,
+   "workflow": "CodeQL",
+   "event": "pull_request",
+   "branch": "fix-enum-map-serialized-name",
+   "sha": "5aa6d6ffcac8b8623b6bbcd6a55f48710a0dde9e",
+   "created": "2026-12-28T21:15:34Z",
+   "jobs": [
+    {
+     "name": "Analyze (java)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Analyze (actions)",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/gson/52387164072.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+      "line": 324
+     }
+    ],
+    "cause": {
+     "fix": "3e0ac79",
+     "points": [
+      "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java"
+     ]
+    }
+   },
+   "label": "CodeQL Analyze (java) fails on javac (release 8) rejects the PR's change: MapTypeAdapterFactory.java:[324,41] \"Illegal static declaration in inner class ... modifier 'static' is only allowed in constant variable declarations\" (earlier PR commit 5aa6d6f, same error)"
+  },
+  {
+   "id": 52387163280,
+   "workflow": "Check API compatibility",
+   "event": "pull_request",
+   "branch": "fix-enum-map-serialized-name",
+   "sha": "5aa6d6ffcac8b8623b6bbcd6a55f48710a0dde9e",
+   "created": "2026-12-28T21:15:34Z",
+   "jobs": [
+    {
+     "name": "check-api-compatibility",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/gson/52387163280.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+      "line": 324
+     }
+    ],
+    "cause": {
+     "fix": "3e0ac79",
+     "points": [
+      "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java"
+     ]
+    }
+   },
+   "label": "API compatibility check fails on javac (release 8) rejects the PR's change: MapTypeAdapterFactory.java:[324,41] \"Illegal static declaration in inner class ... modifier 'static' is only allowed in constant variable declarations\" (earlier PR commit 5aa6d6f); japicmp upload error follows"
+  },
+  {
+   "id": 52387163277,
+   "workflow": "CIFuzz",
+   "event": "pull_request",
+   "branch": "fix-enum-map-serialized-name",
+   "sha": "5aa6d6ffcac8b8623b6bbcd6a55f48710a0dde9e",
+   "created": "2026-12-28T21:15:34Z",
+   "jobs": [
+    {
+     "name": "Fuzzing",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/gson/52387163277.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+      "line": 324
+     }
+    ],
+    "cause": {
+     "fix": "3e0ac79",
+     "points": [
+      "gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java"
+     ]
+    }
+   },
+   "label": "CIFuzz fails on javac (release 8) rejects the PR's change: MapTypeAdapterFactory.java:[324,41] \"Illegal static declaration in inner class ... modifier 'static' is only allowed in constant variable declarations\" (earlier PR commit 5aa6d6f)"
+  }
+ ]
+}
