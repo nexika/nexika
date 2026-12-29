@@ -1,0 +1,229 @@
+{
+ "project": "cli/cli",
+ "license": "MIT",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen",
+ "source": "https://github.com/cli/cli",
+ "skipped": [
+  {
+   "id": 52241893979,
+   "why": "gh run view 52241893979 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52241894009,
+   "why": "gh run view 52241894009 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52241893980,
+   "why": "gh run view 52241893980 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52142262883,
+   "why": "gh run view 52142262883 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52142262930,
+   "why": "gh run view 52142262930 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52142262842,
+   "why": "gh run view 52142262842 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52082788305,
+   "why": "gh run view 52082788305 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52082788224,
+   "why": "gh run view 52082788224 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 52082788251,
+   "why": "gh run view 52082788251 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51839530921,
+   "why": "gh run view 51839530921 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51839530941,
+   "why": "gh run view 51839530941 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51839531022,
+   "why": "gh run view 51839531022 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51815551600,
+   "why": "gh run view 51815551600 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51815551937,
+   "why": "gh run view 51815551937 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51815551879,
+   "why": "gh run view 51815551879 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51785073232,
+   "why": "gh run view 51785073232 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51785073168,
+   "why": "gh run view 51785073168 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51785073099,
+   "why": "gh run view 51785073099 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51774187787,
+   "why": "gh run view 51774187787 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51774187784,
+   "why": "gh run view 51774187784 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51774187798,
+   "why": "gh run view 51774187798 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51770946713,
+   "why": "gh run view 51770946713 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51770946620,
+   "why": "gh run view 51770946620 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51770946625,
+   "why": "gh run view 51770946625 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51631675457,
+   "why": "gh run view 51631675457 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51631675461,
+   "why": "gh run view 51631675461 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51631675460,
+   "why": "gh run view 51631675460 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51505528039,
+   "why": "gh run view 51505528039 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51505528022,
+   "why": "gh run view 51505528022 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51505528101,
+   "why": "gh run view 51505528101 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51502685242,
+   "why": "gh run view 51502685242 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51502685141,
+   "why": "gh run view 51502685141 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51502685078,
+   "why": "gh run view 51502685078 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51020526769,
+   "why": "gh run view 51020526769 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51020527095,
+   "why": "gh run view 51020527095 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 51020526994,
+   "why": "gh run view 51020526994 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 50786664410,
+   "why": "gh run view 50786664410 -R cli/cli --log-failed: failed to get run log: log not found"
+  },
+  {
+   "id": 50786664461,
+   "why": "gh run view 50786664461 -R cli/cli --log-failed: failed to get run log: log not found"
+  }
+ ],
+ "runs": [
+  {
+   "id": 51394311245,
+   "workflow": "Copilot",
+   "event": "dynamic",
+   "branch": "copilot/task-59704711-212613049-a8224001-2c92-5928-9f21-8b0d89056165",
+   "sha": "3fa5abb4297a0f135e63a3ea42da94d90a15d2ca",
+   "created": "2026-12-23T17:27:04Z",
+   "jobs": [
+    {
+     "name": "copilot-pull-request-reviewer",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/ghcli/51394311245.log",
+   "expected": {
+    "kind": [
+     "setup"
+    ],
+    "failures": [],
+    "cause": {
+     "fix": "0c8853fe (#15428)",
+     "points": [
+      ".github/workflows/copilot-setup-steps.yml"
+     ]
+    }
+   },
+   "label": "Copilot PR reviewer job: setup step \"Install cli-exercise helper, tui-test, ffmpeg, and font\" from the default branch (just changed by #15428, 22 s before this run) runs the branch's older cli-exercise tool, which rejects the new flag: \"preflight_blocked\",\"message\":\"flag provided but not defined: -native-library\"",
+   "uncertain": "setup vs code: the branch is older than the setup workflow it is run with; rebasing the branch would fix it, nothing in the project's Go code failed"
+  },
+  {
+   "id": 51193978500,
+   "workflow": "Copilot",
+   "event": "dynamic",
+   "branch": "bagtoad/tui-test-migration",
+   "sha": "9271aec10598cb6e8c7968eaafb1e65c06cfd51e",
+   "created": "2026-12-22T23:07:37Z",
+   "jobs": [
+    {
+     "name": "copilot-pull-request-reviewer",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/ghcli/51193978500.log",
+   "expected": {
+    "kind": [
+     "setup"
+    ],
+    "failures": [],
+    "cause": {
+     "fix": "0c8853fe (#15428)",
+     "points": [
+      ".github/workflows/copilot-setup-steps.yml"
+     ]
+    }
+   },
+   "label": "Copilot PR reviewer job on the tui-test migration branch: the default branch's setup step still copies the old Tuistory files the branch removed: \"cp: cannot stat '.github/skills/cli-exercise/scripts/package.json': No such file or directory\"",
+   "uncertain": "setup vs code: the PR's own workflow was already updated; the reviewer uses the default branch's copilot-setup-steps.yml, so it fails until the PR (#15428) merges"
+  }
+ ]
+}

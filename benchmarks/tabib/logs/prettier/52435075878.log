@@ -1,0 +1,160 @@
+Test with pnpm	Run Tests	2026-12-29T02:45:31.4552937Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with pnpm	Run Tests	2026-12-29T02:45:31.4562867Z     
+Test with pnpm	Run Tests	2026-12-29T02:45:31.4563701Z     Received promise resolved instead of rejected
+Test with pnpm	Run Tests	2026-12-29T02:45:31.4597095Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with pnpm	Run Tests	2026-12-29T02:45:31.4610420Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with pnpm	Run Tests	2026-12-29T02:45:31.4611973Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with pnpm	Run Tests	2026-12-29T02:45:31.4613774Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with pnpm	Run Tests	2026-12-29T02:45:31.4614771Z 
+Test with pnpm	Run Tests	2026-12-29T02:45:31.4615416Z PASS tests/format/markdown/broken-plugins/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:33.2092570Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with pnpm	Run Tests	2026-12-29T02:45:33.2093210Z     
+Test with pnpm	Run Tests	2026-12-29T02:45:33.2093767Z     Received promise resolved instead of rejected
+Test with pnpm	Run Tests	2026-12-29T02:45:33.2137097Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with pnpm	Run Tests	2026-12-29T02:45:33.2138654Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with pnpm	Run Tests	2026-12-29T02:45:33.2140088Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with pnpm	Run Tests	2026-12-29T02:45:33.2141817Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with pnpm	Run Tests	2026-12-29T02:45:33.2143131Z 
+Test with pnpm	Run Tests	2026-12-29T02:45:33.2155976Z PASS tests/format/js/eol/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.4793236Z PASS tests/format/css/stylefmt-repo/vendor-prefix/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.4823036Z PASS tests/format/flow/as-const/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.4835083Z PASS tests/format/flow/_errors_/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.4837035Z PASS tests/format/css/stylefmt-repo/shorthand-with-sass-variables/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.4897590Z PASS tests/format/css/stylefmt-repo/non-nested-combinator/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.4908718Z PASS tests/format/css/stylefmt-repo/values/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.5813069Z PASS tests/format/vue/invalid/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.5865361Z PASS tests/format/vue/vue-3/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.6233465Z PASS tests/format/vue/interpolation/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.6353622Z PASS tests/format/vue/_errors_/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.6443197Z PASS tests/format/vue/html-vue/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.6566068Z PASS tests/format/css/yaml/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.6642407Z PASS tests/format/css/variables/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.8565450Z PASS tests/format/css/atword/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.8572997Z PASS tests/format/css/bom/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.8883963Z PASS tests/format/css/comments/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.8913044Z PASS tests/format/css/_errors_/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:58.8928160Z PASS tests/format/css/color/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:59.0649512Z PASS tests/format/css/atrule/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5165018Z 
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5166779Z Summary of all failing tests
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5173328Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5174768Z import-source.js > format[typescript]
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5179354Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5180038Z     
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5182846Z     Received promise resolved instead of rejected
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5330031Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5331157Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5332560Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5334026Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5334880Z 
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5335280Z FAIL tests/format/js/import-expression/format.test.js
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5336747Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5337399Z     
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5337869Z     Received promise resolved instead of rejected
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5358896Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5359600Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5360255Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5361027Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5361502Z 
+Test with pnpm	Run Tests	2026-12-29T02:45:59.5361511Z 
+Test with yarn	Run Tests	2026-12-29T02:44:46.4317306Z PASS tests/format/js/trailing-comma/format.test.js
+Test with yarn	Run Tests	2026-12-29T02:44:46.4410993Z PASS tests/format/typescript/_errors_/abstract-method-with-implementation/format.test.js
+Test with yarn	Run Tests	2026-12-29T02:44:46.4597364Z PASS tests/format/typescript/_errors_/class-property-named-constructor/format.test.js
+Test with yarn	Run Tests	2026-12-29T02:44:46.5057263Z PASS tests/format/markdown/footnoteDefinition/format.test.js
+Test with yarn	Run Tests	2026-12-29T02:44:46.5107067Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Test with yarn	Run Tests	2026-12-29T02:44:46.5128040Z import-source.js > format[typescript]
+Test with yarn	Run Tests	2026-12-29T02:44:46.5184440Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with yarn	Run Tests	2026-12-29T02:44:46.5186292Z     
+Test with yarn	Run Tests	2026-12-29T02:44:46.5216689Z     Received promise resolved instead of rejected
+Test with yarn	Run Tests	2026-12-29T02:44:46.5476986Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with yarn	Run Tests	2026-12-29T02:44:46.5478034Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with yarn	Run Tests	2026-12-29T02:44:46.5479056Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with yarn	Run Tests	2026-12-29T02:44:46.5480130Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with yarn	Run Tests	2026-12-29T02:44:46.5480814Z 
+Test with yarn	Run Tests	2026-12-29T02:44:46.5481323Z PASS tests/format/markdown/broken-plugins/format.test.js
+Test with yarn	Run Tests	2026-12-29T02:44:47.7666978Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with yarn	Run Tests	2026-12-29T02:44:47.7696571Z     
+Test with yarn	Run Tests	2026-12-29T02:44:47.7727094Z     Received promise resolved instead of rejected
+Test with yarn	Run Tests	2026-12-29T02:44:47.7763077Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with yarn	Run Tests	2026-12-29T02:44:47.7764065Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with yarn	Run Tests	2026-12-29T02:44:47.7765010Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with yarn	Run Tests	2026-12-29T02:44:47.7766211Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with yarn	Run Tests	2026-12-29T02:44:47.7797683Z 
+Test with yarn	Run Tests	2026-12-29T02:44:47.7929093Z PASS tests/format/js/eol/format.test.js
+Test with yarn	Run Tests	2026-12-29T02:45:08.7524896Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with yarn	Run Tests	2026-12-29T02:45:08.7525346Z     
+Test with yarn	Run Tests	2026-12-29T02:45:08.7527134Z     Received promise resolved instead of rejected
+Test with yarn	Run Tests	2026-12-29T02:45:08.7634693Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with yarn	Run Tests	2026-12-29T02:45:08.7647346Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with yarn	Run Tests	2026-12-29T02:45:08.7648508Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with yarn	Run Tests	2026-12-29T02:45:08.7649694Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with yarn	Run Tests	2026-12-29T02:45:08.7650436Z 
+Test with yarn	Run Tests	2026-12-29T02:45:08.7650914Z FAIL tests/format/js/import-expression/format.test.js
+Test with yarn	Run Tests	2026-12-29T02:45:08.7652416Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with yarn	Run Tests	2026-12-29T02:45:08.7653085Z     
+Test with yarn	Run Tests	2026-12-29T02:45:08.7653582Z     Received promise resolved instead of rejected
+Test with yarn	Run Tests	2026-12-29T02:45:08.7669928Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with yarn	Run Tests	2026-12-29T02:45:08.7670674Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with yarn	Run Tests	2026-12-29T02:45:08.7671412Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with yarn	Run Tests	2026-12-29T02:45:08.7672023Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with yarn	Run Tests	2026-12-29T02:45:08.7672366Z 
+Test with yarn	Run Tests	2026-12-29T02:45:08.7672373Z 
+Test with npm	Run Tests	2026-12-29T02:45:10.1078821Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with npm	Run Tests	2026-12-29T02:45:10.1079670Z     
+Test with npm	Run Tests	2026-12-29T02:45:10.1080242Z     Received promise resolved instead of rejected
+Test with npm	Run Tests	2026-12-29T02:45:10.1137069Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with npm	Run Tests	2026-12-29T02:45:10.1138181Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with npm	Run Tests	2026-12-29T02:45:10.1139622Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with npm	Run Tests	2026-12-29T02:45:10.1140847Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with npm	Run Tests	2026-12-29T02:45:10.1141583Z 
+Test with npm	Run Tests	2026-12-29T02:45:10.1141981Z PASS tests/format/markdown/broken-plugins/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:11.7899227Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with npm	Run Tests	2026-12-29T02:45:11.7899956Z     
+Test with npm	Run Tests	2026-12-29T02:45:11.7900443Z     Received promise resolved instead of rejected
+Test with npm	Run Tests	2026-12-29T02:45:11.7955797Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with npm	Run Tests	2026-12-29T02:45:11.7957114Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with npm	Run Tests	2026-12-29T02:45:11.7958505Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with npm	Run Tests	2026-12-29T02:45:11.7959920Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with npm	Run Tests	2026-12-29T02:45:11.7961111Z 
+Test with npm	Run Tests	2026-12-29T02:45:11.7961522Z PASS tests/format/js/eol/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:35.3545746Z PASS tests/format/vue/html-vue/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:35.3555502Z PASS tests/format/css/yaml/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:35.3583876Z PASS tests/format/css/trailing-comma/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:35.5866987Z PASS tests/format/css/comments/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:35.5903170Z PASS tests/format/css/bom/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:35.5946764Z PASS tests/format/css/atword/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:35.5950893Z PASS tests/format/css/_errors_/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:35.6166197Z PASS tests/format/css/color/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:35.7369057Z PASS tests/format/css/atrule/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:36.0516346Z 
+Test with npm	Run Tests	2026-12-29T02:45:36.0517926Z Summary of all failing tests
+Test with npm	Run Tests	2026-12-29T02:45:36.0523208Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:36.0524084Z import-source.js > format[typescript]
+Test with npm	Run Tests	2026-12-29T02:45:36.0526443Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with npm	Run Tests	2026-12-29T02:45:36.0527122Z     
+Test with npm	Run Tests	2026-12-29T02:45:36.0527917Z     Received promise resolved instead of rejected
+Test with npm	Run Tests	2026-12-29T02:45:36.0533668Z     Resolved to value: {"changed": true, "eolVisualizedOutput": "import.source(\"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\");<LF>
+Test with npm	Run Tests	2026-12-29T02:45:36.0550290Z       // Comment
+Test with npm	Run Tests	2026-12-29T02:45:36.0589479Z       \"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\"
+Test with npm	Run Tests	2026-12-29T02:45:36.0618784Z     )
+Test with npm	Run Tests	2026-12-29T02:45:36.0641602Z     ", "options": {"errors": {"acorn": ["import-defer.js", "import-source.js"], "espree": ["import-defer.js", "import-source.js"], "flow": ["import-source.js"], "typescript": ["import-source.js"]}, "filepath": "/home/runner/work/prettier/prettier/tests/format/js/import-statement/long-module-name/import-source.js", "parser": "typescript"}, "output": "import.source(\"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\");
+Test with npm	Run Tests	2026-12-29T02:45:36.0645020Z     import.source(
+Test with npm	Run Tests	2026-12-29T02:45:36.0645506Z       // Comment
+Test with npm	Run Tests	2026-12-29T02:45:36.0646639Z       \"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\"
+Test with npm	Run Tests	2026-12-29T02:45:36.0650715Z       \"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\"
+Test with npm	Run Tests	2026-12-29T02:45:36.0651433Z     );
+Test with npm	Run Tests	2026-12-29T02:45:36.0652538Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with npm	Run Tests	2026-12-29T02:45:36.0653779Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with npm	Run Tests	2026-12-29T02:45:36.0654950Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with npm	Run Tests	2026-12-29T02:45:36.0655813Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with npm	Run Tests	2026-12-29T02:45:36.0656235Z 
+Test with npm	Run Tests	2026-12-29T02:45:36.0656450Z FAIL tests/format/js/import-expression/format.test.js
+Test with npm	Run Tests	2026-12-29T02:45:36.0657236Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Test with npm	Run Tests	2026-12-29T02:45:36.0657594Z     
+Test with npm	Run Tests	2026-12-29T02:45:36.0657853Z     Received promise resolved instead of rejected
+Test with npm	Run Tests	2026-12-29T02:45:36.0671174Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Test with npm	Run Tests	2026-12-29T02:45:36.0671838Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Test with npm	Run Tests	2026-12-29T02:45:36.0672470Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Test with npm	Run Tests	2026-12-29T02:45:36.0673166Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Test with npm	Run Tests	2026-12-29T02:45:36.0673578Z 
+Test with npm	Run Tests	2026-12-29T02:45:36.0673587Z 

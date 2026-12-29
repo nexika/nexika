@@ -1,0 +1,323 @@
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:40.5216650Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:40.5217770Z     
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:40.5218170Z     Received promise resolved instead of rejected
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:40.5240820Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:40.5241560Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:40.5242240Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:40.5242970Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:40.5243910Z 
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:40.5250340Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:41.8153960Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:41.8154550Z     
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:41.8155120Z     Received promise resolved instead of rejected
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:41.8192270Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:41.8194030Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:41.8195600Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:41.8197560Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:41.8198660Z 
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:41.8254000Z PASS tests/integration/__tests__/plugin-flush-line-suffix.js
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:59.4541570Z PASS tests/format/css/bom/format.test.js
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:59.4554840Z PASS tests/format/css/atword/format.test.js
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:59.4569460Z PASS tests/format/css/case/format.test.js
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:59.4570550Z PASS tests/format/css/_errors_/format.test.js
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:44:59.5461200Z PASS tests/format/css/atrule/format.test.js
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4127440Z 
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4136020Z Summary of all failing tests
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4239130Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4243300Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4244150Z     
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4245410Z     Received promise resolved instead of rejected
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4276170Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4276840Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4277500Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4278220Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4278620Z 
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4278840Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4279570Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4279870Z     
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4280100Z     Received promise resolved instead of rejected
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4292020Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4292680Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4293460Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4295870Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4296270Z 
+Node.js 22 on MacOS	Run Tests	2026-12-29T02:45:00.4296280Z 
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:30.5304162Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:30.5305066Z     
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:30.5305747Z     Received promise resolved instead of rejected
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:30.5337454Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:30.5339010Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:30.5341131Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:30.5342720Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:30.5343704Z 
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:30.6262482Z PASS tests/format/js/ternaries/parenthesis/format.test.js
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:32.9422176Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:32.9423235Z     
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:32.9424003Z     Received promise resolved instead of rejected
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:32.9457762Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:32.9459345Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:32.9460827Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:32.9462748Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:32.9464654Z 
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:45:33.1559356Z PASS tests/format/js/eol/format.test.js
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0635385Z 
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0637374Z Summary of all failing tests
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0641277Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0644339Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0645024Z     
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0645530Z     Received promise resolved instead of rejected
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0688067Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0688825Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0689530Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0690339Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0690831Z 
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0691559Z FAIL tests/format/js/import-expression/format.test.js
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0692996Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0693610Z     
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0694043Z     Received promise resolved instead of rejected
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0727547Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0730498Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0732716Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0736138Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0736859Z 
+[Full Test]  Node.js 26 on Linux	Run Tests (coverage)	2026-12-29T02:46:57.0736877Z 
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:27.6903258Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:27.6904120Z     
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:27.6904834Z     Received promise resolved instead of rejected
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:27.6939413Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:27.6941348Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:27.6944204Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:27.6946037Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:27.6947220Z 
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:27.6947857Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:29.6976986Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:29.6978341Z     
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:29.6979112Z     Received promise resolved instead of rejected
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:29.7025197Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:29.7026439Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:29.7027576Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:29.7028840Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:29.7029693Z 
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:29.7361595Z PASS tests/format/js/eol/format.test.js
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:49.5512020Z PASS tests/format/css/color/format.test.js
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:49.6347958Z PASS tests/format/css/atrule/format.test.js
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7335422Z 
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7336643Z Summary of all failing tests
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7340972Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7341666Z import-source.js > format[typescript]
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7342234Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7342720Z     
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7343116Z     Received promise resolved instead of rejected
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7385565Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7386760Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7387975Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7390547Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7391458Z 
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7391735Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7393248Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7393843Z     
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7394297Z     Received promise resolved instead of rejected
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7424870Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7426821Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7428533Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7430656Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7431300Z 
+Node.js 26 on Windows	Run Tests	2026-12-29T02:46:50.7431318Z 
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:45.1293740Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:45.1294260Z     
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:45.1294730Z     Received promise resolved instead of rejected
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:45.1313040Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:45.1313780Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:45.1314390Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:45.1315620Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:45.1316140Z 
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:45.1389430Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:47.3380490Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:47.3381490Z     
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:47.3490580Z     Received promise resolved instead of rejected
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:47.7087500Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:47.7189630Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:47.7292190Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:47.7394110Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:47.7495930Z 
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:45:47.7597070Z PASS tests/format/css/attribute/format.test.js
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9823080Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9824120Z import-source.js > format[typescript]
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9824490Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9824770Z     
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9825100Z     Received promise resolved instead of rejected
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9858010Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9858770Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9859400Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9860130Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9860530Z 
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9860760Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9861830Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9862200Z     
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9862450Z     Received promise resolved instead of rejected
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9875080Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9875690Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9876240Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9876860Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9877250Z 
+Node.js 26 on MacOS	Run Tests	2026-12-29T02:46:19.9877260Z 
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:16.0507115Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:16.0507792Z     
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:16.0508294Z     Received promise resolved instead of rejected
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:16.0532568Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:16.0533520Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:16.0534453Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:16.0535857Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:16.0536982Z 
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:16.0537720Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:17.2162958Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:17.2163696Z     
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:17.2164177Z     Received promise resolved instead of rejected
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:17.2190301Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:17.2191259Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:17.2192126Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:17.2193077Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:17.2193731Z 
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:17.2583663Z PASS tests/format/js/eol/format.test.js
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5666854Z 
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5668474Z Summary of all failing tests
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5671015Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5671595Z import-source.js > format[typescript]
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5672650Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5673083Z     
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5673469Z     Received promise resolved instead of rejected
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5703321Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5704994Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5708832Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5709634Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5710086Z 
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5710324Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5712822Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5713228Z     
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5713531Z     Received promise resolved instead of rejected
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5733019Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5733830Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5734713Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5736796Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5737122Z 
+Node.js 24 on Linux	Run Tests	2026-12-29T02:44:34.5738477Z 
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:16.5703012Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:16.5703853Z     
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:16.5704553Z     Received promise resolved instead of rejected
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:16.5734655Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:16.5736182Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:16.5737580Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:16.5739698Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:16.5740747Z 
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:16.5741331Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:18.2962873Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:18.2992367Z     
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:18.3022550Z     Received promise resolved instead of rejected
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:18.3539965Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:18.3541576Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:18.3543311Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:18.3545017Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:18.3546154Z 
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:18.3602504Z PASS tests/format/js/eol/format.test.js
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:43.7282493Z PASS tests/format/css/color/format.test.js
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:43.8456483Z PASS tests/format/css/atrule/format.test.js
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1716062Z 
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1717814Z Summary of all failing tests
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1724497Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1725936Z import-source.js > format[typescript]
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1729194Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1729924Z     
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1730925Z     Received promise resolved instead of rejected
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1842691Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1844013Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1845260Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1846677Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1847498Z 
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1847878Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1849330Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1849978Z     
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1850432Z     Received promise resolved instead of rejected
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1883662Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1886334Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1888255Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1905017Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1905677Z 
+Node.js 22 on Linux	Run Tests	2026-12-29T02:45:44.1905686Z 
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:36.3522481Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:36.3735132Z     
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:36.3737322Z     Received promise resolved instead of rejected
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:36.6538511Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:36.6864424Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:36.6884777Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:36.6974746Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:36.7210503Z 
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:36.7470820Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:41.5007364Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:41.5008411Z     
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:41.5312985Z     Received promise resolved instead of rejected
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:41.7849165Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:41.8190654Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:41.8230477Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:41.8388034Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:41.8566353Z 
+Node.js 22 on Windows	Run Tests	2026-12-29T02:48:41.8742473Z PASS tests/format/css/attribute/format.test.js
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7184395Z Summary of all failing tests
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7193431Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7196667Z import-source.js > format[typescript]
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7201403Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7201993Z     
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7204794Z     Received promise resolved instead of rejected
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7390400Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7391382Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7392425Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7394202Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7394914Z 
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7395249Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7396569Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7397488Z     
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7397930Z     Received promise resolved instead of rejected
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7438595Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7440390Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7442891Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7445950Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7446626Z 
+Node.js 22 on Windows	Run Tests	2026-12-29T02:49:17.7446646Z 
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:54.9497825Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:54.9498269Z     
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:54.9498647Z     Received promise resolved instead of rejected
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:54.9524784Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:54.9525808Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:54.9526639Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:54.9527746Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:54.9528686Z 
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:54.9539912Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:55.8488330Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:55.8495867Z     
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:55.8530338Z     Received promise resolved instead of rejected
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:55.8581856Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:55.8582813Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:55.8583633Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:55.8584519Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:55.8585211Z 
+Node.js 27 on Linux	Run Tests	2026-12-29T02:43:55.8585633Z PASS tests/format/graphql/comment-only/format.test.js
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6617648Z 
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6618228Z Summary of all failing tests
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6620188Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6620974Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6621309Z     
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6621554Z     Received promise resolved instead of rejected
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6639452Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6640171Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6640885Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6641675Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6642175Z 
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6642401Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6643276Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6643665Z     
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6643951Z     Received promise resolved instead of rejected
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6654190Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6654737Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6655210Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6655725Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6656031Z 
+Node.js 27 on Linux	Run Tests	2026-12-29T02:44:09.6656037Z 

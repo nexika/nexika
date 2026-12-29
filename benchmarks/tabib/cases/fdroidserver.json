@@ -1,0 +1,1045 @@
+{
+ "project": "fdroid/fdroidserver",
+ "license": "AGPL-3.0-or-later",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen",
+ "source": "https://gitlab.com/fdroid/fdroidserver",
+ "skipped": [
+  {
+   "id": 3150936439,
+   "why": "no failed job with a log"
+  },
+  {
+   "id": 3150861317,
+   "why": "no failed job with a log"
+  }
+ ],
+ "runs": [
+  {
+   "id": 3154548764,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1880/head",
+   "sha": "1e31b418f7ad7ff7b01c092ab94c452f0919d84d",
+   "created": "2026-12-04T16:24:24.655Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fdroid build",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "success",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3154548764.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "tests.test_scanner.ScannerTest.test_scan_source_files_allowed_repos",
+      "file": "tests/test_scanner.py",
+      "line": 182
+     }
+    ],
+    "cause": {
+     "fix": "fecc5ae2",
+     "points": [
+      "fdroidserver/scanner.py"
+     ]
+    }
+   },
+   "label": "MR !1880 replaced the Google Maven mirror list in scanner.py with an unescaped pattern; test_scan_source_files_allowed_repos fails in fedora_latest, ubuntu_jammy_pip and buildserver: 'AssertionError: 0 != 1 : https://maven-central-asia.storage-download.googleapis.com/maven2/ should pass!'. Later version of the MR (fecc5ae2) uses explicit entries."
+  },
+  {
+   "id": 3145436503,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1745/head",
+   "sha": "802911d7a599aaffa616f5fd4fad161b32345888",
+   "created": "2026-12-02T21:47:57.447Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "plugin_fetchsrclibs",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fdroid build",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "success",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3145436503.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "tests.test_make_source_tarball.MakeSourceTarball.test_empty",
+      "file": "tests/test_make_source_tarball.py",
+      "line": 38
+     },
+     {
+      "test": "tests.test_make_source_tarball.MakeSourceTarball.test_ignore_git",
+      "file": "tests/test_make_source_tarball.py",
+      "line": 58
+     },
+     {
+      "test": "tests.test_make_source_tarball.MakeSourceTarball.test_one_file",
+      "file": "tests/test_make_source_tarball.py",
+      "line": 43
+     }
+    ]
+   },
+   "label": "MR !1745 (nextbuild) changed make_source_tarball() to take appid/vercode but the tests still pass App/Build objects: 'TypeError: cannot use 'fdroidserver.metadata.App' as a dict key (unhashable type: 'App')' (fedora_latest and buildserver run-tests)"
+  },
+  {
+   "id": 3145409788,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1745/head",
+   "sha": "56a713c666c03645aa145c93efc3264123bed62a",
+   "created": "2026-12-02T21:41:02.701Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "plugin_fetchsrclibs",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fdroid build",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "failure",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "success",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3145409788.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "fdroidserver/destroy_all.py",
+      "line": 66
+     },
+     {
+      "file": "fdroidserver/open_shell.py",
+      "line": 26
+     }
+    ],
+    "cause": {
+     "fix": "802911d7",
+     "points": [
+      "fdroidserver/destroy_all.py",
+      "fdroidserver/open_shell.py"
+     ]
+    }
+   },
+   "label": "pylint exits 4 on two warnings in files the MR adds: 'W0702: No exception type(s) specified (bare-except)' in destroy_all.py:66 and 'W0613: Unused argument 'verbose'' in open_shell.py:26 (score still 10.00/10); fixed by MR commit 802911d7 'fix lint issue'"
+  },
+  {
+   "id": 3145403827,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1745/head",
+   "sha": "a5b0435d8462598cc116ba487535e0d63dcc5c79",
+   "created": "2026-12-02T21:39:36.988Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "plugin_fetchsrclibs",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fdroid build",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "failure",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "failure",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "success",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3145403827.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "fdroidserver/nextbuild.py",
+      "line": 0
+     },
+     {
+      "file": "fdroidserver/destroy_all.py",
+      "line": 66
+     },
+     {
+      "file": "fdroidserver/open_shell.py",
+      "line": 26
+     }
+    ],
+    "cause": {
+     "fix": "802911d7",
+     "points": [
+      "fdroidserver/nextbuild.py",
+      "fdroidserver/destroy_all.py",
+      "fdroidserver/open_shell.py"
+     ]
+    }
+   },
+   "label": "black: 'would reformat /builds/fdroid/fdroidserver/fdroidserver/nextbuild.py' plus pylint bare-except (destroy_all.py:66) and unused-argument (open_shell.py:26) in code added by MR !1745; fixed by 802911d7 'fix lint issue'"
+  },
+  {
+   "id": 3142262623,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1719/head",
+   "sha": "913070f2f581a3778a7d4b3128432ca70ab40f1a",
+   "created": "2026-12-02T10:05:49.388Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "plugin_fetchsrclibs",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "success",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3142262623.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "tests.test_verify_binary.VerifyBinaryTest.test_verifies",
+      "file": "tests/test_verify_binary.py",
+      "line": 67
+     },
+     {
+      "test": "tests.test_verify_binary.VerifyBinaryTest.test_failed_keep_keep_on_fail_true",
+      "file": "tests/test_verify_binary.py",
+      "line": 109
+     }
+    ],
+    "cause": {
+     "fix": "5af25959",
+     "points": [
+      "tests/test_verify_binary.py"
+     ]
+    }
+   },
+   "label": "new verify_binary tests compare against a plain string missing the f prefix: \"Lists differ: ['unsigned/binaries/{APPID}_{VERSIONCODE}.binary.apk'] != ['unsigned/binaries/info.guardianproject.urzip_100.binary.apk']\" (fedora_latest, buildserver run-tests); fixed in 5af25959 by adding f-strings",
+   "uncertain": "ubuntu_jammy_pip passed, but it runs the older test set from the sdist (831 tests), so this is not a matrix failure"
+  },
+  {
+   "id": 3142247900,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1719/head",
+   "sha": "235352b2e51bf8e4f5ea3eba7ef6cf545cf522d8",
+   "created": "2026-12-02T10:02:45.952Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "plugin_fetchsrclibs",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fdroid build",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "skipped",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "failure",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3142247900.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/test_verify_binary.py",
+      "line": 70
+     },
+     {
+      "file": "tests/test_verify_binary.py",
+      "line": 90
+     },
+     {
+      "file": "tests/test_verify_binary.py",
+      "line": 122
+     }
+    ]
+   },
+   "label": "hooks/pre-commit pyflakes on the new verify_binary test suite (MR !1719): \"tests/test_verify_binary.py:70:49: undefined name 'VERCODE'\" -> 'ERROR: pyflakes tests failed!'"
+  },
+  {
+   "id": 3139209175,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1442/head",
+   "sha": "077f43442ef302446c44663c2291e9f259b29336",
+   "created": "2026-12-01T17:44:25.216Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "plugin_fetchsrclibs",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fdroid build",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "success",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3139209175.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "tests.test_fetch_metadata.IosFastlaneMetadataFetcherTest2.test_copy_ios_screenshots_to_repo",
+      "file": "tests/test_fetch_metadata.py",
+      "line": 465
+     }
+    ]
+   },
+   "label": "MR !1442 (fetch_metadata): copy_ios_screenshots passes absolute temp paths where the test expects relative ones: \"Lists differ: [call(PosixPath('/tmp/tmp.../build/org.fake/fastlane/... != [call(PosixPath('build/org.fake/fastlane/screenshots/de-DE...\" (fedora_latest and buildserver run-tests)",
+   "uncertain": "ubuntu_jammy_pip passed but runs the sdist's older tests, which lack test_fetch_metadata.py, so not matrix"
+  },
+  {
+   "id": 3139110421,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1442/head",
+   "sha": "d8dba3c0456ae6a17a7c6f9e4ead61dcfcf0c836",
+   "created": "2026-12-01T17:20:19.481Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "plugin_fetchsrclibs",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fdroid build",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "success",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3139110421.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "tests.test_lint.ConfigYmlTest.test_config_yml_bad_value_for_all_keys",
+      "file": "tests/test_lint.py",
+      "line": 839
+     },
+     {
+      "test": "tests.test_update.UpdateTest.test_insert_store_metadata",
+      "file": "tests/test_update.py",
+      "line": 153
+     },
+     {
+      "test": "tests.test_fetch_metadata.FetchMetadataTest.test_vendor",
+      "file": "tests/test_fetch_metadata.py",
+      "line": 135
+     }
+    ]
+   },
+   "label": "MR !1442 moves fastlane/triple-t handling out of update.py into fetch_metadata; 6-9 tests fail in fedora_latest, ubuntu_jammy_pip and buildserver, e.g. 'fetch_metadata_from_repo should fail on value of \"false\"', test_vendor \"KeyError: 'localized'\", test_package_metadata FileNotFoundError featureGraphic.png"
+  },
+  {
+   "id": 3138935052,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1442/head",
+   "sha": "1e036e15d71aa101df0de80550e548773384f1b0",
+   "created": "2026-12-01T16:47:48.128Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "plugin_fetchsrclibs",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fdroid build",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "success",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3138935052.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "tests.test_fetch_metadata.FetchMetadataTest.test_fastlane",
+      "file": "tests/test_fetch_metadata.py",
+      "line": 80
+     },
+     {
+      "test": "tests.test_lint.ConfigYmlTest.test_config_yml_bad_value_for_all_keys",
+      "file": "tests/test_lint.py",
+      "line": 839
+     },
+     {
+      "test": "tests.test_update.UpdateTest.test_insert_store_metadata",
+      "file": "tests/test_update.py",
+      "line": 153
+     }
+    ]
+   },
+   "label": "MR !1442 (fetch_metadata replaces update.py's fastlane/triple-t code): about 24 failures and errors in all three test jobs, mostly \"KeyError: 'localized'\" in fetch_metadata/update tests plus 'fetch_metadata_from_repo should fail on value of \"false\"'"
+  },
+  {
+   "id": 3138767044,
+   "provider": "gitlab",
+   "workflow": "merge_request_event",
+   "event": "merge_request_event",
+   "branch": "refs/merge-requests/1442/head",
+   "sha": "cf9a93798a00b7f98b61abd365f5f41bff96338d",
+   "created": "2026-12-01T16:11:41.252Z",
+   "jobs": [
+    {
+     "name": "PUBLISH",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "Build documentation",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "plugin_fetchsrclibs",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fdroid build",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "fedora_latest",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "bandit",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "ubuntu_jammy_pip",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "metadata_v0",
+     "conclusion": "success",
+     "stage": "test"
+    },
+    {
+     "name": "buildserver run-tests",
+     "conclusion": "failure",
+     "stage": "test"
+    },
+    {
+     "name": "black",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "locales",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pip-audit",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "pylint",
+     "conclusion": "success",
+     "stage": "lint"
+    },
+    {
+     "name": "hooks/pre-commit",
+     "conclusion": "success",
+     "stage": "lint"
+    }
+   ],
+   "log": "logs/fdroidserver/3138767044.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "tests.test_lint.ConfigYmlTest.test_config_yml_bad_value_for_all_keys",
+      "file": "tests/test_lint.py",
+      "line": 839
+     },
+     {
+      "test": "tests.test_update.UpdateTest.test_insert_triple_t_symlink_outside_checkout",
+      "file": "tests/test_update.py",
+      "line": 731
+     }
+    ]
+   },
+   "label": "MR !1442: the new config key breaks the lint test ('AssertionError: True is not false : fetch_metadata_from_repo should fail on value of \"false\"') and the triple-t rework publishes a symlink outside the checkout (\"'SECRET' unexpectedly found in 'SECRET'\"); same 2 failures in fedora_latest, ubuntu_jammy_pip, buildserver"
+  }
+ ]
+}

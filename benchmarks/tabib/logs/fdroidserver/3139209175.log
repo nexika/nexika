@@ -1,0 +1,161 @@
+fedora_latest	test	2026-12-01T17:48:08.533992Z 01E /usr/lib/python3.14/site-packages/setuptools/__init__.py:94: _DeprecatedInstaller: setuptools.installer and fetch_build_eggs are deprecated.
+fedora_latest	test	2026-12-01T17:48:08.533995Z 01E !!
+fedora_latest	test	2026-12-01T17:48:08.533996Z 01E 
+fedora_latest	test	2026-12-01T17:48:22.203971Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+fedora_latest	test	2026-12-01T17:48:22.203973Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver/build.py", line 1277, in main
+fedora_latest	test	2026-12-01T17:48:22.203973Z 01E     used_key = [secret]
+fedora_latest	test	2026-12-01T17:48:22.214198Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+fedora_latest	test	2026-12-01T17:48:22.214200Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver/build.py", line 1277, in main
+fedora_latest	test	2026-12-01T17:48:22.214200Z 01E     used_key = [secret]
+fedora_latest	test	2026-12-01T17:48:28.846972Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_no_scm/tmpgnee3b9w
+fedora_latest	test	2026-12-01T17:48:28.846550Z 01E test_get_source_date_epoch_no_scm (tests.test_common.CommonTest.test_get_source_date_epoch_no_scm) ... ok
+fedora_latest	test	2026-12-01T17:48:28.847262Z 01E test_get_source_date_epoch_not_git (tests.test_common.CommonTest.test_get_source_date_epoch_not_git)
+fedora_latest	test	2026-12-01T17:48:28.862698Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmpkfeu5hyv/build/com.example
+fedora_latest	test	2026-12-01T17:48:28.863491Z 01O sys.platform='linux', git_executable='git'
+fedora_latest	test	2026-12-01T17:48:28.863492Z 01O Popen(['git', 'log', '-n1', '--pretty=%ct', '--', 'metadata/com.example.yml'], cwd=/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmpkfeu5hyv, stdin=None, shell=False, universal_newlines=False)
+fedora_latest	test	2026-12-01T17:48:34.768059Z 01O NoSuchPathError: build/com.example.noscm
+fedora_latest	test	2026-12-01T17:48:34.768882Z 01O skip deploying full build logs: not enabled in config
+fedora_latest	test	2026-12-01T17:48:34.768075Z 01E test_setup_status_output (tests.test_common.CommonTest.test_setup_status_output) ... ok
+fedora_latest	test	2026-12-01T17:48:39.215040Z 01E test_signjar (tests.test_common.CommonTest.test_signjar) ... /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/signindex/testy.jar'>
+fedora_latest	test	2026-12-01T17:48:39.823025Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+fedora_latest	test	2026-12-01T17:48:39.823027Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T17:48:39.823108Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpdop2nrkv/testy.jar'>
+fedora_latest	test	2026-12-01T17:48:39.823109Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+fedora_latest	test	2026-12-01T17:48:39.823110Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T17:48:40.427350Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/signindex/guardianproject.jar'>
+fedora_latest	test	2026-12-01T17:48:40.427356Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+fedora_latest	test	2026-12-01T17:48:40.427357Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T17:48:40.427358Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpdop2nrkv/guardianproject.jar'>
+fedora_latest	test	2026-12-01T17:48:40.427359Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+fedora_latest	test	2026-12-01T17:48:40.427360Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T17:48:43.275457Z 01E test_verify_apks (tests.test_common.CommonTest.test_verify_apks) ... /usr/lib64/python3.14/zipfile/__init__.py:1755: UserWarning: Duplicate name: 'META-INF/MANIFEST.MF'
+fedora_latest	test	2026-12-01T17:48:44.157699Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+fedora_latest	test	2026-12-01T17:48:44.157733Z 01E /usr/lib64/python3.14/zipfile/__init__.py:1755: UserWarning: Duplicate name: 'META-INF/CERT.SF'
+fedora_latest	test	2026-12-01T17:48:44.157734Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+fedora_latest	test	2026-12-01T17:48:44.157740Z 01E /usr/lib64/python3.14/zipfile/__init__.py:1755: UserWarning: Duplicate name: 'META-INF/CERT.RSA'
+fedora_latest	test	2026-12-01T17:48:44.157740Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+fedora_latest	test	2026-12-01T17:48:44.236605Z 01E DOES NOT VERIFY
+fedora_latest	test	2026-12-01T17:49:51.567348Z 01E fdroid build: error: option all: If you really want to build all the apps, use --all
+fedora_latest	test	2026-12-01T17:49:51.778531Z 01E 2026-12-01 17:49:51,778 INFO: Using /builds/fdroid/fdroidserver/android-sdk/build-tools/30.0.0/apksigner 
+fedora_latest	test	2026-12-01T17:49:51.779543Z 01E 2026-12-01 17:49:51,779 CRITICAL: Specify project url.
+fedora_latest	test	2026-12-01T17:50:11.769063Z 01E /usr/lib64/python3.14/unittest/case.py:615: ResourceWarning: unclosed <socket.socket fd=4, family=2, type=1, proto=0, laddr=('127.0.0.1', 35251)>
+fedora_latest	test	2026-12-01T17:50:11.769068Z 01E   result = method()
+fedora_latest	test	2026-12-01T17:50:11.769069Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T17:50:34.858652Z 01E keytool error: java.lang.Exception: Alias <d0299f24> does not exist
+fedora_latest	test	2026-12-01T17:50:34.959358Z 01E 2026-12-01 17:50:34,958 INFO: Key does not exist - generating...
+fedora_latest	test	2026-12-01T17:50:34.959363Z 01E 2026-12-01 17:50:34,958 DEBUG: > /usr/lib/jvm/java-21-openjdk/bin/keytool -genkey -keystore /builds/fdroid/fdroidserver/.testfiles/tests.test_integration.IntegrationTest.test_run_process_when_building_and_signing_are_on_separate_machines/tmpg97kl0or/fdroid/keystore.jks -alias d0299f24 -keyalg RSA -keysize 2048 -validity 10000 -storepass:[secret] FDROID_KEY_STORE_PASS -dname CN=Birdman, OU=Cell, O=Alcatraz, L=Alcatraz, S=California, C=US -keypass:[secret] FDROID_KEY_PASS
+fedora_latest	test	2026-12-01T17:51:58.846030Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T17:51:58.846636Z 01E   File "/home/testuser/.local/bin/fdroid", line 8, in <module>
+fedora_latest	test	2026-12-01T17:51:58.846639Z 01E     sys.exit(main())
+fedora_latest	test	2026-12-01T17:51:58.846666Z 01E   File "/home/testuser/.local/lib/python3.14/site-packages/fdroidserver/common.py", line 956, in assert_config_keystore
+fedora_latest	test	2026-12-01T17:51:58.846667Z 01E     raise FDroidException(
+fedora_latest	test	2026-12-01T17:51:58.846675Z 01E     ...<3 lines>...
+fedora_latest	test	2026-12-01T17:51:58.846676Z 01E     )
+fedora_latest	test	2026-12-01T17:51:58.846676Z 01E fdroidserver.exception.FDroidException: This command requires a signing key, you can create one using: fdroid update --create-key
+fedora_latest	test	2026-12-01T17:51:59.511851Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T17:51:59.512630Z 01E   File "/home/testuser/.local/bin/fdroid", line 8, in <module>
+fedora_latest	test	2026-12-01T17:51:59.512632Z 01E     sys.exit(main())
+fedora_latest	test	2026-12-01T17:51:59.512638Z 01E   File "/home/testuser/.local/lib/python3.14/site-packages/fdroidserver/index.py", line 1623, in extract_pubkey
+fedora_latest	test	2026-12-01T17:51:59.512638Z 01E     raise FDroidException(msg)
+fedora_latest	test	2026-12-01T17:51:59.512638Z 01E fdroidserver.exception.FDroidException: Failed to get repo pubkey!
+fedora_latest	test	2026-12-01T17:51:59.557205Z 01E ok
+fedora_latest	test	2026-12-01T17:51:59.747895Z 01O 
+fedora_latest	test	2026-12-01T17:51:59.747898Z 01O Built repo based in "/builds/fdroid/fdroidserver/.testfiles/tests.test_integration.IntegrationTest.test_setup_new_repo_from_scratch_using_android_home_env_var_putting_apks_in_repo_first/tmpv77x8oxd/fdroid" with this config:
+fedora_latest	test	2026-12-01T17:51:59.976400Z 01E 2026-12-01 17:51:59,976 DEBUG: Processing SpeedoMeterApp.main_1.apk
+fedora_latest	test	2026-12-01T17:52:00.022568Z 01E 2026-12-01 17:52:00,022 DEBUG: Using JAR Signature
+fedora_latest	test	2026-12-01T17:52:24.997700Z 01E test_main_empty_build_dir (tests.test_make_source_tarball.MakeSourceTarball_main.test_main_empty_build_dir) ... /builds/fdroid/fdroidserver/tests/test_make_source_tarball.py:83: ResourceWarning: unclosed GzipFile
+fedora_latest	test	2026-12-01T17:52:24.999297Z 01E   with self.assertRaises(SystemExit):
+fedora_latest	test	2026-12-01T17:52:24.999298Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T17:52:24.999682Z 01E test_main_no_build_dir (tests.test_make_source_tarball.MakeSourceTarball_main.test_main_no_build_dir) ... /builds/fdroid/fdroidserver/tests/test_make_source_tarball.py:78: ResourceWarning: unclosed GzipFile
+fedora_latest	test	2026-12-01T17:52:25.001001Z 01E   with self.assertRaises(SystemExit):
+fedora_latest	test	2026-12-01T17:52:25.001009Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+fedora_latest	test	2026-12-01T17:52:57.907739Z 01E test_vagrant (tests.test_up.Up_main.test_vagrant) ... /builds/fdroid/fdroidserver/fdroidserver/up.py:175: DeprecationWarning: 'count' is passed as positional argument
+fedora_latest	test	2026-12-01T17:52:57.909249Z 01E   re.sub(r'([KMGT])B$', r'\1iB', str(memory), re.IGNORECASE)
+fedora_latest	test	2026-12-01T17:52:57.909786Z 01E ok
+fedora_latest	test	2026-12-01T17:53:13.522932Z 01E test_parse_ipa (tests.test_update.TestParseIpa.test_parse_ipa) ... skipped "No module named 'biplist'"
+fedora_latest	test	2026-12-01T17:53:13.523151Z 01E test_scan_repo_for_ipas_no_cache (tests.test_update.TestScanRepoForIpas.test_scan_repo_for_ipas_no_cache) ... ok
+fedora_latest	test	2026-12-01T17:53:13.525111Z 01E test_version_string_to_int (tests.test_update.TestUpdateVersionStringToInt.test_version_string_to_int) ... ok
+fedora_latest	test	2026-12-01T17:53:13.525146Z 01E test_version_string_to_int_value_errors (tests.test_update.TestUpdateVersionStringToInt.test_version_string_to_int_value_errors) ... ok
+fedora_latest	test	2026-12-01T17:53:41.375712Z 01E test_insert_triple_t_2_metadata (tests.test_update.UpdateTest.test_insert_triple_t_2_metadata) ... /builds/fdroid/fdroidserver/fdroidserver/fetch_metadata.py:977: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+fedora_latest	test	2026-12-01T17:53:41.384458Z 01E   data = list(in_image.getdata())
+fedora_latest	test	2026-12-01T17:53:41.388025Z 01E ok
+fedora_latest	test	2026-12-01T17:53:57.718826Z 01E FAIL: test_copy_ios_screenshots_to_repo (tests.test_fetch_metadata.IosFastlaneMetadataFetcherTest2.test_copy_ios_screenshots_to_repo)
+fedora_latest	test	2026-12-01T17:53:57.718827Z 01E ----------------------------------------------------------------------
+fedora_latest	test	2026-12-01T17:53:57.718899Z 01E Traceback (most recent call last):
+fedora_latest	test	2026-12-01T17:53:57.718900Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 465, in test_copy_ios_screenshots_to_repo
+fedora_latest	test	2026-12-01T17:53:57.718901Z 01E     self.assertListEqual(
+fedora_latest	test	2026-12-01T17:53:57.718924Z 01E AssertionError: Lists differ: [call(PosixPath('/tmp/tmpkk3x018i/build/org.fake/fastlane/[698 chars]g'))] != [call(PosixPath('build/org.fake/fastlane/screenshots/de-DE[627 chars]g'))]
+fedora_latest	test	2026-12-01T17:53:57.718925Z 01E 
+fedora_latest	test	2026-12-01T17:53:57.718925Z 01E First differing element 0:
+fedora_latest	test	2026-12-01T17:53:57.718944Z 01E FAILED (failures=1, skipped=68)
+fedora_latest	test	2026-12-01T17:53:58.129220Z 00O section_end:1796147638:step_script
+fedora_latest	test	[0K
+buildserver run-tests	test	2026-12-01T17:46:20.862546Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T17:46:20.862548Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver/build.py", line 1277, in main
+buildserver run-tests	test	2026-12-01T17:46:20.862548Z 01E     used_key = [secret]
+buildserver run-tests	test	2026-12-01T17:46:20.862571Z 01E ValueError: End of central directory record (EOCD) signature not found
+buildserver run-tests	test	2026-12-01T17:46:20.862571Z 01E 
+buildserver run-tests	test	2026-12-01T17:46:20.863532Z 01E DEBUG:root:skip deploying full build logs: not enabled in config
+buildserver run-tests	test	2026-12-01T17:46:20.873565Z 01E ERROR:root:Could not build app info.guardianproject.checkey due to unknown error: Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T17:46:20.873568Z 01E   File "/builds/fdroid/fdroidserver/fdroidserver/build.py", line 1277, in main
+buildserver run-tests	test	2026-12-01T17:46:20.873569Z 01E     used_key = [secret]
+buildserver run-tests	test	2026-12-01T17:46:20.873593Z 01E ValueError: End of central directory record (EOCD) signature not found
+buildserver run-tests	test	2026-12-01T17:46:20.873594Z 01E 
+buildserver run-tests	test	2026-12-01T17:46:20.874604Z 01E DEBUG:root:skip deploying full build logs: not enabled in config
+buildserver run-tests	test	2026-12-01T17:46:22.958335Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_no_scm/tmpeo9wup1_
+buildserver run-tests	test	2026-12-01T17:46:22.957860Z 01E test_get_source_date_epoch_no_scm (tests.test_common.CommonTest.test_get_source_date_epoch_no_scm) ... ok
+buildserver run-tests	test	2026-12-01T17:46:22.958519Z 01E test_get_source_date_epoch_not_git (tests.test_common.CommonTest.test_get_source_date_epoch_not_git)
+buildserver run-tests	test	2026-12-01T17:46:22.972724Z 01O InvalidGitRepositoryError: /builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmparf50353/build/com.example
+buildserver run-tests	test	2026-12-01T17:46:22.973316Z 01O Popen(['git', 'log', '-n1', '--pretty=%ct', '--', 'metadata/com.example.yml'], cwd=/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_get_source_date_epoch_not_git/tmparf50353, stdin=None, shell=False, universal_newlines=False)
+buildserver run-tests	test	2026-12-01T17:46:22.958525Z 01E Test when build_dir is not a git repo, e.g. hg, svn, etc. ... ok
+buildserver run-tests	test	2026-12-01T17:46:29.054741Z 01O NoSuchPathError: build/com.example.noscm
+buildserver run-tests	test	2026-12-01T17:46:29.053424Z 01E Test SOURCE_DATE_EPOCH in FDroidPopen when build_dir has no git/scm repo. ... ok
+buildserver run-tests	test	2026-12-01T17:46:29.056012Z 01O skip deploying full build logs: not enabled in config
+buildserver run-tests	test	2026-12-01T17:46:33.543262Z 01E test_signjar (tests.test_common.CommonTest.test_signjar) ... /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/signindex/testy.jar'>
+buildserver run-tests	test	2026-12-01T17:46:34.149462Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+buildserver run-tests	test	2026-12-01T17:46:34.149464Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+buildserver run-tests	test	2026-12-01T17:46:34.149464Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpcj_wq_y7/testy.jar'>
+buildserver run-tests	test	2026-12-01T17:46:34.149465Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+buildserver run-tests	test	2026-12-01T17:46:34.149466Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+buildserver run-tests	test	2026-12-01T17:46:34.854250Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/signindex/guardianproject.jar'>
+buildserver run-tests	test	2026-12-01T17:46:34.854253Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+buildserver run-tests	test	2026-12-01T17:46:34.854254Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+buildserver run-tests	test	2026-12-01T17:46:34.854255Z 01E /builds/fdroid/fdroidserver/tests/test_common.py:638: ResourceWarning: unclosed file <_io.BufferedReader name='/builds/fdroid/fdroidserver/tests/.testfiles/tests.test_common.CommonTest.test_signjar/tmpcj_wq_y7/guardianproject.jar'>
+buildserver run-tests	test	2026-12-01T17:46:34.854256Z 01E   open(sourcefile, 'rb').read(), open(testfile, 'rb').read()
+buildserver run-tests	test	2026-12-01T17:46:34.854256Z 01E ResourceWarning: Enable tracemalloc to get the object allocation traceback
+buildserver run-tests	test	2026-12-01T17:46:37.933753Z 01E test_verify_apks (tests.test_common.CommonTest.test_verify_apks) ... /usr/lib/python3.13/zipfile/__init__.py:1655: UserWarning: Duplicate name: 'META-INF/MANIFEST.MF'
+buildserver run-tests	test	2026-12-01T17:46:38.987355Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+buildserver run-tests	test	2026-12-01T17:46:38.987515Z 01E /usr/lib/python3.13/zipfile/__init__.py:1655: UserWarning: Duplicate name: 'META-INF/CERT.SF'
+buildserver run-tests	test	2026-12-01T17:46:38.987516Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+buildserver run-tests	test	2026-12-01T17:46:38.987876Z 01E /usr/lib/python3.13/zipfile/__init__.py:1655: UserWarning: Duplicate name: 'META-INF/CERT.RSA'
+buildserver run-tests	test	2026-12-01T17:46:38.987898Z 01E   return self._open_to_write(zinfo, force_zip64=force_zip64)
+buildserver run-tests	test	2026-12-01T17:46:39.107260Z 01E DOES NOT VERIFY
+buildserver run-tests	test	2026-12-01T17:48:00.391780Z 01E fdroid build: error: option all: If you really want to build all the apps, use --all
+buildserver run-tests	test	2026-12-01T17:48:00.620796Z 01E 2026-12-01 17:48:00,620 CRITICAL: Specify project url.
+buildserver run-tests	test	2026-12-01T17:48:00.935071Z 01E ok
+buildserver run-tests	test	2026-12-01T17:48:31.496885Z 01E keytool error: java.lang.Exception: Alias <d0299f24> does not exist
+buildserver run-tests	test	2026-12-01T17:48:31.597437Z 01E 2026-12-01 17:48:31,596 INFO: Key does not exist - generating...
+buildserver run-tests	test	2026-12-01T17:48:31.597517Z 01E 2026-12-01 17:48:31,597 DEBUG: > /usr/lib/jvm/java-21-openjdk-amd64/bin/keytool -genkey -keystore /builds/fdroid/fdroidserver/.testfiles/tests.test_integration.IntegrationTest.test_run_process_when_building_and_signing_are_on_separate_machines/tmpli9lw8x6/fdroid/keystore.jks -alias d0299f24 -keyalg RSA -keysize 2048 -validity 10000 -storepass:[secret] FDROID_KEY_STORE_PASS -dname CN=Birdman, OU=Cell, O=Alcatraz, L=Alcatraz, S=California, C=US -keypass:[secret] FDROID_KEY_PASS
+buildserver run-tests	test	2026-12-01T17:49:56.211986Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T17:49:56.212614Z 01E   File "/builds/fdroid/fdroidserver/fdroid", line 22, in <module>
+buildserver run-tests	test	2026-12-01T17:49:56.212615Z 01E     fdroidserver.__main__.main()
+buildserver run-tests	test	2026-12-01T17:49:56.900649Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T17:49:56.900859Z 01E   File "/builds/fdroid/fdroidserver/fdroid", line 22, in <module>
+buildserver run-tests	test	2026-12-01T17:49:56.900860Z 01E     fdroidserver.__main__.main()
+buildserver run-tests	test	2026-12-01T17:51:13.616320Z 01E test_vagrant (tests.test_up.Up_main.test_vagrant) ... /builds/fdroid/fdroidserver/fdroidserver/up.py:175: DeprecationWarning: 'count' is passed as positional argument
+buildserver run-tests	test	2026-12-01T17:51:13.617843Z 01E   re.sub(r'([KMGT])B$', r'\1iB', str(memory), re.IGNORECASE)
+buildserver run-tests	test	2026-12-01T17:51:13.618355Z 01E ok
+buildserver run-tests	test	2026-12-01T17:51:30.678975Z 01E test_parse_ipa (tests.test_update.TestParseIpa.test_parse_ipa) ... /usr/lib/python3/dist-packages/biplist/__init__.py:79: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+buildserver run-tests	test	2026-12-01T17:51:30.680960Z 01E   apple_reference_date = datetime.datetime.utcfromtimestamp(978307200)
+buildserver run-tests	test	2026-12-01T17:51:30.682206Z 01E ok
+buildserver run-tests	test	2026-12-01T17:52:18.043097Z 01E FAIL: test_copy_ios_screenshots_to_repo (tests.test_fetch_metadata.IosFastlaneMetadataFetcherTest2.test_copy_ios_screenshots_to_repo)
+buildserver run-tests	test	2026-12-01T17:52:18.043097Z 01E ----------------------------------------------------------------------
+buildserver run-tests	test	2026-12-01T17:52:18.043141Z 01E Traceback (most recent call last):
+buildserver run-tests	test	2026-12-01T17:52:18.043141Z 01E   File "/builds/fdroid/fdroidserver/tests/test_fetch_metadata.py", line 465, in test_copy_ios_screenshots_to_repo
+buildserver run-tests	test	2026-12-01T17:52:18.043142Z 01E     self.assertListEqual(
+buildserver run-tests	test	2026-12-01T17:52:18.043145Z 01E AssertionError: Lists differ: [call(PosixPath('/tmp/tmpk275767u/build/org.fake/fastlane/[698 chars]g'))] != [call(PosixPath('build/org.fake/fastlane/screenshots/de-DE[627 chars]g'))]
+buildserver run-tests	test	2026-12-01T17:52:18.043145Z 01E 
+buildserver run-tests	test	2026-12-01T17:52:18.043146Z 01E First differing element 0:
+buildserver run-tests	test	2026-12-01T17:52:18.043156Z 01E FAILED (failures=1, skipped=43)
+buildserver run-tests	test	2026-12-01T17:52:18.321504Z 00O section_end:1796147538:step_script
+buildserver run-tests	test	[0K

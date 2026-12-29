@@ -1,0 +1,93 @@
+Build / Build	UNKNOWN STEP	﻿2026-12-28T18:42:03.2066418Z Current runner version: '2.338.2'
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2083676Z ##[group]Runner Image Provisioner
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2084374Z Hosted Compute Agent
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2084772Z Version: 20261207.648
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2085194Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2085755Z Build Date: 2026-12-07T12:11:09Z
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2086254Z Worker ID: {0ef75285-eef8-4e2d-ba16-705d285ca872}
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2086763Z Region: us-west-2
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2087461Z Cloud: AWS
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2087833Z ##[endgroup]
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2088813Z ##[group]Operating System
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2089244Z Ubuntu
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2089614Z 26.04.1
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2089981Z LTS
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:03.2090340Z ##[endgroup]
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:08.9527419Z /home/runner/.yarn/berry/cache
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:08.9730632Z [command]/usr/local/bin/yarn config get enableGlobalCache
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:09.2510722Z ^[[33mtrue^[[39m
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:09.5793720Z yarn cache is not found
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:09.5889932Z ##[group]Run yarn --immutable
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:09.5890279Z ^[[36;1myarn --immutable^[[0m
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:10.0296217Z shell: /usr/bin/bash -e {0}
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:29.8439648Z  plugins/flow.js...............   DONE  
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:29.8451730Z  plugins/flow.d.ts.............   DONE  
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:29.8452090Z Plugin[typescript]
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:29.9998899Z ✘ [ERROR] Could not resolve "path" [plugin strip-node-protocol]
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0008298Z 
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0009218Z     node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js:41:39:
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0010229Z       41 │ import node_path_1_default_export from "node:path";
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0010815Z          ╵                                        ~~~~~~~~~~~
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0011184Z 
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0011740Z   The plugin "strip-node-protocol" didn't set a resolve directory, so esbuild did not search for "path" on the file system.
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0012328Z 
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0332720Z  plugins/typescript.mjs........   FAIL  
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0332956Z 
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0337750Z Error: Build failed with 1 error:
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0338907Z node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js:41:39: ERROR: [plugin: strip-node-protocol] Could not resolve "path"
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0340106Z     at failureErrorWithLog (/home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1752:15)
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0340911Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1211:25
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0341646Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1630:9
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0342380Z     at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0343020Z   errors: [Getter/Setter],
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0343929Z   warnings: [Getter/Setter]
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0344252Z }
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0344537Z node:internal/modules/run_main:107
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0344849Z     triggerUncaughtException(
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0345118Z     ^
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0345238Z 
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0345380Z Error: Build failed with 1 error:
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0346563Z node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js:41:39: ERROR: [plugin: strip-node-protocol] Could not resolve "path"
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0347780Z     at failureErrorWithLog (/home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1752:15)
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0348497Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1211:25
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0349109Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1630:9
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0349774Z     at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0350248Z   errors: [Getter/Setter],
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0350516Z   warnings: [Getter/Setter]
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0350764Z }
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0350874Z 
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.0350981Z Node.js v24.24.0
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1114128Z ##[error]Process completed with exit code 1.
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1219861Z Post job cleanup.
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1851559Z [command]/usr/bin/git version
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1879203Z git version 2.56.1
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1900729Z Temporarily overriding HOME='/home/runner/work/_temp/b0bc432d-d76c-4e39-b44f-abf87e697911' before making global git config changes
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1901548Z Adding repository directory to the temporary git global config as a safe directory
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1903695Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/prettier/prettier
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1926922Z Removing SSH command configuration
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1931748Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.1955632Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2152602Z Removing HTTP extra header
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2156136Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2180254Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2365679Z Removing includeIf entries pointing to credentials config files
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2370084Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2387779Z includeif.gitdir:/home/runner/work/prettier/prettier/.git.path
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2388456Z includeif.gitdir:/home/runner/work/prettier/prettier/.git/worktrees/*.path
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2389108Z includeif.gitdir:/github/workspace/.git.path
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2389598Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2393280Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/prettier/prettier/.git.path
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2409411Z /home/runner/work/_temp/git-credentials-e9eb8d21-1625-4843-ba05-3234e5b3bffd.config
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2415832Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/prettier/prettier/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-e9eb8d21\-1625\-4843\-ba05\-3234e5b3bffd\.config
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2446397Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/prettier/prettier/.git/worktrees/*.path
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2462866Z /home/runner/work/_temp/git-credentials-e9eb8d21-1625-4843-ba05-3234e5b3bffd.config
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2468120Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/prettier/prettier/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-e9eb8d21\-1625\-4843\-ba05\-3234e5b3bffd\.config
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2490253Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2506243Z /github/runner_temp/git-credentials-e9eb8d21-1625-4843-ba05-3234e5b3bffd.config
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2511363Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-e9eb8d21\-1625\-4843\-ba05\-3234e5b3bffd\.config
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2533551Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2549689Z /github/runner_temp/git-credentials-e9eb8d21-1625-4843-ba05-3234e5b3bffd.config
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2554185Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-e9eb8d21\-1625\-4843\-ba05\-3234e5b3bffd\.config
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2577684Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2757947Z Removing credentials config '/home/runner/work/_temp/git-credentials-e9eb8d21-1625-4843-ba05-3234e5b3bffd.config'
+Build / Build	UNKNOWN STEP	2026-12-28T18:42:30.2859174Z Cleaning up orphan processes

@@ -1,0 +1,110 @@
+black	lint	2026-12-02T21:39:38.341176Z 00O [0KRunning with gitlab-runner 19.7.0~pre.79.ge7a8f01d (e7a8f01d)[0;m
+black	lint	2026-12-02T21:39:38.341192Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_w2lJ6FKQtswM[0;m
+black	lint	2026-12-02T21:39:38.341194Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+black	lint	2026-12-02T21:39:38.341201Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_HASH_CACHE_KEYS:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+black	lint	2026-12-02T21:39:38.341226Z 00O [0K[36;1mResolving secrets[0;m[0;m
+black	lint	2026-12-02T21:39:38.341382Z 00O section_start:1796247578:prepare_executor
+black	lint	[0K
+black	lint	2026-12-02T21:39:38.341385Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+black	lint	2026-12-02T21:39:38.430275Z 00O [0KUsing Docker executor with image debian:trixie-slim ...[0;m
+black	lint	2026-12-02T21:39:38.430319Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.7.0 )[0;m
+black	lint	2026-12-02T21:39:38.430328Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d[0;m
+black	lint	2026-12-02T21:39:38.431178Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d ...[0;m
+black	lint	2026-12-02T21:39:42.801464Z 00O [0KUsing docker image sha256:cfa093fa6aac96893594faa9a995e57e9fe028d1074e6df22175940327300d6e for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:c2faabe05bfd2e62d152b9ff5a84efc1af4ff243fa03a55313214109a5a08c11 ...[0;m
+black	lint	2026-12-02T21:39:47.825114Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.7.0 )[0;m
+black	lint	2026-12-02T21:39:47.825128Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d[0;m
+black	lint	2026-12-02T21:40:05.890971Z 01O          logging.info(f"-- fdroid pull {appid}:{vercode}")
+black	lint	2026-12-02T21:40:05.890972Z 01O          pull.pull_wrapper(appid, vercode, virt_container_type)
+black	lint	2026-12-02T21:40:05.890972Z 01O  
+black	lint	2026-12-02T21:40:05.890973Z 01O          logging.info(f"-- fdroid verify_binary {appid}:{vercode} --silent-fail")
+black	lint	2026-12-02T21:40:05.890973Z 01O [31m-        verify_binary.verify_binary_wrapper(appid, vercode, silent_fail=True, keep_binary_on_fail=False)[0m
+black	lint	2026-12-02T21:40:05.890973Z 01O [32m+        verify_binary.verify_binary_wrapper([0m
+black	lint	2026-12-02T21:40:05.890974Z 01O [32m+            appid, vercode, silent_fail=True, keep_binary_on_fail=False[0m
+black	lint	2026-12-02T21:40:05.890974Z 01O [32m+        )[0m
+black	lint	2026-12-02T21:40:05.890975Z 01O  
+black	lint	2026-12-02T21:40:05.890975Z 01O          print("\nF-DROID NEXT-BUILD DONE\n")
+black	lint	2026-12-02T21:40:05.890975Z 01O      finally:
+black	lint	2026-12-02T21:40:05.890975Z 01O          if not skip_destroy:
+black	lint	2026-12-02T21:40:05.890976Z 01O              destroy.destroy_wrapper(appid, vercode, virt_container_type)
+black	lint	2026-12-02T21:40:05.890976Z 01O [36m@@ -157,13 +163,11 @@[0m
+black	lint	2026-12-02T21:40:05.890976Z 01O      # fdroid args/opts boilerplate
+black	lint	2026-12-02T21:40:05.890977Z 01O      options = common.parse_args(parser)
+black	lint	2026-12-02T21:40:05.890977Z 01O      common.set_console_logging(options.verbose)
+black	lint	2026-12-02T21:40:05.890977Z 01O  
+black	lint	2026-12-02T21:40:05.890978Z 01O      try:
+black	lint	2026-12-02T21:40:05.890978Z 01O [31m-        appid, vercode = common.split_pkg_arg([0m
+black	lint	2026-12-02T21:40:05.890978Z 01O [31m-            options.__dict__['APPID:VERCODE'][0m
+black	lint	2026-12-02T21:40:05.890979Z 01O [31m-        )[0m
+black	lint	2026-12-02T21:40:05.890979Z 01O [32m+        appid, vercode = common.split_pkg_arg(options.__dict__['APPID:VERCODE'])[0m
+black	lint	2026-12-02T21:40:05.890979Z 01O          nextbuild_wrapper(
+black	lint	2026-12-02T21:40:05.890980Z 01O              appid,
+black	lint	2026-12-02T21:40:05.890980Z 01O              vercode,
+black	lint	2026-12-02T21:40:05.890980Z 01O              common.get_virt_container_type(options),
+black	lint	2026-12-02T21:40:05.890981Z 01O              cpus=options.cpus,
+black	lint	2026-12-02T21:40:05.892421Z 01E would reformat /builds/fdroid/fdroidserver/fdroidserver/nextbuild.py
+black	lint	2026-12-02T21:40:08.417668Z 01E 
+black	lint	2026-12-02T21:40:08.417674Z 01E Oh no! 💥 💔 💥
+black	lint	2026-12-02T21:40:08.417685Z 01E 1 file would be reformatted, 91 files would be left unchanged.
+black	lint	2026-12-02T21:40:08.915424Z 00O section_end:1796247608:step_script
+black	lint	[0K
+black	lint	2026-12-02T21:40:08.916189Z 00O+section_start:1796247608:cleanup_file_variables
+black	lint	[0K
+black	lint	2026-12-02T21:40:08.916197Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+black	lint	2026-12-02T21:40:09.255782Z 00O section_end:1796247609:cleanup_file_variables
+black	lint	[0K
+black	lint	2026-12-02T21:40:09.300138Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+pylint	lint	2026-12-02T21:39:38.214707Z 00O [0KRunning with gitlab-runner 19.7.0~pre.79.ge7a8f01d (e7a8f01d)[0;m
+pylint	lint	2026-12-02T21:39:38.214743Z 00O [0K  on k8s.saas-linux-small-amd64.runners-manager.gitlab.com/default nezyxEJex, system ID: r_mA6jVEx90r2x[0;m
+pylint	lint	2026-12-02T21:39:38.214747Z 00O [0K  UUID: 019fd6c6-56c4-78a2-8961-bbb53e204387[0;m
+pylint	lint	2026-12-02T21:39:38.214761Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_HASH_CACHE_KEYS:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+pylint	lint	2026-12-02T21:39:38.214811Z 00O [0K[36;1mResolving secrets[0;m[0;m
+pylint	lint	2026-12-02T21:39:38.215188Z 00O section_start:1796247578:prepare_executor
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:39:38.215197Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+pylint	lint	2026-12-02T21:39:38.357338Z 00O [0KUsing Docker executor with image debian:trixie-slim ...[0;m
+pylint	lint	2026-12-02T21:39:38.357415Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.7.0 )[0;m
+pylint	lint	2026-12-02T21:39:38.357429Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d[0;m
+pylint	lint	2026-12-02T21:39:38.358502Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d ...[0;m
+pylint	lint	2026-12-02T21:39:40.557671Z 00O [0KUsing docker image sha256:cfa093fa6aac96893594faa9a995e57e9fe028d1074e6df22175940327300d6e for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:c2faabe05bfd2e62d152b9ff5a84efc1af4ff243fa03a55313214109a5a08c11 ...[0;m
+pylint	lint	2026-12-02T21:39:45.617552Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.7.0 )[0;m
+pylint	lint	2026-12-02T21:39:45.617571Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:e7a8f01d[0;m
+pylint	lint	2026-12-02T21:40:04.693732Z 01O Collecting lazy-importer>=0.1 (from importlib-metadata->pylint-gitlab)
+pylint	lint	2026-12-02T21:40:04.714273Z 01O   Downloading lazy_importer-0.1.0-py3-none-any.whl.metadata (7.3 kB)
+pylint	lint	2026-12-02T21:40:04.750891Z 01O Downloading pylint_gitlab-2.1.1-py3-none-any.whl (20 kB)
+pylint	lint	2026-12-02T21:40:04.779175Z 01O Downloading anybadge-1.18.0-py3-none-any.whl (56 kB)
+pylint	lint	2026-12-02T21:40:04.810644Z 01O Downloading importlib_metadata-10.2.0-py3-none-any.whl (34 kB)
+pylint	lint	2026-12-02T21:40:04.838449Z 01O Downloading lazy_importer-0.1.0-py3-none-any.whl (12 kB)
+pylint	lint	2026-12-02T21:40:04.863398Z 01O Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+pylint	lint	2026-12-02T21:40:04.889395Z 01O Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+pylint	lint	2026-12-02T21:40:04.935451Z 01O Downloading markupsafe-3.0.4-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (23 kB)
+pylint	lint	2026-12-02T21:40:04.961159Z 01O Downloading tomli-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (283 kB)
+pylint	lint	2026-12-02T21:40:05.005275Z 01O Downloading wrapt-2.5.2-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (248 kB)
+pylint	lint	2026-12-02T21:40:05.035362Z 01O Installing collected packages: zipp, wrapt, tomli, markupsafe, lazy-importer, anybadge, jinja2, importlib-metadata, pylint-gitlab
+pylint	lint	2026-12-02T21:40:05.219738Z 01O 
+pylint	lint	2026-12-02T21:40:05.220520Z 01O Successfully installed anybadge-1.18.0 importlib-metadata-10.2.0 jinja2-3.1.6 lazy-importer-0.1.0 markupsafe-3.0.4 pylint-gitlab-2.1.1 tomli-2.5.0 wrapt-2.5.2 zipp-4.1.2
+pylint	lint	2026-12-02T21:40:05.220586Z 01E WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+pylint	lint	2026-12-02T21:40:05.351181Z 01O [32;1m$ pylint --output-format=colorized,pylint_gitlab.GitlabCodeClimateReporter:pylint-report.json fdroid makebuildserver setup.py fdroidserver/*.py tests/*.py[0;m
+pylint	lint	2026-12-02T21:40:30.516572Z 01O [7;33m************* Module fdroidserver.destroy_all[0m
+pylint	lint	2026-12-02T21:40:30.516586Z 01O fdroidserver/destroy_all.py:66:8: W0702: [35mNo exception type(s) specified[0m ([35mbare-except[0m)
+pylint	lint	2026-12-02T21:40:30.516588Z 01O [7;33m************* Module fdroidserver.open_shell[0m
+pylint	lint	2026-12-02T21:40:30.516589Z 01O fdroidserver/open_shell.py:26:59: W0613: [35mUnused argument 'verbose'[0m ([35munused-argument[0m)
+pylint	lint	2026-12-02T21:40:30.516590Z 01O 
+pylint	lint	2026-12-02T21:40:30.516590Z 01O ------------------------------------
+pylint	lint	2026-12-02T21:40:30.516591Z 01O Your code has been rated at 10.00/10
+pylint	lint	2026-12-02T21:40:30.516591Z 01O 
+pylint	lint	2026-12-02T21:40:31.017204Z 00O section_end:1796247631:step_script
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:40:31.018361Z 00O+section_start:1796247631:upload_artifacts_on_failure
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:40:31.018370Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+pylint	lint	2026-12-02T21:40:31.256996Z 01O [32;1mUploading artifacts...[0;m
+pylint	lint	2026-12-02T21:40:31.295733Z 01E pylint-report.json: found 1 matching artifact files and directories[0;m 
+pylint	lint	2026-12-02T21:40:31.689489Z 01E Uploading artifacts as "codequality" to coordinator... 201 Created[0;m  correlation_id[0;m=782986b005d74b4c86d6f3c1235db205 id[0;m=18587818754 status[0;m=201 token[0;m=75_h7jACE
+pylint	lint	2026-12-02T21:40:31.798974Z 00O section_end:1796247631:upload_artifacts_on_failure
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:40:31.799445Z 00O+section_start:1796247631:cleanup_file_variables
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:40:31.799453Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+pylint	lint	2026-12-02T21:40:32.116399Z 00O section_end:1796247632:cleanup_file_variables
+pylint	lint	[0K
+pylint	lint	2026-12-02T21:40:32.187394Z 00O [31;1mERROR: Job failed: exit code 4[0;m

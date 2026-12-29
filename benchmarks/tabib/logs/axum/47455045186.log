@@ -1,0 +1,153 @@
+cargo-deny check (bans licenses sources)	UNKNOWN STEP	2026-12-05T00:32:28.6150243Z ^[[0m^[[1m^[[38;5;9merror[duplicate]^[[0m^[[1m: found 2 duplicate entries for crate 'base64'^[[0m
+cargo-deny check (bans licenses sources)	UNKNOWN STEP	2026-12-05T00:32:28.6151382Z    ^[[0m^[[36m┌─^[[0m /github/workspace/Cargo.lock:16:1
+cargo-deny check (bans licenses sources)	UNKNOWN STEP	2026-12-05T00:32:28.6151853Z    ^[[0m^[[36m│^[[0m  
+cargo-deny check (bans licenses sources)	UNKNOWN STEP	2026-12-05T00:32:28.6388764Z bans ^[[31mFAILED^[[0m, licenses ^[[32mok^[[0m, sources ^[[32mok^[[0m
+cargo-deny check (bans licenses sources)	UNKNOWN STEP	2026-12-05T00:32:28.9982693Z Post job cleanup.
+cargo-deny check (bans licenses sources)	UNKNOWN STEP	2026-12-05T00:32:29.0619179Z [command]/usr/bin/git version
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.3949753Z ^[[36;1m    echo CARGO_REGISTRIES_CRATES_IO_PROTOCOL=git >> $GITHUB_ENV^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.3950000Z ^[[36;1m  fi^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.3950167Z ^[[36;1mfi^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.3968756Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.3969001Z env:
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.3969151Z   CARGO_TERM_COLOR: always
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.3969323Z   MSRV: 1.85
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.3969913Z   toolchain: beta
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.3970061Z ##[endgroup]
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4165632Z ##[end-action id=__dtolnay_rust-toolchain.__run_8;outcome=success;conclusion=success;duration_ms=23]
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4168465Z ##[start-action display=Work around spurious network errors in curl 8.0;id=__dtolnay_rust-toolchain.__run_9]
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4179302Z ##[group]Run # https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4179877Z ^[[36;1m# https://rust-lang.zulipchat.com/#narrow/stream/246057-t-cargo/topic/timeout.20investigation^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4180326Z ^[[36;1mif rustc +"$toolchain" --version --verbose | grep -q '^release: 1\.7[01]\.'; then^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4180673Z ^[[36;1m  echo CARGO_HTTP_MULTIPLEXING=false >> $GITHUB_ENV^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4180906Z ^[[36;1mfi^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4199785Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4200038Z env:
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4200189Z   CARGO_TERM_COLOR: always
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4200399Z   MSRV: 1.85
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4316835Z ##[start-action display=rustc +beta --version --verbose;id=__dtolnay_rust-toolchain.__run_10]
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4330435Z ##[group]Run rustc +"$toolchain" --version --verbose
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4330774Z ^[[36;1mrustc +"$toolchain" --version --verbose^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4349793Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4350219Z env:
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4350442Z   CARGO_TERM_COLOR: always
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:16.4350672Z   MSRV: 1.85
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7459248Z   - CARGO_INCREMENTAL
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7459476Z   - CARGO_TERM_COLOR
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7459721Z .. Lockfiles considered:
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7460164Z   - /home/runner/work/axum/axum/examples/anyhow-error-response/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7460591Z   - /home/runner/work/axum/axum/examples/auto-reload/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7460979Z   - /home/runner/work/axum/axum/examples/Cargo.lock
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7461327Z   - /home/runner/work/axum/axum/examples/chat/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7461708Z   - /home/runner/work/axum/axum/examples/compression/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7462236Z   - /home/runner/work/axum/axum/examples/consume-body-in-extractor-or-middleware/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7462671Z   - /home/runner/work/axum/axum/examples/cors/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7463082Z   - /home/runner/work/axum/axum/examples/customize-extractor-error/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7463550Z   - /home/runner/work/axum/axum/examples/customize-path-rejection/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7464004Z   - /home/runner/work/axum/axum/examples/dependency-injection/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7464503Z   - /home/runner/work/axum/axum/examples/diesel-async-postgres/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7464957Z   - /home/runner/work/axum/axum/examples/diesel-postgres/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7465377Z   - /home/runner/work/axum/axum/examples/error-handling/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7465728Z   - /home/runner/work/axum/axum/examples/form/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7466074Z   - /home/runner/work/axum/axum/examples/global-404-handler/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:20.7466633Z   - /home/runner/work/axum/axum/examples/graceful-shutdown/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.6730208Z   MSRV: 1.85
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.6730443Z   CARGO_HOME: /home/runner/.cargo
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.6730714Z   CARGO_INCREMENTAL: 0
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.6730966Z   CACHE_ON_FAILURE: false
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.6731217Z ##[endgroup]
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7082903Z ^[[1m^[[33mwarning^[[0m^[[1m: unused field `rust-version` in `workspace.package`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7083695Z  ^[[1m^[[94m--> ^[[0mCargo.toml:8:1
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7084082Z   ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7084552Z ^[[1m^[[94m8^[[0m ^[[1m^[[94m|^[[0m rust-version = "1.75"
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7085199Z   ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^^^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7169088Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7169416Z ^[[1m^[[33mwarning^[[0m: `example-multipart-form` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7169860Z ^[[1m^[[33mwarning^[[0m^[[1m: missing `[lints]` to inherit `[workspace.lints]`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7170264Z   ^[[1m^[[94m--> ^[[0mcustomize-extractor-error/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7170737Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `cargo::missing_lints_inheritance` is set to `warn` by default
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7171138Z ^[[1m^[[96mhelp^[[0m: to inherit `workspace.lints, add:
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7171420Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7173742Z ^[[1m^[[94m15^[[0m ^[[92m~ ^[[0mtracing-subscriber = { version = "0.3", features = ["env-filter"] }
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7174113Z ^[[1m^[[94m16^[[0m ^[[92m+ [lints]^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7174370Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7174746Z ^[[1m^[[33mwarning^[[0m: `example-customize-extractor-error` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7175254Z ^[[1m^[[33mwarning^[[0m^[[1m: missing `[lints]` to inherit `[workspace.lints]`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7175622Z   ^[[1m^[[94m--> ^[[0mserve-with-hyper/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7176080Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `cargo::missing_lints_inheritance` is set to `warn` by default
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7254372Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7254908Z ^[[1m^[[33mwarning^[[0m: `example-handle-head-request` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7255570Z ^[[1m^[[33mwarning^[[0m^[[1m: missing `[lints]` to inherit `[workspace.lints]`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7256133Z   ^[[1m^[[94m--> ^[[0merror-handling/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7256834Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `cargo::missing_lints_inheritance` is set to `warn` by default
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7257456Z ^[[1m^[[96mhelp^[[0m: to inherit `workspace.lints, add:
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7258074Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7261432Z ^[[1m^[[94m13^[[0m ^[[92m~ ^[[0mtracing-subscriber = { version = "0.3", features = ["env-filter"] }
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7263154Z ^[[1m^[[94m14^[[0m ^[[92m+ [lints]^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7263531Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7264039Z ^[[1m^[[33mwarning^[[0m: `example-error-handling` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7264792Z ^[[1m^[[33mwarning^[[0m^[[1m: `package.homepage` is redundant with `package.repository`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7265507Z   ^[[1m^[[94m--> ^[[0m/home/runner/work/axum/axum/axum-extra/Cargo.toml:6:12
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7265992Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7266573Z ^[[1m^[[94m 6^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7267222Z    ^[[1m^[[94m|^[[0m            ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7319440Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7319958Z ^[[1m^[[33mwarning^[[0m: `example-print-request-response` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7320666Z ^[[1m^[[33mwarning^[[0m^[[1m: missing `[lints]` to inherit `[workspace.lints]`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7321266Z   ^[[1m^[[94m--> ^[[0manyhow-error-response/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7321885Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `cargo::missing_lints_inheritance` is set to `warn` by default
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7322497Z ^[[1m^[[96mhelp^[[0m: to inherit `workspace.lints, add:
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7322905Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7325740Z ^[[1m^[[94m14^[[0m ^[[92m~ ^[[0mtower = { version = "0.5.2", features = ["util"] }
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7326176Z ^[[1m^[[94m15^[[0m ^[[92m+ [lints]^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7326558Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7327065Z ^[[1m^[[33mwarning^[[0m: `example-anyhow-error-response` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7327818Z ^[[1m^[[33mwarning^[[0m^[[1m: missing `[lints]` to inherit `[workspace.lints]`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7328787Z   ^[[1m^[[94m--> ^[[0mparse-body-based-on-content-type/Cargo.toml
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7329613Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `cargo::missing_lints_inheritance` is set to `warn` by default
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7438752Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7439112Z ^[[1m^[[33mwarning^[[0m: `example-hello-world` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7439631Z ^[[1m^[[33mwarning^[[0m^[[1m: `package.homepage` is redundant with `package.repository`^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7440121Z   ^[[1m^[[94m--> ^[[0m/home/runner/work/axum/axum/axum/Cargo.toml:8:12
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7440459Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7440772Z ^[[1m^[[94m 8^[[0m ^[[1m^[[94m|^[[0m homepage = "https://github.com/tokio-rs/axum"
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7441185Z    ^[[1m^[[94m|^[[0m            ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7471011Z    ^[[1m^[[94m|^[[0m
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7471383Z ^[[1m^[[33mwarning^[[0m: `example-low-level-rustls` (manifest) generated 1 warning
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7471798Z ^[[1m^[[92m    Updating^[[0m crates.io index
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:30.7472098Z ^[[1m^[[92m    Updating^[[0m crates.io index
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.3675604Z ^[[1m^[[91merror^[[0m: cannot update the lock file /home/runner/work/axum/axum/examples/Cargo.lock because --locked was passed to prevent this
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.3676656Z help: to generate the lock file without accessing the network, remove the --locked flag and use --offline instead.
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.3716625Z ##[error]Process completed with exit code 101.
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.3941291Z Post job cleanup.
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4595300Z [command]/usr/bin/git version
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4623581Z git version 2.56.1
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4649026Z Temporarily overriding HOME='/home/runner/work/_temp/41d72a2d-0b32-4840-9fc3-0e0216265786' before making global git config changes
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4649881Z Adding repository directory to the temporary git global config as a safe directory
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4652271Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/axum/axum
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4736114Z Removing SSH command configuration
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4741148Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4794417Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4954601Z Removing HTTP extra header
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4957595Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.4979812Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5125463Z Removing includeIf entries pointing to credentials config files
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5130652Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5155557Z includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5156105Z includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5156648Z includeif.gitdir:/github/workspace/.git.path
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5157048Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5162010Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git.path
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5179107Z /home/runner/work/_temp/git-credentials-9a66cd8e-8ac1-4e60-a3a3-ba36a517d728.config
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5185818Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git.path /home/runner/work/_temp/git-credentials-9a66cd8e-8ac1-4e60-a3a3-ba36a517d728.config
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5220785Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5235901Z /home/runner/work/_temp/git-credentials-9a66cd8e-8ac1-4e60-a3a3-ba36a517d728.config
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5243330Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-9a66cd8e-8ac1-4e60-a3a3-ba36a517d728.config
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5278130Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5293230Z /github/runner_temp/git-credentials-9a66cd8e-8ac1-4e60-a3a3-ba36a517d728.config
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5299303Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-9a66cd8e-8ac1-4e60-a3a3-ba36a517d728.config
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5860472Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5880608Z /github/runner_temp/git-credentials-9a66cd8e-8ac1-4e60-a3a3-ba36a517d728.config
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5886496Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-9a66cd8e-8ac1-4e60-a3a3-ba36a517d728.config
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.5949994Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.6105652Z Removing credentials config '/home/runner/work/_temp/git-credentials-9a66cd8e-8ac1-4e60-a3a3-ba36a517d728.config'
+check (examples)	UNKNOWN STEP	2026-12-05T00:32:31.6214057Z Cleaning up orphan processes

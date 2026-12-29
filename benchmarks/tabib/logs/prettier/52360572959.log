@@ -1,0 +1,174 @@
+Check Sizes	UNKNOWN STEP	﻿2026-12-28T18:41:51.9610500Z Current runner version: '2.338.2'
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9634702Z ##[group]Runner Image Provisioner
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9635630Z Hosted Compute Agent
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9636414Z Version: 20261207.648
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9637120Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9637931Z Build Date: 2026-12-07T12:11:09Z
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9638631Z Worker ID: {5dc1a1e1-b63a-47ad-8eb0-3d506ce36d10}
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9639384Z Region: eastus
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9639985Z Cloud: Azure
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9640531Z ##[endgroup]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9642053Z ##[group]Operating System
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9642693Z Ubuntu
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9643201Z 26.04.1
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9643803Z LTS
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:51.9644394Z ##[endgroup]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0800874Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0801107Z Or undo this operation with:
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0801383Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0801628Z   git switch -
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0801898Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0802380Z Turn off this advice by setting config variable advice.detachedHead to false
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0802914Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0803497Z HEAD is now at 34ddad4 Merge b63e32a315a6742daeec0b8c1c5ef356317a9f1f into 63e44b6547cd17eef21bf5c5e6c907e018cb3396
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0812367Z ##[endgroup]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0865917Z [command]/usr/bin/git log -1 --format=%H
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.0892309Z 34ddad42c2061c86f887130b33cb6cd710036aae
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.1242694Z ##[group]Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.1243261Z with:
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.1243548Z   cache: yarn
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.1243849Z   check-latest: false
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.1244171Z   allow-alpha: false
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.1247241Z   token: [secret]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.1247580Z   package-manager-cache: true
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.1247951Z ##[endgroup]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.2500607Z ##[group]Environment details
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.9172565Z node: v24.24.0
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.9173027Z npm: 11.21.3
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.9173356Z yarn: 4.19.0
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.9174387Z ##[endgroup]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:54.9190202Z [command]/usr/local/bin/yarn --version
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:55.3098063Z 4.19.0
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:55.3363451Z [command]/usr/local/bin/yarn config get cacheFolder
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:55.7128250Z /home/runner/.yarn/berry/cache
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:55.7498863Z [command]/usr/local/bin/yarn config get enableGlobalCache
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.1245223Z ^[[33mtrue^[[39m
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2058286Z yarn cache is not found
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2285757Z ##[group]Run preactjs/compressed-size-action@f322c295dde06a1cb7ccaef105732dd8a726d1d9
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2286534Z with:
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2289127Z   repo-token: [secret]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2289378Z   pattern: ./dist/**/*
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2289614Z   compression: none
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2289837Z   build-script: build --clean
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2290084Z   show-total: true
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2290302Z   collapse-unchanged: true
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2290556Z   minimum-change-threshold: 1
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2290808Z   sort-by: Filename:asc
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2291037Z ##[endgroup]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2852236Z PR #20930 is targeted at main (main)
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2852883Z ##[group][current] Install Dependencies
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2853496Z Installing using yarn --frozen-lockfile
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.2864027Z [command]/usr/local/bin/yarn --frozen-lockfile
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.6680846Z ^[[93m➤^[[39m YN0050: The --frozen-lockfile option is deprecated; use --immutable and/or --immutable-cache instead
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.6681436Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.7607346Z ^[[93m➤^[[39m YN0000: Yarn detected that the current workflow is executed from a public pull request. For safety the hardened mode has been enabled.
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.7616570Z ^[[93m➤^[[39m YN0000: It will prevent malicious lockfile manipulations, in exchange for a slower install time. You can opt-out if necessary; check our documentation for more details.
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.7618121Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.7618924Z ^[[94m➤^[[39m YN0000: · Yarn 4.19.0
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.7770282Z ^[[94m➤^[[39m ^[[90mYN0000^[[39m: ┌ Resolution step
+Check Sizes	UNKNOWN STEP	2026-12-28T18:41:56.7771588Z ##[group]Resolution step
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:01.3594609Z ##[endgroup]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:01.3599326Z ^[[94m➤^[[39m ^[[90mYN0000^[[39m: └ Completed in 4s 582ms
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:01.3608331Z ^[[94m➤^[[39m ^[[90mYN0000^[[39m: ┌ Post-resolution validation
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:01.3610103Z ##[group]Post-resolution validation
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:01.3611932Z ^[[93m➤^[[39m YN0002: │ ^[[38;5;173mprettier^[[39m^[[38;5;111m@^[[39m^[[38;5;111mworkspace:.^[[39m doesn't provide ^[[38;5;173mrollup^[[39m (^[[38;5;111mpd38a67^[[39m), requested by ^[[38;5;173mrollup-plugin-license^[[39m.
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:01.3614335Z ^[[93m➤^[[39m YN0086: │ Some peer dependencies are incorrectly met by your project; run ^[[38;5;111myarn explain peer-requirements <hash>^[[39m for details, where ^[[38;5;111m<hash>^[[39m is the six-letter p-prefixed code.
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:01.3616780Z ^[[93m➤^[[39m YN0086: │ Some peer dependencies are incorrectly met by dependencies; run ^[[38;5;111myarn explain peer-requirements^[[39m for details.
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:21.1830180Z Main
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:21.9418489Z  index.mjs.....................   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:21.9429280Z  index.d.ts....................   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:21.9824807Z  index.cjs.....................   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:21.9832203Z  index.d.ts....................   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:22.1688905Z  standalone.mjs................   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:22.3969170Z  standalone.js.................   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:22.3974572Z  standalone.d.ts...............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:22.3975643Z CLI
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:22.4060326Z  bin/prettier.cjs..............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:22.6117800Z  internal/legacy-cli.mjs.......   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:22.9009544Z  internal/experimental-cli.mjs.   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:23.0828055Z  internal/experimental-cli-worker.mjs   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:23.0828553Z Doc
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:23.1367370Z  doc.mjs.......................   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:23.1887240Z  doc.js........................   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:23.1897006Z  doc.d.ts......................   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:23.1897504Z Plugin[estree]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:23.9947656Z  plugins/estree.mjs............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:24.5926482Z  plugins/estree.js.............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:24.6770267Z  plugins/estree.d.ts...........   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:24.6771291Z Plugin[babel]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:24.8492179Z  plugins/babel.mjs.............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.0240400Z  plugins/babel.js..............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.0284303Z  plugins/babel.d.ts............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.0284626Z Plugin[flow]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.1695909Z  plugins/flow.mjs..............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.3067077Z  plugins/flow.js...............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.3082535Z  plugins/flow.d.ts.............   DONE  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.3083452Z Plugin[typescript]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5198785Z  plugins/typescript.mjs........✘ [ERROR] Could not resolve "path" [plugin strip-node-protocol]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5200181Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5257343Z     node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js:41:39:
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5261137Z       41 │ import node_path_1_default_export from "node:path";
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5264203Z          ╵                                        ~~~~~~~~~~~
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5264582Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5267821Z   The plugin "strip-node-protocol" didn't set a resolve directory, so esbuild did not search for "path" on the file system.
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5271462Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5721144Z    FAIL  
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5721383Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5727254Z Error: Build failed with 1 error:
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5729160Z node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js:41:39: ERROR: [plugin: strip-node-protocol] Could not resolve "path"
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5731817Z     at failureErrorWithLog (/home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1752:15)
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5733214Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1211:25
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5734011Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1630:9
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5734780Z     at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5735374Z   errors: [Getter/Setter],
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5735982Z   warnings: [Getter/Setter]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5736752Z }
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5737189Z node:internal/modules/run_main:107
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5737704Z     triggerUncaughtException(
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5738106Z     ^
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5738276Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5738822Z Error: Build failed with 1 error:
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5740471Z node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js:41:39: ERROR: [plugin: strip-node-protocol] Could not resolve "path"
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5741490Z     at failureErrorWithLog (/home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1752:15)
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5742158Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1211:25
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5742759Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1630:9
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5743380Z     at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5743818Z   errors: [Getter/Setter],
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5744053Z   warnings: [Getter/Setter]
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5744454Z }
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5744555Z 
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.5744641Z Node.js v24.24.0
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.7445105Z ##[error]The process '/usr/local/bin/yarn' failed with exit code 1
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.7605517Z Post job cleanup.
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8459942Z [command]/usr/bin/git version
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8502516Z git version 2.56.1
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8571658Z Temporarily overriding HOME='/home/runner/work/_temp/a3009673-cb2a-4b8c-9eda-75137cea431d' before making global git config changes
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8572727Z Adding repository directory to the temporary git global config as a safe directory
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8577673Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/prettier/prettier
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8612730Z Removing SSH command configuration
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8619031Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8655952Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8951338Z Removing HTTP extra header
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8956678Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.8993600Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9276376Z Removing includeIf entries pointing to credentials config files
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9282602Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9308665Z includeif.gitdir:/home/runner/work/prettier/prettier/.git.path
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9309608Z includeif.gitdir:/home/runner/work/prettier/prettier/.git/worktrees/*.path
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9310181Z includeif.gitdir:/github/workspace/.git.path
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9310711Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9318076Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/prettier/prettier/.git.path
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9341135Z /home/runner/work/_temp/git-credentials-5a93fe32-cb80-4cdf-b254-32d52a3bf8ad.config
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9350436Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/prettier/prettier/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-5a93fe32\-cb80\-4cdf\-b254\-32d52a3bf8ad\.config
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9390977Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/prettier/prettier/.git/worktrees/*.path
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9414389Z /home/runner/work/_temp/git-credentials-5a93fe32-cb80-4cdf-b254-32d52a3bf8ad.config
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9423496Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/prettier/prettier/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-5a93fe32\-cb80\-4cdf\-b254\-32d52a3bf8ad\.config
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9458482Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9504607Z /github/runner_temp/git-credentials-5a93fe32-cb80-4cdf-b254-32d52a3bf8ad.config
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9508217Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-5a93fe32\-cb80\-4cdf\-b254\-32d52a3bf8ad\.config
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9529120Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9552572Z /github/runner_temp/git-credentials-5a93fe32-cb80-4cdf-b254-32d52a3bf8ad.config
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9560703Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-5a93fe32\-cb80\-4cdf\-b254\-32d52a3bf8ad\.config
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9596073Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:25.9907859Z Removing credentials config '/home/runner/work/_temp/git-credentials-5a93fe32-cb80-4cdf-b254-32d52a3bf8ad.config'
+Check Sizes	UNKNOWN STEP	2026-12-28T18:42:26.0072831Z Cleaning up orphan processes

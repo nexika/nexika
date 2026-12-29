@@ -1,0 +1,74 @@
+Python 3.13	UNKNOWN STEP	﻿2026-12-21T07:43:22.8055028Z Current runner version: '2.338.2'
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8071974Z ##[group]Runner Image Provisioner
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8072471Z Hosted Compute Agent
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8072793Z Version: 20261207.648
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8073193Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8073633Z Build Date: 2026-12-07T12:11:09Z
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8074038Z Worker ID: {3a25f97c-df8d-4620-83e0-47cb4d09bfea}
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8074466Z Region: centralus
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8074778Z Cloud: Azure
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8075126Z ##[endgroup]
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8075869Z ##[group]Operating System
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8076239Z Ubuntu
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8076546Z 26.04.1
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8076839Z LTS
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:22.8077349Z ##[endgroup]
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6348130Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6348315Z ##[endgroup]
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6403088Z + ./scripts/sync-version
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6418631Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6418938Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6419218Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6434857Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6435122Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6435361Z grep: warning: ? at start of expression
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6451215Z CHANGELOG_VERSION: 0.29.0
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6451404Z VERSION: 0.29.0
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6452254Z + ruff format httpx tests --diff
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6598230Z 60 files already formatted
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:39.6602724Z + mypy httpx tests
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3301530Z Success: no issues found in 60 source files
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3487895Z + ruff check httpx tests
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3606512Z warning: Invalid `# noqa` directive on httpx/_transports/asgi.py:171: expected a comma-separated list of codes (e.g., `# noqa: F401, F841`).
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3609879Z E501 Line too long (89 > 88)
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3610150Z   --> tests/test_decoders.py:72:89
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3610435Z    |
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3610600Z 70 |     """
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3610968Z 71 |     The same buffering decides the format for a zlib-wrapped body, which is the one the
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3611446Z 72 |     header check is looking for: it must keep decoding when the stream arrives in pieces.
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3611832Z    |                                                                                         ^
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3612084Z 73 |     """
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3612247Z 74 |     body = b"test 123"
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3612427Z    |
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3612515Z 
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3612583Z Found 1 error.
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3634312Z ##[error]Process completed with exit code 1.
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.3753070Z Post job cleanup.
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4298430Z [command]/usr/bin/git version
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4328300Z git version 2.56.1
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4348626Z Temporarily overriding HOME='/home/runner/work/_temp/d384fcd6-7801-40b5-880c-adda0557140c' before making global git config changes
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4349491Z Adding repository directory to the temporary git global config as a safe directory
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4351464Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/httpx/httpx
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4379712Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4405698Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4626268Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4646934Z http.https://github.com/.extraheader
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4653514Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4680581Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4897029Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.4923589Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.5258737Z Cleaning up orphan processes
+Python 3.13	UNKNOWN STEP	2026-12-21T07:43:46.5502218Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+
+Python 3.14	annotation	The strategy configuration was canceled because "tests._3_13" failed
+Python 3.14	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.14	annotation	Process completed with exit code 1.
+Python 3.12	annotation	The strategy configuration was canceled because "tests._3_13" failed
+Python 3.12	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.12	annotation	The operation was canceled.
+Python 3.11	annotation	The strategy configuration was canceled because "tests._3_13" failed
+Python 3.11	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.11	annotation	The operation was canceled.
+Python 3.10	annotation	The strategy configuration was canceled because "tests._3_13" failed
+Python 3.10	annotation	Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Python 3.10	annotation	The operation was canceled.

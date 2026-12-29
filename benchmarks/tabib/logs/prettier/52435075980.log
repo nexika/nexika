@@ -1,0 +1,55 @@
+Check Sizes	Check Sizes	﻿2026-12-29T02:42:05.1511230Z ##[group]Run preactjs/compressed-size-action@f322c295dde06a1cb7ccaef105732dd8a726d1d9
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1511725Z with:
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1514463Z   repo-token: [secret]
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1514687Z   pattern: ./dist/**/*
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1514910Z   compression: none
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1515129Z   build-script: build --clean
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1515363Z   show-total: true
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1515570Z   collapse-unchanged: true
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1515803Z   minimum-change-threshold: 1
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1516037Z   sort-by: Filename:asc
+Check Sizes	Check Sizes	2026-12-29T02:42:05.1516242Z ##[endgroup]
+Check Sizes	Check Sizes	2026-12-29T02:42:05.2077738Z PR #20930 is targeted at main (main)
+Check Sizes	Check Sizes	2026-12-29T02:42:05.2078555Z ##[group][current] Install Dependencies
+Check Sizes	Check Sizes	2026-12-29T02:42:05.2079014Z Installing using yarn --frozen-lockfile
+Check Sizes	Check Sizes	2026-12-29T02:42:05.2092266Z [command]/usr/local/bin/yarn --frozen-lockfile
+Check Sizes	Check Sizes	2026-12-29T02:42:34.5278855Z Plugin[flow]
+Check Sizes	Check Sizes	2026-12-29T02:42:34.6693216Z  plugins/flow.mjs..............   DONE  
+Check Sizes	Check Sizes	2026-12-29T02:42:34.7979110Z  plugins/flow.js...............   DONE  
+Check Sizes	Check Sizes	2026-12-29T02:42:34.7993465Z  plugins/flow.d.ts.............   DONE  
+Check Sizes	Check Sizes	2026-12-29T02:42:34.7995984Z Plugin[typescript]
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0122671Z  plugins/typescript.mjs........✘ [ERROR] Could not resolve "path" [plugin strip-node-protocol]
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0123872Z 
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0124613Z     node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js:41:39:
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0125783Z       41 │ import node_path_1_default_export from "node:path";
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0126543Z          ╵                                        ~~~~~~~~~~~
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0126884Z 
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0127617Z   The plugin "strip-node-protocol" didn't set a resolve directory, so esbuild did not search for "path" on the file system.
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0128426Z 
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0607475Z    FAIL  
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0607752Z 
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0624324Z Error: Build failed with 1 error:
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0625850Z node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js:41:39: ERROR: [plugin: strip-node-protocol] Could not resolve "path"
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0627736Z     at failureErrorWithLog (/home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1752:15)
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0629096Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1211:25
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0630134Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1630:9
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0631104Z     at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0631574Z   errors: [Getter/Setter],
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0631820Z   warnings: [Getter/Setter]
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0632060Z }
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0632308Z node:internal/modules/run_main:107
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0632616Z     triggerUncaughtException(
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0632855Z     ^
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0632960Z 
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0633098Z Error: Build failed with 1 error:
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0634296Z node_modules/@typescript-eslint/typescript-estree/dist/create-program/treatExtraFilesAsModules.js:41:39: ERROR: [plugin: strip-node-protocol] Could not resolve "path"
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0635324Z     at failureErrorWithLog (/home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1752:15)
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0636007Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1211:25
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0636591Z     at /home/runner/work/prettier/prettier/node_modules/esbuild/lib/main.js:1630:9
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0637195Z     at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0637634Z   errors: [Getter/Setter],
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0637873Z   warnings: [Getter/Setter]
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0638250Z }
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0638353Z 
+Check Sizes	Check Sizes	2026-12-29T02:42:35.0638441Z Node.js v24.24.0
+Check Sizes	Check Sizes	2026-12-29T02:42:35.2299616Z ##[error]The process '/usr/local/bin/yarn' failed with exit code 1

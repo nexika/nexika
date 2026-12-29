@@ -1,0 +1,139 @@
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:36.8515632Z ^[[36;1m  printf '::error::install-action: %s\n' "$*"^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:36.8515937Z ^[[36;1m  exit 1^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:36.8516389Z ^[[36;1m}^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.0370314Z ^[[1m^[[92m    Checking^[[0m futures-channel v0.3.31
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.0577177Z ^[[1m^[[92m   Compiling^[[0m thiserror v2.0.18
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.1228997Z ^[[1m^[[92m   Compiling^[[0m serde v1.0.228
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.1472731Z ^[[1m^[[92m    Checking^[[0m tinystr v0.8.2
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.1927845Z ^[[1m^[[92m    Checking^[[0m potential_utf v0.1.4
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.3857341Z ^[[1m^[[92m    Checking^[[0m compression-core v0.4.31
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.4212923Z ^[[1m^[[92m    Checking^[[0m hyper v1.8.1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.4260020Z ^[[1m^[[92m    Checking^[[0m compression-codecs v0.4.36
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.5087772Z ^[[1m^[[92m   Compiling^[[0m thiserror-impl v2.0.18
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.5678853Z ^[[1m^[[92m    Checking^[[0m tower v0.5.3
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.6488873Z ^[[1m^[[92m    Checking^[[0m icu_provider v2.1.1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:49.7807598Z ^[[1m^[[92m    Checking^[[0m icu_properties v2.1.2
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:51.9518199Z ^[[1m^[[92m    Checking^[[0m serde_html_form v0.4.0
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:52.1047993Z ^[[1m^[[92m   Compiling^[[0m axum-macros v0.5.1 (/home/runner/work/axum/axum/axum-macros)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:52.4757979Z ^[[1m^[[92m    Checking^[[0m tower-serve v0.1.0 (/home/runner/work/axum/axum/tower-serve)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:52.4811463Z ^[[1m^[[92m    Checking^[[0m serde_path_to_error v0.1.20
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:52.6618196Z ^[[1m^[[92m    Checking^[[0m matchit v0.9.2
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:52.9264783Z ^[[1m^[[92m    Checking^[[0m reqwest v0.12.24
+cargo-hack	UNKNOWN STEP	2026-12-19T12:19:53.2142525Z ^[[1m^[[92m    Checking^[[0m axum v0.8.9 (/home/runner/work/axum/axum/axum)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:04.4704169Z ^[[1m^[[92m    Checking^[[0m tower-http v0.6.8
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:05.1122604Z ^[[1m^[[92m    Checking^[[0m axum v0.8.9 (/home/runner/work/axum/axum/axum)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3896603Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `serde`^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3897359Z    ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:144:1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3897768Z     ^[[1m^[[94m|^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3898194Z ^[[1m^[[94m144^[[0m ^[[1m^[[94m|^[[0m serde = { version = "1.0.211", optional = true }
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3898846Z     ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3905703Z     ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `cargo::unused_dependencies` is set to `warn` by default
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3906466Z ^[[1m^[[96mhelp^[[0m: consider removing the dependency on `serde`
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3906869Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `tower-http`^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3907447Z    ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:146:15
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3907764Z     ^[[1m^[[94m|^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3908094Z ^[[1m^[[94m146^[[0m ^[[1m^[[94m|^[[0m [dependencies.tower-http]
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:06.3908436Z     ^[[1m^[[94m|^[[0m               ^[[1m^[[33m^^^^^^^^^^^^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:11.7045958Z ^[[1m^[[92m    Checking^[[0m hyper v1.8.1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:11.7712854Z ^[[1m^[[92m    Checking^[[0m axum v0.8.9 (/home/runner/work/axum/axum/axum)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:13.0421013Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `hyper`^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:13.0421544Z    ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:131:1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:13.0421843Z     ^[[1m^[[94m|^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:13.0422208Z ^[[1m^[[94m131^[[0m ^[[1m^[[94m|^[[0m hyper = { version = "1.4.0", optional = true }
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:13.0422674Z     ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:15.0927020Z ^[[1m^[[92m    Checking^[[0m hyper v1.8.1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:15.1551176Z ^[[1m^[[92m    Checking^[[0m axum v0.8.9 (/home/runner/work/axum/axum/axum)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:16.4281138Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `hyper`^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:16.4281572Z    ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:131:1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:16.4282037Z     ^[[1m^[[94m|^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:16.4282401Z ^[[1m^[[94m131^[[0m ^[[1m^[[94m|^[[0m hyper = { version = "1.4.0", optional = true }
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:16.4282912Z     ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:27.0330184Z ^[[1m^[[92m    Checking^[[0m tower-serve v0.1.0 (/home/runner/work/axum/axum/tower-serve)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:27.0768053Z ^[[1m^[[92m    Checking^[[0m axum v0.8.9 (/home/runner/work/axum/axum/axum)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:28.3720977Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `tower-serve`^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:28.3721496Z    ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:140:1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:28.3722100Z     ^[[1m^[[94m|^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:28.3722552Z ^[[1m^[[94m140^[[0m ^[[1m^[[94m|^[[0m tower-serve = { path = "../tower-serve", version = "0.1.0", optional = true }
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:28.3723050Z     ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:31.2559217Z ^[[1m^[[92m   Compiling^[[0m syn v2.0.114
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:31.2574563Z ^[[1m^[[92m    Checking^[[0m tower v0.5.3
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:31.4068675Z ^[[1m^[[92m    Checking^[[0m tower-serve v0.1.0 (/home/runner/work/axum/axum/tower-serve)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:32.1187432Z ^[[1m^[[92m   Compiling^[[0m thiserror-impl v2.0.18
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:32.5141321Z ^[[1m^[[92m    Checking^[[0m thiserror v2.0.18
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:32.5356161Z ^[[1m^[[92m    Checking^[[0m tungstenite v0.30.0
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:32.6665774Z ^[[1m^[[92m    Checking^[[0m tokio-tungstenite v0.30.0
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:32.7187033Z ^[[1m^[[92m    Checking^[[0m axum v0.8.9 (/home/runner/work/axum/axum/axum)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:34.1223746Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `tower-serve`^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:34.1224461Z    ^[[1m^[[94m--> ^[[0maxum/Cargo.toml:140:1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:34.1224893Z     ^[[1m^[[94m|^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:34.1225338Z ^[[1m^[[94m140^[[0m ^[[1m^[[94m|^[[0m tower-serve = { path = "../tower-serve", version = "0.1.0", optional = true }
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:34.1225923Z     ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:40.0586495Z ^[[1m^[[92m    Checking^[[0m axum v0.8.9 (/home/runner/work/axum/axum/axum)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4018348Z ^[[1m^[[92m    Checking^[[0m axum-extra v0.12.6 (/home/runner/work/axum/axum/axum-extra)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4811431Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `axum`^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4811959Z    ^[[1m^[[94m--> ^[[0maxum-extra/Cargo.toml:113:1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4812301Z     ^[[1m^[[94m|^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4813049Z ^[[1m^[[94m113^[[0m ^[[1m^[[94m|^[[0m axum = { path = "../axum", version = "0.8.9", default-features = false, optional = true }
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4813793Z     ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4815008Z     ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `cargo::unused_dependencies` is set to `warn` by default
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4815569Z ^[[1m^[[96mhelp^[[0m: consider removing the dependency on `axum`
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4816200Z ^[[1m^[[33mwarning^[[0m^[[1m: unused dependency `serde`^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4816639Z    ^[[1m^[[94m--> ^[[0maxum-extra/Cargo.toml:140:1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4817098Z     ^[[1m^[[94m|^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4817499Z ^[[1m^[[94m140^[[0m ^[[1m^[[94m|^[[0m serde = { version = "1.0.221", optional = true }
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:41.4818032Z     ^[[1m^[[94m|^[[0m ^[[1m^[[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:44.4024623Z ^[[1m^[[92m    Checking^[[0m axum-extra v0.12.6 (/home/runner/work/axum/axum/axum-extra)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:44.4827600Z ^[[1m^[[92m    Finished^[[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.67s
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:44.4874451Z ##[endgroup]
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:44.4875195Z ##[group]running `cargo check --no-default-features --features error-response` on axum-extra (33/58)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:44.5219107Z ^[[1m^[[92m    Checking^[[0m axum-extra v0.12.6 (/home/runner/work/axum/axum/axum-extra)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:44.6051109Z ^[[1m^[[92m    Finished^[[0m `dev` profile [unoptimized + debuginfo] target(s) in 0.11s
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:44.6100707Z ##[endgroup]
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.1568498Z ##[endgroup]
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.1569235Z ##[group]running `cargo check --no-default-features --features multipart` on axum-extra (40/58)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.1900970Z ^[[1m^[[92m    Checking^[[0m axum-extra v0.12.6 (/home/runner/work/axum/axum/axum-extra)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3037282Z ^[[1m^[[91merror^[[0m^[[1m: function `attachment_filename` is never used^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3037899Z   ^[[1m^[[94m--> ^[[0maxum-extra/src/response/content_disposition.rs:23:15
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3038294Z    ^[[1m^[[94m|^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3038721Z ^[[1m^[[94m23^[[0m ^[[1m^[[94m|^[[0m pub(crate) fn attachment_filename(filename: &str) -> String {
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3039445Z    ^[[1m^[[94m|^[[0m               ^[[1m^[[91m^^^^^^^^^^^^^^^^^^^^[[0m
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3040420Z    ^[[1m^[[94m= ^[[0m^[[1mnote^[[0m: `-D dead-code` implied by `-D warnings`
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3041213Z    ^[[1m^[[94m= ^[[0m^[[1mhelp^[[0m: to override `-D warnings` add `#[expect(dead_code)]` or `#[allow(dead_code)]`
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3041705Z 
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3101562Z ^[[1m^[[91merror^[[0m: could not compile `axum-extra` (lib) due to 1 previous error
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3338096Z ##[endgroup]
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3339642Z ^[[0m^[[1m^[[31merror^[[0m^[[1m:^[[0m process didn't exit successfully: `/home/runner/.rustup/toolchains/stable-x86_64-unknown-linux-gnu/bin/cargo check --manifest-path axum-extra/Cargo.toml --no-default-features --features multipart` (exit status: 101)
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3351995Z ##[error]Process completed with exit code 1.
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.3438302Z Post job cleanup.
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4075914Z [command]/usr/bin/git version
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4103988Z git version 2.56.1
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4129630Z Temporarily overriding HOME='/home/runner/work/_temp/7267e5b5-bf0e-42d7-af93-77421aa1fb8c' before making global git config changes
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4130317Z Adding repository directory to the temporary git global config as a safe directory
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4133151Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/axum/axum
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4157451Z Removing SSH command configuration
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4161459Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4185610Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4370321Z Removing HTTP extra header
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4373870Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4398329Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4542519Z Removing includeIf entries pointing to credentials config files
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4547738Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4577731Z includeif.gitdir:/home/runner/work/axum/axum/.git.path
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4578305Z includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4578791Z includeif.gitdir:/github/workspace/.git.path
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4579234Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4584448Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git.path
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4600833Z /home/runner/work/_temp/git-credentials-0d2556e2-00fe-445b-a0f2-a237d9d06bf0.config
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4608638Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git.path /home/runner/work/_temp/git-credentials-0d2556e2-00fe-445b-a0f2-a237d9d06bf0.config
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4633033Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4649796Z /home/runner/work/_temp/git-credentials-0d2556e2-00fe-445b-a0f2-a237d9d06bf0.config
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4656517Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/axum/axum/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-0d2556e2-00fe-445b-a0f2-a237d9d06bf0.config
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4679673Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4695096Z /github/runner_temp/git-credentials-0d2556e2-00fe-445b-a0f2-a237d9d06bf0.config
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4700488Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-0d2556e2-00fe-445b-a0f2-a237d9d06bf0.config
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4723003Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4738972Z /github/runner_temp/git-credentials-0d2556e2-00fe-445b-a0f2-a237d9d06bf0.config
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4750659Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-0d2556e2-00fe-445b-a0f2-a237d9d06bf0.config
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4773844Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.4918903Z Removing credentials config '/home/runner/work/_temp/git-credentials-0d2556e2-00fe-445b-a0f2-a237d9d06bf0.config'
+cargo-hack	UNKNOWN STEP	2026-12-19T12:20:49.5049470Z Cleaning up orphan processes

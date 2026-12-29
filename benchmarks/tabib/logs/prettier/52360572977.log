@@ -1,0 +1,342 @@
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:51.6856070Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:51.6860370Z     
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:51.6861520Z     Received promise resolved instead of rejected
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:51.7120350Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:51.7125710Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:51.7164800Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:51.7166030Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:51.7166670Z 
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:51.7167130Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:54.3576570Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:54.3722910Z     
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:54.3846470Z     Received promise resolved instead of rejected
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:54.7164040Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:54.7267900Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:54.7277660Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:54.7380730Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:54.7482030Z 
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:47:54.7584990Z PASS tests/integration/__tests__/plugin-flush-line-suffix.js
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:29.6472000Z PASS tests/format/css/bom/format.test.js
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:29.6496930Z PASS tests/format/css/_errors_/format.test.js
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:29.8503540Z PASS tests/format/css/atrule/format.test.js
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9119280Z 
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9122920Z Summary of all failing tests
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9133820Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9134450Z import-source.js > format[typescript]
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9135020Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9135550Z     
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9135930Z     Received promise resolved instead of rejected
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9225750Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9227210Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9228220Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9230100Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9230570Z 
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9230930Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9233600Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9235010Z     
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9237460Z     Received promise resolved instead of rejected
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9281750Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9282520Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9283200Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9283900Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9284300Z 
+Node.js 22 on MacOS	UNKNOWN STEP	2026-12-28T18:48:30.9284310Z 
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:45.5037437Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:45.5037990Z     
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:45.5038419Z     Received promise resolved instead of rejected
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:45.5075135Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:45.5075844Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:45.5076509Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:45.5077891Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:45.5117102Z 
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:45.5136084Z PASS tests/format/js/module-block/quote-props/format.test.js
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:46.5050780Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:46.5080503Z     
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:46.5087509Z     Received promise resolved instead of rejected
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:46.5163665Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:46.5164326Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:46.5164967Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:46.5165701Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:46.5166165Z 
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:43:46.5166356Z PASS tests/format/css/attribute/format.test.js
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4199038Z 
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4199867Z Summary of all failing tests
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4202798Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4203573Z import-source.js > format[typescript]
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4204219Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4204678Z     
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4205052Z     Received promise resolved instead of rejected
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4206129Z     Resolved to value: {"changed": true, "eolVisualizedOutput": "import.source(\"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\");<LF>
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4214502Z       // Comment
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4232711Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4233682Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4234476Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4235516Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4236032Z 
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4236328Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4237385Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4237903Z     
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4238281Z     Received promise resolved instead of rejected
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4256274Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4257327Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4258201Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4259118Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4259820Z 
+Node.js 24 on Linux	UNKNOWN STEP	2026-12-28T18:44:01.4259830Z 
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:28.4768154Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:28.4769572Z     
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:28.4770269Z     Received promise resolved instead of rejected
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:28.5494695Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:28.5495957Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:28.5497242Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:28.5498917Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:28.5499773Z 
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:28.5500327Z PASS tests/format/markdown/footnoteDefinition/format.test.js
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:31.4385287Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:31.4386252Z     
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:31.4386882Z     Received promise resolved instead of rejected
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:31.4415852Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:31.4416949Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:31.4418186Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:31.4419395Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:31.4420152Z 
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:47:31.5186960Z PASS tests/format/css/attribute/format.test.js
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7125289Z 
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7128657Z Summary of all failing tests
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7137783Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7139754Z import-source.js > format[typescript]
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7144669Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7145694Z     
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7146780Z     Received promise resolved instead of rejected
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7156144Z     Resolved to value: {"changed": true, "eolVisualizedOutput": "import.source(\"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\");<LF>
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7181814Z       // Comment
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7328389Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7329332Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7330297Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7331787Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7332348Z 
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7332651Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7333943Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7334481Z     
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7335235Z     Received promise resolved instead of rejected
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7353703Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7354550Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7356907Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7358818Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7359534Z 
+Node.js 22 on Windows	UNKNOWN STEP	2026-12-28T18:48:02.7359608Z 
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:38.2957710Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:38.2958240Z     
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:38.2958710Z     Received promise resolved instead of rejected
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:38.3003830Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:38.3004570Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:38.3007030Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:38.3007760Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:38.3008180Z 
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:38.3027550Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:40.3614050Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:40.3615390Z     
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:40.3616210Z     Received promise resolved instead of rejected
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:40.3661910Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:40.3662720Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:40.3663380Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:40.3664070Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:40.3664480Z 
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:45:40.4339500Z PASS tests/format/css/attribute/format.test.js
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:05.5076830Z PASS tests/format/css/case/format.test.js
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:05.5109700Z PASS tests/format/css/atword/format.test.js
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:05.5156530Z PASS tests/format/css/_errors_/format.test.js
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:05.5269000Z PASS tests/format/css/color/format.test.js
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:05.6390600Z PASS tests/format/css/atrule/format.test.js
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4526760Z 
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4527590Z Summary of all failing tests
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4528300Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4529850Z import-source.js > format[typescript]
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4530310Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4530680Z     
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4530980Z     Received promise resolved instead of rejected
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4547760Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4550180Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4551910Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4553580Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4555600Z 
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4556080Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4557200Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4557700Z     
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4558050Z     Received promise resolved instead of rejected
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4576210Z         at expect (/Users/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4576890Z         at file:///Users/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4577660Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4578410Z         at async onMessage (file:///Users/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4578910Z 
+Node.js 26 on MacOS	UNKNOWN STEP	2026-12-28T18:46:06.4578910Z 
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:41.9930134Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:41.9938631Z     
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:41.9939174Z     Received promise resolved instead of rejected
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:41.9954959Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:41.9955668Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:41.9956390Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:41.9969471Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:41.9975857Z 
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:41.9976333Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:42.9395124Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:42.9395501Z     
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:42.9395822Z     Received promise resolved instead of rejected
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:42.9412699Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:42.9413352Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:42.9413972Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:42.9414663Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:42.9415088Z 
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:42.9529050Z PASS tests/integration/__tests__/plugin-flush-line-suffix.js
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:58.7807690Z PASS tests/format/css/comments/format.test.js
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:58.7812376Z PASS tests/format/css/_errors_/format.test.js
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:58.7901679Z PASS tests/format/css/color/format.test.js
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:58.8840697Z PASS tests/format/css/atrule/format.test.js
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1959550Z 
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1960677Z Summary of all failing tests
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1963229Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1963701Z import-source.js > format[typescript]
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1964263Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1964665Z     
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1964930Z     Received promise resolved instead of rejected
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1987479Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1988161Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1989303Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1990721Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1990977Z 
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1992321Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1993751Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1994073Z     
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.1994324Z     Received promise resolved instead of rejected
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.2011665Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.2012294Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.2012874Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.2013637Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.2014036Z 
+Node.js 27 on Linux	UNKNOWN STEP	2026-12-28T18:43:59.2015588Z 
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:19.3995022Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:19.3995609Z     
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:19.3996039Z     Received promise resolved instead of rejected
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:19.4023253Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:19.4024223Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:19.4025239Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:19.4026035Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:19.4026496Z 
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:19.4026872Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:20.4852402Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:20.4852943Z     
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:20.4853344Z     Received promise resolved instead of rejected
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:20.5108514Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:20.5109264Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:20.5110003Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:20.5110804Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:20.5111328Z 
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:20.5462371Z PASS tests/format/css/attribute/format.test.js
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:33.9661652Z PASS tests/format/css/atrule/format.test.js
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0405018Z 
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0406218Z Summary of all failing tests
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0408553Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0409129Z import-source.js > format[typescript]
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0409507Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0409836Z     
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0410114Z     Received promise resolved instead of rejected
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0413178Z     Resolved to value: {"changed": true, "eolVisualizedOutput": "import.source(\"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\");<LF>
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0438686Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0439139Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0439656Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0440247Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0440609Z 
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0441071Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0441905Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0442222Z     
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0442451Z     Received promise resolved instead of rejected
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0459671Z         at expect (D:\a\prettier\prettier\node_modules\expect\build\index.js:2116:15)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0461106Z         at file:///D:/a/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0461613Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0462909Z         at async onMessage (file:///D:/a/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0463434Z 
+Node.js 26 on Windows	UNKNOWN STEP	2026-12-28T18:45:35.0463441Z 
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:28.7155424Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:28.7185221Z     
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:28.7195413Z     Received promise resolved instead of rejected
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:28.7310484Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:28.7312088Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:28.7313177Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:28.7314472Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:28.7315214Z 
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:28.7512013Z PASS tests/format/js/ternaries/parenthesis/format.test.js
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:30.5738450Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:30.5741726Z     
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:30.5742250Z     Received promise resolved instead of rejected
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:30.5776762Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:30.5777563Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:30.5778359Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:30.5823462Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:30.5824755Z 
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:44:30.8255929Z PASS tests/format/js/destructuring-ignore/format.test.js
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6544875Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6545632Z import-source.js > format[typescript]
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6546929Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6547383Z     
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6548401Z     Received promise resolved instead of rejected
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6553024Z     Resolved to value: {"changed": true, "eolVisualizedOutput": "import.source(\"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\");<LF>
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6566228Z       // Comment
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6568360Z       \"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\"
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6568867Z     )
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6590931Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6591900Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6592843Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6593594Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6594064Z 
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6594594Z FAIL tests/format/js/import-expression/format.test.js
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6595542Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6595959Z     
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6596296Z     Received promise resolved instead of rejected
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6610887Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6611563Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6612201Z         at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6612947Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6613407Z 
+[Full Test]  Node.js 26 on Linux	UNKNOWN STEP	2026-12-28T18:45:28.6613542Z 
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:08.0998962Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:08.0999847Z     
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:08.1000461Z     Received promise resolved instead of rejected
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:08.1030421Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:08.1032093Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:08.1033745Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:08.1035321Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:08.1036293Z 
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:08.1051820Z PASS tests/format/markdown/broken-plugins/format.test.js
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:09.7951938Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:09.7952841Z     
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:09.7953507Z     Received promise resolved instead of rejected
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:09.8027380Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:09.8028639Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:09.8029823Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:09.8031385Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:09.8032603Z 
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:09.8882728Z PASS tests/format/css/attribute/format.test.js
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5053632Z Summary of all failing tests
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5059546Z FAIL tests/format/js/import-statement/long-module-name/format.test.js
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5061067Z import-source.js > format[typescript]
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5064926Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5065672Z     
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5067509Z     Received promise resolved instead of rejected
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5076394Z     Resolved to value: {"changed": true, "eolVisualizedOutput": "import.source(\"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\");<LF>
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5107580Z       // Comment
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5112918Z       \"./a/long/long/long/long/long/long/long/long/long/long/long/long/path/to/module\"
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5220019Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5221439Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5222686Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5224007Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5224862Z 
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5225248Z FAIL tests/format/js/import-expression/format.test.js
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5226697Z     Error: expect(received).rejects.toThrowErrorMatchingSnapshot()
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5227325Z     
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5227774Z     Received promise resolved instead of rejected
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5249904Z         at expect (/home/runner/work/prettier/prettier/node_modules/expect/build/index.js:2116:15)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5251379Z         at file:///home/runner/work/prettier/prettier/tests/config/format-test/test-format.js:17:13
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5252574Z         at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5253896Z         at async onMessage (file:///home/runner/work/prettier/prettier/node_modules/tinypool/dist/entry/process.js:39:18)
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5254689Z 
+Node.js 22 on Linux	UNKNOWN STEP	2026-12-28T18:45:35.5254699Z 

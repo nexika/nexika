@@ -1,0 +1,71 @@
+tests:integration	test	2026-12-24T02:44:05.787351Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+tests:integration	test	2026-12-24T02:44:05.787367Z 00O [0K  on k8s.saas-linux-medium-amd64.runners-manager.gitlab.com/default j8vTLRhES, system ID: r_AciPGw90H0kF[0;m
+tests:integration	test	2026-12-24T02:44:05.787370Z 00O [0K  UUID: 01a01aa6-2f91-7d2c-b24d-7e2d2752ac58[0;m
+tests:integration	test	2026-12-24T02:44:05.787376Z 00O [0K  feature flags: FF_USE_GIT_PROACTIVE_AUTH:true, FF_USE_JOB_ROUTER:true, FF_MACHINE_OPTIONS_EXPAND_ENV:true, FF_DOCKER_MACHINE_JSON_OUTPUT:true[0;m
+tests:integration	test	2026-12-24T02:44:05.787421Z 00O [0K[36;1mResolving secrets[0;m[0;m
+tests:integration	test	2026-12-24T02:44:05.787583Z 00O section_start:1798080245:prepare_executor
+tests:integration	test	[0K
+tests:integration	test	2026-12-24T02:44:05.787586Z 00O+[0K[36;1mPreparing the "docker+machine" executor[0;m[0;m
+tests:integration	test	2026-12-24T02:44:05.867168Z 00O [0KUsing Docker executor with image gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 ...[0;m
+tests:integration	test	2026-12-24T02:44:05.867209Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+tests:integration	test	2026-12-24T02:44:05.867217Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+tests:integration	test	2026-12-24T02:44:05.867904Z 00O [0KPulling docker image us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 ...[0;m
+tests:integration	test	2026-12-24T02:44:06.931892Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+tests:integration	test	2026-12-24T02:44:08.321858Z 00O [0KUsing helper image:  us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6  (overridden, default would be  registry.gitlab.com/gitlab-org/gitlab-runner/gitlab-runner-helper:x86_64-v19.8.0 )[0;m
+tests:integration	test	2026-12-24T02:44:08.321872Z 00O [0KUsing effective pull policy of [always] for container us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6[0;m
+tests:integration	test	2026-12-24T02:44:08.322774Z 00O [0KUsing docker image sha256:c0a0b81d30e1485ad812c2b0b74e47b33e6f47193ce2cb32ee47dd57108a1d63 for us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper:50d9c9e6 with digest us-east1-docker.pkg.dev/gitlab-com-artifact-registry/containers-public/gitlab-runner-helper@sha256:b3ab6109ceea09d4bcba33b61c8aabe632a1d9387e7d5967dc4230b3c5588787 ...[0;m
+tests:integration	test	2026-12-24T02:44:08.322784Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5[0;m
+tests:integration	test	2026-12-24T02:44:08.323398Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+tests:integration	test	2026-12-24T02:44:08.323405Z 00O [0KPulling docker image gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 ...[0;m
+tests:integration	test	2026-12-24T02:44:19.689453Z 00O [0KUsing docker image sha256:78748f114251b305afbb014c6977d5b411f88cdc53431f43f2aca29c6aaa093a for gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golang@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a ...[0;m
+tests:integration	test	2026-12-24T02:44:19.689538Z 00O section_end:1798080259:prepare_executor
+tests:integration	test	[0K
+tests:integration	test	2026-12-24T02:44:19.689637Z 00O+section_start:1798080259:prepare_script
+tests:integration	test	2026-12-24T02:45:05.228254Z 00O+section_start:1798080305:step_script
+tests:integration	test	[0K
+tests:integration	test	2026-12-24T02:45:05.228264Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+tests:integration	test	2026-12-24T02:45:05.228275Z 00O [0KUsing effective pull policy of [always] for container gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5[0;m
+tests:integration	test	2026-12-24T02:45:05.230769Z 00O [0KUsing docker image sha256:78748f114251b305afbb014c6977d5b411f88cdc53431f43f2aca29c6aaa093a for gitlab.com:443/gitlab-org/dependency_proxy/containers/golang:1.27.5 with digest gitlab.com:443/gitlab-org/dependency_proxy/containers/golang@sha256:3e9fdd830830e9c6005d172aefd8a14aa1fd193c9975c6cb244b7810173f6d1a ...[0;m
+tests:integration	test	2026-12-24T02:45:05.448715Z 01O [32;1m$ GITLAB_TOKEN_TEST=$GITLAB_TOKEN_TEST GITLAB_TEST_HOST=$GITLAB_TEST_HOST make integration-test-race[0;m
+tests:integration	test	2026-12-24T02:45:05.473374Z 01O curl -L https://github.com/gotestyourself/gotestsum/releases/download/v1.13.0/gotestsum_1.13.0_linux_amd64.tar.gz | tar -zOxf - gotestsum > ./bin/gotestsum-1.13.0 && chmod +x ./bin/gotestsum-1.13.0
+tests:integration	test	2026-12-24T02:45:05.480828Z 01E   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+tests:integration	test	2026-12-24T02:45:05.810663Z 01O bin/gotestsum --no-summary=skipped --format-hide-empty-pkg --junitfile ./coverage-integration.xml --format short -- -coverprofile=./coverage-integration.txt -covermode=atomic -race -tags=integration  ./internal/binarymgr ./internal/commands/ci/lint ./internal/commands/duo/ask ./internal/commands/issue/create ./internal/commands/issue/update ./internal/commands/mr/checkout ./internal/commands/mr/note/draft/publish ./internal/commands/project/archive ./internal/commands/project/clone -count=1
+tests:integration	test	2026-12-24T02:45:08.570287Z 01O [32m✓[0m  internal/binarymgr (1.355s) (coverage: 1.1% of statements)
+tests:integration	test	2026-12-24T02:45:10.032448Z 01O [32m✓[0m  internal/commands/issue/create (2.557s) (coverage: 38.2% of statements)
+tests:integration	test	2026-12-24T02:45:11.644674Z 01O [32m✓[0m  internal/commands/duo/ask (4.188s) (coverage: 56.1% of statements)
+tests:integration	test	2026-12-24T02:45:13.121031Z 01O [32m✓[0m  internal/commands/issue/update (2.534s) (coverage: 50.0% of statements)
+tests:integration	test	2026-12-24T02:45:14.017128Z 01O [31m✖[0m  internal/commands/mr/note/draft/publish (892ms) (coverage: 0.0% of statements)
+tests:integration	test	2026-12-24T02:45:14.816383Z 01O [32m✓[0m  internal/commands/mr/checkout (2.262s) (coverage: 53.0% of statements)
+tests:integration	test	2026-12-24T02:45:15.773649Z 01O [32m✓[0m  internal/commands/project/archive (1.497s) (coverage: 80.0% of statements)
+tests:integration	test	2026-12-24T02:45:16.948527Z 01O [32m✓[0m  internal/commands/ci/lint (9.645s) (coverage: 0.0% of statements)
+tests:integration	test	2026-12-24T02:45:20.487490Z 01O [32m✓[0m  internal/commands/project/clone (5.358s) (coverage: 55.1% of statements)
+tests:integration	test	2026-12-24T02:45:20.502890Z 01O 
+tests:integration	test	2026-12-24T02:45:20.502893Z 01O === [31mFailed[0m
+tests:integration	test	2026-12-24T02:45:20.502894Z 01O === [31mFAIL[0m: internal/commands/mr/note/draft/publish TestDraftPublish_Integration (0.62s)
+tests:integration	test	2026-12-24T02:45:20.502895Z 01O     publish_integration_test.go:45: 
+tests:integration	test	2026-12-24T02:45:20.502895Z 01O         	Error Trace:	/builds/gitlab-org/cli/internal/commands/mr/note/draft/publish/publish_integration_test.go:45
+tests:integration	test	2026-12-24T02:45:20.502896Z 01O         	Error:      	Received unexpected error:
+tests:integration	test	2026-12-24T02:45:20.502897Z 01O         	            	POST https://gitlab.com/api/v4/projects/cli-automated-testing%2Ftest/repository/branches: 400 {message: Branch already exists}
+tests:integration	test	2026-12-24T02:45:20.502898Z 01O         	Test:       	TestDraftPublish_Integration
+tests:integration	test	2026-12-24T02:45:20.502898Z 01O 
+tests:integration	test	2026-12-24T02:45:20.502899Z 01O DONE 33 tests, 1 failure in 13.279s
+tests:integration	test	2026-12-24T02:45:20.507684Z 01E make: *** [Makefile:192: integration-test-race] Error 1
+tests:integration	test	2026-12-24T02:45:21.273191Z 00O section_end:1798080321:step_script
+tests:integration	test	[0K
+tests:integration	test	2026-12-24T02:45:21.274058Z 00O+section_start:1798080321:upload_artifacts_on_failure
+tests:integration	test	[0K
+tests:integration	test	2026-12-24T02:45:21.274066Z 00O+[0K[36;1mUploading artifacts for failed job[0;m[0;m
+tests:integration	test	2026-12-24T02:45:21.527160Z 01O [32;1mUploading artifacts...[0;m
+tests:integration	test	2026-12-24T02:45:21.577374Z 01E coverage-integration.txt: found 1 matching artifact files and directories[0;m 
+tests:integration	test	2026-12-24T02:45:22.236927Z 01E Uploading artifacts as "archive" to coordinator... 201 Created[0;m  correlation_id[0;m=e80242c9e0f040a08adf7b402c910ff4 id[0;m=19279313285 status[0;m=201 token[0;m=76_m6yH8R
+tests:integration	test	2026-12-24T02:45:22.290500Z 01O [32;1mUploading artifacts...[0;m
+tests:integration	test	2026-12-24T02:45:22.340790Z 01E coverage-integration.xml: found 1 matching artifact files and directories[0;m 
+tests:integration	test	2026-12-24T02:45:22.676310Z 01E Uploading artifacts as "junit" to coordinator... 201 Created[0;m  correlation_id[0;m=87a92074e7414ab287aefb7c180bd1d7 id[0;m=19279313285 status[0;m=201 token[0;m=76_m6yH8R
+tests:integration	test	2026-12-24T02:45:22.791988Z 00O section_end:1798080322:upload_artifacts_on_failure
+tests:integration	test	[0K
+tests:integration	test	2026-12-24T02:45:22.792346Z 00O+section_start:1798080322:cleanup_file_variables
+tests:integration	test	[0K
+tests:integration	test	2026-12-24T02:45:22.792352Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+tests:integration	test	2026-12-24T02:45:23.113046Z 00O section_end:1798080323:cleanup_file_variables
+tests:integration	test	[0K
+tests:integration	test	2026-12-24T02:45:23.204743Z 00O [31;1mERROR: Job failed: exit code 2[0;m
