@@ -269,7 +269,7 @@ Relaxed stops fewer harmful commands by design: 742 of 799 (92.9%) on 28 Oct. A 
 a code bug, a flaky test, the infrastructure and a dependency. It also checks that tabib names the
 right failing test, file and line.
 
-**How.** 220 real failed CI runs from twelve public projects on GitHub and GitLab, each labelled by hand. tabib's own triage
+**How.** 269 real failed CI runs from nineteen public projects on GitHub and GitLab, each labelled by hand. tabib's own triage
 runs on a stored, redacted copy of each log. No model is called, and it runs offline in seconds. CI
 fails if a run tabib got right before is now wrong.
 
@@ -437,7 +437,8 @@ need a note. It runs offline in under a second. CI fails if a release or PR judg
 | ≥ 80% of triage labels accepted unchanged | no record of triage proposals exists | not measured |
 
 The 12 pairs labelled `no-changelog` changed only docs. amin keeps no record of what triage proposed, and no
-triage run was found in 157 session transcripts, so the triage half cannot be measured yet.
+triage run was found in 157 session transcripts, so the triage half cannot be measured. On 29 Dec 2026 the
+maintainer chose not to add such a record, so it stays unmeasured.
 
 **Limits.**
 - amin judged its own work: `amin prepare` chose these versions and CI checked every PR's note, so the result
@@ -447,8 +448,10 @@ triage run was found in 157 session transcripts, so the triage half cannot be me
 
 ## Not measured yet
 
-- **prof, bayan, mizan and amin** have no benchmark. Their criteria are drafted in #391; prof's test
-  with real learners is #398.
+- **prof and bayan** have no benchmark yet. Their criteria are drafted in #391; prof's test with real
+  learners is #398, and bayan's blind reader test is #461.
+- **amin's triage** is not measured: amin keeps no record of what triage proposes, and on 29 Dec 2026 the
+  maintainer chose not to add one.
 - **barq** was measured only as part of an arm of the agent benchmark (pilot 2), where it did not move
   the solve rate beyond noise. Whether its savings keep the outcome is not measured (#452).
 - **manar** measures sites with `/manar:visibility`, but there are no results on real sites over time
