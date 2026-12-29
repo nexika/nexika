@@ -1,15 +1,17 @@
 """Reading a failed CI log: which tests or checks failed, where, and signs of trouble outside the code.
 
 The log is untrusted text (anyone can open a pull request): it is only matched against fixed
-patterns here, never run or followed. Parsers cover tests (pytest, jest and vitest, Node's test runner
-and borp, Playwright, go test, dotnet test, cargo test, JUnit XML printed in the log), types (tsc, mypy,
-tstyche and tsd), lint (ruff, eslint, also behind GitHub's problem matcher, pre-commit hooks, formatter
-checks), documentation checks (markdownlint, lychee, linkinator), coverage thresholds, a conftest pytest
-could not import, merge conflicts, out-of-date generated files, a step's or an action's own message, and
-crashes (a segmentation fault). Signals cover time limits (not a test's own timeout), running out of memory,
-crashes, the network and GitHub's own service errors, package mirrors and download sites, rate limits, the
-runner, credentials, a CI setup that cannot work (including a link checker refused by a site) and dependency
-resolution.
+patterns here, never run or followed. GitHub's logs and GitLab's job traces are read alike. Parsers cover
+tests (pytest, unittest, jest and vitest, Node's test runner and borp, Playwright, go test and gotestsum,
+dotnet test, cargo test, JUnit XML printed in the log), builds and types (tsc, mypy, rustc and rustdoc,
+cargo, esbuild, the Go compiler, tstyche and tsd), lint (ruff, pylint, pyflakes, eslint, also behind
+GitHub's problem matcher, clippy, golangci-lint, cargo-sort, cargo-deny, commitlint, pre-commit hooks,
+formatter checks), documentation checks (markdownlint and rumdl, lychee, linkinator), coverage thresholds, a
+conftest pytest could not import, merge conflicts, out-of-date generated files, a step's or an action's own
+message, and crashes (a segmentation fault, a Go panic). Signals cover time limits (not a test's own
+timeout), running out of memory, crashes, the network and GitHub's own service errors, package mirrors and
+download sites, rate limits, the runner, credentials, a CI setup that cannot work (including a link checker
+refused by a site) and dependency resolution.
 """
 from __future__ import annotations
 
@@ -20,7 +22,8 @@ import xml.etree.ElementTree as ET
 ANSI = re.compile(r"\x1b(?:\[[0-9;?]*[ -/]*[@-~]|\][^\x07\x1b]*(?:\x07|\x1b\\)|[@-Z\\-_])"
                   r"|\^\[\[[0-9;]*m")
 CONTROL = re.compile(r"[\x00-\x08\x0b-\x1f\x7f-\x9f\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069]")
-STAMP = re.compile(r"^﻿?\d{4}-\d\d-\d\dT[\d:.]+Z ?")
+# A GitLab job trace puts the line's stream after the time: "01O " (stdout), "01E " (stderr), "00O+" (#463).
+STAMP = re.compile(r"^﻿?\d{4}-\d\d-\d\dT[\d:.]+Z ?(?:[0-9a-f]{2}[OE][ +])?")
 MAX_LINES = 200_000
 
 # ------------------------------------------------------------------ signals (outside the code)
@@ -93,11 +96,13 @@ GO_LOC = re.compile(r"^\s+(\S+_test\.go):(\d+): (.*)$")
 GO_PKG = re.compile(r"^FAIL\s+(\S+)\s+[\d.]+s$")
 DOTNET = re.compile(r"^\s*Failed (\S+) \[")
 CARGO = re.compile(r"^test (\S+) \.\.\. FAILED$")
-CARGO_PANIC = re.compile(r"(?:thread '([^']+)' )?panicked at (\S+?\.rs):(\d+):\d+:?\s*(.*)$")
+CARGO_PANIC = re.compile(r"(?:thread '([^']+)'(?: \(\d+\))? )?panicked at (\S+?\.rs):(\d+):\d+:?\s*(.*)$")
 CARGO_SECTION = re.compile(r"^---- (\S+) stdout ----$")
 TSC = re.compile(r"^(\S+\.tsx?)(?:\((\d+),\d+\):|:(\d+):\d+ -) error (TS\d+): (.*)$")
 RUFF = re.compile(r"^(\S+\.py):(\d+):\d+: ([A-Z]+\d+)\b:? ?(.*)$")
 RUFF_CODE = re.compile(r"^([A-Z]+\d+) (.+)$")
+# pyflakes (and flake8 without codes): "file.py:L:C: undefined name 'x'", a relative path (#463).
+PYFLAKES = re.compile(r"^(?!/)(\S+\.py):(\d+):\d+:? (?=[a-z'\"])(.+)$")
 RUFF_ARROW = re.compile(r"^\s*--> (\S+\.py):(\d+):\d+")
 ESLINT_FILE = re.compile(r"^(/\S+\.[cm]?[jt]sx?|\S+/\S+\.[cm]?[jt]sx?)$")
 ESLINT = re.compile(r"^\s+(\d+):\d+\s+error\s+(.+?)\s{2,}(\S+)$")
@@ -204,22 +209,39 @@ def conftest(lines: list[str]) -> list[dict]:
 REFORMAT = re.compile(r"^(would reformat|Would reformat:) (\S+)$")
 PRETTIER_FILE = re.compile(r"^\[warn\] (\S+)$")
 PRETTIER_END = re.compile(r"^\[warn\] Code style issues found")
-CHECKOUT = re.compile(r"^(?:.*?/work/[^/]+/[^/]+/|[A-Za-z]:/a/[^/]+/[^/]+/)")
+# The checkout on GitHub's runners (Linux, Windows), in a Docker action, and on GitLab's
+# (/builds/group/project).
+CHECKOUT = re.compile(r"^(?:.*?/work/[^/]+/[^/]+/|[A-Za-z]:/a/[^/]+/[^/]+/|/github/workspace/|"
+                      r"/builds/[^/]+/[^/]+/)")
 SAFE_PATH = re.compile(r"^[\w.@+-][\w./@+-]*$")   # it ends up in a command: nothing else gets through
 FORMAT_COMMANDS = {"black": "black", "ruff-format": "ruff format", "prettier": "prettier --write"}
 
 
+# A formatter asked for its diff ("ruff format --diff", "black --check --diff") or its summary: from there,
+# each "--- <path>" header followed by "+++ <path>" is a file it would change (#463).
+FORMAT_DIFF = re.compile(r"(?:^|[\s+$])(ruff format|black)\b.*\s--(?:diff|check)\b|"
+                         r"^\d+ files? would be reformatted\b")
+DIFF_OLD = re.compile(r"^--- (\S+)(?:\t.*)?$")
+DIFF_NEW = re.compile(r"^\+\+\+ (\S+)(?:\t.*)?$")
+
+
 def formatter(lines: list[str]) -> list[dict]:
     """Files a formatter's check would change: black ('would reformat <path>'), ruff format ('Would
-    reformat: <path>'), prettier ('[warn] <path>' before 'Code style issues found'); paths made relative
-    to the checkout."""
+    reformat: <path>', or its --diff's headers), prettier ('[warn] <path>' before 'Code style issues found');
+    paths made relative to the checkout."""
     found = []
     warned: list[str] = []
-    for line in lines:
+    differ = ""
+    for i, line in enumerate(lines):
         line = line.strip()
         tool, path = "", ""
+        if m := FORMAT_DIFF.search(line):
+            differ = differ or ("black" if m.group(1) == "black" else "ruff-format")
         if m := REFORMAT.match(line):
             tool, path = ("black" if m.group(1) == "would reformat" else "ruff-format"), m.group(2)
+        elif differ and (m := DIFF_OLD.match(line)) and i + 1 < len(lines) \
+                and (new := DIFF_NEW.match(lines[i + 1].strip())) and new.group(1) == m.group(1):
+            tool, path = differ, m.group(1)
         elif PRETTIER_END.match(line):
             found += [_failure("prettier", "lint", file=p, message="prettier --check") for p in warned]
             warned = []
@@ -365,8 +387,11 @@ COVERAGE_UNMET = re.compile(
     r"(Coverage for (?:lines|branches|functions|statements) \([\d.]+%\) does not meet (?:global )?threshold"
     r" \([\d.]+%\)"                                                       # c8, nyc
     r"|coverage threshold for (?:lines|branches|functions|statements) \([\d.]+%\) not met: [\d.]+%"   # jest
-    r"|Required test coverage of [\d.]+% not reached\. Total coverage: [\d.]+%)")              # pytest-cov
+    r"|Required test coverage of [\d.]+% not reached\. Total coverage: [\d.]+%"              # pytest-cov
+    r"|Coverage failure: total of [\d.]+ is less than fail-under=[\d.]+)")                     # coverage.py
 COVERAGE_ROW = re.compile(r"^( *)([^|]*?\S)\s*\|((?:\s*[\d.]+\s*\|){4})\s*(\S*)\s*$")
+# coverage.py's report: "name  stmts  miss  [branch  brpart]  cover%  missing" (#463).
+COVERAGE_PY_ROW = re.compile(r"^(\S+\.py)\s+\d+\s+\d+(?:\s+\d+\s+\d+)?\s+(\d+(?:\.\d+)?)%(?:\s+(\d+)\S*.*)?$")
 # c8 cuts a long list from the left: "...22-132,134-144". The cut range's numbers are not its own, so the
 # first full range gives the line; with nothing else there is no line (#362).
 COVERAGE_LINE = re.compile(r"^(?:\.\.\.[^,]*,)?(\d+)")
@@ -385,6 +410,11 @@ def coverage(lines: list[str]) -> list[dict]:
     checkout = next((m.group(1) for line in lines
                      if (m := CHECKOUT_NAME.search(line.replace("\\", "/")))), "")
     for line in lines:
+        if (m := COVERAGE_PY_ROW.match(line.strip())) and float(m.group(2)) < 100:
+            file = CHECKOUT.sub("", m.group(1))
+            if SAFE_PATH.match(file):
+                found.append(_failure("coverage", "coverage", file, file, int(m.group(3) or 0), unmet))
+            continue
         if not (m := COVERAGE_ROW.match(line)) or m.group(2) in ("All files", "File"):
             continue
         depth, name = len(m.group(1)), m.group(2).strip()
@@ -473,8 +503,9 @@ def node_test(lines: list[str]) -> list[dict]:
     return found
 
 
-MARKDOWNLINT = re.compile(r"^(?:##\[(?:error|warning)\])?(\S+\.(?:md|markdown)):(\d+)(?::\d+)?\s+"
-                          r"(?:error\s+)?(MD\d{3}(?:/[\w/-]+)?)\s+(.+)$")
+# markdownlint's "file.md:L:C error MD001/rule message", rumdl's "file.md:L:C: [MD057] message" (#463).
+MARKDOWNLINT = re.compile(r"^(?:##\[(?:error|warning)\])?(\S+\.(?:md|markdown)):(\d+)(?::\d+)?:?\s+"
+                          r"(?:error\s+)?\[?(MD\d{3}(?:/[\w/-]+)?)\]?\s+(.+)$")
 LYCHEE_PAGE = re.compile(r"^#{2,4} Errors in (\S+)\s*$")
 LYCHEE_LINK = re.compile(r"^\* \[(ERROR|\d{3})\] <(\S+)> \| (.+)$")
 LINKINATOR = re.compile(r"^(?:##\[error\])?\s*\[(\d{3})\] (\S+) - HTTP \d{3}\s*$")
@@ -709,6 +740,223 @@ def mocha(lines: list[str]) -> list[dict]:
     return found
 
 
+# ------------------------------------------------------------------ Python's unittest (#463)
+# "FAIL: test_x (pkg.module.Class.test_x)" (Python 3.11 and later) or "(pkg.module.Class)" (before), then its
+# traceback up to the next "=====" separator or the run's summary.
+UNITTEST = re.compile(r"^(FAIL|ERROR): (test\w*) \(([\w.]+)\)\s*$")
+UNITTEST_END = re.compile(r"^(?:={20,}$|Ran \d+ tests? in |FAILED \(|OK\b)")
+UNITTEST_RAISED = re.compile(r"^[A-Za-z_][\w.]*(?:Error|Exception|Exit|Interrupt)\b")
+
+
+def unittest(lines: list[str]) -> list[dict]:
+    """Each test unittest reports as FAIL or ERROR: its file from its module, its line from the traceback's
+    frame in that file (none when the traceback never reaches it), its message the exception raised."""
+    found = []
+    for i, line in enumerate(lines):
+        if not (m := UNITTEST.match(line.strip())):
+            continue
+        method, owner = m.group(2), m.group(3)
+        test = owner if owner.endswith("." + method) else f"{owner}.{method}"
+        file = test.rsplit(".", 2)[0].replace(".", "/") + ".py"
+        body = []
+        for x in lines[i + 1:i + 300]:
+            if UNITTEST_END.match(x.strip()) or UNITTEST.match(x.strip()):
+                break
+            body.append(x)
+        number = next((int(f.group(2)) for x in body
+                       if (f := PY_FRAME.match(x)) and same_file(f.group(1), file)), 0)
+        message = next((x.strip() for x in body if UNITTEST_RAISED.match(x.strip())), m.group(1).lower())
+        found.append(_failure("unittest", "tests", test, file, number, message))
+    return found
+
+
+# ------------------------------------------------------------------ Go (#463)
+# gotestsum: "=== FAIL: <package> <Test>[/<subtest>] (0.00s)", then the test's output.
+GOTESTSUM_FAIL = re.compile(r"^=== FAIL: (\S+) (\S+) \([\d.]+s\)\s*$")
+GOTESTSUM_END = re.compile(r"^(?:=== |--- (?:PASS|SKIP|FAIL)\b|DONE \d+ tests)")
+GO_OUTPUT = re.compile(r"^\s+(\S+\.go):(\d+):\s*(.*?)\s*$")     # "    x_test.go:12: message" (t.Error)
+TESTIFY_ERROR = re.compile(r"^\s*Error:\s+(.*?)\s*$")
+TESTIFY_KEY = re.compile(r"^(?:Error Trace|Error|Test|Messages):")
+# A stack frame: the function, then its file on the next line ("\t/builds/g/p/x.go:32 +0x64").
+GO_FRAME_FILE = re.compile(r"^\s+(\S+\.go):(\d+)(?: \+0x[0-9a-f]+)?\s*$")
+GO_TEST_FRAME = re.compile(r"[./](Test\w*)\(")
+GO_PANIC = re.compile(r"^panic: (.+?)(?: \[recovered\])?\s*$")
+# golangci-lint's "file.go:L:C: message (linter)", and the compiler's "./file.go:L:C: message".
+# Go's own code and the module cache; not FOREIGN, whose "internal" is Node's and a common Go folder.
+GO_FOREIGN = re.compile(r"(?:^|/)(?:pkg/mod|hostedtoolcache)/|^/usr/")
+GO_PROBLEM = re.compile(r"^(?:\./)?(\S+\.go):(\d+):\d+: (.+?)(?: \(([\w-]+)\))?\s*$")
+
+
+def _go_file(path: str, package: str) -> str:
+    """A Go file as the checkout has it: gotestsum names the package relative to the module ('cmd/glab'),
+    and t.Error only the file's name."""
+    path = CHECKOUT.sub("", path.replace("\\", "/"))
+    if "/" not in path and package and "." not in package.split("/")[0]:
+        path = f"{package}/{path}"
+    return path if SAFE_PATH.match(path) else ""
+
+
+def _go_output(body: list[str], package: str) -> tuple[str, int, str]:
+    """The place and message of one test's output: its first 'x_test.go:N:' line, and testify's 'Error:'
+    (with its next line when it ends with ':', as 'Received unexpected error:' does)."""
+    file, number, message = "", 0, ""
+    for j, line in enumerate(body):
+        if (m := TESTIFY_ERROR.match(line)) and not message:
+            message = m.group(1)
+            after = body[j + 1].strip() if j + 1 < len(body) else ""
+            if message.endswith(":") and after and not TESTIFY_KEY.match(after):
+                message = f"{message} {after}"
+        elif m := GO_OUTPUT.match(line):
+            if not file and m.group(1).endswith("_test.go"):
+                file, number = _go_file(m.group(1), package), int(m.group(2))
+            if not message and m.group(3):
+                message = m.group(3)
+    return file, number if file else 0, message
+
+
+def gotestsum(lines: list[str]) -> list[dict]:
+    """gotestsum's failed tests, one per top-level test (a subtest's failure fails its parent): placed by
+    its first subtest's output, else by the test's frame in a stack (the race detector, a panic)."""
+    tests: dict[tuple[str, str], dict] = {}
+    for i, line in enumerate(lines):
+        if not (m := GOTESTSUM_FAIL.match(line.strip())):
+            continue
+        package, top = m.group(1), m.group(2).split("/")[0]
+        failure = tests.setdefault((package, top), {**_failure("go", "tests", top), "package": package})
+        body = []
+        for x in lines[i + 1:i + 200]:
+            if GOTESTSUM_END.match(x.strip()):
+                break
+            body.append(x)
+        file, number, message = _go_output(body, package)
+        if file and not failure["file"]:
+            failure.update(file=file, line=number)
+        if message and not failure["message"]:
+            failure["message"] = _short(message)
+    frames: dict[str, tuple[str, int]] = {}
+    for i, line in enumerate(lines[:-1]):
+        if (m := GO_TEST_FRAME.search(line)) and (f := GO_FRAME_FILE.match(lines[i + 1])):
+            frames.setdefault(m.group(1), (f.group(1), int(f.group(2))))
+    for (package, top), failure in tests.items():
+        if not failure["file"] and top in frames and (file := _go_file(frames[top][0], package)):
+            failure.update(file=file, line=frames[top][1])
+    return list(tests.values())
+
+
+def go_panic(lines: list[str]) -> list[dict]:
+    """A Go program that panicked: placed at the stack's first frame in the checkout, not Go's own."""
+    for i, line in enumerate(lines):
+        if not (m := GO_PANIC.match(line.strip())):
+            continue
+        failure = _failure("go", "tests", "panic", message=f"panic: {m.group(1)}")
+        for x in lines[i + 1:i + 80]:
+            if (f := GO_FRAME_FILE.match(x)) and not GO_FOREIGN.search(f.group(1)):
+                failure.update(file=_go_file(f.group(1), ""))
+                failure["line"] = int(f.group(2)) if failure["file"] else 0
+                break
+        return [failure]
+    return []
+
+
+def go_problems(lines: list[str]) -> list[dict]:
+    """golangci-lint's findings (the linter in brackets) and the Go compiler's errors."""
+    found = []
+    for line in lines:
+        if (m := GO_PROBLEM.match(line)) and not GO_FOREIGN.search(m.group(1)) \
+                and (file := _go_file(m.group(1), "")):
+            linter = m.group(4)
+            found.append(_failure("golangci-lint" if linter else "go", "lint" if linter else "build",
+                                  linter or "build", file, int(m.group(2)), m.group(3)))
+    return found
+
+
+# ------------------------------------------------------------------ Rust (#463)
+# rustc, clippy and rustdoc: "error[E0599]: message" or "error: message", then "  --> file.rs:L:C".
+RUST_ERROR = re.compile(r"^error(?:\[(E\d{4})\])?: (.+?)\s*$")
+RUST_PLACE = re.compile(r"^\s*--> (\S+?\.rs):(\d+):\d+\s*$")
+RUST_FOREIGN = re.compile(r"(?:^|/)(?:\.cargo/(?:registry|git)|rustlib)/|^/rustc/")
+# cargo-deny: "error[vulnerability]: message", then "  ┌─ Cargo.lock:L:C".
+CARGO_DENY = re.compile(r"^error\[([a-z][\w-]*)\]: (.+?)\s*$")
+CARGO_DENY_PLACE = re.compile(r"^\s*┌─ (\S+?):(\d+):\d+")
+# cargo's own errors that name no place in the code.
+CARGO_SORT = re.compile(r"^error: (Dependencies for (\S+) are not sorted)\s*$")
+CARGO_LOCKED = re.compile(r"^error: ((?:cannot update the lock file (\S+) because|the lock file (\S+) needs "
+                          r"to be updated but) --locked was passed to prevent this)\s*$")
+CARGO_BUILD_SCRIPT = re.compile(r"^error: (failed to run custom build command for `([^`]+)`)\s*$")
+
+
+def _rust_place(lines: list[str], i: int) -> tuple[str, int] | None:
+    """The '-->' place of the error at line i, in its next lines and before the next message."""
+    for x in lines[i + 1:i + 4]:
+        if m := RUST_PLACE.match(x):
+            path = CHECKOUT.sub("", m.group(1).replace("\\", "/"))
+            mine = SAFE_PATH.match(path) and not RUST_FOREIGN.search(path)
+            return (path, int(m.group(2))) if mine else None
+        if x.startswith(("error", "warning")):
+            return None
+    return None
+
+
+def rust(lines: list[str]) -> list[dict]:
+    """rustc's, clippy's and rustdoc's errors at their place, cargo-deny's findings, and cargo's own errors:
+    a lock file --locked may not update, unsorted dependencies, a build script that failed."""
+    found = []
+    for i, line in enumerate(lines):
+        if (m := CARGO_DENY.match(line)) and (place := next(
+                (p for x in lines[i + 1:i + 3] if (p := CARGO_DENY_PLACE.match(x))), None)):
+            file = CHECKOUT.sub("", place.group(1))
+            found.append(_failure("cargo-deny", "check", m.group(1), file if SAFE_PATH.match(file) else "",
+                                  int(place.group(2)) if SAFE_PATH.match(file) else 0, m.group(2)))
+        elif m := CARGO_SORT.match(line):
+            found.append(_failure("cargo-sort", "lint", m.group(2), message=m.group(1)))
+        elif m := CARGO_LOCKED.match(line):
+            file = CHECKOUT.sub("", m.group(2) or m.group(3))
+            found.append(_failure("cargo", "build", "--locked", file if SAFE_PATH.match(file) else "",
+                                  message=m.group(1)))
+        elif m := CARGO_BUILD_SCRIPT.match(line):
+            found.append(_failure("cargo", "build", m.group(2), message=m.group(1)))
+        elif (m := RUST_ERROR.match(line)) and (place := _rust_place(lines, i)):
+            found.append(_failure("rustc", "build", m.group(1) or "", place[0], place[1], m.group(2)))
+    return found
+
+
+# ------------------------------------------------------------------ esbuild, commitlint (#463)
+ESBUILD = re.compile(r"✘ \[ERROR\] (.+?)\s*$")
+ESBUILD_PLACE = re.compile(r"^\s+(\S+?):(\d+):\d+:\s*$")
+COMMITLINT_INPUT = re.compile(r"^\s*(?:⧗\s+)?input: \S")
+COMMITLINT_PROBLEM = re.compile(r"^\s*✖\s+(?!\s|found \d+ problems?\b)(.+?)(?:\s+\[([\w-]+)\])?\s*$")
+
+
+def esbuild(lines: list[str]) -> list[dict]:
+    """esbuild's '✘ [ERROR] message', placed by the 'file:L:C:' line under it (in node_modules too: a
+    dependency's file is where a bundle breaks after a bump)."""
+    found = []
+    for i, line in enumerate(lines):
+        if not (m := ESBUILD.search(line)):
+            continue
+        place = next((p for x in lines[i + 1:i + 4] if (p := ESBUILD_PLACE.match(x))), None)
+        file = CHECKOUT.sub("", place.group(1).replace("\\", "/")) if place else ""
+        file = file if SAFE_PATH.match(file) else ""
+        found.append(_failure("esbuild", "build", "", file, int(place.group(2)) if file else 0, m.group(1)))
+    return found
+
+
+def commitlint(lines: list[str]) -> list[dict]:
+    """A commit message's problems, as commitlint prints them under 'input: <message>': '✖ type may not be
+    empty [type-empty]', not the '✖ found 2 problems' summary."""
+    found = []
+    for i, line in enumerate(lines):
+        if not COMMITLINT_INPUT.match(line):
+            continue
+        for x in lines[i + 1:i + 20]:
+            if m := COMMITLINT_PROBLEM.match(x):
+                # the rule's name, else the problem itself: two problems are two failures
+                found.append(_failure("commitlint", "check", m.group(2) or m.group(1), message=m.group(1)))
+            elif x.strip() and not x.strip().startswith("⚠"):
+                break
+    return found
+
+
 # A test runner's own time limit for one test (#253): node:test, jest, pytest-timeout.
 TEST_TIMEOUT = re.compile(r"test timed out after \d|Exceeded timeout of \d|^(?:Failed: )?Timeout >\s?\d")
 
@@ -790,6 +1038,8 @@ def failures(lines: list[str]) -> list[dict]:
                                   m.group(5)))
         elif m := RUFF.match(bare):
             found.append(_failure("ruff", "lint", m.group(3), m.group(1), int(m.group(2)), m.group(4)))
+        elif (m := PYFLAKES.match(bare)) and not FOREIGN.search(m.group(1)):
+            found.append(_failure("pyflakes", "lint", "", m.group(1), int(m.group(2)), m.group(3)))
         elif m := RUFF_CODE.match(line):
             ruff_code = line
         elif (m := RUFF_ARROW.match(line)) and ruff_code:
@@ -833,6 +1083,14 @@ def failures(lines: list[str]) -> list[dict]:
     found += node_test(lines)
     found += mocha(lines)
     found += doc_checks(lines)
+    found += unittest(lines)
+    found += gotestsum(lines)
+    found += go_problems(lines)
+    found += rust(lines)
+    found += esbuild(lines)
+    found += commitlint(lines)
+    if not any(f["framework"] == "go" for f in found):   # a panic in a test is that test's failure
+        found += go_panic(lines)
     for block in junit_blocks(lines):
         found += junit_xml(block)
     if not found:   # nothing a tool reports: the step's own words, when its script printed them
@@ -995,10 +1253,18 @@ def raised(lines: list[str]) -> list[dict]:
 MISSING_MODULE = re.compile(r"No module named '?([\w.]+)'?|Cannot find module '([^'./][^']*)'")
 
 
+# A test skipped for a module it needs, by unittest ("... skipped 'No module named x'") or pytest's summary
+# ("SKIPPED [1] file:3: could not import"): the test did not run, nothing failed for it (#463).
+SKIPPED = re.compile(r"\.\.\. skipped\b|^SKIPPED\b")
+
+
 def missing_modules(lines: list[str]) -> list[str]:
-    """Modules an import could not find: 'jsonschema' (Python), 'left-pad' (Node); relative paths are not."""
+    """Modules an import could not find: 'jsonschema' (Python), 'left-pad' (Node); relative paths are not,
+    nor the reason a test was skipped."""
     found: list[str] = []
     for line in lines:
+        if SKIPPED.search(line):
+            continue
         for m in MISSING_MODULE.finditer(line):
             name = m.group(1) or m.group(2)
             if name not in found:

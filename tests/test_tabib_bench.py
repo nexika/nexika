@@ -249,3 +249,13 @@ def test_collect_shrinks_a_noisy_log_until_it_is_small_and_keeps_tabib_s_triage(
     assert len(text) <= collect.MAX_EXCERPT
     assert key in text
     assert collect.triage_of(FakeBench, {"id": 1}, text) == collect.triage_of(FakeBench, {"id": 1}, whole)
+
+
+def test_collect_never_drops_a_unittest_header_or_a_traceback_frame():
+    # A GitLab trace puts the time and the stream between the step and "ERROR: test_x" (#463), and a
+    # frame's line is what a label names: shrinking must keep both, whatever tabib reads today.
+    collect = _collect()
+    names = collect.NAMES_FAILURE
+    assert names.search("tests:unit\ttest\t2026-12-02T21:57:19.699Z 01E ERROR: test_empty (a.B)")
+    assert names.search('job\tstep\t  File "/builds/g/p/tests/test_a.py", line 38, in test_empty')
+    assert not collect.NAMES_FAILURE.search("a\tstep\tERROR: expected error number 3 from a negative test")
