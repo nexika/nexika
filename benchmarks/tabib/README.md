@@ -43,10 +43,10 @@ estimate again needs a fresh set of projects, collected with `collect.py`.
 
 | Unseen set, 50 runs | Before: tabib 0.5.0 | 95% interval | After #463 | Draft pass line |
 |---|---|---|---|---|
-| Right kind of failure | 12 = 24.0% | 14.3–37.4% | 49 = 98.0% | at least 90% |
+| Right kind of failure | 12 = 24.0% | 14.3–37.4% | 48 = 96.0% | at least 90% |
 | Right failing test, file and line | 5/47 = 10.6% | 4.6–22.6% | 36/47 = 76.6% | |
 | Cause named, runs with a known fix | 0/11 | | 6/11 | |
-| Costly mistakes | 1 | | 0 | 0 |
+| Costly mistakes | 1 | | 1 | 0 |
 
 | Project | Forge, language | Runs | Kind right, before → after | Failures right, before → after | What tabib reads since #463 |
 |---|---|---|---|---|---|
@@ -55,9 +55,12 @@ estimate again needs a fresh set of projects, collected with `collect.py`.
 | tokio-rs/axum | GitHub, Rust | 10 | 1 → 10 | 0/10 → 10/10 | rustc, clippy and rustdoc errors at their `-->` place, cargo-deny, `--locked`, cargo-sort, build scripts; a matrix value like `examples` is a part of the project, not a `matrix` failure |
 | cli/cli | GitHub, Go | 2 | 0 → 2 | | a Copilot job that fails with nothing else failing is `setup` |
 | fdroid/fdroidserver | GitLab, Python | 10 | 0 → 9 | 0/10 → 4/10 | GitLab's job traces, unittest's `FAIL:`/`ERROR:` blocks, pylint, pyflakes, black on GitLab's paths; a skipped test's `No module named` no longer counts |
-| gitlab-org/cli | GitLab, Go | 10 | 2 → 10 | 0/9 → 9/9 | gotestsum with the race detector's stack, Go panics, golangci-lint, rumdl, commitlint; a test that got an error from a live service is `flaky` (low confidence) |
+| gitlab-org/cli | GitLab, Go | 10 | 2 → 9 | 0/9 → 9/9 | gotestsum with the race detector's stack, Go panics, golangci-lint, rumdl, commitlint; a test that got a 5xx, 408, 409 or 429 from a live service is `flaky` (low confidence) |
 
 What is still missed, and why:
+- **gitlab-org/cli 3241985982, kind `code`, labelled `flaky`: the one costly mistake.** Its test got
+  `400 {message: Branch already exists}` from gitlab.com, and the same commit passed later. tabib counts only a
+  5xx, 408, 409 or 429 from a live service as flaky (see the judgement calls below), so it calls this a bug.
 - **fdroidserver 3145436503, kind `unknown`, failures missed.** The stored excerpt has the three tracebacks but
   not their `ERROR: test_...` headers, so tabib finds no test. The whole log has them. `collect.py` dropped them
   while shrinking: its "never drop" pattern expected `<TAB>ERROR: test_` and a GitLab trace has the time and the
@@ -75,10 +78,12 @@ None of these labels looks wrong: each matches the run as its label describes it
 missing the lines, so these cases cannot be passed without changing the logs, which a fix must not do.
 
 The judgement calls in #463, for the maintainer to confirm:
-- **A test that got an error from a live service is `flaky`** (low confidence). gitlab-org/cli 3241985982's
-  integration test got `400 {message: Branch already exists}` from gitlab.com, and the same commit passed later.
-  A request to `localhost` or an IP address is not counted. A real bug in a request also gets an error, so the
-  evidence says a re-run tells.
+- **A test that got a transient error from a live service is `flaky`** (low confidence): only 5xx, 408, 409
+  and 429. A request to `localhost` or an IP address is not counted. The first version counted every 4xx, to
+  win gitlab-org/cli 3241985982, whose integration test got `400 {message: Branch already exists}` from
+  gitlab.com and whose commit passed later. The maintainer chose to narrow it: a 400, 401, 404 or 422 is usually
+  the project's own bug, and calling that flaky is a costly mistake. So that run is now a costly miss (`code`,
+  labelled `flaky`), the one costly mistake in the "after" column.
 - **A Copilot job that fails with no test or check failing is `setup`** (low confidence), for cli/cli's 2 runs,
   whose 4-line logs say nothing more. CodeQL's default setup also runs as a `dynamic` event, so the rule needs a
   job named `copilot...`, and fastify's CodeQL run stays `unknown`.

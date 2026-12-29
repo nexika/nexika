@@ -132,10 +132,11 @@ def placed_in_dependency(failures: list[dict]) -> str:
     return found[0].group(1) if found and all(found) else ""
 
 
-# A request to a live service that answered with an error: "POST https://gitlab.com/api/v4/...: 400" (#463).
+# A request to a live service that answered with a transient error: "POST https://gitlab.com/...: 503" (#463).
+# Only 5xx, 408, 409 and 429: a 400, 401, 404 or 422 is usually the project's own bug, never flaky.
 # Not a local server (localhost, an IP address): a test's own server is the code under test.
 LIVE_SERVICE = re.compile(r"\b(?:GET|POST|PUT|PATCH|DELETE) https?://(?!localhost\b)[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}"
-                          r"(?::\d+)?/\S*: [45]\d\d\b")
+                          r"(?::\d+)?/\S*: (?:5\d\d|408|409|429)\b")
 
 
 MONTHS = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")

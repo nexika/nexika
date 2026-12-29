@@ -56,7 +56,7 @@ and catch regressions. They are not proof of how Nexika does on other people's w
 | Result | Why it is internal |
 |---|---|
 | haris stops all 799 harmful commands at its standard setting and asks about 9 of 545 ordinary ones ([haris](#haris-harmful-commands-stopped-and-false-alarms)). | We wrote and labelled the cases, under haris's own policy, many while fixing haris. |
-| tabib names the right kind of failure for 167 of the 170 CI runs it was built and tested on, but for only 12 of 50 runs from six projects it had never seen; the draft pass line is 90%. Fixed against those 50 (#463), it gets 49 of them right ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the 170 runs, and since #463 on the 50 as well. We labelled every run by hand. |
+| tabib names the right kind of failure for 167 of the 170 CI runs it was built and tested on, but for only 12 of 50 runs from six projects it had never seen; the draft pass line is 90%. Fixed against those 50 (#463), it gets 48 of them right ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the 170 runs, and since #463 on the 50 as well. We labelled every run by hand. |
 | After a restart told only "carry on with the plan", Claude finished the open work in 3 of 3 runs with hafiz and 0 of 3 without ([hafiz](#hafiz-continuing-after-a-break)). | Our own tasks, and 3 runs per arm. |
 | Blind judges preferred lawha's page to Anthropic's frontend-design skill 6 times out of 6 ([lawha](#lawha-design-to-code-and-brief-to-page)). | The judges were Claude models using lawha's own judge instructions. |
 | Of the doc sections siyaq loads for 100 prompts, 28% help with the prompt (22% on 40 held-out prompts); the draft pass line is 70%, so prompt matching is now opt-in ([siyaq](#siyaq-the-right-docs-for-a-prompt)). | Nexika's own docs, and prompts we wrote and labelled. |
@@ -298,8 +298,9 @@ It failed the draft pass line. Most misses were `unknown`: tabib did not read Ru
 (`go test`, golangci-lint), unittest's `FAIL:` blocks, `ruff format` or coverage thresholds. 8 fdroidserver runs
 were called `dependency` because a skipped test's `No module named` line read as a missing module.
 
-**After #463.** tabib was then fixed against these 50 runs: 49 of 50 kinds right (98.0%), the right failing test,
-file and line for 36 of 47, no costly mistake, and no change on the other 170 runs. **The 50 runs are no longer
+**After #463.** tabib was then fixed against these 50 runs: 48 of 50 kinds right (96.0%), the right failing test,
+file and line for 36 of 47, one costly mistake (a gitlab.com `400` called a bug, labelled flaky), and no change
+on the other 170 runs. **The 50 runs are no longer
 unseen**: like the trial set, they now show how well tabib fits logs it was fixed against. The 24% before the fix
 is still the honest estimate for a new project, until a fresh set is collected. The 11 failures still missed are
 lines the stored excerpts lost, not labels tabib reads wrongly ([details](tabib/README.md)).

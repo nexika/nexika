@@ -306,13 +306,20 @@ def test_a_build_error_in_a_dependency_on_a_dependency_branch_is_dependency():
 
 # ------------------------------------------------------------------ kinds
 
-def test_a_test_that_got_an_error_from_a_live_service_is_likely_flaky():
-    failures = [{"framework": "go", "kind": "tests", "test": "TestDraft_Integration", "file": "a_test.go",
+def test_a_test_that_got_a_transient_error_from_a_live_service_is_likely_flaky():
+    def failures(status):
+        return [{"framework": "go", "kind": "tests", "test": "TestDraft_Integration", "file": "a_test.go",
                  "line": 45, "message": "Received unexpected error: POST https://gitlab.com/api/v4/projects/x/"
-                                        "repository/branches: 400 {message: Branch already exists}"}]
-    verdict = classify.classify({"failures": failures})
-    assert (verdict["kind"], verdict["confidence"]) == ("flaky", "low")
-    local = [{**failures[0], "message": "POST http://127.0.0.1:8080/api: 500 Internal Server Error"}]
+                                        f"repository/branches: {status}"}]
+    for status in ("503 Service Unavailable", "502 Bad Gateway", "409 Conflict", "429 Too Many Requests",
+                   "408 Request Timeout"):
+        verdict = classify.classify({"failures": failures(status)})
+        assert (verdict["kind"], verdict["confidence"]) == ("flaky", "low"), status
+    # A bad request, a missing token or a wrong path is usually the project's own bug: never flaky.
+    for status in ("400 {message: Branch already exists}", "401 Unauthorized", "404 Not Found",
+                   "422 Unprocessable Entity"):
+        assert classify.classify({"failures": failures(status)})["kind"] != "flaky", status
+    local = [{**failures("500")[0], "message": "POST http://127.0.0.1:8080/api: 500 Internal Server Error"}]
     assert classify.classify({"failures": local})["kind"] == "code"
 
 
