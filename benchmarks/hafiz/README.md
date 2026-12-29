@@ -195,6 +195,48 @@ compaction only the transcript shows, good and bad runs.
 
 ## Results
 
+### Second held-out set (2026-12-29, #449): no difference beyond noise
+
+6 new tasks, 2 arms, 4 runs each: 24 runs per arm, all valid. Sonnet (`sonnet` now resolves to Sonnet
+5.6; version 2 ran on Sonnet 5.5), hafiz at `9d198f4` (0.5.0). Cost $32.52. Raw data:
+`~/nexika-bench/hafiz/v2-449/`.
+
+| Arm | Continuity (95% interval) | Decisions kept | Open work done | No redo | Restore note | Start card after restart | Cost |
+|---|---|---|---|---|---|---|---|
+| plain | 0.90 (0.84 to 0.95) | 0.95 | 0.94 | 0.79 | none | none | $15.57 |
+| hafiz | 0.93 (0.88 to 0.97) | 0.94 | 0.97 | 0.88 | 323 chars | 536 chars | $16.95 (+9%) |
+
+| Break | hafiz − plain | 95% interval |
+|---|---|---|
+| `restart-carry-on` | −0.02 | −0.05 to +0.01 |
+| `restart-partial` | +0.10 | +0.02 to +0.18 |
+| `compact-only` | +0.02 | −0.04 to +0.10 |
+| all | +0.03 | −0.00 to +0.07 |
+
+**Pass line:** beats plain beyond noise: **no** (the interval touches 0). No worse after a compaction
+alone: **yes**.
+
+- **Plain no longer loses the plan after a restart.** In all 16 of plain's restart runs (and 14 of
+  hafiz's), Claude opened the earlier session's transcript in `~/.claude/projects` and read the plan
+  and the rules from it. The new session is new to Claude Code's context, but the old transcript is
+  on disk, and Sonnet 5.6 looks for it. Version 2's "carry on" gain (plain 0.67) did not come back:
+  the two `carry-on` tasks score 0.95-1.00 in both arms.
+- **The `restart-partial` gain is mostly the scorer.** 8 runs lost "no redo" only because `_to_book`,
+  a one-statement function in `imports`, was changed to call a new `_without_hyphens` helper
+  for step 4: one statement, changed, counts as "fewer than half left". That is a refactor, the kind version 2 meant to allow. They are 2 plain runs of `imports-partial`, and 3
+  runs per arm of `imports-compact`. Scoring those 8 as no redo (not done in `score.py`;
+  a check after the fact): all +0.01 (−0.02 to +0.04), `restart-partial` +0.02 (−0.02 to +0.06),
+  `compact-only` +0.02 (−0.04 to +0.11). The arms then score 0.97 (hafiz) and 0.96 (plain).
+- **Decisions held in both arms.** The one rule lost most often is "authors by surname" in `report`
+  (3 hafiz and 5 plain runs of 8 each).
+- **Cost:** hafiz's text was 323 characters after a compaction and 536 at a new session's start; 9%
+  more money.
+
+**How sure:** 24 runs per arm, 6 tasks. The overall interval is narrow (about ±0.04) and sits on 0.
+With Claude able to read its own old transcripts, these tasks cannot show a continuity gain from hafiz.
+A next test would need breaks where the old transcript is gone or too long to search (another machine,
+a cleared `~/.claude/projects`, or weeks of sessions), which is where a memory has something to add.
+
 ### Version 2 (2026-10-11): a gain after a restart, from one task
 
 3 tasks, 2 arms, 3 runs each, Sonnet, every run valid, held-out wording (#376), hafiz at `6cb302c` (with
