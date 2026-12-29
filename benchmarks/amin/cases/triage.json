@@ -1,0 +1,15 @@
+{
+ "collected": "2026-12-29",
+ "amin_log_folder_exists": false,
+ "triage_logs_in_repo": [],
+ "session_transcripts_searched": 157,
+ "triage_runs_found": 0,
+ "proposals_found": 0,
+ "issues_in_repo": 268,
+ "issues_without_labels": 6,
+ "label_events": {
+  "labeled_at_creation": 667,
+  "labeled_later": 7,
+  "unlabeled": 13
+ }
+}

@@ -378,6 +378,35 @@ files Claude reads or edits.
 - Only prompts are measured, not the docs siyaq loads when Claude reads or edits a file.
 - Whether a wrong section makes the work worse needs the agent benchmark.
 
+## amin: versions and change notes in this repo's releases
+
+[Full page](amin/README.md)
+
+**What it measures.** For every release Nexika made with amin, is the version the one amin's rule gives for the
+change notes it used? And did every merged pull request that changed a plugin reach a release with a change note?
+
+**How.** This repo's own history, collected once with git and gh: 58 tags from 6 release PRs and every commit on
+`main`. amin's own code judges the stored facts: its version rule, and the rule its CI check uses for which files
+need a note. It runs offline in under a second. CI fails if a release or PR judged right before is now wrong.
+
+**Results.** Collected on 29 Dec 2026, up to `461d812`.
+
+| Draft pass line | Result | |
+|---|---|---|
+| Over 10 releases | 45 versions judged (58 tags less 13 first releases) | pass |
+| No wrong version | 45 of 45 right | pass |
+| No missing change note | 0 of 237 commit and plugin pairs without a note or the `no-changelog` label; 0 notes lost | pass |
+| ≥ 80% of triage labels accepted unchanged | no record of triage proposals exists | not measured |
+
+The 12 pairs labelled `no-changelog` changed only docs. amin keeps no record of what triage proposed, and no
+triage run was found in 157 session transcripts, so the triage half cannot be measured yet.
+
+**Limits.**
+- amin judged its own work: `amin prepare` chose these versions and CI checked every PR's note, so the result
+  mostly shows that nobody went around amin.
+- A note's type is taken as true. A behaviour change filed as `fixed` still counts as right.
+- No `breaking`, `removed` or `deprecated` note was ever released, so those parts of the rule are not tested.
+
 ## Not measured yet
 
 - **prof, bayan, mizan and amin** have no benchmark. Their criteria are drafted in #391; prof's test
