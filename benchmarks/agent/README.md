@@ -83,6 +83,9 @@ container. A token refresh inside the container can then sign the host out, so s
 long runs.
 
 **Cost.** Each run is capped by `--budget` (USD) and `--timeout` (seconds). The pilot is 40 runs.
+`--max-total USD` caps the whole pilot folder: a run starts only if everything spent there so far (earlier
+starts and attempts included), plus the `--budget` of each run still going and its own, stays within it.
+`pipeline` then grades what ran and stops.
 
 ## Ablations, batches and the context cost
 

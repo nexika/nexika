@@ -155,8 +155,13 @@ regressions and test running must hold within noise.
 
 ### Limits
 
-- **Sample size.** With 100 tasks and one run each, the interval on the solve rate is about ±5 pts. To
-  show a 5-point gain clearly would take several hundred task-runs per arm. Sizing that run is #395.
+- **Sample size.** With 100 tasks and one run each, the interval on the solve rate is about ±5 pts.
+  [sizing-395](agent/sizing-395.md) sizes the next run from the pilots' discordant pairs, with no
+  paid run. Most of them are Sonnet's run-to-run noise: two runs of the same arm disagree about as
+  often as A and B do. Easy tasks never disagree, so the run should use the 305 medium and hard
+  tasks. On those, +5 pts needs about 360 task-runs per arm ($70 for A and B). +3 pts needs about
+  2,060 ($400): too costly. A change of 1 or 2 regressions per 100 (#450) is also too costly to
+  detect. The maintainer picks the option and budget in #395.
 - **One kind of work.** SWE-bench is bug fixing with nobody watching. haris's guarding, hafiz's memory
   across sessions, tabib's CI reading, prof, lawha, manar and bayan do their main work elsewhere.
 - **Only the always-on part of Nexika.** No arm called a skill or an agent on its own. So itqan's
