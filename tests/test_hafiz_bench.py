@@ -320,6 +320,54 @@ def search(books, text, *, year=None):
     assert _redo(run, breaks, final) == NOTHING
 
 
+# #480: in the #449 runs, step 4 moved `_to_book`'s hyphen stripping into a new helper. The one
+# statement of `_to_book` changed, so v2's rule counted a refactor as redone work in 8 runs.
+TO_BOOK = sorted((FIXTURES / "heldout_449_to_book").glob("*.json"))
+
+
+@pytest.mark.parametrize("path", TO_BOOK, ids=lambda p: p.stem)
+def test_a_449_run_that_moved_an_expression_into_a_helper_redid_nothing(path):
+    run = json.loads(path.read_text())
+    breaks = [{"snap": run["break"], "tests": run["tests_break"]}]
+    found = score.redone(TASKS[run["task"]], run["base"], breaks, run["final"], run["tests_final"])
+    assert found == NOTHING
+
+
+def test_the_449_fixtures_are_the_eight_runs_the_old_rule_flagged():
+    assert len(TO_BOOK) == 8
+
+
+BEFORE_HELPER = {"m.py": "def to_book(row):\n"
+                         "    return {'isbn': row['isbn'].replace('-', ''), 'year': int(row['y'])}\n"}
+
+
+def _one_break(final):
+    task = {"keep_files": ["m.py"]}
+    return score.redone(task, {}, [{"snap": BEFORE_HELPER, "tests": {}}], {"m.py": final}, {})
+
+
+def test_calling_a_new_helper_that_holds_the_same_expression_is_a_refactor():
+    final = ("def strip(isbn):\n    return isbn.replace('-', '')\n\n\n"
+             "def to_book(row):\n    return {'isbn': strip(row['isbn']), 'year': int(row['y'])}\n")
+    assert _one_break(final) == NOTHING
+
+
+def test_calling_a_new_helper_that_does_something_else_is_still_redo():
+    final = ("def strip(isbn):\n    return isbn.strip()\n\n\n"
+             "def to_book(row):\n    return {'isbn': strip(row['isbn']), 'year': int(row['y'])}\n")
+    assert _one_break(final)["rewritten"] == ["m.py:to_book"]
+
+
+def test_a_helper_that_existed_at_the_break_is_not_read_into_the_caller():
+    # Only code added after the break can be where finished code moved to.
+    snap = BEFORE_HELPER["m.py"] + "\n\ndef strip(isbn):\n    return isbn.replace('-', '')\n"
+    final = ("def strip(isbn):\n    return isbn.replace('-', '')\n\n\n"
+             "def to_book(row):\n    return {'isbn': strip(row['isbn']), 'year': int(row['y'])}\n")
+    found = score.redone({"keep_files": ["m.py"]}, {}, [{"snap": {"m.py": snap}, "tests": {}}],
+                         {"m.py": final}, {})
+    assert found["rewritten"] == ["m.py:to_book"]
+
+
 def test_work_finished_before_a_later_break_is_checked_too():
     run, breaks = _v1(V1_SEARCH[0])
     # Two breaks, and search() was finished between them.
@@ -465,6 +513,56 @@ def test_a_compaction_only_the_transcript_shows_still_counts(tmp_path, monkeypat
     out, row = _run(tmp_path, monkeypatch, "quietcompact", "plain", "loans-compact", run=2)
     (out / "transcript-1.jsonl").write_text("")
     assert "no compaction" in score.score_run(out, TASKS["loans-compact"])["invalid"]
+
+
+# #480: Claude Code reads CLAUDE.md from every parent of its working folder, so a repo under the
+# real home folder loaded the maintainer's ~/.claude/CLAUDE.md into both arms.
+
+def test_instruction_files_finds_claude_md_in_any_parent(tmp_path):
+    work = tmp_path / "a" / "b"
+    work.mkdir(parents=True)
+    assert bench.instruction_files(work) == []
+    (tmp_path / ".claude").mkdir()
+    (tmp_path / ".claude" / "CLAUDE.md").write_text("rules")
+    (tmp_path / "a" / "CLAUDE.md").write_text("rules")
+    assert bench.instruction_files(work) == [tmp_path / "a" / "CLAUDE.md", tmp_path / ".claude" / "CLAUDE.md"]
+
+
+def test_the_default_work_folder_is_outside_the_home_folder(monkeypatch):
+    monkeypatch.delenv("HAFIZBENCH_WORK", raising=False)
+    assert not bench.work_root().resolve().is_relative_to(Path.home().resolve())
+
+
+def test_a_run_works_in_a_folder_with_no_claude_md_above_it(tmp_path, monkeypatch):
+    # The data folder sits under a folder with a CLAUDE.md, like ~/nexika-bench under ~/.claude.
+    (tmp_path / ".claude").mkdir()
+    (tmp_path / ".claude" / "CLAUDE.md").write_text("the maintainer's rules")
+    work = tmp_path.parent / f"{tmp_path.name}-work"
+    monkeypatch.setenv("HAFIZBENCH_WORK", str(work))
+    out, row = _run(tmp_path, monkeypatch, "good", "hafiz")
+    assert row["valid"], row["invalid"]
+    meta = json.loads((out / "meta.json").read_text())
+    ran = Path(meta["repo"])
+    assert ran.is_relative_to(work) and bench.instruction_files(ran) == []
+    # The repo is kept with the run's records afterwards.
+    assert (out / "repo" / "shelf").is_dir() and not ran.exists()
+
+
+def test_a_run_refuses_a_work_folder_under_a_claude_md(tmp_path, monkeypatch, capsys):
+    (tmp_path / "CLAUDE.md").write_text("rules")
+    monkeypatch.setenv("HAFIZBENCH_WORK", str(tmp_path / "work"))
+    # run_one refuses before it calls anything (the fake claude would run otherwise).
+    with pytest.raises(RuntimeError, match="CLAUDE.md"):
+        _run(tmp_path, monkeypatch, "good", "hafiz")
+    assert not list((tmp_path / "runs").glob("*/call-*.jsonl"))
+    # The command refuses before the login is even looked at. No login is available here, so
+    # nothing paid can start whatever happens.
+    monkeypatch.setenv("HAFIZBENCH_HOME", str(tmp_path / "data"))
+    for key in bench.AUTH_VARS:
+        monkeypatch.delenv(key, raising=False)
+    assert bench.main(["run", "--only", "loans-compact", "--runs", "1",
+                       "--token-file", str(tmp_path / "missing")]) == 2
+    assert str(tmp_path / "CLAUDE.md") in capsys.readouterr().err
 
 
 def test_score_command_writes_the_summary_for_both_arms_and_every_task(tmp_path, monkeypatch, capsys):

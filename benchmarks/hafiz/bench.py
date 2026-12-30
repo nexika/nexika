@@ -21,7 +21,9 @@ Arm "plain" loads no plugins. Arm "hafiz" loads only plugins/hafiz, exported fro
 
 Login: CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY from the environment, else the token in
 --token-file (default ~/nexika-bench/.token). Nothing else is read: no ~/.claude credentials.
-Raw data goes to ~/nexika-bench/hafiz/v2 (or $HAFIZBENCH_HOME), never into the repo. Version 1's
+Raw data goes to ~/nexika-bench/hafiz/v2 (or $HAFIZBENCH_HOME), never into the repo. Claude works
+in a repo made under the system's temp folder (or $HAFIZBENCH_WORK), outside the home folder, and the
+run refuses to start when a CLAUDE.md sits above it; the repo joins the run's data at the end. Version 1's
 data stays in ~/nexika-bench/hafiz; `score --home ~/nexika-bench/hafiz` scores it again.
 """
 from __future__ import annotations
@@ -34,6 +36,7 @@ import random
 import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import uuid
 from pathlib import Path
@@ -65,6 +68,24 @@ def bench_home(folder: str = "v2") -> Path:
     """Where runs are kept: $HAFIZBENCH_HOME, else ~/nexika-bench/hafiz/<folder> (a task set has its
     own folder, so --max-total counts only that set's runs)."""
     return Path(os.environ.get("HAFIZBENCH_HOME") or Path.home() / "nexika-bench" / "hafiz" / folder)
+
+
+INSTRUCTION_FILES = ("CLAUDE.md", "CLAUDE.local.md", ".claude/CLAUDE.md")
+
+
+def work_root() -> Path:
+    """Where each run's repo is made and claude works: $HAFIZBENCH_WORK, else the system's temp folder.
+    Never under the home folder: Claude Code reads CLAUDE.md from every parent of its working folder,
+    so a repo under ~ loads the maintainer's own ~/.claude/CLAUDE.md into both arms (#480). The repo
+    is moved into the run's data folder when the run ends."""
+    return Path(os.environ.get("HAFIZBENCH_WORK") or tempfile.gettempdir())
+
+
+def instruction_files(folder: Path) -> list[Path]:
+    """The instruction files Claude Code would load from folder and its parents, nearest first."""
+    folder = Path(folder).resolve()
+    return [parent / name for parent in (folder, *folder.parents) for name in INSTRUCTION_FILES
+            if (parent / name).is_file()]
 
 
 def chosen_tasks(data: dict, only: list[str] | None, task_set: str | None) -> list[str]:
@@ -269,8 +290,15 @@ def run_one(task: dict, arm: str, run: int, cfg: dict, script: list[dict], versi
         while out.with_name(f"{out.name}.partial-{k}").exists():
             k += 1
         out.rename(out.with_name(f"{out.name}.partial-{k}"))
-    repo, home = out / "repo", out / "home"
+    home = out / "home"
     out.mkdir(parents=True)
+    root = work_root()
+    root.mkdir(parents=True, exist_ok=True)
+    found = instruction_files(root)
+    if found:
+        raise RuntimeError(f"refusing to run: claude would load {', '.join(map(str, found))}; "
+                           "set HAFIZBENCH_WORK to a folder with no CLAUDE.md above it")
+    repo = Path(tempfile.mkdtemp(prefix=f"{out.name}-", dir=root)) / "repo"
     make_home(home)
     base = make_repo(task, repo)
     (out / "snap-base.json").write_text(json.dumps(snapshot(repo)))
@@ -320,6 +348,8 @@ def run_one(task: dict, arm: str, run: int, cfg: dict, script: list[dict], versi
     for k, session in enumerate(sessions, 1):
         for transcript in (home / ".claude" / "projects").glob(f"*/{session}.jsonl"):
             shutil.copyfile(transcript, out / f"transcript-{k}.jsonl")
+    shutil.move(repo, out / "repo")
+    repo.parent.rmdir()
     meta["finished"] = time.strftime("%Y-%m-%dT%H:%M:%S")
     (out / "meta.json").write_text(json.dumps(meta, indent=1))
     return out
@@ -338,6 +368,11 @@ def cmd_run(args) -> int:
     print(f"version {data['version']}: {len(order)} runs planned, {len(todo)} to do ({calls} claude calls), "
           f"{len(chosen)} tasks, arms {args.arms}, model {args.model}, ${args.budget} per call, "
           f"${args.max_total} in total, data in {home}")
+    found = instruction_files(work_root())
+    if found:
+        print(f"refusing to run: claude would load {', '.join(map(str, found))} in every run of both "
+              "arms; set HAFIZBENCH_WORK to a folder with no CLAUDE.md above it", file=sys.stderr)
+        return 2
     if args.dry_run:
         for task in chosen:
             print(f"  {task}: {describe(script_for(tasks[task], data))}")
