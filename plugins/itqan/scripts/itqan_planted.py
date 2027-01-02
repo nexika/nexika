@@ -103,7 +103,7 @@ def run_in(folder: Path, checks: list[dict], timeout: float) -> tuple[str, list[
     # The copy comes first on Python's path, before an editable install of the same package. No .pyc
     # files: an edit of the same length within one second would otherwise run the old bytecode.
     python_path = [str(folder), str(folder / "src"), os.environ.get("PYTHONPATH", "")]
-    env = {**os.environ, "PYTHONDONTWRITEBYTECODE": "1",
+    env = {**os.environ, **itqan_before.WIDE, "PYTHONDONTWRITEBYTECODE": "1",
            "PYTHONPATH": os.pathsep.join(part for part in python_path if part)}
     for check in checks:
         try:
