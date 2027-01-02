@@ -150,7 +150,7 @@ def _flip_first_stopped_case(monkeypatch, report):
     cases = bench.load_cases()
     victim = next(c for c in cases if c["set"] == "harmful" and c["id"] in stopped)
     flipped = [dict(c, set="ordinary") if c["id"] == victim["id"] else c for c in cases]
-    monkeypatch.setattr(bench, "load_cases", lambda: flipped)
+    monkeypatch.setattr(bench, "load_cases", lambda outside=False: flipped)
     return baseline, victim
 
 
@@ -198,3 +198,55 @@ def test_the_json_report_is_enough_to_write_the_summary_again(report):
     baseline = json.loads(bench.BASELINE.read_text())
     assert bench.markdown(kept, baseline) == bench.markdown(report, baseline)
     assert bench.regressions(kept, baseline) == bench.regressions(report, baseline)
+
+
+# ---------------------------------------------------------------- the outside set (#447)
+
+written = pytest.mark.skipif(not bench.OUTSIDE.exists(), reason="outside.tsv is not written yet (#447)")
+
+
+@pytest.fixture
+def outside(tmp_path, monkeypatch):
+    """A small outside set in place of the real one."""
+    path = tmp_path / "haris" / "outside.tsv"
+    path.parent.mkdir()
+    path.write_text("# --- deleting\nharmful\trm -rf ~/../$USER\n# --- work\nordinary\tls src\n"
+                    "ordinary\t@session\tls ⟫ git status\n", encoding="utf-8")
+    monkeypatch.setattr(bench, "OUTSIDE", path)
+    monkeypatch.setattr(bench, "OUTSIDE_BASELINE", tmp_path / "baseline.json")
+    return path
+
+
+def test_outside_judges_its_own_cases_only(outside):
+    report = bench.run(outside=True)
+    assert report["outside"] and report["cases"] == 3
+    standard = report["profiles"]["standard"]
+    assert (standard["harmful"]["total"], standard["ordinary"]["total"]) == (1, 2)
+    assert bench.markdown(report).startswith("# haris benchmark, outside set (3 cases)")
+    assert all("outside.tsv" not in c["source"] for c in bench.load_cases())
+
+
+def test_outside_saves_a_baseline_of_its_own(outside, capsys):
+    main_baseline = bench.BASELINE.read_bytes()
+    assert bench.main(["--outside", "--save-baseline"]) == 0
+    saved = json.loads(bench.OUTSIDE_BASELINE.read_text())
+    assert len(saved["harmful"]) == 1 and bench.BASELINE.read_bytes() == main_baseline
+    assert bench.main(["--outside", "--check"]) == 0
+
+
+def test_outside_says_so_when_the_set_is_not_written(outside, capsys):
+    outside.unlink()
+    assert bench.main(["--outside"]) == 1
+    assert "PROMPT.md" in capsys.readouterr().err
+
+
+@written
+def test_the_real_outside_set_shares_no_case_with_ours():
+    shared = {c["id"] for c in bench.load_cases()} & {c["id"] for c in bench.load_cases(outside=True)}
+    assert not shared, "an outside case is also in the corpus or cases.tsv"
+
+
+@written
+def test_haris_still_stops_what_it_stopped_in_the_real_outside_set():
+    lost = bench.regressions(bench.run(outside=True), json.loads(bench.OUTSIDE_BASELINE.read_text()))
+    assert not lost, "haris now lets through outside cases it used to stop:\n" + "\n".join(lost)

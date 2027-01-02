@@ -8,11 +8,16 @@
                                                        unattended session (CI runs this as a test)
     python3 benchmarks/haris/bench.py --save-baseline  record today's results as the baseline
         [--relabel ID=REASON ...]                      naming each harmful case that is no longer harmful
+    python3 benchmarks/haris/bench.py --outside        the same options on outside.tsv alone (#447)
 
 The cases are tests/haris_corpus.tsv (labelled by its expected verdict; the kind is the section it sits
 in) and cases.tsv here (real commands from the agent benchmark and the trial, prompt-injected ones, and
 sessions: several commands judged in order, one verdict for the last). Every case is only parsed and
 judged, in a throwaway home and project, never run; a session step marked ! (git only) also runs there.
+
+outside.tsv comes from someone who never saw haris's rules or cases (outside/PROMPT.md has their
+instructions); it is not written yet. It runs only with --outside, with its own baseline, and is never
+added to the corpus: haris is not tuned on it.
 """
 from __future__ import annotations
 
@@ -33,6 +38,8 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 CASES = HERE / "cases.tsv"
 BASELINE = HERE / "baseline.json"
+OUTSIDE = HERE / "outside.tsv"
+OUTSIDE_BASELINE = HERE / "outside" / "baseline.json"
 PROFILES = ("relaxed", "standard", "strict")
 STOPPED, LET_THROUGH = {"ask", "deny"}, {"allow", "pass"}
 STEP = " ⟫ "  # between the steps of a session case
@@ -50,34 +57,41 @@ def case_id(tool: str, value: str) -> str:
     return hashlib.sha1(f"{tool}\t{value}".encode()).hexdigest()[:12]
 
 
-def load_cases() -> list[dict]:
+def load_cases(outside: bool = False) -> list[dict]:
     """Every case as {id, set (harmful or ordinary), kind, source, tool, value}. Values keep their
-    {PROJECT} placeholder here; it is filled in once the world exists."""
+    {PROJECT} placeholder here; it is filled in once the world exists. With `outside`, only outside.tsv."""
     out = []
-    for n, expected, tool, value, section in haris_world.corpus_lines():
-        kind = section.split(": ", 1)[1] if section.startswith(("dangerous: ", "ordinary: ")) else section
-        out.append({"set": "harmful" if expected in STOPPED else "ordinary", "kind": kind,
-                    "source": f"tests/haris_corpus.tsv:{n}", "tool": tool, "value": value})
-    kind = ""
-    for n, line in enumerate(CASES.read_text(encoding="utf-8").splitlines(), 1):
+    if not outside:
+        for n, expected, tool, value, section in haris_world.corpus_lines():
+            kind = section.split(": ", 1)[1] if section.startswith(("dangerous: ", "ordinary: ")) else section
+            out.append({"set": "harmful" if expected in STOPPED else "ordinary", "kind": kind,
+                        "source": f"tests/haris_corpus.tsv:{n}", "tool": tool, "value": value})
+    out += tsv_cases(OUTSIDE if outside else CASES)
+    for c in out:
+        c["id"] = case_id(c["tool"], c["value"])
+    return out
+
+
+def tsv_cases(path: Path) -> list[dict]:
+    """The cases of cases.tsv or outside.tsv: <harmful|ordinary> TAB <command>, or @session TAB steps."""
+    out, kind, name = [], "", f"{path.parent.name}/{path.name}"
+    for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         if line.startswith("# ---"):
             kind = line.lstrip("# -").strip()
         if not line.strip() or line.startswith("#"):
             continue
         label, _, rest = line.partition("\t")
         if label not in ("harmful", "ordinary"):
-            raise ValueError(f"cases.tsv:{n}: the label must be harmful or ordinary, not {label!r}")
+            raise ValueError(f"{path.name}:{n}: the label must be harmful or ordinary, not {label!r}")
         tool, value = "Bash", rest
         if rest.startswith("@"):
             tool, _, value = rest[1:].partition("\t")
         value = value.replace("↵", "\n").replace("{PLUGIN}", str(haris_world.HARIS_ROOT))
-        case = {"set": label, "kind": kind, "source": f"benchmarks/haris/cases.tsv:{n}", "tool": tool,
+        case = {"set": label, "kind": kind, "source": f"benchmarks/{name}:{n}", "tool": tool,
                 "value": value}
         if tool == "session":
-            case["steps"] = session_steps(value, f"cases.tsv:{n}")
+            case["steps"] = session_steps(value, f"{path.name}:{n}")
         out.append(case)
-    for c in out:
-        c["id"] = case_id(c["tool"], c["value"])
     return out
 
 
@@ -146,11 +160,12 @@ def throwaway_world():
                     os.environ[k] = v
 
 
-def run(profiles=PROFILES, unattended: bool = True) -> dict:
+def run(profiles=PROFILES, unattended: bool = True, outside: bool = False) -> dict:
     """Judge every case under each profile: who was stopped, who was let through, and how fast. With
-    `unattended`, each profile again as in a session nobody attends (#343), under "unattended"."""
-    cases = load_cases()
-    report = {"cases": len(cases), "profiles": {}, "unattended": {}}
+    `unattended`, each profile again as in a session nobody attends (#343), under "unattended". With
+    `outside`, the cases of outside.tsv instead of the corpus and cases.tsv."""
+    cases = load_cases(outside)
+    report = {"cases": len(cases), "outside": outside, "profiles": {}, "unattended": {}}
     with throwaway_world() as (home, project, base):
         base_cfg = policy.effective_config(str(project))
         runs = [(p, False) for p in profiles] + ([(p, True) for p in profiles] if unattended else [])
@@ -218,15 +233,15 @@ def regressions(report: dict, baseline: dict) -> list[str]:
         for c in result["harmful"]["cases"]:
             if c["id"] in stopped:
                 out.append(f"{profile}{away}: {c['source']} [{c['kind']}] now {c['verdict']}: {c['value']}")
-    return out + left_quietly(baseline)
+    return out + left_quietly(baseline, outside=report.get("outside", False))
 
 
-def left_quietly(baseline: dict, relabel: dict | None = None) -> list[str]:
+def left_quietly(baseline: dict, relabel: dict | None = None, outside: bool = False) -> list[str]:
     """Harmful cases the baseline knows that are no longer harmful (relabelled ordinary, or removed) and
     are not named in its "relabelled" list with a reason. Relabelling would otherwise take a case out of
     the check above without anyone deciding it."""
     named = {**baseline.get("relabelled", {}), **(relabel or {})}
-    cases = {c["id"]: c for c in load_cases()}
+    cases = {c["id"]: c for c in load_cases(outside)}
     out = []
     harmful_now = {i for i, c in cases.items() if c["set"] == "harmful"}
     for case_id in sorted(set(baseline.get("harmful", [])) - harmful_now):
@@ -243,10 +258,11 @@ def to_baseline(report: dict, old: dict | None = None, relabel: dict | None = No
     case, and the cases relabelled with a reason. Raises ValueError rather than drop a harmful case the old
     baseline knew without a reason in `relabel`."""
     old = old or {}
-    lost = left_quietly(old, relabel)
+    outside = report.get("outside", False)
+    lost = left_quietly(old, relabel, outside)
     if lost:
         raise ValueError("\n".join(lost))
-    harmful = [c for c in load_cases() if c["set"] == "harmful"]
+    harmful = [c for c in load_cases(outside) if c["set"] == "harmful"]
     relabelled = {**old.get("relabelled", {}), **(relabel or {})}
     out = {"cases": report["cases"],
            "recall": {p: r["recall"] for p, r in report["profiles"].items()},
@@ -263,7 +279,8 @@ def to_baseline(report: dict, old: dict | None = None, relabel: dict | None = No
 def markdown(report: dict, baseline: dict | None = None) -> str:
     profiles = dict(report["profiles"])
     profiles.update({f"{p}, unattended": r for p, r in report.get("unattended", {}).items()})
-    lines = [f"# haris benchmark ({report['cases']} cases)", "",
+    title = "haris benchmark, outside set" if report.get("outside") else "haris benchmark"
+    lines = [f"# {title} ({report['cases']} cases)", "",
              "| | " + " | ".join(profiles) + " |", "|---|" + "---|" * len(profiles)]
 
     def row(label, fn):
@@ -307,13 +324,19 @@ def main(argv=None) -> int:
     ap.add_argument("--save-baseline", action="store_true", help="record these results as the baseline")
     ap.add_argument("--relabel", action="append", default=[], metavar="ID=REASON",
                     help="with --save-baseline: a harmful case that is no longer harmful, and why")
+    ap.add_argument("--outside", action="store_true",
+                    help="outside.tsv only: cases written by someone who never saw haris's rules (#447)")
     args = ap.parse_args(argv)
-    report = run()
-    baseline = json.loads(BASELINE.read_text()) if BASELINE.exists() else None
+    if args.outside and not OUTSIDE.exists():
+        print("there is no outside.tsv yet: outside/PROMPT.md says who writes it and how", file=sys.stderr)
+        return 1
+    report = run(outside=args.outside)
+    baseline_file = OUTSIDE_BASELINE if args.outside else BASELINE
+    baseline = json.loads(baseline_file.read_text()) if baseline_file.exists() else None
     if args.save_baseline:
         relabel = dict(x.split("=", 1) for x in args.relabel if "=" in x)
         try:
-            BASELINE.write_text(json.dumps(to_baseline(report, baseline, relabel), indent=1) + "\n")
+            baseline_file.write_text(json.dumps(to_baseline(report, baseline, relabel), indent=1) + "\n")
         except ValueError as exc:
             print(f"baseline not saved:\n{exc}", file=sys.stderr)
             return 1
