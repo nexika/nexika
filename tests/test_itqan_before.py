@@ -95,6 +95,16 @@ def test_an_import_error_is_not_a_clean_failure(project, capsys):
     assert shown["before"]["status"] == "error" and shown["verdict"] == "unclear"
 
 
+@pytest.mark.parametrize("body, status", [("assert add(2, 2) == 4", "failed"), ("import not_there", "error")])
+def test_a_long_test_name_does_not_hide_why_it_failed(project, body, status):
+    (project / "tests" / "test_calc.py").write_text(
+        "import pytest\nfrom calc import add\n\n\n"
+        f"@pytest.mark.parametrize('x', ['{'long ' * 30} - ImportError'])\ndef test_add(x):\n    {body}\n")
+    itqan_proof.main(["before", "tests/test_calc.py"])
+    record = json.loads((itqan_proof.proof_dir(project) / "before.json").read_text())
+    assert record["run"]["status"] == status
+
+
 def test_a_recorded_test_that_still_fails_fails_the_proof(project):
     itqan_proof.main(["before", "tests/test_calc.py"])
     assert itqan_proof.main(["run"]) == 1
@@ -193,6 +203,7 @@ def test_cargo_and_tox(tmp_path):
     (1, "FAILED tests/t.py::a - ImportError\nFAILED tests/t.py::b - assert 1 == 2\n2 failed", "failed"),
     (2, "ERROR tests/t.py - ImportError\n1 error", "error"),
     (1, "FAILED tests/t.py::t[x - ImportError] - AssertionError: assert 1 == 2\n1 failed", "failed"),
+    (1, "FAILED tests/t.py::t[x - ImportError]\n1 failed", "failed"),
     (1, "FAILED tests/t.py::test_ImportError_is_named - assert 1 == 2\n1 failed", "failed"),
     (5, "no tests ran", "error"),
     (1, "--- FAIL: TestA (0.00s)\nFAIL", "failed"),

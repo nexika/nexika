@@ -324,10 +324,10 @@ def redact(text: str) -> str:
     return text
 
 
-def _execute(check: dict, root: Path, timeout: int) -> tuple[int, str]:
+def _execute(check: dict, root: Path, timeout: int, env: dict | None = None) -> tuple[int, str]:
     try:
         done = subprocess.run(check["argv"], cwd=root, capture_output=True, text=True, timeout=timeout,
-                              check=False, stdin=subprocess.DEVNULL)
+                              check=False, stdin=subprocess.DEVNULL, env={**os.environ, **(env or {})})
         return done.returncode, (done.stdout or "") + (done.stderr or "")
     except subprocess.TimeoutExpired:
         return 124, f"stopped after {timeout} s"
@@ -476,7 +476,7 @@ def run_tests(root: Path, files: list[str], timeout: int) -> dict:
     runs = itqan_before.commands(root, detect(root), files)
     statuses, tail = [], []
     for check in runs:
-        code, output = _execute(check, root, timeout)
+        code, output = _execute(check, root, timeout, itqan_before.WIDE)
         statuses.append(itqan_before.outcome(code, output))
         tail += [redact(line)[:300] for line in output.splitlines() if line.strip()][-TAIL:]
     return {"status": itqan_before.worst(statuses), "command": " ; ".join(map(_shown_command, runs)),
