@@ -6,10 +6,14 @@ never a command Claude passes in) and records their results; the review verdict 
 requirement checklist are what Claude reports, and the proof says so. mizan shows the latest proof
 when the user asks for it.
 
+  before TEST_FILE...  run the new tests before the change is written, and remember the result
   run [--only tests,lint,build] [--review approve|changes]
-      [--note TEXT]... [--done TEXT]... [--open TEXT]...
+      [--note TEXT]... [--done TEXT]... [--open TEXT]... [--not-checked TEXT]...
   show [--json]       the latest proof of this project
   checks              the checks itqan would run here, without running them
+
+`run` runs the tests `before` recorded once more and shows both results. It takes test files, never a
+command, and says so when a test was edited in between (itqan_before.py).
 
 Saved in ~/.claude/nexika/itqan/proofs/<project>/ (latest.json and the last 20), and announced in
 the shared status file ~/.claude/nexika/status/itqan.json (schema nexika.itqan/1).
@@ -34,6 +38,7 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import itqan_before  # noqa: E402
 import itqan_files  # noqa: E402
 import itqan_secrets  # noqa: E402
 from itqan_guard import SECRET_PATTERNS  # noqa: E402
@@ -44,6 +49,9 @@ STATUS_SCHEMA = "nexika.itqan/1"
 KEEP = 20
 TAIL = 20
 KINDS = ("tests", "lint", "build")
+BEFORE_WORDS = {"failed": "failed", "passed": "passed, so the test did not show the problem",
+                "error": "stopped before any assertion (an import, setup or build error)",
+                "timeout": "stopped at the time limit"}
 BLOCKING_NOTE = re.compile(r"^\s*[\[(]?\s*(?:critical|high|حرج|خطير|عالي)\b", re.I)
 
 
@@ -316,20 +324,27 @@ def redact(text: str) -> str:
     return text
 
 
-def run_check(check: dict, root: Path, timeout: int) -> dict:
-    start = time.monotonic()
+def _execute(check: dict, root: Path, timeout: int) -> tuple[int, str]:
     try:
         done = subprocess.run(check["argv"], cwd=root, capture_output=True, text=True, timeout=timeout,
                               check=False, stdin=subprocess.DEVNULL)
-        code, output = done.returncode, (done.stdout or "") + (done.stderr or "")
+        return done.returncode, (done.stdout or "") + (done.stderr or "")
     except subprocess.TimeoutExpired:
-        code, output = 124, f"stopped after {timeout} s"
+        return 124, f"stopped after {timeout} s"
     except OSError as error:
-        code, output = 127, str(error)
+        return 127, str(error)
+
+
+def _shown_command(check: dict) -> str:
+    first = check["argv"][0]
+    return " ".join([Path(first).name if first == sys.executable else first, *check["argv"][1:]])
+
+
+def run_check(check: dict, root: Path, timeout: int) -> dict:
+    start = time.monotonic()
+    code, output = _execute(check, root, timeout)
     lines = [redact(line)[:300] for line in output.splitlines() if line.strip()]
-    shown = [Path(check["argv"][0]).name if check["argv"][0] == sys.executable else check["argv"][0],
-             *check["argv"][1:]]
-    result = {"name": check["name"], "kind": check["kind"], "command": " ".join(shown),
+    result = {"name": check["name"], "kind": check["kind"], "command": _shown_command(check),
               "defined": redact(check.get("defined", "")), "exit_code": code,
               "passed": code == 0, "seconds": round(time.monotonic() - start, 1), "tail": lines[-TAIL:]}
     missing = _own_package_missing(root, output) if code != 0 and check["kind"] == "tests" else ""
@@ -456,6 +471,54 @@ def ci_failure(root: Path, branch: str) -> dict:
             "cause": clean(str(entry.get("cause") or ""))}
 
 
+def run_tests(root: Path, files: list[str], timeout: int) -> dict:
+    """Run only these test files with the project's own test command. Raises itqan_before.Unsupported."""
+    runs = itqan_before.commands(root, detect(root), files)
+    statuses, tail = [], []
+    for check in runs:
+        code, output = _execute(check, root, timeout)
+        statuses.append(itqan_before.outcome(code, output))
+        tail += [redact(line)[:300] for line in output.splitlines() if line.strip()][-TAIL:]
+    return {"status": itqan_before.worst(statuses), "command": " ; ".join(map(_shown_command, runs)),
+            "commit": _git(root, "rev-parse", "--short", "HEAD"), "tail": tail,
+            "created": datetime.datetime.now().isoformat(timespec="seconds")}
+
+
+def before_after(root: Path, branch: str, rerun: bool, timeout: int) -> dict:
+    """The tests `before` recorded on this branch, run again now; {} when none were recorded."""
+    record = itqan_before.load(proof_dir(root) / "before.json", branch)
+    if not record:
+        return {}
+    hashes = record["tests"]
+    changed = [path for path, sha in hashes.items() if itqan_before.digest(root / path) != sha]
+    present = [path for path in hashes if (root / path).is_file()]
+    after = {}
+    if rerun and present:
+        try:
+            after = run_tests(root, present, timeout)
+        except itqan_before.Unsupported:
+            pass  # shown as not run again
+    return {"tests": list(hashes), "before": record["run"], "after": after, "changed": changed,
+            "verdict": itqan_before.verdict(record["run"]["status"], after.get("status", ""), changed)}
+
+
+def record_before(root: Path, paths: list[str], timeout: int) -> int:
+    try:
+        files = itqan_before.test_files(root, paths)
+        hashes = {path: itqan_before.digest(root / path) for path in files}
+        run = run_tests(root, files, timeout)
+    except (ValueError, itqan_before.Unsupported) as error:
+        print(f"Nothing recorded: {error}.", file=sys.stderr)
+        return 2
+    _write(proof_dir(root) / "before.json", {
+        "schema": itqan_before.SCHEMA, "branch": _git(root, "rev-parse", "--abbrev-ref", "HEAD"),
+        "tests": hashes, "run": run})
+    print(f"Before the change: {BEFORE_WORDS[run['status']]}  ({run['command']})")
+    if run["status"] != "failed":
+        print("\n".join(f"    {line}" for line in run["tail"][-8:]))
+    return 0 if run["status"] == "failed" else 1
+
+
 def lawha_home() -> Path:
     return Path(os.path.expanduser(os.environ.get("LAWHA_HOME") or "~/.claude/nexika/lawha")).resolve()
 
@@ -519,14 +582,33 @@ def make(root: Path, args) -> dict:
                    [{"text": clean(t), "done": False} for t in args.open]
     branch = _git(root, "rev-parse", "--abbrev-ref", "HEAD")
     ui = ui_check(root)
+    again = before_after(root, branch, "tests" in kinds, args.timeout)
     return {"schema": SCHEMA, "created": datetime.datetime.now().isoformat(timespec="seconds"),
             "project": str(root), "branch": branch, "ci_failure": ci_failure(root, branch),
             "commit": _git(root, "rev-parse", "--short", "HEAD"),
             "dirty": bool(_git(root, "status", "--porcelain")), "checks": checks, "review": review,
             "requirements": requirements, "ui": ui, "not_run": not_run,
+            "before_after": again, "not_checked": [clean(t) for t in args.not_checked],
             "summary": {"checks_passed": bool(checks) and all(c["passed"] for c in checks)
-                        and not skipped and ui.get("verdict", "pass") == "pass",
+                        and not skipped and again.get("verdict") != "still_failing"
+                        and ui.get("verdict", "pass") == "pass",
                         "requirements_done": f"{len(args.done)}/{len(args.done) + len(args.open)}"}}
+
+
+def _describe_before_after(shown: dict) -> list[str]:
+    if not shown:
+        return ["  before the change: no test was recorded failing (expected for a refactor or docs)"]
+    before, after, verdict = shown["before"], shown["after"], shown["verdict"]
+    out = [f"  new tests, run by itqan before and after the change: {', '.join(shown['tests'])}",
+           f"      before the change: {BEFORE_WORDS.get(before['status'], before['status'])}"
+           f"  ({before.get('created') or '-'} at {before.get('commit') or '-'})",
+           f"      now: {after['status'] if after else 'not run again'}"]
+    if shown["changed"]:
+        out.append(f"      changed after the \"before\" run: {', '.join(shown['changed'])}"
+                   " - the two results are not about the same test")
+    if verdict == "still_failing":
+        out += [f"      {line}" for line in after.get("tail", [])[-8:]]
+    return out
 
 
 def describe(proof: dict) -> str:
@@ -546,6 +628,8 @@ def describe(proof: dict) -> str:
             out += [f"      {line}" for line in check["tail"][-8:]]
     for item in proof.get("not_run") or []:
         out.append(f"  not run: {item['command']} ({item['kind']}) - {item['reason']}")
+    if "before_after" in proof:  # proofs of earlier versions have none
+        out += _describe_before_after(proof["before_after"])
     ui = proof.get("ui") or {}
     if ui:
         themes = "/".join(ui.get("themes") or [])
@@ -559,8 +643,11 @@ def describe(proof: dict) -> str:
     if review:
         out.append(f"  review (reported by Claude): {review['verdict']}")
         out += [f"      {note}" for note in review.get("notes", [])]
+    else:
+        out.append("  review: UNREVIEWED - no review of this change was reported")
     for req in proof.get("requirements", []):
         out.append(f"  [{'x' if req['done'] else ' '}] {req['text']}")
+    out += [f"  not checked (reported by Claude): {text}" for text in proof.get("not_checked") or []]
     return "\n".join(out)
 
 
@@ -575,7 +662,12 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--note", action="append", default=[], help="a review finding still open")
     p.add_argument("--done", action="append", default=[], help="a requirement met")
     p.add_argument("--open", action="append", default=[], help="a requirement not met yet")
+    p.add_argument("--not-checked", action="append", default=[], metavar="TEXT",
+                   help="behaviour nobody tried")
     p.add_argument("--timeout", type=int, default=900, help="seconds per check")
+    p = sub.add_parser("before", help="run the new tests before the change, and remember the result")
+    p.add_argument("tests", nargs="+", metavar="TEST_FILE", help="test files of this project")
+    p.add_argument("--timeout", type=int, default=900, help="seconds per run")
     p = sub.add_parser("show", help="the latest proof of this project")
     p.add_argument("--json", action="store_true")
     sub.add_parser("checks", help="the checks itqan would run here")
@@ -589,6 +681,8 @@ def main(argv: list[str] | None = None) -> int:
         lines += [f"not run: {n['command']} ({n['kind']}) - {n['reason']}" for n in not_run]
         print("\n".join(lines) or "No checks found for this project.")
         return 0
+    if args.command == "before":
+        return record_before(root, args.tests, args.timeout)
     if args.command == "show":
         try:
             proof = json.loads((proof_dir(root) / "latest.json").read_text(encoding="utf-8"))
