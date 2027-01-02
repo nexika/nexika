@@ -29,6 +29,8 @@ SETUP = re.compile(r"ModuleNotFoundError|ImportError|SyntaxError|Cannot find (?:
                    r"|ERR_MODULE_NOT_FOUND|Test suite failed to run|\[(?:build|setup) failed\]"
                    r"|could not compile|error\[E\d+\]|No tests? (?:files? )?found|no tests ran"
                    r"|no test target")
+# pytest drops the reason from its summary when the line does not fit the terminal
+WIDE = {"COLUMNS": "1000"}
 PYTEST_FAILED = re.compile(r"\b[1-9]\d* failed\b")
 PYTEST_ERRORS = re.compile(r"\b[1-9]\d* errors?\b")
 PYTEST_LINE = re.compile(r"(?m)^FAILED .*$")
@@ -138,7 +140,10 @@ def commands(root: Path, checks: list[dict], files: list[str]) -> list[dict]:
 
 def _reason(line: str) -> str:
     """Why pytest says a test failed, without the test's own name: a name may hold "ImportError"."""
-    return line.rpartition("] - ")[2] if "] - " in line else line.partition(" - ")[2]
+    if "] - " in line:
+        return line.rpartition("] - ")[2]
+    name, _, reason = line.partition(" - ")
+    return "" if "[" in name else reason  # a " - " inside the [parameters] starts no reason
 
 
 def outcome(code: int, output: str) -> str:
