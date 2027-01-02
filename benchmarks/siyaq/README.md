@@ -123,6 +123,29 @@ relevant section, and 4 files that need nothing but got something. 48 of the 51 
 8 of the 20 extra sections are the root README's "How we know it works", which links to many
 benchmark files.
 
+### Tried and not kept: dropping broad sections (#490, 2027-01-02)
+
+8 of the 20 extra sections were one list of links. So we tried a rule: when several sections match a
+file, leave out those that name more than twice as many files as the most focused one. On these 96 files
+it reached the pass line: 36/49 = 73%, with the same 35 files found. Any factor from 2 to 3.5 gave that.
+
+Then we checked it on every other file where it changes the result, in this repo and in two projects it
+was not chosen on. A fresh agent labelled all 101 file and section pairs without knowing the rule or
+which ones it dropped ([`broad-490.tsv`](broad-490.tsv)).
+
+| Files where the rule changes something | Relevant, before | Relevant, after | Files with a relevant section |
+|---|---|---|---|
+| Black and Fastify (19 files) | 17/51 = 33% | 13/28 = 46% | 13 → 10 |
+| This repo, files not in `files.tsv` (21 files) | 38/50 = 76% | 21/29 = 72% | 21 → 19 |
+
+The rule is not in siyaq. Outside this repo it raises precision, but it takes the only relevant section
+away from 3 of 13 files. In this repo, 17 of the 21 sections it dropped were relevant, 16 of them one
+section of lawha's README that describes its recipes. The number of files a section names doesn't tell a list
+of links from a real description.
+
+The labels come from one agent, which searched the longest sections instead of reading every line.
+These 101 pairs have now been looked at, so the next rule needs new files for its check.
+
 ## Limits
 
 - **Internal.** Nexika's own docs, and prompts and labels we wrote. siyaq's matching was not tuned
