@@ -20,8 +20,10 @@ Work through the gates in order. Do not skip a gate; if one fails, fix it or sto
 Follow the `itqan:plan` skill. Continue only after the user approves the plan.
 
 ## 2. Tests first (gate: red for the right reason)
-Launch `itqan:test-writer` with the approved plan. Check its report: the new tests exist and
-fail because the behaviour is missing.
+Launch `itqan:test-writer` with the approved plan and the path of `itqan_proof.py` (in the scripts
+folder the session note names). Check its report: the new tests exist, fail because the behaviour is
+missing, and were recorded with `itqan_proof.py before <test file>...`. If they were not recorded,
+run that yourself now, before step 3: it cannot be done honestly once the change is written.
 
 ## 3. Implement (gate: green)
 Implement the plan step by step, smallest change first. After each step run the tests itqan
@@ -46,8 +48,8 @@ Follow the `itqan:review` skill on this branch's diff. Fix critical and high fin
 repeat step 4.
 
 ## 6. Proof
-Follow the `itqan:proof` skill: itqan runs the checks itself and saves the proof with the review
-verdict and the requirements met.
+Follow the `itqan:proof` skill: itqan runs the checks itself, runs the tests recorded in step 2 again,
+and saves the proof with the review verdict, the requirements met and what nobody checked.
 
 ## 7. Wrap up
 Summarize: what changed (files), tests added, review result, the proof, anything deferred. Propose a

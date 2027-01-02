@@ -658,7 +658,8 @@ def node_project(tmp_path, scripts, **files):
 def make_proof(proof, root, tmp_path, monkeypatch):
     monkeypatch.setenv("ITQAN_HOME", str(tmp_path / "home"))
     monkeypatch.setenv("NEXIKA_STATUS_HOME", str(tmp_path / "status"))
-    args = proof.argparse.Namespace(only=None, review=None, note=[], done=[], open=[], timeout=60)
+    args = proof.argparse.Namespace(only=None, review=None, note=[], done=[], open=[], not_checked=[],
+                                   timeout=60)
     return proof.make(root, args)
 
 

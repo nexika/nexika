@@ -383,6 +383,47 @@ def _seconds(value) -> str:
         return "?"
 
 
+def _texts(value) -> list[str]:
+    return [clean(v, 200) for v in value if isinstance(v, str)][:10] if isinstance(value, list) else []
+
+
+def _before_after(shown, lang: str) -> dict:
+    """The new tests before and after the change, as itqan ran them (#482)."""
+    title = t("proof_ba_title", lang)
+    shown = shown if isinstance(shown, dict) else {}
+    runs = [run if isinstance(run, dict) else {} for run in (shown.get("before"), shown.get("after"))]
+    words = [run.get("status") if run.get("status") in ("failed", "passed", "error", "timeout") else ""
+             for run in runs]
+    if not words[0]:
+        return _section(title, [seg(t("proof_ba_none", lang), "dim")])
+    before, now = (t(f"proof_ba_{word or 'norun'}", lang) for word in words)
+    lines = [seg(name, "dim") for name in _texts(shown.get("tests"))]
+    lines += [seg(t("proof_ba_before", lang, status=before), "ok" if words[0] == "failed" else "warn"),
+              seg(t("proof_ba_now", lang, status=now),
+                  {"passed": "ok", "": "warn"}.get(words[1], "bad"))]
+    if words[0] == "passed":
+        lines.append(seg(t("proof_ba_not_shown", lang), "warn"))
+    changed = _texts(shown.get("changed"))
+    if changed:
+        lines.append(seg(t("proof_ba_changed", lang, files=", ".join(changed)), "warn"))
+    return _section(title, lines)
+
+
+def _planted(planted: dict, lang: str) -> dict:
+    """How many bugs planted in a copy the tests caught (#483)."""
+    counts = (planted.get("caught"), planted.get("total"))
+    caught, total = (count if isinstance(count, int) else 0 for count in counts)
+    tone = "ok" if 0 < total == caught else "warn"
+    lines = [seg(t("proof_planted", lang, caught=caught, total=total), tone)]
+    if planted.get("stale"):
+        lines.append(seg(t("proof_planted_stale", lang), "warn"))
+    survived = planted.get("survived") if isinstance(planted.get("survived"), list) else []
+    for one in [s for s in survived if isinstance(s, dict)][:10]:
+        edit = f"{clean(one.get('file'), 80)}: {clean(one.get('old'), 80)} → {clean(one.get('new'), 80)}"
+        lines.append(seg(t("proof_planted_survived", lang, edit=edit), "warn"))
+    return _section(t("proof_planted_title", lang), lines)
+
+
 def proof_view(proof: dict, lang: str, head: str = "") -> list[dict]:
     """The itqan proof as pane sections: checks itqan ran itself, then what Claude reported."""
     if not proof:
@@ -405,6 +446,10 @@ def proof_view(proof: dict, lang: str, head: str = "") -> list[dict]:
     for c in checks:
         if not c.get("passed") and c.get("tail"):
             sections[-1]["lines"] += [seg("  " + clean(line, 160), "dim") for line in c["tail"][-6:]]
+    if "before_after" in proof:  # proofs of earlier itqan versions have none
+        sections.append(_before_after(proof["before_after"], lang))
+    if isinstance(proof.get("planted"), dict) and proof["planted"]:
+        sections.append(_planted(proof["planted"], lang))
     failure = proof.get("ci_failure") or {}
     if failure.get("run"):
         reproduced = failure.get("reproduced") == "reproduced"
@@ -428,11 +473,17 @@ def proof_view(proof: dict, lang: str, head: str = "") -> list[dict]:
         lines = [seg(clean(review["verdict"], 20), tone)]
         lines += [seg(clean(note, 200), "dim") for note in (review.get("notes") or [])[:10]]
         sections.append(_section(t("proof_review", lang), lines))
+    else:
+        sections.append(_section(t("proof_review", lang), [seg(t("proof_unreviewed", lang), "warn")]))
     reqs = proof.get("requirements") or []
     if reqs:
         sections.append(_section(t("proof_reqs", lang), [
             seg(f"{'✓' if r.get('done') else '·'} {clean(r.get('text'), 160)}",
                 "ok" if r.get("done") else "warn") for r in reqs[:30]]))
+    untried = _texts(proof.get("not_checked"))
+    if untried:
+        sections.append(_section(t("proof_not_checked", lang),
+                                 [seg(f"· {text}", "warn") for text in untried]))
     return sections
 
 
