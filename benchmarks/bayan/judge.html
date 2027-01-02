@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which answer is clearer?</title>
+<meta name="claude:search" content="A blind reading test: two answers to the same real developer question sit side by side, and the reader picks the one that is clearer, or says they are about the same. Questions come in English and Arabic. It looks like two answer sheets on a marking desk, with a progress bar and three choice buttons under them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap">
+<style>
+/* VOICE everyday, quiet: the reading is the work, the page stays out of the way
+   IDEA a marker's desk: two unsigned answer sheets laid side by side, one question card above
+   PICTURE the two sheets themselves, full width, equal in every way but their words
+   COLOUR white ground, ink #0b0b10, signal green #00a862 band for progress and the chosen sheet, mist #eafaf2
+   TYPE Space Grotesk 500 for titles and choices, Inter (IBM Plex Sans Arabic for Arabic) for reading
+   LAYOUT laptop: green band, question card, two sheets in columns, choices under; phone: question, sheet A, sheet B, choices */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e8f3ec);--soft:light-dark(#4a4f57,#a9bcb1);--line:light-dark(#d9e2dc,#21362a);--mist:light-dark(#eafaf2,#0d2217);--sheet:light-dark(#ffffff,#0b1a12);--green:#00a862;--on-green:#ffffff;--warn:light-dark(#a33a00,#ffb38a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,.choice,.btn{font-family:"Space Grotesk",Inter,system-ui,sans-serif}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--green);color:var(--on-green)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px}
+h1{font-weight:700;font-size:clamp(28px,4vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.count{font:500 17px "Space Grotesk",sans-serif;white-space:nowrap}
+.bar{height:8px;background:color-mix(in srgb,var(--on-green) 30%,transparent);border-radius:4px;margin-top:14px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--on-green);width:0;transition:width .3s}
+.q{background:var(--mist);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:22px}
+.q .src{font-size:13px;color:var(--soft);margin-top:8px}
+.q .src a{color:inherit}
+.q .text{white-space:pre-wrap;overflow-wrap:anywhere}
+.sheets{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:stretch}
+.sheet{background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:16px 20px 20px;box-shadow:0 1px 0 var(--line)}
+.sheet.on{border-color:var(--green);box-shadow:0 0 0 2px var(--green)}
+.sheet h2{font-size:20px;font-weight:500;margin:0 0 6px;display:flex;justify-content:space-between;gap:10px}
+.body{overflow-wrap:anywhere}
+.body pre{background:var(--mist);padding:10px 12px;border-radius:8px;overflow-x:auto;font-size:14px}
+.body code{font-size:.92em}
+.body table{border-collapse:collapse;display:block;overflow-x:auto}
+.body th,.body td{border:1px solid var(--line);padding:4px 8px;text-align:start}
+.body h1,.body h2,.body h3{font-family:Inter,"IBM Plex Sans Arabic",sans-serif;font-size:17px;margin:16px 0 6px}
+[dir=rtl] .body,[dir=rtl].text{font-family:"IBM Plex Sans Arabic",Inter,sans-serif}
+.wrong{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft);margin-top:14px;min-height:44px;cursor:pointer}
+.wrong input{width:20px;height:20px;accent-color:var(--warn)}
+.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.choice{font-size:17px;min-height:52px;border-radius:10px;border:2px solid var(--green);background:var(--bg);color:var(--ink);cursor:pointer;padding:8px 12px}
+.choice[aria-pressed=true]{background:var(--green);color:var(--on-green)}
+.choice:focus-visible,.btn:focus-visible,.lang:focus-within{outline:3px solid var(--ink);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:18px}
+.btn{font-size:16px;min-height:44px;padding:8px 18px;border-radius:10px;border:1px solid var(--line);background:var(--mist);color:var(--ink);cursor:pointer}
+.btn.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:disabled{opacity:.45;cursor:default}
+label.note{display:block;font-size:14px;color:var(--soft);margin-top:18px}
+textarea{width:100%;font:16px/1.5 inherit;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--sheet);color:var(--ink);margin-top:6px;min-height:64px}
+.intro{max-width:720px}
+.intro p{margin:0 0 14px}
+.langs{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 22px}
+.lang{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:var(--mist)}
+.lang input{width:20px;height:20px;accent-color:var(--green)}
+.small{font-size:14px;color:var(--soft)}
+.status{font-size:14px;color:var(--soft);min-height:22px}
+.code{font:14px/1.5 ui-monospace,monospace;background:var(--mist);border:1px solid var(--line);border-radius:8px;padding:12px;overflow-wrap:anywhere;user-select:all}
+[hidden]{display:none!important}
+@media(max-width:600px){.sheets{grid-template-columns:minmax(0,1fr)}.choices{grid-template-columns:minmax(0,1fr)}.q{padding:14px 16px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top band"><div class="wrap">
+  <h1 id="title">Which answer is clearer?</h1>
+  <div class="count" id="count">Reading test</div>
+</div><div class="wrap"><div class="bar"><i id="fill"></i></div></div></header>
+
+<main class="band"><div class="wrap">
+  <section id="start" class="intro">
+    <p>Each question below is a real one that a developer asked online. Two answers to it sit side by side, without names. Read both and pick the one that is clearer and easier to follow for you. If you can't tell them apart, choose "About the same".</p>
+    <p>If an answer says something you know is wrong, tick the box under it. It takes about two minutes a question, and you can stop and come back later.</p>
+    <p class="small" id="privacy">Your choices are saved with your account's id, so you can come back to them. The person who runs this test can see them. Notes are optional.</p>
+    <div class="langs" role="group" aria-label="Languages you read">
+      <label class="lang"><input type="checkbox" id="lang-en" value="en" checked> English questions</label>
+      <label class="lang"><input type="checkbox" id="lang-ar" value="ar"> <span lang="ar" dir="rtl">الأسئلة العربية</span> (Arabic)</label>
+    </div>
+    <button class="btn go" id="begin" type="button" disabled>Loading…</button>
+    <p class="status" id="startStatus"></p>
+  </section>
+
+  <section id="pair" hidden>
+    <div class="q"><div class="text" id="question" dir="auto"></div><div class="src" id="source"></div></div>
+    <div class="sheets">
+      <article class="sheet" id="sheetA"><h2>Answer A</h2><div class="body" id="bodyA" dir="auto"></div>
+        <label class="wrong"><input type="checkbox" id="wrongA"> Something in A is wrong</label></article>
+      <article class="sheet" id="sheetB"><h2>Answer B</h2><div class="body" id="bodyB" dir="auto"></div>
+        <label class="wrong"><input type="checkbox" id="wrongB"> Something in B is wrong</label></article>
+    </div>
+    <div class="choices" role="group" aria-label="Which answer is clearer">
+      <button class="choice" type="button" id="pickA" data-side="A" aria-pressed="false">A is clearer</button>
+      <button class="choice" type="button" id="pickT" data-side="T" aria-pressed="false">About the same</button>
+      <button class="choice" type="button" id="pickB" data-side="B" aria-pressed="false">B is clearer</button>
+    </div>
+    <label class="note" for="note">Anything you want to add (optional)</label>
+    <textarea id="note" dir="auto"></textarea>
+    <div class="row">
+      <button class="btn" type="button" id="back">Back</button>
+      <span class="status" id="saveStatus" role="status"></span>
+      <button class="btn go" type="button" id="next" disabled>Next question</button>
+    </div>
+  </section>
+
+  <section id="done" class="intro" hidden>
+    <h2 style="font-size:28px;margin:0 0 12px">Thank you</h2>
+    <p id="doneText">All your choices are saved. You can close this page.</p>
+    <div id="codeBox" hidden>
+      <p>Saving here isn't available for you, so please send this results code to the person who invited you:</p>
+      <div class="code" id="code"></div>
+      <div class="row"><button class="btn go" type="button" id="copy">Copy the code</button><span class="status" id="copyStatus"></span></div>
+    </div>
+    <div class="row"><button class="btn" type="button" id="review">Go back over my answers</button></div>
+  </section>
+</div></main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+<script>
+{
+const PAIRS = /*PAIRS*/[];
+const $ = id => document.getElementById(id);
+const store = (() => { try { return window.localStorage; } catch (e) { return null; } })();
+const local = { get(k){ try { return JSON.parse(store?.getItem(k) || "null"); } catch (e) { return null; } },
+                set(k, v){ try { store?.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+let state = local.get("bayan-judge") || { judge: "", langs: ["en"], votes: {} };
+let db = null, judgeId = "", order = [], at = 0, saving = Promise.resolve();
+
+function hash(s){ let h = 2166136261; for (const c of s) { h ^= c.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+// The same judge always sees a pair the same way round; different judges see it swapped at random.
+function swapped(pid){ return hash(judgeId + "|" + pid) % 2 === 1; }
+function render(md){
+  if (window.marked && window.DOMPurify) return DOMPurify.sanitize(marked.parse(md, { gfm: true, breaks: false }));
+  const d = document.createElement("div"); d.textContent = md; return '<div style="white-space:pre-wrap">' + d.innerHTML + "</div>";
+}
+function encode(obj){
+  const bytes = new TextEncoder().encode(JSON.stringify(obj));
+  let bin = ""; for (const b of bytes) bin += String.fromCharCode(b);
+  return "BAYAN1:" + btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+function sideOf(pid, xy){ return (xy === "x") !== swapped(pid) ? "A" : "B"; }
+function xyOf(pid, side){ return (side === "A") !== swapped(pid) ? "x" : "y"; }
+
+function save(){
+  local.set("bayan-judge", state);
+  if (!db || !judgeId) return;
+  const doc = { judge: judgeId, langs: state.langs, votes: state.votes, updated: Date.now() };
+  $("saveStatus").textContent = "Saving…";
+  saving = saving.then(() => db.doc("votes/" + judgeId).set(doc))
+    .then(() => { $("saveStatus").textContent = "Saved"; })
+    .catch(() => { db = null; $("saveStatus").textContent = "Not saved online; you'll get a results code at the end."; });
+}
+
+function show(i){
+  at = Math.max(0, Math.min(i, order.length));
+  $("count").textContent = order.length ? Math.min(at + 1, order.length) + " of " + order.length : "";
+  $("fill").style.width = (order.length ? 100 * Object.keys(state.votes).filter(k => order.some(p => p.id === k)).length / order.length : 0) + "%";
+  if (at >= order.length) { finish(); return; }
+  $("start").hidden = true; $("done").hidden = true; $("pair").hidden = false;
+  const p = order[at], v = state.votes[p.id] || {};
+  const rtl = p.lang === "ar";
+  for (const id of ["question", "bodyA", "bodyB", "note"]) $(id).dir = rtl ? "rtl" : "auto";
+  $("question").textContent = p.question;
+  const src = $("source"); src.textContent = "Asked on " + p.source + " · ";
+  if (/^https:\/\//.test(p.url)) { const a = document.createElement("a"); a.href = p.url; a.textContent = "the original question"; a.rel = "noopener"; src.append(a); }
+  const sw = swapped(p.id);
+  $("bodyA").innerHTML = render(sw ? p.y : p.x);
+  $("bodyB").innerHTML = render(sw ? p.x : p.y);
+  const pickSide = v.pick === "tie" ? "T" : v.pick ? sideOf(p.id, v.pick) : "";
+  for (const b of document.querySelectorAll(".choice")) b.setAttribute("aria-pressed", String(b.dataset.side === pickSide));
+  $("sheetA").classList.toggle("on", pickSide === "A"); $("sheetB").classList.toggle("on", pickSide === "B");
+  const wrong = v.wrong || [];
+  $("wrongA").checked = wrong.includes(xyOf(p.id, "A")); $("wrongB").checked = wrong.includes(xyOf(p.id, "B"));
+  $("note").value = v.note || "";
+  $("next").disabled = !v.pick; $("back").disabled = at === 0;
+  $("next").textContent = at === order.length - 1 ? "Finish" : "Next question";
+  $("saveStatus").textContent = "";
+  window.scrollTo({ top: 0 });
+}
+
+function update(change){
+  const p = order[at]; if (!p) return;
+  const v = Object.assign({ pick: "", wrong: [], note: "" }, state.votes[p.id] || {}, change);
+  if (!v.pick) { state.votes[p.id] = v; local.set("bayan-judge", state); return; }
+  state.votes[p.id] = v; save();
+}
+
+function finish(){
+  $("pair").hidden = true; $("start").hidden = true; $("done").hidden = false;
+  $("count").textContent = "Done"; $("title").textContent = "Thank you for reading";
+  const offline = !db;
+  $("codeBox").hidden = !offline;
+  $("doneText").textContent = offline ? "Your choices are kept in this browser." : "All your choices are saved. You can close this page.";
+  if (offline) $("code").textContent = encode({ judge: judgeId, langs: state.langs, votes: state.votes });
+}
+
+function begin(){
+  const langs = ["en", "ar"].filter(l => $("lang-" + l).checked);
+  if (!langs.length) { $("startStatus").textContent = "Pick at least one language you read."; return; }
+  state.langs = langs; local.set("bayan-judge", state);
+  order = PAIRS.filter(p => langs.includes(p.lang)).sort((a, b) => hash(judgeId + a.id) - hash(judgeId + b.id));
+  if (!order.length) { $("startStatus").textContent = "There are no questions in that language yet."; return; }
+  const first = order.findIndex(p => !(state.votes[p.id] || {}).pick);
+  show(first === -1 ? order.length : first);
+}
+
+$("begin").addEventListener("click", begin);
+$("next").addEventListener("click", () => show(at + 1));
+$("back").addEventListener("click", () => show(at - 1));
+$("review").addEventListener("click", () => show(0));
+for (const b of document.querySelectorAll(".choice")) b.addEventListener("click", () => {
+  const p = order[at], side = b.dataset.side;
+  update({ pick: side === "T" ? "tie" : xyOf(p.id, side) });
+  show(at);
+});
+for (const side of ["A", "B"]) $("wrong" + side).addEventListener("change", () => {
+  const p = order[at];
+  const wrong = ["A", "B"].filter(s => $("wrong" + s).checked).map(s => xyOf(p.id, s));
+  update({ wrong });
+});
+let noteTimer = 0;
+$("note").addEventListener("input", () => { clearTimeout(noteTimer); noteTimer = setTimeout(() => update({ note: $("note").value.slice(0, 1000) }), 600); });
+$("copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText($("code").textContent); $("copyStatus").textContent = "Copied"; }
+  catch (e) { $("copyStatus").textContent = "Select the code above and copy it by hand."; }
+});
+for (const l of state.langs || []) { const box = $("lang-" + l); if (box) box.checked = true; }
+if (!(state.langs || []).includes("en")) $("lang-en").checked = false;
+
+// Without a judge id from the page's store, a random one is kept in this browser.
+judgeId = state.judge || ("local-" + Math.random().toString(36).slice(2, 10));
+state.judge = judgeId; local.set("bayan-judge", state);
+(async () => {
+  const timer = new Promise(r => setTimeout(() => r(null), 10000));
+  try {
+    const [d, u] = await Promise.race([Promise.all([window.claude?.use?.("db"), window.claude?.use?.("user")]), timer.then(() => [null, null])]);
+    if (!d || !u) return;
+    const id = await u.id();
+    if (!id) return;
+    db = d; judgeId = String(id); state.judge = judgeId;
+    const snap = await db.doc("votes/" + judgeId).get();
+    if (snap.exists) {
+      const saved = snap.data();
+      state.votes = Object.assign({}, saved.votes || {}, state.votes);
+      if (Array.isArray(saved.langs)) state.langs = saved.langs.filter(l => l === "en" || l === "ar");
+    }
+  } catch (e) { db = null; }
+  finally {
+    local.set("bayan-judge", state);
+    $("begin").textContent = "Start reading";
+    $("begin").disabled = !PAIRS.length;
+    if (!PAIRS.length) $("startStatus").textContent = "No questions are loaded on this page yet.";
+    if (!db) $("privacy").textContent = "Your choices stay in this browser. At the end you'll get a short results code to send back. Notes are optional.";
+  }
+})();
+}
+</script>
+</body>
+</html>
