@@ -136,6 +136,11 @@ def commands(root: Path, checks: list[dict], files: list[str]) -> list[dict]:
     return narrowed
 
 
+def _reason(line: str) -> str:
+    """Why pytest says a test failed, without the test's own name: a name may hold "ImportError"."""
+    return line.rpartition("] - ")[2] if "] - " in line else line.partition(" - ")[2]
+
+
 def outcome(code: int, output: str) -> str:
     """passed, failed (a test ran and failed), error (stopped before any assertion) or timeout."""
     if code == 0:
@@ -146,7 +151,7 @@ def outcome(code: int, output: str) -> str:
         return "error"
     lines = PYTEST_LINE.findall(output)
     if PYTEST_FAILED.search(output) and lines:
-        return "error" if all(SETUP.search(line) for line in lines) else "failed"
+        return "error" if all(SETUP.search(_reason(line)) for line in lines) else "failed"
     if SETUP.search(output) or (PYTEST_ERRORS.search(output) and not PYTEST_FAILED.search(output)):
         return "error"
     return "failed"
