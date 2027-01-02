@@ -17,7 +17,8 @@ from mizan import render  # noqa: E402
 
 TEST = "from calc import add\n\n\ndef test_add():\n    assert add(2, 2) == 4\n"
 BROKEN = "def add(a, b):\n    return a - b\n"
-FIXED = "def add(a, b):\n    return a + b\n"
+# not the same length as BROKEN: Python would run the old bytecode when both are written in one second
+FIXED = "def add(a, b):\n    return a + b  # fixed\n"
 
 
 @pytest.fixture
