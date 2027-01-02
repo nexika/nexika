@@ -192,6 +192,8 @@ def test_cargo_and_tox(tmp_path):
     (1, "ERROR tests/t.py::t - fixture 'db' not found\n1 error", "error"),
     (1, "FAILED tests/t.py::a - ImportError\nFAILED tests/t.py::b - assert 1 == 2\n2 failed", "failed"),
     (2, "ERROR tests/t.py - ImportError\n1 error", "error"),
+    (1, "FAILED tests/t.py::t[x - ImportError] - AssertionError: assert 1 == 2\n1 failed", "failed"),
+    (1, "FAILED tests/t.py::test_ImportError_is_named - assert 1 == 2\n1 failed", "failed"),
     (5, "no tests ran", "error"),
     (1, "--- FAIL: TestA (0.00s)\nFAIL", "failed"),
     (1, "./a_test.go:3:2: undefined: Add\nFAIL pkg [build failed]", "error"),
