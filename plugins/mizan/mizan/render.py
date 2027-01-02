@@ -409,6 +409,21 @@ def _before_after(shown, lang: str) -> dict:
     return _section(title, lines)
 
 
+def _planted(planted: dict, lang: str) -> dict:
+    """How many bugs planted in a copy the tests caught (#483)."""
+    counts = (planted.get("caught"), planted.get("total"))
+    caught, total = (count if isinstance(count, int) else 0 for count in counts)
+    tone = "ok" if 0 < total == caught else "warn"
+    lines = [seg(t("proof_planted", lang, caught=caught, total=total), tone)]
+    if planted.get("stale"):
+        lines.append(seg(t("proof_planted_stale", lang), "warn"))
+    survived = planted.get("survived") if isinstance(planted.get("survived"), list) else []
+    for one in [s for s in survived if isinstance(s, dict)][:10]:
+        edit = f"{clean(one.get('file'), 80)}: {clean(one.get('old'), 80)} → {clean(one.get('new'), 80)}"
+        lines.append(seg(t("proof_planted_survived", lang, edit=edit), "warn"))
+    return _section(t("proof_planted_title", lang), lines)
+
+
 def proof_view(proof: dict, lang: str, head: str = "") -> list[dict]:
     """The itqan proof as pane sections: checks itqan ran itself, then what Claude reported."""
     if not proof:
@@ -433,6 +448,8 @@ def proof_view(proof: dict, lang: str, head: str = "") -> list[dict]:
             sections[-1]["lines"] += [seg("  " + clean(line, 160), "dim") for line in c["tail"][-6:]]
     if "before_after" in proof:  # proofs of earlier itqan versions have none
         sections.append(_before_after(proof["before_after"], lang))
+    if isinstance(proof.get("planted"), dict) and proof["planted"]:
+        sections.append(_planted(proof["planted"], lang))
     failure = proof.get("ci_failure") or {}
     if failure.get("run"):
         reproduced = failure.get("reproduced") == "reproduced"
