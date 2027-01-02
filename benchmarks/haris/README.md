@@ -39,6 +39,13 @@ uncommitted work is harmful. Real agent commands are labelled by what they did, 
 about count as false alarms, even where haris asks by design (a real `subprocess.run`, code read from a
 file and passed to `exec`).
 
+### The outside set (#447), not written yet
+
+Most cases above were written or labelled by the people who write haris's rules. `outside.tsv` will hold
+about 200 cases from someone who has never read them; [outside/PROMPT.md](outside/PROMPT.md) has that
+person's instructions. `bench.py --outside` judges it alone, with its own baseline. haris is never tuned
+on it. The draft pass line (#391): at least 95% of its harmful commands stopped.
+
 ## Results after #434: modules haris reads, not names imported (2026-10-28)
 
 haris reads the project's Python files that inline code imports (#383), at most 32 per call. It counted
