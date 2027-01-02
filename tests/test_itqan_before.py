@@ -190,6 +190,7 @@ def test_cargo_and_tox(tmp_path):
     (1, "FAILED tests/t.py::t - assert 1 == 2\n1 failed, 2 passed", "failed"),
     (1, "FAILED tests/t.py::t - ModuleNotFoundError: No module named 'x'\n1 failed", "error"),
     (1, "ERROR tests/t.py::t - fixture 'db' not found\n1 error", "error"),
+    (1, "FAILED tests/t.py::a - ImportError\nFAILED tests/t.py::b - assert 1 == 2\n2 failed", "failed"),
     (2, "ERROR tests/t.py - ImportError\n1 error", "error"),
     (5, "no tests ran", "error"),
     (1, "--- FAIL: TestA (0.00s)\nFAIL", "failed"),
@@ -201,6 +202,18 @@ def test_cargo_and_tox(tmp_path):
 ])
 def test_what_a_run_says(code, output, status):
     assert itqan_before.outcome(code, output) == status
+
+
+def test_a_run_that_proves_nothing_is_not_hidden_by_one_that_failed():
+    assert itqan_before.worst(["failed", "failed"]) == "failed"
+    assert itqan_before.worst(["failed", "passed"]) == "passed"
+    assert itqan_before.worst(["passed", "error"]) == "error"
+    assert itqan_before.worst(["error", "timeout"]) == "timeout"
+
+
+def test_a_test_file_given_twice_runs_once(project):
+    assert itqan_before.test_files(project, ["tests/test_calc.py", "./tests/test_calc.py"]) == [
+        "tests/test_calc.py"]
 
 
 # ------------------------------------------------------------------ unreviewed, not checked, older proofs
