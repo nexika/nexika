@@ -1,0 +1,181 @@
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6049718Z Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6050217Z 
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6237443Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:588:5: error: initialization
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6237772Z of 'int (*)(void)' from incompatible pointer type 'int (*)(st_str_end_key *,
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6240766Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:589:5: error: initialization
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6241089Z of 'int (*)(void)' from incompatible pointer type 'int (*)(st_str_end_key *)'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6243944Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:678:5: error: initialization
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6244259Z of 'int (*)(void)' from incompatible pointer type 'int (*)(st_callout_name_key
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6247035Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:679:5: error: initialization
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6247364Z of 'int (*)(void)' from incompatible pointer type 'int (*)(st_callout_name_key
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6250598Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:804:24: error: passing
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6250895Z argument 2 of 'onig_st_foreach' from incompatible pointer type
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6257293Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:873:24: error: passing
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6257579Z argument 2 of 'onig_st_foreach' from incompatible pointer type
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6264090Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:901:24: error: passing
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6264379Z argument 2 of 'onig_st_foreach' from incompatible pointer type
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6271190Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:1386:24: error: passing
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6271484Z argument 2 of 'onig_st_foreach' from incompatible pointer type
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6277701Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:1884:56: error: passing
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6277997Z argument 2 of 'onig_st_foreach' from incompatible pointer type
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6284860Z warning: onig_sys@69.8.1: oniguruma/src/regparse.c:1932:24: error: passing
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6285157Z argument 2 of 'onig_st_foreach' from incompatible pointer type
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6291266Z error: failed to run custom build command for `onig_sys v69.8.1`
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6291441Z 
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6300296Z cargo:warning=oniguruma/src/regparse.c:588:5: error: initialization of 'int
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6300616Z (*)(void)' from incompatible pointer type 'int (*)(st_str_end_key *,
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6301534Z cargo:warning=oniguruma/src/regparse.c:588:5: note: (near initialization for
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6301808Z 'hashType.compare')
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6302035Z cargo:warning=oniguruma/src/regparse.c:550:1: note: 'str_end_cmp' declared
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6302331Z here
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6303020Z cargo:warning=oniguruma/src/regparse.c:589:5: error: initialization of 'int
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6303333Z (*)(void)' from incompatible pointer type 'int (*)(st_str_end_key *)'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6304213Z cargo:warning=oniguruma/src/regparse.c:589:5: note: (near initialization for
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6304485Z 'hashType.hash')
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6304710Z cargo:warning=oniguruma/src/regparse.c:571:1: note: 'str_end_hash' declared
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6304958Z here
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6306039Z cargo:warning=oniguruma/src/regparse.c:678:5: error: initialization of 'int
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6306353Z (*)(void)' from incompatible pointer type 'int (*)(st_callout_name_key *,
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6307341Z cargo:warning=oniguruma/src/regparse.c:678:5: note: (near initialization for
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6307589Z 'hashType.compare')
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6307806Z cargo:warning=oniguruma/src/regparse.c:637:1: note: 'callout_name_table_cmp'
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6308047Z declared here
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6309004Z cargo:warning=oniguruma/src/regparse.c:679:5: error: initialization of 'int
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6309320Z (*)(void)' from incompatible pointer type 'int (*)(st_callout_name_key *)'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6310267Z cargo:warning=oniguruma/src/regparse.c:679:5: note: (near initialization for
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6310515Z 'hashType.hash')
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6310741Z cargo:warning=oniguruma/src/regparse.c:660:1: note: 'callout_name_table_hash'
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6310997Z declared here
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6312089Z cargo:warning=oniguruma/src/regparse.c:804:24: error: passing argument 2 of
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6312436Z 'onig_st_foreach' from incompatible pointer type [-Wincompatible-pointer-types]
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6314057Z   cargo:warning=In file included from oniguruma/src/regparse.c:37:
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6314353Z cargo:warning=oniguruma/src/st.h:55:31: note: expected 'int (*)(void)' but
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6314719Z argument is of type 'int (*)(OnigUChar *, NameEntry *, void *)' {aka 'int
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6315918Z   cargo:warning=oniguruma/src/st.h:35:18: note: in definition of macro '_'
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6316179Z   cargo:warning=   35 | # define _(args) args
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6316644Z cargo:warning=oniguruma/src/regparse.c:789:1: note: 'i_free_name_entry'
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6316879Z declared here
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6318294Z cargo:warning=oniguruma/src/regparse.c:873:24: error: passing argument 2 of
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6318738Z 'onig_st_foreach' from incompatible pointer type [-Wincompatible-pointer-types]
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6322643Z   cargo:warning=oniguruma/src/regparse.c:846:1: note: 'i_names' declared here
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6322966Z cargo:warning=  846 | i_names(UChar* key ARG_UNUSED, NameEntry* e, INamesArg*
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6324144Z cargo:warning=oniguruma/src/regparse.c:901:24: error: passing argument 2 of
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6324492Z 'onig_st_foreach' from incompatible pointer type [-Wincompatible-pointer-types]
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6328728Z cargo:warning=oniguruma/src/regparse.c:879:1: note: 'i_renumber_name' declared
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6328978Z here
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6330250Z cargo:warning=oniguruma/src/regparse.c:1386:24: error: passing argument 2 of
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6330599Z 'onig_st_foreach' from incompatible pointer type [-Wincompatible-pointer-types]
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6334081Z cargo:warning=oniguruma/src/regparse.c:1370:1: note:
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6334295Z 'i_free_callout_name_entry' declared here
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6335642Z cargo:warning=oniguruma/src/regparse.c:1884:56: error: passing argument 2 of
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6336048Z 'onig_st_foreach' from incompatible pointer type [-Wincompatible-pointer-types]
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6340603Z cargo:warning=oniguruma/src/regparse.c:1866:1: note:
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6340826Z 'i_callout_callout_list_set' declared here
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6342059Z cargo:warning=oniguruma/src/regparse.c:1932:24: error: passing argument 2 of
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6342402Z 'onig_st_foreach' from incompatible pointer type [-Wincompatible-pointer-types]
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6346236Z cargo:warning=oniguruma/src/regparse.c:1922:1: note:
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6346457Z 'i_free_callout_tag_entry' declared here
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6352875Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/rubygems/ext/builder.rb:125:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6353155Z `run'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6353391Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/rubygems/ext/builder.rb:51:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6353675Z `block in make'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6353925Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/rubygems/ext/builder.rb:43:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6354196Z `each'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6354955Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/rubygems/ext/ext_conf_builder.rb:44:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6355251Z `build'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6355497Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/rubygems/ext/builder.rb:206:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6355773Z `build_extension'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6356015Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/rubygems/ext/builder.rb:240:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6356299Z `block in build_extensions'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6356563Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/rubygems/ext/builder.rb:237:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6357061Z `each'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6357892Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/rubygems/installer.rb:844:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6358168Z `build_extensions'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6358451Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/rubygems_gem_installer.rb:111:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6358896Z `build_extensions'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6359197Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/rubygems_gem_installer.rb:30:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6359531Z `install'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6359798Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/source/rubygems.rb:220:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6360110Z `install'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6360464Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/installer/gem_installer.rb:55:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6360766Z `install'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6361028Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/installer/gem_installer.rb:17:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6361395Z `install_from_spec'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6361707Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/installer/parallel_installer.rb:133:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6362018Z `do_install'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6362284Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/installer/parallel_installer.rb:124:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6362590Z `block in worker_pool'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6362832Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/worker.rb:62:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6363095Z `apply_func'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6363325Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/worker.rb:57:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6363597Z `block in process_queue'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6363839Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/worker.rb:54:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6364096Z `loop'
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6364807Z /opt/hostedtoolcache/Ruby/3.1.7/x64/lib/ruby/site_ruby/3.1.0/bundler/worker.rb:90:in
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6365117Z `block (2 levels) in create_threads'
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6365749Z In Gemfile:
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.6365892Z   commonmarker
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.7018271Z ##[error]The process '/opt/hostedtoolcache/Ruby/3.1.7/x64/bin/bundle' failed with exit code 5
+3.1
+(Rack stable, Rack::Session stable, Puma stable, Tilt stable, Zeitwerk stable)	UNKNOWN STEP	2026-11-16T22:37:03.7214930Z Post job cleanup.

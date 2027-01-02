@@ -1,0 +1,469 @@
+{
+ "project": "composer/composer",
+ "license": "MIT",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen (#465)",
+ "source": "https://github.com/composer/composer",
+ "skipped": [],
+ "runs": [
+  {
+   "id": 52386100029,
+   "workflow": "Continuous Integration",
+   "event": "pull_request",
+   "branch": "fix/issue-13459-safe-bare-repository",
+   "sha": "394325cac09535792622972508a064395b5c29ab",
+   "created": "2026-12-28T21:09:19Z",
+   "jobs": [
+    {
+     "name": "Composer validation",
+     "conclusion": "success"
+    },
+    {
+     "name": "CI (8.5, windows-latest, locked, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, macos-latest, locked, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.2, lowest, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.2, locked, ubuntu-latest, false)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "CI (8.6, highest-ignore, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.6, lowest-ignore, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.4, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.3, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, highest, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.2, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.1, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.3, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.0, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.4, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.2, highest, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/composer/52386100029.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/Composer/Test/Util/SafeBareRepositoryTest.php",
+      "line": 27
+     }
+    ]
+   },
+   "label": "CI (7.2, locked): the PR's new test uses a typed property (`private array $savedGitConfigEnv`), which PHP 7.2 cannot parse: \"PHP Parse error: syntax error, unexpected 'array' (T_ARRAY) ... SafeBareRepositoryTest.php on line 27\"; all other jobs were cancelled by fail-fast",
+   "uncertain": "the syntax is only invalid on PHP < 7.4, so it is version-specific, but every other matrix job was cancelled (none passed), so I did not add matrix"
+  },
+  {
+   "id": 52386100130,
+   "workflow": "PHP Lint",
+   "event": "pull_request",
+   "branch": "fix/issue-13459-safe-bare-repository",
+   "sha": "394325cac09535792622972508a064395b5c29ab",
+   "created": "2026-12-28T21:09:19Z",
+   "jobs": [
+    {
+     "name": "Lint (7.2)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Lint (nightly)",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/composer/52386100130.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/Composer/Test/Util/SafeBareRepositoryTest.php",
+      "line": 27
+     }
+    ]
+   },
+   "label": "Lint (7.2): php -l rejects the PR's new test file: \"Errors parsing tests/Composer/Test/Util/SafeBareRepositoryTest.php\" (unexpected 'array' on line 27, typed property on PHP 7.2); Lint (nightly) cancelled by fail-fast"
+  },
+  {
+   "id": 52386100093,
+   "workflow": "PHPStan",
+   "event": "pull_request",
+   "branch": "fix/issue-13459-safe-bare-repository",
+   "sha": "394325cac09535792622972508a064395b5c29ab",
+   "created": "2026-12-28T21:09:19Z",
+   "jobs": [
+    {
+     "name": "PHPStan (7.2, false)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "PHPStan (8.3, true)",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/composer/52386100093.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "tests/Composer/Test/Util/SafeBareRepositoryTest.php",
+      "line": 27
+     },
+     {
+      "file": "src/Composer/Util/Git.php",
+      "line": 132
+     }
+    ]
+   },
+   "label": "PHPStan (7.2) dies on the same PHP 7.2 parse error in the PR's SafeBareRepositoryTest.php line 27; PHPStan (8.3) finds one real error in the PR's code: \"Parameter #1 $command of static method Composer\\Util\\Git::addMirrorSafeBareRepositoryConfig() expects non-empty-list<string>, array given\" at src/Composer/Util/Git.php:132"
+  },
+  {
+   "id": 51654967886,
+   "workflow": "Autoloader",
+   "event": "pull_request",
+   "branch": "archive-gitattributes-matching",
+   "sha": "841ee49a48315b208980b599ee909fdc83c0cfed",
+   "created": "2026-12-24T19:42:17Z",
+   "jobs": [
+    {
+     "name": "Autoloader",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/composer/51654967886.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "Autoloader: composer install could not download a package from GitHub, rate limited: \"https://codeload.github.com/symfony/deprecation-contracts/legacy.zip/... file could not be downloaded (HTTP/2 429 )\""
+  },
+  {
+   "id": 51654967885,
+   "workflow": "Continuous Integration",
+   "event": "pull_request",
+   "branch": "archive-gitattributes-matching",
+   "sha": "841ee49a48315b208980b599ee909fdc83c0cfed",
+   "created": "2026-12-24T19:42:17Z",
+   "jobs": [
+    {
+     "name": "Composer validation",
+     "conclusion": "success"
+    },
+    {
+     "name": "CI (7.4, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.3, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.2, lowest, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.2, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, macos-latest, locked, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.0, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.4, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.6, lowest-ignore, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.1, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, windows-latest, locked, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.2, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.6, highest-ignore, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.2, highest, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, highest, ubuntu-latest, false)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "CI (8.3, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/composer/51654967885.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "CI (8.5, highest): composer update hit GitHub's rate limit: \"codeload.github.com/symfony/deprecation-contracts ... could not be downloaded (HTTP/2 429 )\"; the other 15 jobs were cancelled by fail-fast"
+  },
+  {
+   "id": 51029969840,
+   "workflow": "PHPStan",
+   "event": "pull_request",
+   "branch": "feature/optimize-platform-check",
+   "sha": "839f45b686845e186a9cbbc5063fc33066335b77",
+   "created": "2026-12-22T10:07:11Z",
+   "jobs": [
+    {
+     "name": "PHPStan (8.3, true)",
+     "conclusion": "success"
+    },
+    {
+     "name": "PHPStan (7.2, false)",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/composer/51029969840.log",
+   "expected": {
+    "kind": [
+     "infra",
+     "flaky"
+    ],
+    "failures": []
+   },
+   "label": "PHPStan (7.2): a PHPStan parallel worker crashed with a signal, not an analysis error: \"Child process error (exit code 135): Bus error (core dumped) while running parallel worker\"; PHPStan (8.3) on the same commit passed",
+   "uncertain": "a SIGBUS in a worker points at the runner (memory/mmap) rather than the PR's code, but there is no re-run on record; judged infra"
+  },
+  {
+   "id": 50932276841,
+   "workflow": "PHPStan",
+   "event": "pull_request",
+   "branch": "dead-code",
+   "sha": "169531564025515ec80651c34d7f7d9cef93f4b1",
+   "created": "2026-12-22T00:10:01Z",
+   "jobs": [
+    {
+     "name": "PHPStan (7.2, false)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "PHPStan (8.3, true)",
+     "conclusion": "failure"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/composer/50932276841.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "file": "src/Composer/Repository/FilesystemRepository.php",
+      "line": 181
+     }
+    ]
+   },
+   "label": "PHPStan (7.2 and 8.3) both report the same error from the dead-code PR (#13441, rector cleanups such as remove-recasting): \"Parameter #1 $installPaths of method Composer\\Repository\\FilesystemRepository::generateInstalledVersions() expects array<string, string>, array<string, string|null> given\" at line 181"
+  },
+  {
+   "id": 50921716888,
+   "workflow": "Continuous Integration",
+   "event": "pull_request",
+   "branch": "phpunit-asserts",
+   "sha": "52881b962755652e39a53c83fc5bb69732f72eed",
+   "created": "2026-12-21T23:08:03Z",
+   "jobs": [
+    {
+     "name": "CI (7.2, lowest, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, macos-latest, locked, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.2, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.2, highest, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.3, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, highest, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.4, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (7.4, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.6, highest-ignore, ubuntu-latest, false)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "CI (8.0, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.6, lowest-ignore, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.1, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.3, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.2, locked, ubuntu-latest, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "CI (8.5, windows-latest, locked, false)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "Composer validation",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": true,
+    "same_commit_passed": false
+   },
+   "log": "logs/composer/50921716888.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "Composer\\Test\\Command\\RunScriptCommandTest::testDetectAndPassDevModeToEventAndToDispatching",
+      "file": "tests/Composer/Test/Command/RunScriptCommandTest.php",
+      "line": 103
+     },
+     {
+      "test": "Composer\\Test\\Package\\Loader\\ValidatingArrayLoaderTest::testValidatePackageSkipsPlatformRepositoryPackages",
+      "file": "tests/Composer/Test/Package/Loader/ValidatingArrayLoaderTest.php",
+      "line": 1004
+     },
+     {
+      "test": "Composer\\Test\\Repository\\PlatformRepositoryTest::testComposerPlatformVersion",
+      "file": "tests/Composer/Test/Repository/PlatformRepositoryTest.php",
+      "line": 1421
+     }
+    ]
+   },
+   "label": "CI (8.6, highest-ignore): 4 PHPUnit failures from the PR's rewritten mocks (#13437, 'decorate-will-return-map-with-expects-mock' adds call-count expectations): \"InputInterface::getOption('timeout'): mixed was not expected to be called more than 3 times\" and \"Runtime::getConstant('PHP_INT_SIZE', null) was not expected to be called more than 2 times\"; the other 15 jobs were cancelled by fail-fast"
+  }
+ ]
+}

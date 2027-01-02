@@ -1,0 +1,62 @@
+Autoloader	UNKNOWN STEP	﻿2026-12-24T19:42:27.0195264Z Current runner version: '2.338.2'
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0219479Z ##[group]Runner Image Provisioner
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0220376Z Hosted Compute Agent
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0220952Z Version: 20261207.648
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0222044Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0222836Z Build Date: 2026-12-07T12:11:09Z
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0223594Z Worker ID: {d11575a6-d7d3-46aa-82d1-a03a25d6fc16}
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0224346Z Region: westus
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0224878Z Cloud: Azure
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0225467Z ##[endgroup]
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0226957Z ##[group]Operating System
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0227660Z Ubuntu
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0228236Z 26.04.1
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0228743Z LTS
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:27.0229296Z ##[endgroup]
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:29.5274999Z ##[endgroup]
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.0299280Z Installing dependencies from lock file (including require-dev)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.0313415Z Verifying lock file contents can be installed on current platform.
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.0736075Z Warning: The lock file is not up to date with the latest changes in composer.json. You may be getting outdated dependencies. It is recommended that you run `composer update` or `composer update <package name>`.
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1515255Z Package operations: 36 installs, 0 updates, 0 removals
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1522076Z   - Downloading composer/ca-bundle (1.6.2)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1526404Z   - Downloading symfony/polyfill-php80 (v1.43.0)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1602740Z   - Downloading symfony/polyfill-ctype (v1.37.0)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1605256Z   - Downloading symfony/string (v5.4.47)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1607593Z   - Downloading psr/container (1.1.1)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1610005Z   - Downloading symfony/service-contracts (v2.5.4)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1612773Z   - Downloading symfony/polyfill-php73 (v1.37.0)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1624138Z   - Downloading symfony/console (v5.4.55)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1626582Z   - Downloading symfony/filesystem (v5.4.56)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1629239Z   - Downloading symfony/phpunit-bridge (v7.3.4)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1632180Z   - Downloading symfony/polyfill-php81 (v1.38.1)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1635279Z   - Downloading symfony/polyfill-php84 (v1.43.0)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:30.1637865Z   - Downloading symfony/process (v5.4.54)
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5045041Z     Failed to download symfony/deprecation-contracts from dist: The "https://codeload.github.com/symfony/deprecation-contracts/legacy.zip/605389f2a7e5625f273b53960dc46aeaf9c62918" file could not be downloaded (HTTP/2 429 )
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5196547Z ##[error]The "https://codeload.github.com/symfony/deprecation-contracts/legacy.zip/605389f2a7e5625f273b53960dc46aeaf9c62918" file could not be downloaded (HTTP/2 429 )
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5208423Z 
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5208677Z In CurlDownloader.php line 1130:
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5209676Z                                                                                
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5210578Z   The "https://codeload.github.com/symfony/deprecation-contracts/legacy.zip/6  
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5211817Z   05389f2a7e5625f273b53960dc46aeaf9c62918" file could not be downloaded (HTTP  
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5212638Z   /2 429 )                                                                     
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5213267Z                                                                                
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5213651Z 
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5216568Z install [--prefer-source] [--prefer-dist] [--prefer-install PREFER-INSTALL] [--dry-run] [--download-only] [--dev] [--no-suggest] [--no-dev] [--no-security-blocking] [--no-blocking] [--no-autoloader] [--no-progress] [--no-install] [--audit] [--audit-format AUDIT-FORMAT] [-v|vv|vvv|--verbose] [-o|--optimize-autoloader] [-a|--classmap-authoritative] [--strict-psr-autoloader] [--apcu-autoloader] [--apcu-autoloader-prefix APCU-AUTOLOADER-PREFIX] [--ignore-platform-req IGNORE-PLATFORM-REQ] [--ignore-platform-reqs] [--] [<packages>...]
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5219891Z 
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5496443Z ##[error]Process completed with exit code 100.
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.5648196Z Post job cleanup.
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6506525Z [command]/usr/bin/git version
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6548456Z git version 2.56.1
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6618336Z Temporarily overriding HOME='/home/runner/work/_temp/04feff00-d852-4ccf-b71b-4c699ad20efb' before making global git config changes
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6619621Z Adding repository directory to the temporary git global config as a safe directory
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6623264Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/composer/composer
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6659196Z Removing SSH command configuration
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6666666Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6702970Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6981830Z Removing HTTP extra header
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.6987351Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.7022695Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.7301154Z Removing includeIf entries pointing to credentials config files
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.7310065Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.7351226Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Autoloader	UNKNOWN STEP	2026-12-24T19:42:33.7830288Z Cleaning up orphan processes

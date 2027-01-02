@@ -1,0 +1,106 @@
+jvm (21)	UNKNOWN STEP	﻿2026-12-28T07:29:25.3719527Z Current runner version: '2.338.2'
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3736376Z ##[group]Runner Image Provisioner
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3737096Z Hosted Compute Agent
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3737504Z Version: 20261207.648
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3737956Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3738835Z Build Date: 2026-12-07T12:11:09Z
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3739309Z Worker ID: {88e49e9b-e79d-4a39-b53a-49e39b522a9f}
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3739835Z Region: us-west-2
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3740221Z Cloud: AWS
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3740638Z ##[endgroup]
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3741627Z ##[group]Operating System
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3742064Z Ubuntu
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3742448Z 26.04.1
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3742807Z LTS
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:25.3743380Z ##[endgroup]
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:34.5659211Z   add-job-summary-as-pr-comment: never
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:34.5659507Z   dependency-graph: disabled
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:34.5659792Z   dependency-graph-report-dir: dependency-graph-reports
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:34.5660213Z   dependency-graph-continue-on-failure: true
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:34.5660519Z   build-scan-publish: false
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:34.5660808Z   validate-wrappers: true
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:34.5661121Z   allow-snapshot-wrappers: false
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:55.1982060Z Calculating task graph as no cached configuration is available for tasks: test allTests
+jvm (21)	UNKNOWN STEP	2026-12-28T07:29:56.8982401Z Type-safe project accessors is an incubating feature.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:00.4000056Z > Task :build-logic:checkKotlinCompilerVersion
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:00.4020287Z > Task :build-logic:checkKotlinGradlePluginConfigurationErrors SKIPPED
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:00.9987793Z > Task :build-logic:generateExternalPluginSpecBuilders FROM-CACHE
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:01.0003301Z > Task :build-logic:extractPrecompiledScriptPluginPlugins FROM-CACHE
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:01.0982488Z > Task :build-logic:compilePluginsBlocks FROM-CACHE
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9028932Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9028944Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9029985Z 2 problems were found storing the configuration cache.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9031849Z - Task `:android-test:syncRobolectricJars` of type `org.gradle.api.tasks.Sync`: error writing value of type 'org.gradle.api.internal.artifacts.configurations.DefaultConfigurationContainer$NamedDomainObjectCreatingProvider'
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9034017Z - Task `:okhttp:syncRobolectricJars` of type `org.gradle.api.tasks.Sync`: error writing value of type 'org.gradle.api.internal.artifacts.configurations.DefaultConfigurationContainer$NamedDomainObjectCreatingProvider'
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9035369Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9036237Z See the complete report at file:///home/runner/work/okhttp/okhttp/build/reports/configuration-cache/7dw1nze9kdfuv4hljdpt8hv3v/4yx4rmtai63ux9xtt3pwojkxo/configuration-cache-report.html
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9037530Z FAILURE: Build failed with an exception.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9037772Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9038010Z * What went wrong:
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9038534Z Error while saving task graph
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9040345Z > Configuration cache state could not be cached: field `provider` of `org.gradle.internal.serialize.codecs.core.ProviderBackedFileCollectionSpec` bean found in field `mainSpec` of task `:okhttp:syncRobolectricJars` of type `org.gradle.api.tasks.Sync`: error writing value of type 'org.gradle.api.internal.artifacts.configurations.DefaultConfigurationContainer$NamedDomainObjectCreatingProvider'
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9041864Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9042229Z    > Could not resolve all files for configuration ':okhttp:robolectric36Jar'.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9043136Z       > Could not download android-all-instrumented-16-robolectric-13921718-i7.jar (org.robolectric:android-all-instrumented:16-robolectric-13921718-i7)
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9044233Z          > Could not get resource 'https://repo.maven.apache.org/maven2/org/robolectric/android-all-instrumented/16-robolectric-13921718-i7/android-all-instrumented-16-robolectric-13921718-i7.jar'.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9045287Z             > Could not GET 'https://repo.maven.apache.org/maven2/org/robolectric/android-all-instrumented/16-robolectric-13921718-i7/android-all-instrumented-16-robolectric-13921718-i7.jar'.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9046079Z                > Received status code 429 from server: Too Many Requests
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9046478Z > There is 1 more failure with an identical cause.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9046748Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9046865Z * Try:
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9047173Z > Run with --stacktrace option to get the stack trace.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9048302Z > Run with --scan to get full insights from a Build Scan (powered by Develocity).
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9056180Z > Get more help at https://help.gradle.org.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9056963Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9057192Z BUILD FAILED in 24s
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9057933Z [Incubating] Problems report is available at: file:///home/runner/work/okhttp/okhttp/build/reports/problems/problems-report.html
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9058805Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9059596Z Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9060716Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9061145Z For more on this, please refer to https://docs.gradle.org/9.9.4/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:14.9061777Z 10 actionable tasks: 4 executed, 6 from cache
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:15.0009771Z Configuration cache entry discarded due to serialization error.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:15.1219211Z ##[error]Process completed with exit code 1.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:15.1377295Z Post job cleanup.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:15.3322129Z In post-action step
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:15.3327322Z Enhanced Caching: This build is using the proprietary 'gradle-actions-caching' provider for optimized caching support. See https://github.com/gradle/actions/blob/main/DISTRIBUTION.md for terms of use and opt-out instructions.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.5991231Z               (Entry saved)
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.5991461Z </pre>
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.5991659Z </details>
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.5991773Z 
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.5992115Z ##[endgroup]
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.5992343Z Completed post-action step
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.6170762Z Post job cleanup.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.6766361Z Post job cleanup.
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7370860Z [command]/usr/bin/git version
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7397673Z git version 2.56.1
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7418736Z Temporarily overriding HOME='/home/runner/work/_temp/6daa5783-a43c-4b64-9a2e-443a45990d3b' before making global git config changes
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7419426Z Adding repository directory to the temporary git global config as a safe directory
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7422050Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/okhttp/okhttp
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7445279Z Removing SSH command configuration
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7450022Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7472919Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7660868Z Removing HTTP extra header
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7664639Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7686514Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7853212Z Removing includeIf entries pointing to credentials config files
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7856884Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7873052Z includeif.gitdir:/home/runner/work/okhttp/okhttp/.git.path
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7873668Z includeif.gitdir:/home/runner/work/okhttp/okhttp/.git/worktrees/*.path
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7874159Z includeif.gitdir:/github/workspace/.git.path
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7874611Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7878909Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/okhttp/okhttp/.git.path
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7893845Z /home/runner/work/_temp/git-credentials-064c55c0-6775-4bd8-83d6-ca4e3ed3eb5c.config
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7900085Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/okhttp/okhttp/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-064c55c0\-6775\-4bd8\-83d6\-ca4e3ed3eb5c\.config
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7921432Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/okhttp/okhttp/.git/worktrees/*.path
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7937465Z /home/runner/work/_temp/git-credentials-064c55c0-6775-4bd8-83d6-ca4e3ed3eb5c.config
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7943563Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/okhttp/okhttp/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-064c55c0\-6775\-4bd8\-83d6\-ca4e3ed3eb5c\.config
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7964266Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7979982Z /github/runner_temp/git-credentials-064c55c0-6775-4bd8-83d6-ca4e3ed3eb5c.config
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.7984308Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-064c55c0\-6775\-4bd8\-83d6\-ca4e3ed3eb5c\.config
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.8004870Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.8018843Z /github/runner_temp/git-credentials-064c55c0-6775-4bd8-83d6-ca4e3ed3eb5c.config
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.8055143Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-064c55c0\-6775\-4bd8\-83d6\-ca4e3ed3eb5c\.config
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.8076281Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.8247620Z Removing credentials config '/home/runner/work/_temp/git-credentials-064c55c0-6775-4bd8-83d6-ca4e3ed3eb5c.config'
+jvm (21)	UNKNOWN STEP	2026-12-28T07:30:30.8347526Z Cleaning up orphan processes

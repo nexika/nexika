@@ -1,0 +1,115 @@
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:14:19.598720Z 00O [0KRunning with gitlab-runner 19.8.0~pre.26.g50d9c9e6 (50d9c9e6)[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:14:19.598742Z 00O [0K  on k8s.saas-windows-medium-amd64.runners-manager.gitlab.com ZNnc_lWgg, system ID: r_5z2HYNhhyoAi[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:14:19.598745Z 00O [0K  UUID: 01a03ddc-5dd5-70ed-b776-7775649708ae[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:14:19.598753Z 00O [0K  feature flags: FF_USE_POWERSHELL_PATH_RESOLVER:true, FF_USE_JOB_ROUTER:true[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:14:19.598787Z 00O [0K[36;1mResolving secrets[0;m[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:14:19.598940Z 00O section_start:1798010059:prepare_executor
+windows-cmake-Win32-asan-debug-build	build	[0K
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:14:19.598942Z 00O+[0K[36;1mPreparing the "custom" executor[0;m[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:14:19.604202Z 00O [0KUsing Custom executor with driver autoscaler 0.13.0 (76d4c0a)...[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:14:19.608300Z 00O Creating virtual machine for the job...
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:17:43.464625Z 00O Virtual machine created!
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:17:43.465735Z 00O section_end:1798010263:prepare_executor
+windows-cmake-Win32-asan-debug-build	build	[0K
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:17:43.465858Z 00O+section_start:1798010263:prepare_script
+windows-cmake-Win32-asan-debug-build	build	[0K
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:05.217443Z 01O [32;1mFetching changes...[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:05.217450Z 01O Initialized empty Git repository in C:/GitLab-Runner/builds/graphviz/graphviz/.git/
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:05.992458Z 01O [32;1mCreated fresh repository.[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:20.635422Z 01O fatal: Unable to persist credentials with the 'wincredman' credential store.
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:20.635429Z 01O See https://aka.ms/gcm/credstores for more information.
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:46.121098Z 01O [32;1mChecking out 75c001ad as detached HEAD (ref is main)...[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:53.400112Z 01O git-lfs/3.7.1 (GitHub; windows amd64; go 1.25.1; git b84b3384)
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:54.325545Z 01O 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:54.325552Z 01O [32;1mSkipping Git submodules setup[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:55.114905Z 01O fatal: Unable to persist credentials with the 'wincredman' credential store.
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:55.114913Z 01O See https://aka.ms/gcm/credstores for more information.
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:55.118203Z 00O section_end:1798010335:get_sources
+windows-cmake-Win32-asan-debug-build	build	[0K
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:55.118961Z 00O+section_start:1798010335:step_script
+windows-cmake-Win32-asan-debug-build	build	[0K
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:55.118969Z 00O+[0K[36;1mExecuting "step_script" stage of the job script[0;m[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:55.119179Z 00O [0;33mWARNING: Starting with version 17.0 the 'build_script' stage will be replaced with 'step_script': https://gitlab.com/groups/gitlab-org/-/epics/6112[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:58.704697Z 01O [32;1m$ $Env:project_platform = "Win32"[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:58.704725Z 01O [32;1m$ $Env:configuration = "Debug"[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:58.704726Z 01O [32;1m$ $Env:BUILD_SHARED_LIBS = "ON"[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:58.704729Z 01O [32;1m$ $msvc_path = "C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC"[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:58.704730Z 01O [32;1m$ $msvc_version = & invoke-Expression "Get-ChildItem -Path '$msvc_path' -Name"[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:58.704731Z 01O [32;1m$ $Env:Path += ";$msvc_path\$msvc_version\bin\Hostx64\x86"[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:58.704732Z 01O [32;1m$ $ErrorActionPreference = "Stop"[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:58.704732Z 01O [32;1m$ $PSDefaultParameterValues['*:ErrorAction']='Stop'[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:18:58.704733Z 01O [32;1m$ Set-MpPreference -DisableRealtimeMonitoring $true[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:02.941699Z 01O [32;1m$ $PSDefaultParameterValues['Out-File:Encoding'] = 'utf8'[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:02.941706Z 01O [32;1m$ python --version[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:02.941708Z 01O Python 3.13.2
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:02.941708Z 01O [32;1m$ if (-not $?) { throw "command failed" }[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:02.941710Z 01O [32;1m$ $Env:graphviz_install_dir = "C:\Graphviz"[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:02.941711Z 01O [32;1m$ Set-ExecutionPolicy Bypass -Force -Scope Process[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:04.634058Z 01O [32;1m$ python ci/windows_build.py --platform $Env:project_platform --configuration $Env:configuration --build-shared-libs=$Env:BUILD_SHARED_LIBS[0;m
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:14.170332Z 01O  + six==1.17.0
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:14.170332Z 01O  + tabulate==0.9.0
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:14.170332Z 01O  + tomlkit==0.15.3
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:15.482525Z 01O A suitable version of cmake was not found (required v4.4.4).
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:15.482532Z 01O Downloading https://github.com/Kitware/CMake/releases/download/v4.4.4/cmake-4.4.4-windows-x86_64.zip -> cmake-4.4.4-windows-x86_64.zip
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:17.565708Z 01O Successfully downloaded cmake-4.4.4-windows-x86_64.zip
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:17.565716Z 01O Extracting cmake...
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:17.565716Z 01O A suitable version of 7zip was not found (required v26.05).
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:17.565717Z 01O Downloading https://github.com/ip7z/7zip/releases/download/26.05/7z2605-x64.exe -> 7z2605-x64.7z.exe
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:17.565718Z 01O Successfully downloaded 7z2605-x64.7z.exe
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:17.565718Z 01O Extracting 7zip...
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:17.565719Z 01O A suitable version of 7zr was not found (required v26.05).
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:17.565719Z 01O Downloading https://github.com/ip7z/7zip/releases/download/26.05/7zr.exe -> d6de9c64-7zr.exe
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:17.565720Z 01O Successfully downloaded d6de9c64-7zr.exe
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:30.388443Z 01O The following packages will be built and installed:
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:30.388453Z 01O   * vcpkg-tool-meson:x64-windows@1.12.1
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:30.388454Z 01O Additional packages (*) will be modified to complete this operation.
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:30.388455Z 01O Detecting compiler hash for triplet x64-windows...
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:34.191053Z 01O A suitable version of powershell-core was not found (required v7.6.9).
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:34.191060Z 01O Downloading https://github.com/PowerShell/PowerShell/releases/download/v7.6.9/PowerShell-7.6.9-win-x64.zip -> PowerShell-7.6.9-win-x64.zip
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:35.456609Z 01O Successfully downloaded PowerShell-7.6.9-win-x64.zip
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:19:35.456617Z 01O Extracting powershell-core...
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:11.867662Z 01O Submodule 'windows/dependencies/graphviz-build-utilities' (https://gitlab.com/graphviz/graphviz-build-utilities) registered for path 'windows/dependencies/graphviz-build-utilities'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:11.867669Z 01O Submodule 'windows/dependencies/libraries' (https://gitlab.com/graphviz/graphviz-windows-dependencies) registered for path 'windows/dependencies/libraries'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:13.040510Z 01O Cloning into 'C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/graphviz-build-utilities'...
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:13.040516Z 01O warning: redirecting to https://gitlab.com/graphviz/graphviz-build-utilities.git/
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:31.235973Z 01O Cloning into 'C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries'...
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:31.235981Z 01O warning: redirecting to https://gitlab.com/graphviz/graphviz-windows-dependencies.git/
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:31.891460Z 01O Submodule path 'windows/dependencies/graphviz-build-utilities': checked out 'a6059a6fee51402baa36dacce963febd320eb55a'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:52.727603Z 01O Submodule path 'windows/dependencies/libraries': checked out 'a57566a57f3faaf4425a22e60224c8625c008147'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:52.727626Z 01O + cmake --version
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:52.727627Z 01O + cmake --log-level=VERBOSE -G 'Visual Studio 17 2022' -A Win32 -DBUILD_SHARED_LIBS=ON -DCMAKE_COMPILE_WARNING_AS_ERROR=ON -Dwith_cxx_api=ON -DENABLE_LTDL=ON -DPKG_CONFIG_EXECUTABLE=C:/vcpkg/installed/x64-windows/tools/pkgconf/pkgconf.exe -DWITH_EXPAT=ON -DWITH_GVEDIT=OFF -DWITH_ZLIB=ON --warn-uninitialized -Werror=dev ..
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:52.727629Z 01O cmake version 3.27.8
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:52.727630Z 01O 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:23:52.727630Z 01O CMake suite maintained and supported by Kitware (kitware.com/cmake).
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.343959Z 01O -- Found PANGOCAIRO: C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/include/pango-1.0;C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/include/cairo;C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/include/pixman-1;C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/include;C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/include/glib-2.0;C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/lib/glib-2.0/include;C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/include/fribidi;C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/include/harfbuzz;C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/include/libpng16  
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344001Z 01O -- Found Freetype: C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/lib/freetype.lib (found version "2.14.3") 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344002Z 01O -- Found GLUT: C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/x86/lib/freeglut.lib  
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344003Z 01O -- Some or all of the gtk libraries were not found. (missing: GTK2_GLIBCONFIG_INCLUDE_DIR) 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344004Z 01O -- Found Fontconfig: C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/lib/fontconfig.lib (found version "2.17.1") 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344005Z 01O -- Checking for module 'gtkglext-1.0'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344006Z 01O --   Package 'gtkglext-1.0' not found
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344006Z 01O -- Checking for module 'xrender'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344007Z 01O --   Package 'xrender' not found
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344008Z 01O -- setting -DWITH_SMYRNA=OFF
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344008Z 01O -- Found GD: C:/GitLab-Runner/builds/graphviz/graphviz/windows/dependencies/libraries/vcpkg/installed/x86-windows/lib/libgd.lib  
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344009Z 01O -- Checking for module 'gdlib>=2.0.33'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344009Z 01O --   Found gdlib, version 2.3.3
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344010Z 01O -- Could NOT find GS (missing: GS_LIBRARY GS_INCLUDE_DIR GS_RUNTIME_LIBRARY) 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344011Z 01O -- Found LTDL: C:/GitLab-Runner/builds/graphviz/graphviz/windows/include/ltdl  
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344012Z 01O -- Could NOT find AA (missing: AA_LIBRARY AA_INCLUDE_DIR AA_RUNTIME_LIBRARY) 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344012Z 01O -- Could NOT find DevIL (missing: IL_LIBRARIES ILU_LIBRARIES IL_INCLUDE_DIR) 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344013Z 01O -- Checking for module 'gdk-3.0'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344014Z 01O --   Package 'gdk-3.0' not found
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344014Z 01O -- Checking for module 'gdk-pixbuf-2.0'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344015Z 01O --   Package 'gdk-pixbuf-2.0' not found
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344015Z 01O -- Checking for module 'lasi'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344016Z 01O --   Package 'lasi' not found
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344016Z 01O -- Checking for module 'poppler-glib'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344017Z 01O --   Package 'poppler-glib' not found
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344017Z 01O -- Checking for module 'librsvg-2.0'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344018Z 01O --   Package 'librsvg-2.0' not found
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344018Z 01O -- Checking for module 'libwebp'
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T07:25:13.344019Z 01O --   Found libwebp, version 1.6.0
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T08:05:43.852613Z 01O [gw0] [ 79%] FAILED tests/test_regression.py::test_2782 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T08:05:43.852615Z 01O tests/test_regression.py::test_2783 
+windows-cmake-Win32-asan-debug-build	build	2026-12-23T08:05:45.389079Z 01O [gw0] [ 79%] PASSED tests/test_regression.py::test_2783 

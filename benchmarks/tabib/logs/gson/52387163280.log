@@ -1,0 +1,117 @@
+check-api-compatibility	UNKNOWN STEP	﻿2026-12-28T21:15:41.6702228Z Current runner version: '2.338.2'
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6724726Z ##[group]Runner Image Provisioner
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6725836Z Hosted Compute Agent
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6726456Z Version: 20261207.648
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6727045Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6727773Z Build Date: 2026-12-07T12:11:09Z
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6728426Z Worker ID: {f0ef348d-143e-40bc-86d5-6fceb3e8c5ce}
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6729102Z Region: eastus3
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6729661Z Cloud: Azure
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6730162Z ##[endgroup]
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6731456Z ##[group]Operating System
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6732036Z Ubuntu
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6732520Z 26.04.1
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6733011Z LTS
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:15:41.6733484Z ##[endgroup]
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:13.4816221Z [INFO] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:13.4824737Z [INFO] --- moditect:1.3.0.Final:add-module-info (add-module-info) @ gson ---
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:14.2805261Z [INFO] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:14.2805906Z [INFO] --- failsafe:3.6.1:integration-test (default) @ gson ---
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:14.3247460Z [INFO] Tests are skipped.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:14.3306320Z [INFO] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:14.3306977Z [INFO] --- spotless:3.11.0:check (default) @ gson ---
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:14.3366496Z [INFO] Spotless.Format is keeping 2 files clean - 0 needs changes to be clean, 2 were already clean, 0 were skipped because caching determined they were already clean
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:18.3389134Z [INFO] Spotless.Java is keeping 213 files clean - 0 needs changes to be clean, 213 were already clean, 0 were skipped because caching determined they were already clean
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:18.3409254Z [INFO] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:18.3426538Z [INFO] --- failsafe:3.6.1:verify (default) @ gson ---
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:18.3486277Z [INFO] Tests are skipped.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:18.3516454Z [INFO] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:18.3546362Z [INFO] --- install:3.2.0:install (default-install) @ gson ---
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:24.0819486Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:24.1033488Z Removing credentials config '/home/runner/work/_temp/git-credentials-d4127f80-4ad8-4b5e-a4a5-168f74b07f82.config'
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:24.1039175Z ##[endgroup]
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:24.1139969Z ##[group]Run mvn package japicmp:cmp roseau:check --fail-at-end -Dmaven.test.skip --projects '!extras,!metrics,!test-graal-native-image,!test-jpms,!test-shrinker'
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:24.1140988Z ^[[36;1mmvn package japicmp:cmp roseau:check --fail-at-end -Dmaven.test.skip --projects '!extras,!metrics,!test-graal-native-image,!test-jpms,!test-shrinker'^[[0m
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:24.1164178Z shell: /usr/bin/bash -e {0}
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:24.1164463Z env:
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:24.1164763Z   MAVEN_ARGS: --show-version --batch-mode --no-transfer-progress
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:32.0278779Z [INFO] Recompiling the module because of changed source code.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:32.0340045Z [INFO] Compiling 87 source files with javac [debug deprecation release 8] to target/classes
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9781235Z [INFO] -------------------------------------------------------------
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9785903Z [ERROR] COMPILATION ERROR : 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9786648Z [INFO] -------------------------------------------------------------
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9788176Z [ERROR] /home/runner/work/gson/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9789762Z   modifier 'static' is only allowed in constant variable declarations
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9790415Z [INFO] 1 error
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9790968Z [INFO] -------------------------------------------------------------
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9791543Z [INFO] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9792039Z [INFO] ------------------------------------------------------------------------
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9792701Z [INFO] Skipping Gson Protobuf Support
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9793395Z [INFO] This project has been banned from the build due to previous failures.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9794166Z [INFO] ------------------------------------------------------------------------
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9795079Z [INFO] ------------------------------------------------------------------------
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9795841Z [INFO] Reactor Summary for Gson Parent 2.15.1-SNAPSHOT:
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9799717Z [INFO] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9800351Z [INFO] Gson Parent ........................................ SUCCESS [  4.983 s]
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9801157Z [INFO] Gson ............................................... FAILURE [  2.281 s]
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9801862Z [INFO] Gson Protobuf Support .............................. SKIPPED
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9802606Z [INFO] ------------------------------------------------------------------------
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9803309Z [INFO] BUILD FAILURE
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9803816Z [INFO] ------------------------------------------------------------------------
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9804447Z [INFO] Total time:  8.776 s
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9805169Z [INFO] Finished at: 2026-12-28T21:16:33Z
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9805868Z [INFO] ------------------------------------------------------------------------
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9825879Z [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.16.0:compile (default-compile) on project gson: Compilation failure
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9831125Z [ERROR] /home/runner/work/gson/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9832688Z [ERROR]   modifier 'static' is only allowed in constant variable declarations
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9833365Z [ERROR] -> [Help 1]
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9833773Z [ERROR] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9834357Z [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9835314Z [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9835933Z [ERROR] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9837049Z [ERROR] For more information about the errors and possible solutions, please read the following articles:
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9838240Z [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9855802Z [ERROR] 
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9859383Z [ERROR] After correcting the problems, you can resume the build with the command
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:33.9859914Z [ERROR]   mvn <args> -rf :gson
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0157715Z ##[error]Process completed with exit code 1.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0235422Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0235825Z with:
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0236039Z   name: api-differences
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0236480Z   path: **/japicmp/default-cli.html
+check-api-compatibility	UNKNOWN STEP	**/japicmp/default-cli.diff
+check-api-compatibility	UNKNOWN STEP	**/roseau/report.html
+check-api-compatibility	UNKNOWN STEP	**/roseau/report.csv
+check-api-compatibility	UNKNOWN STEP	
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0236988Z   if-no-files-found: error
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0237239Z   compression-level: 6
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0237469Z   overwrite: false
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0237702Z   include-hidden-files: false
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0237954Z   archive: true
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0238154Z env:
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0238441Z   MAVEN_ARGS: --show-version --batch-mode --no-transfer-progress
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0238879Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/25.0.5-2/x64
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0239344Z   JAVA_HOME_25_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/25.0.5-2/x64
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.0239718Z ##[endgroup]
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.2158425Z ##[error]No files were found with the provided path: **/japicmp/default-cli.html
+check-api-compatibility	UNKNOWN STEP	**/japicmp/default-cli.diff
+check-api-compatibility	UNKNOWN STEP	**/roseau/report.html
+check-api-compatibility	UNKNOWN STEP	**/roseau/report.csv. No artifacts will be uploaded.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.2302039Z Post job cleanup.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3100977Z [command]/usr/bin/git version
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3137139Z git version 2.56.1
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3166910Z Temporarily overriding HOME='/home/runner/work/_temp/abbf8f27-97d5-4246-9efa-df389834cf56' before making global git config changes
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3168538Z Adding repository directory to the temporary git global config as a safe directory
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3172299Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/gson/gson
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3202103Z Removing SSH command configuration
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3208906Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3238781Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3456804Z Removing HTTP extra header
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3462660Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3495699Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3708133Z Removing includeIf entries pointing to credentials config files
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3714340Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.3742273Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.4124568Z Post job cleanup.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.4927151Z Post job cleanup.
+check-api-compatibility	UNKNOWN STEP	2026-12-28T21:16:34.5793867Z Cleaning up orphan processes

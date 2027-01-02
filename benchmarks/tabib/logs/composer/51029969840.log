@@ -1,0 +1,129 @@
+PHPStan (7.2, false)	UNKNOWN STEP	﻿2026-12-22T10:07:19.0791089Z Current runner version: '2.338.2'
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0813042Z ##[group]Runner Image Provisioner
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0813627Z Hosted Compute Agent
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0813983Z Version: 20261207.648
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0814456Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0814895Z Build Date: 2026-12-07T12:11:09Z
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0815306Z Worker ID: {19496701-ca2c-447b-bc7f-2e0f2e4b3a04}
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0815780Z Region: centralus
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0816154Z Cloud: Azure
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0816570Z ##[endgroup]
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0817408Z ##[group]Operating System
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0817786Z Ubuntu
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0818159Z 26.04.1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0818482Z LTS
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:19.0818860Z ##[endgroup]
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.5305370Z env:
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.5305554Z   COMPOSER_FLAGS: --ansi --no-interaction --prefer-dist
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.5305766Z   SYMFONY_PHPUNIT_VERSION: 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.5305957Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.5306121Z   COMPOSER_NO_INTERACTION: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.5306276Z   COMPOSER_NO_AUDIT: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.5306423Z ##[endgroup]
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7887522Z   key: php-7.2-symfony-php-unit-version--85953f74cdb8a978e409794261ffb88687b99d3bf5cb9fe6c64781407c05ddac
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7887860Z   restore-keys: php-7.2-symfony-php-unit-version-
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7888081Z   enableCrossOsArchive: false
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7888244Z   fail-on-cache-miss: false
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7888397Z   lookup-only: false
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7888595Z   save-always: false
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7888731Z env:
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7888894Z   COMPOSER_FLAGS: --ansi --no-interaction --prefer-dist
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7889100Z   SYMFONY_PHPUNIT_VERSION: 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7889259Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7889419Z   COMPOSER_NO_INTERACTION: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7889568Z   COMPOSER_NO_AUDIT: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:23.7889709Z ##[endgroup]
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:24.8354639Z env:
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:24.8354811Z   COMPOSER_FLAGS: --ansi --no-interaction --prefer-dist
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:24.8355014Z   SYMFONY_PHPUNIT_VERSION: 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:24.8355178Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:24.8355337Z   COMPOSER_NO_INTERACTION: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:24.8355487Z   COMPOSER_NO_AUDIT: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:24.8355631Z ##[endgroup]
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:25.1461670Z ^[[32mInstalling dependencies from lock file (including require-dev)^[[39m
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:25.1470225Z ^[[32mVerifying lock file contents can be installed on current platform.^[[39m
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:25.1545491Z ^[[30;43mWarning: The lock file is not up to date with the latest changes in composer.json. You may be getting outdated dependencies. It is recommended that you run `composer update` or `composer update ^[[39;49m^[[30;43m<package name>^[[39;49m^[[30;43m`.^[[39;49m
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:25.5354752Z ^[[32mPackage operations: 36 installs, 0 updates, 0 removals^[[39m
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:25.5445197Z   - Installing ^[[32mcomposer/ca-bundle^[[39m (^[[33m1.6.2^[[39m): Extracting archive
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:25.5485046Z   - Installing ^[[32msymfony/polyfill-php80^[[39m (^[[33mv1.43.0^[[39m): Extracting archive
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:26.4148548Z env:
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:26.4148721Z   COMPOSER_FLAGS: --ansi --no-interaction --prefer-dist
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:26.4148927Z   SYMFONY_PHPUNIT_VERSION: 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:26.4149091Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:26.4149252Z   COMPOSER_NO_INTERACTION: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:26.4149403Z   COMPOSER_NO_AUDIT: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:26.4149551Z ##[endgroup]
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4845748Z   restore-keys: result-cache-v1-7.2-
+PHPStan (7.2, false)	UNKNOWN STEP	
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4845931Z   enableCrossOsArchive: false
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4846095Z   fail-on-cache-miss: false
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4846249Z   lookup-only: false
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4846397Z env:
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4846653Z   COMPOSER_FLAGS: --ansi --no-interaction --prefer-dist
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4846934Z   SYMFONY_PHPUNIT_VERSION: 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4847167Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4847591Z   COMPOSER_NO_INTERACTION: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4847814Z   COMPOSER_NO_AUDIT: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:29.4848137Z ##[endgroup]
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:30.4531268Z env:
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:30.4531593Z   COMPOSER_FLAGS: --ansi --no-interaction --prefer-dist
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:30.4531910Z   SYMFONY_PHPUNIT_VERSION: 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:30.4532135Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:30.4532423Z   COMPOSER_NO_INTERACTION: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:30.4532683Z   COMPOSER_NO_AUDIT: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:07:30.4532968Z ##[endgroup]
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.3642845Z  493/542 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░░]  90%  1 min/1 min 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5124846Z  542/542 [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓] 100%  1 min/1 min 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5125051Z 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5203320Z Result cache was not saved because of error in dependencies.
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5654056Z ##[error]Child process error (exit code 135): Bus error (core dumped)
+PHPStan (7.2, false)	UNKNOWN STEP	 while running parallel worker
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5661985Z ⚠️  Result is incomplete because of severe errors. ⚠️
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5662355Z    Fix these errors first and then re-run PHPStan
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5662661Z    to get all reported errors.
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5662829Z 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5662931Z Elapsed time: 1 minute 30 seconds
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5663191Z Used memory: 677.57 MB
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5663479Z  -- -------------------------------------------------------------- 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5663832Z      Error                                                         
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5664240Z  -- -------------------------------------------------------------- 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5664638Z      Child process error (exit code 135): Bus error (core dumped)  
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5665039Z       while running parallel worker                                
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5665407Z  -- -------------------------------------------------------------- 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5665631Z 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5665634Z 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5665802Z  [ERROR] Found 1 error                                                          
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5666052Z 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.5914453Z Script @php vendor/bin/phpstan analyse --configuration=phpstan/config.neon handling the phpstan event returned with error code 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6025862Z ##[error]Process completed with exit code 1.
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6071559Z ##[group]Run actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6071795Z with:
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6071929Z   path: phpstan/tmp
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6072102Z   key: result-cache-v1-7.2-51029969840
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6072282Z   enableCrossOsArchive: false
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6072436Z env:
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6072605Z   COMPOSER_FLAGS: --ansi --no-interaction --prefer-dist
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6072808Z   SYMFONY_PHPUNIT_VERSION: 
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6072969Z   COMPOSER_PROCESS_TIMEOUT: 0
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6073135Z   COMPOSER_NO_INTERACTION: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6073288Z   COMPOSER_NO_AUDIT: 1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.6073431Z ##[endgroup]
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:01.7003559Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/composer/composer --files-from manifest.txt --use-compress-program zstdmt
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.2490855Z Sent 1472220 of 1472220 (100.0%), 4.5 MBs/sec
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.4239054Z Cache saved with key: result-cache-v1-7.2-51029969840
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.4366979Z Post job cleanup.
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.4963004Z [command]/usr/bin/git version
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.4995510Z git version 2.56.1
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5017508Z Temporarily overriding HOME='/home/runner/work/_temp/cb5369ee-1fcd-4384-94bd-0397e2a21e92' before making global git config changes
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5018229Z Adding repository directory to the temporary git global config as a safe directory
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5020812Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/composer/composer
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5047875Z Removing SSH command configuration
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5051662Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5080160Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5301463Z Removing HTTP extra header
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5305198Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5332849Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5546212Z Removing includeIf entries pointing to credentials config files
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5551141Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5577971Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+PHPStan (7.2, false)	UNKNOWN STEP	2026-12-22T10:09:02.5908061Z Cleaning up orphan processes

@@ -157,10 +157,24 @@ def attempts_made(out_dir) -> int:
     return earlier + any(p.is_file() for p in out.iterdir())
 
 
-def run_order(order, rows, cfg, base, jobs, max_attempts=MAX_ATTEMPTS):
+def spent(base) -> float:
+    """USD of every attempt in this pilot folder: each run's meta.json and those kept in attempts/."""
+    total = 0.0
+    for path in [*(base / "runs").glob("*/meta.json"), *(base / "runs").glob("*/attempts/*/meta.json")]:
+        try:
+            total += float(json.loads(path.read_text(errors="replace")).get("cost_usd") or 0)
+        except (OSError, ValueError, TypeError, AttributeError):
+            continue
+    return total
+
+
+def run_order(order, rows, cfg, base, jobs, max_attempts=MAX_ATTEMPTS, max_total=None):
     """Run every (task, run, arm) without a valid run yet, `jobs` containers at a time. An invalid
     run (an API failure, a crash) is run again, up to `max_attempts` tries in all (#415): after that,
-    and when it is marked "retry": false (a diff the grader cannot take), it stays invalid."""
+    and when it is marked "retry": false (a diff the grader cannot take), it stays invalid.
+
+    max_total (USD, #395): a run starts only if everything spent in `base`, plus the --budget of
+    each run still going and its own, stays within it. Returns True when that cap held a run back."""
     def done(task, run, arm):
         out = base / "runs" / runner.run_name(task, arm, run)
         path = out / "meta.json"
@@ -181,16 +195,41 @@ def run_order(order, rows, cfg, base, jobs, max_attempts=MAX_ATTEMPTS):
         return True
 
     todo = [(n, item) for n, item in enumerate(order, 1) if not done(*item)]
+    lock = threading.Lock()
+    money = {"spent": spent(base) if max_total is not None else 0.0, "running": 0.0, "held": False}
+
+    def reserve():
+        if max_total is None:
+            return True
+        with lock:
+            if money["held"] or money["spent"] + money["running"] + cfg["budget"] > max_total:
+                if not money["held"]:
+                    say(f"total budget: ${money['spent']:.2f} spent of ${max_total:.2f}; no new runs start")
+                money["held"] = True
+                return False
+            money["running"] += cfg["budget"]
+            return True
+
+    def settle(meta):
+        if max_total is not None:
+            with lock:
+                money["running"] -= cfg["budget"]
+                money["spent"] += float((meta or {}).get("cost_usd") or 0)
 
     def one(numbered):
         n, (task, run, arm) = numbered
+        if not reserve():
+            return
         out = base / "runs" / runner.run_name(task, arm, run)
         say(f"[{n}/{len(order)}] {task} arm {arm} run {run}")
+        meta = None
         try:
             meta = runner.run_one(rows[task], arm, run, cfg, out)
         except RuntimeError as exc:
             say(f"  {task} {arm}: failed: {exc}")
             return
+        finally:
+            settle(meta)
         flag = "" if meta["valid"] else f"  INVALID: {meta['invalid_reason']}"
         say(f"  {task} {arm}: {meta['result'] or 'no result'}  ${meta['cost_usd'] or 0:.2f}  "
             f"{meta['wall_s']:.0f}s  {meta['files_changed']} files  tests {meta['test_commands']}  "
@@ -198,6 +237,7 @@ def run_order(order, rows, cfg, base, jobs, max_attempts=MAX_ATTEMPTS):
 
     with ThreadPoolExecutor(max_workers=max(1, jobs)) as pool:
         list(pool.map(one, todo))
+    return money["held"]
 
 
 def cmd_run(args):
@@ -213,7 +253,7 @@ def cmd_run(args):
         for arm in arms:
             print(f"{arm}: " + " ".join(runner.claude_args(arm, args.model, args.budget)))
         return
-    run_order(order, rows, make_cfg(args), base, args.jobs, args.max_attempts)
+    run_order(order, rows, make_cfg(args), base, args.jobs, args.max_attempts, args.max_total)
 
 
 def cmd_grade(args):
@@ -268,13 +308,16 @@ def cmd_pipeline(args):
                 say(f"  excluded {instance_id}: its own gold patch does not grade as resolved")
         excluded_path.write_text(json.dumps(excluded, indent=1) + "\n")
         batch = [i for i in batch if i not in excluded]
-        run_order(runner.plan(batch, args.runs, pilot["seed"], arms), rows, cfg, base, args.jobs,
-                  args.max_attempts)
+        held = run_order(runner.plan(batch, args.runs, pilot["seed"], arms), rows, cfg, base, args.jobs,
+                         args.max_attempts, args.max_total)
         grade_all(pilot, base, args)
         if not args.keep_images:
             subprocess.run(["docker", "rmi", "-f", *(runner.image_name(i) for i in batch)],
                            capture_output=True)
             subprocess.run(["docker", "image", "prune", "-f"], capture_output=True)
+        if held:
+            say("stopped: the next runs could cross --max-total")
+            break
     cmd_summary(args)
 
 
@@ -397,6 +440,8 @@ def main(argv=None):
             r.add_argument("--max-attempts", type=int, default=MAX_ATTEMPTS,
                            help=f"tries per run before giving up on it (default {MAX_ATTEMPTS})")
             r.add_argument("--only", nargs="*", help="only these instance ids (any task in Verified)")
+            r.add_argument("--max-total", type=float, metavar="USD",
+                           help="spend at most this in the pilot folder, every earlier start included")
 
     def grader_options(g):
         g.add_argument("--python", required=True, help="a python with `pip install swebench`")

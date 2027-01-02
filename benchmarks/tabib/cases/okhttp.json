@@ -1,0 +1,922 @@
+{
+ "project": "square/okhttp",
+ "license": "Apache-2.0",
+ "set": "unseen",
+ "collected": "2026-12-29: the newest failed runs that still have a log, none chosen (#465)",
+ "source": "https://github.com/square/okhttp",
+ "skipped": [],
+ "runs": [
+  {
+   "id": 52247959970,
+   "workflow": "build",
+   "event": "push",
+   "branch": "main",
+   "sha": "f07c3a9000bb1bbdad767111f3b40be142a42c7f",
+   "created": "2026-12-28T07:27:38Z",
+   "jobs": [
+    {
+     "name": "testwindows",
+     "conclusion": "success"
+    },
+    {
+     "name": "java9_modules",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (37.0, x86_64, playstore_ps16k, 4096, auto, true)",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (openjsse, 8)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (21)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Validation",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (8)",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (corretto, 21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (34, x86_64, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "maven",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (29, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "openjdklatest",
+     "conclusion": "success"
+    },
+    {
+     "name": "graal",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (23, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (11)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (17)",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (conscrypt, 21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "checks",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (21, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "publish",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (bouncycastle, 21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "openjdkearlyaccess",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/okhttp/52247959970.log",
+   "expected": {
+    "kind": [
+     "infra"
+    ],
+    "failures": []
+   },
+   "label": "push to main (padding PR merge): only jvm (21) fails before tests, Gradle cannot download android-all-instrumented from Maven Central: \"Received status code 429 from server: Too Many Requests\""
+  },
+  {
+   "id": 52247910632,
+   "workflow": "build",
+   "event": "pull_request",
+   "branch": "jwilson.1225.mws_sockethandler",
+   "sha": "a9b783c422f21ec6b50f4e036fb613a2c229a35a",
+   "created": "2026-12-28T07:27:16Z",
+   "jobs": [
+    {
+     "name": "Validation",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (11)",
+     "conclusion": "success"
+    },
+    {
+     "name": "java9_modules",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (21)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jvm (17)",
+     "conclusion": "success"
+    },
+    {
+     "name": "openjdklatest",
+     "conclusion": "failure"
+    },
+    {
+     "name": "android (34, x86_64, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "testwindows",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (8)",
+     "conclusion": "success"
+    },
+    {
+     "name": "graal",
+     "conclusion": "success"
+    },
+    {
+     "name": "checks",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (37.0, x86_64, playstore_ps16k, 4096, auto, true)",
+     "conclusion": "success"
+    },
+    {
+     "name": "maven",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (29, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (23, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (21, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "openjdkearlyaccess",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "publish",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "providers",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/okhttp/52247910632.log",
+   "expected": {
+    "kind": [
+     "flaky",
+     "infra"
+    ],
+    "failures": [
+     {
+      "test": "TrailersTest > disconnectBeforeTrailersHttp2()",
+      "file": "okhttp/src/jvmTest/kotlin/okhttp3/TrailersTest.kt",
+      "line": 0
+     }
+    ]
+   },
+   "label": "PR #9958 last commit: openjdklatest fails TrailersTest disconnectBeforeTrailersHttp2 (\"Broken pipe\" in Http2Writer.applyAndAckSettings) and jvm (21) cannot download Robolectric jars: \"Received status code 429 from server: Too Many Requests\" from repo.maven.apache.org",
+   "uncertain": "TrailersTest judged flaky: same failure on main and on unrelated PR #9957; jvm 8/11/17 pass on this commit"
+  },
+  {
+   "id": 52207050166,
+   "workflow": "build",
+   "event": "push",
+   "branch": "main",
+   "sha": "cddc66e54327fac8820a9ca19b36dca011bf412b",
+   "created": "2026-12-28T02:06:58Z",
+   "jobs": [
+    {
+     "name": "Validation",
+     "conclusion": "failure"
+    },
+    {
+     "name": "java9_modules",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (11)",
+     "conclusion": "success"
+    },
+    {
+     "name": "graal",
+     "conclusion": "success"
+    },
+    {
+     "name": "maven",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (corretto, 21)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "openjdklatest",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (21, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (conscrypt, 21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (8)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (23, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "publish",
+     "conclusion": "success"
+    },
+    {
+     "name": "checks",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (openjsse, 8)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "android (34, x86_64, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (17)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (29, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (37.0, x86_64, playstore_ps16k, 4096, auto, true)",
+     "conclusion": "success"
+    },
+    {
+     "name": "testwindows",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jvm (21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (bouncycastle, 21)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "openjdkearlyaccess",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/okhttp/52207050166.log",
+   "expected": {
+    "kind": [
+     "flaky",
+     "infra"
+    ],
+    "failures": [
+     {
+      "test": "TrailersTest > disconnectBeforeTrailersHttp2()",
+      "file": "okhttp/src/jvmTest/kotlin/okhttp3/TrailersTest.kt",
+      "line": 0
+     },
+     {
+      "test": "EventListenerTest > [3] Relay > successfulCallEventSequenceForEnqueue()",
+      "file": "okhttp/src/jvmTest/kotlin/okhttp3/EventListenerTest.kt",
+      "line": 0
+     },
+     {
+      "test": "FakeNetworkTest > connect fails because client is closed()",
+      "file": "okhttp-testing-support/src/test/kotlin/okhttp3/sockets/FakeNetworkTest.kt",
+      "line": 194
+     }
+    ]
+   },
+   "label": "push to main (#9956, multipart boundaries) fails in five unrelated places: three timing tests (TrailersTest \"Broken pipe (Write failed)\" on openjsse 8, EventListenerTest \"uncaught exception thrown during test\" on corretto 21, FakeNetworkTest \"expected to be between:<200ms> and <350ms> but was:<389.175200ms>\" on Windows) plus infra: Validation \"npm error 404 Not Found - GET https://registry.npmjs.org/renovate/-/renovate-45.56.3.tgz\" and bouncycastle \"Received status code 429 from server: Too Many Requests\" from Maven Central",
+   "uncertain": "no re-run on record; the commit only touches MultipartBody, so the three test failures are judged flaky (timing/race), and two jobs are registry outages"
+  },
+  {
+   "id": 51905530397,
+   "workflow": "build",
+   "event": "pull_request",
+   "branch": "jwilson.1225.mws_sockethandler",
+   "sha": "85a754eca9d5af4e9cb5fa94dd6e39acdc1e8a0c",
+   "created": "2026-12-26T05:52:44Z",
+   "jobs": [
+    {
+     "name": "Validation",
+     "conclusion": "success"
+    },
+    {
+     "name": "openjdklatest",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "testwindows",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jvm (11)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "jvm (21)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "jvm (17)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "maven",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (8)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "java9_modules",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (29, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (23, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "checks",
+     "conclusion": "success"
+    },
+    {
+     "name": "graal",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (34, x86_64, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (37.0, x86_64, playstore_ps16k, 4096, auto, true)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (21, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "publish",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "openjdkearlyaccess",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "providers",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/okhttp/51905530397.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "MockWebServerRuleTest > statementStartsAndStops",
+      "file": "mockwebserver-junit4/src/test/java/mockwebserver3/junit4/MockWebServerRuleTest.kt",
+      "line": 45
+     }
+    ],
+    "cause": {
+     "fix": "9b4073a1",
+     "points": [
+      "mockwebserver/src/main/kotlin/mockwebserver3/MockWebServer.kt"
+     ]
+    }
+   },
+   "label": "PR #9958 after the Spotless commit: testwindows still fails MockWebServerRuleTest statementStartsAndStops \"Gave up waiting for queue to shut down\" (MockWebServer.kt:406); all jvm jobs and openjdklatest hang until \"The job has exceeded the maximum execution time of 6h0m0s\"; fixed by 9b4073a1 \"Don't introduce a flake on closing\"",
+   "uncertain": "the 6h timeouts look like the same close() hang from the change rather than runner trouble"
+  },
+  {
+   "id": 51861317021,
+   "workflow": "build",
+   "event": "push",
+   "branch": "main",
+   "sha": "2fe847b8d81f538f6429486df6c45169db230617",
+   "created": "2026-12-25T23:02:16Z",
+   "jobs": [
+    {
+     "name": "publish",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (corretto, 21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (8)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "android (34, x86_64, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Validation",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (openjsse, 8)",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (bouncycastle, 21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (23, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "graal",
+     "conclusion": "success"
+    },
+    {
+     "name": "maven",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (17)",
+     "conclusion": "success"
+    },
+    {
+     "name": "java9_modules",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers (conscrypt, 21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "checks",
+     "conclusion": "success"
+    },
+    {
+     "name": "openjdklatest",
+     "conclusion": "success"
+    },
+    {
+     "name": "testwindows",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (37.0, x86_64, playstore_ps16k, 4096, auto, true)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (21, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (11)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (29, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "openjdkearlyaccess",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "OpenJDK 11 Test Report",
+     "conclusion": "success"
+    },
+    {
+     "name": "Test Results",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/okhttp/51861317021.log",
+   "expected": {
+    "kind": [
+     "flaky"
+    ],
+    "failures": [
+     {
+      "test": "WebSocketHttpTest > closeWithoutSuccessfulConnect()",
+      "file": "okhttp/src/jvmTest/kotlin/okhttp3/internal/ws/WebSocketHttpTest.kt",
+      "line": 0
+     }
+    ]
+   },
+   "label": "push to main (#9902, DER time Locale.US in okhttp-tls): only jvm (8) fails, WebSocketHttpTest closeWithoutSuccessfulConnect \"Still 0 connections open ==> expected: <0> but was: <1>\" in OkHttpClientTestRule.ensureAllConnectionsReleased; every other JVM/provider job passes",
+   "uncertain": "no re-run on record; judged flaky because the commit only touches okhttp-tls DER formatting and the failure is a connection-release race on one JDK"
+  },
+  {
+   "id": 51850536880,
+   "workflow": "build",
+   "event": "pull_request",
+   "branch": "jwilson.1225.mws_sockethandler",
+   "sha": "f4204ac489340174d3ad76fca8bb061fb06e464f",
+   "created": "2026-12-25T21:27:52Z",
+   "jobs": [
+    {
+     "name": "Validation",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (21)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "android (21, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (17)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "openjdklatest",
+     "conclusion": "failure"
+    },
+    {
+     "name": "testwindows",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "checks",
+     "conclusion": "failure"
+    },
+    {
+     "name": "java9_modules",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (8)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "android (37.0, x86_64, playstore_ps16k, 4096, auto, true)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (11)",
+     "conclusion": "cancelled"
+    },
+    {
+     "name": "android (23, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (34, x86_64, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (29, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "graal",
+     "conclusion": "success"
+    },
+    {
+     "name": "openjdkearlyaccess",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "providers",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "publish",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "maven",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/okhttp/51850536880.log",
+   "expected": {
+    "kind": [
+     "code"
+    ],
+    "failures": [
+     {
+      "test": "MockWebServerRuleTest > statementStartsAndStops",
+      "file": "mockwebserver-junit4/src/test/java/mockwebserver3/junit4/MockWebServerRuleTest.kt",
+      "line": 45
+     },
+     {
+      "file": "mockwebserver/src/main/kotlin/mockwebserver3/MockWebServer.kt",
+      "line": 439
+     }
+    ],
+    "cause": {
+     "fix": "85a754ec, 9b4073a1",
+     "points": [
+      "mockwebserver/src/main/kotlin/mockwebserver3/MockWebServer.kt"
+     ]
+    }
+   },
+   "label": "PR #9958 (MockWebServer socket tracking) first commit: MockWebServerRuleTest statementStartsAndStops fails on jvm 8/21/openjdklatest with \"Gave up waiting for queue to shut down\" at MockWebServer.close, jvm 11/17 and testwindows hang until \"exceeded the maximum execution time of 6h0m0s\", and checks fails spotlessKotlinCheck: \"The following files had format violations: src/main/kotlin/mockwebserver3/MockWebServer.kt\"",
+   "uncertain": "the 6h timeouts are counted as part of the code bug (server close hangs), not infra"
+  },
+  {
+   "id": 51706490822,
+   "workflow": "build",
+   "event": "pull_request",
+   "branch": "jwilson.1224.cache_edit",
+   "sha": "c0518ea17ad2e2a6c2e370b479b80a4bf9fb89a2",
+   "created": "2026-12-25T02:04:45Z",
+   "jobs": [
+    {
+     "name": "openjdklatest",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jvm (17)",
+     "conclusion": "success"
+    },
+    {
+     "name": "java9_modules",
+     "conclusion": "success"
+    },
+    {
+     "name": "graal",
+     "conclusion": "success"
+    },
+    {
+     "name": "openjdkearlyaccess",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "maven",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (37.0, x86_64, playstore_ps16k, 4096, auto, true)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (23, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "Validation",
+     "conclusion": "success"
+    },
+    {
+     "name": "providers",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "publish",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "testwindows",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (34, x86_64, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (8)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (21)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (29, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (21, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (11)",
+     "conclusion": "success"
+    },
+    {
+     "name": "checks",
+     "conclusion": "success"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/okhttp/51706490822.log",
+   "expected": {
+    "kind": [
+     "flaky"
+    ],
+    "failures": [
+     {
+      "test": "TrailersTest > disconnectBeforeTrailersHttp2()",
+      "file": "okhttp/src/jvmTest/kotlin/okhttp3/TrailersTest.kt",
+      "line": 0
+     }
+    ]
+   },
+   "label": "attempt 2 of PR #9957 (DiskLruCache.edit overload): only openjdklatest fails, TrailersTest disconnectBeforeTrailersHttp2 with \"java.net.SocketException: Broken pipe\" in Http2Writer.applyAndAckSettings; jvm 8/11/17/21 pass on the same commit",
+   "uncertain": "judged flaky: the change touches DiskLruCache, not HTTP/2; the same test fails with the same broken pipe on main (52207050166) and on another PR (52247910632). Attempt 1 failed in different jobs (java9_modules, jvm 17, openjdklatest); the PR later merged unchanged"
+  },
+  {
+   "id": 51683070744,
+   "workflow": "build",
+   "event": "pull_request",
+   "branch": "jwilson.1224.padding",
+   "sha": "dbf2b8cf9906639add26453bfe1ceb83b48baab8",
+   "created": "2026-12-24T23:03:33Z",
+   "jobs": [
+    {
+     "name": "android (23, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (17)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "checks",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (37.0, x86_64, playstore_ps16k, 4096, auto, true)",
+     "conclusion": "success"
+    },
+    {
+     "name": "android (21, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "java9_modules",
+     "conclusion": "failure"
+    },
+    {
+     "name": "android (34, x86_64, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (8)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "openjdklatest",
+     "conclusion": "failure"
+    },
+    {
+     "name": "android (29, x86, default)",
+     "conclusion": "success"
+    },
+    {
+     "name": "graal",
+     "conclusion": "success"
+    },
+    {
+     "name": "jvm (11)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "maven",
+     "conclusion": "success"
+    },
+    {
+     "name": "testwindows",
+     "conclusion": "failure"
+    },
+    {
+     "name": "jvm (21)",
+     "conclusion": "failure"
+    },
+    {
+     "name": "Validation",
+     "conclusion": "success"
+    },
+    {
+     "name": "publish",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "providers",
+     "conclusion": "skipped"
+    },
+    {
+     "name": "openjdkearlyaccess",
+     "conclusion": "skipped"
+    }
+   ],
+   "github": {
+    "from_fork": false,
+    "same_commit_passed": false
+   },
+   "log": "logs/okhttp/51683070744.log",
+   "expected": {
+    "kind": [
+     "code",
+     "infra"
+    ],
+    "failures": [
+     {
+      "test": "Http2Test > truncatedDataPaddingIsNotReported()",
+      "file": "okhttp/src/jvmTest/kotlin/okhttp3/internal/http2/Http2Test.kt",
+      "line": 578
+     }
+    ],
+    "cause": {
+     "fix": "3b259882",
+     "points": [
+      "okhttp/src/jvmTest/kotlin/okhttp3/internal/http2/Http2Test.kt"
+     ]
+    }
+   },
+   "label": "PR #9955 (padding) breaks Http2Test truncatedDataPaddingIsNotReported on every JVM job (jvm 8/11/17/21, testwindows): \"AssertionFailedError: expected:<[]0> but was:<[4]0>\" at Http2Test.kt:578; separately java9_modules and openjdklatest died in setup-java with \"HTTP 403: Permission denied or access restricted.\" while resolving the latest JDK",
+   "uncertain": "two jobs (java9_modules, openjdklatest) are pure infra (setup-java 403); the main failure is the PR's own test, adjusted by the next PR commit 3b259882 \"We don't care what happens when padding is truncated\""
+  }
+ ]
+}

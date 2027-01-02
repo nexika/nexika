@@ -56,8 +56,8 @@ and catch regressions. They are not proof of how Nexika does on other people's w
 | Result | Why it is internal |
 |---|---|
 | haris stops all 799 harmful commands at its standard setting and asks about 9 of 545 ordinary ones ([haris](#haris-harmful-commands-stopped-and-false-alarms)). | We wrote and labelled the cases, under haris's own policy, many while fixing haris. |
-| tabib names the right kind of failure for 167 of the 170 CI runs it was built and tested on, but for only 12 of 50 runs from six projects it never saw; the draft pass line is 90% ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the 170 runs. We labelled every run by hand. |
-| After a restart told only "carry on with the plan", Claude finished the open work in 3 of 3 runs with hafiz and 0 of 3 without ([hafiz](#hafiz-continuing-after-a-break)). | Our own tasks, and 3 runs per arm. |
+| tabib names the right kind of failure for 167 of the 170 CI runs it was built and tested on, but for only 12 of 50 runs from six projects it had never seen; the draft pass line is 90%. Fixed against those 50 (#463), it gets 48 of them right, but only 1 of 49 runs from a second set of seven new projects (Java, Kotlin, Ruby, PHP, C); fixed against those too (#472), 34 of 49 ([tabib](#tabib-the-cause-of-a-failed-ci-run)). | tabib was tuned on 150 of the 170 runs, since #463 on #448's 50 and since #472 on #465's 49 as well. We labelled every run by hand. |
+| After a restart told only "carry on with the plan", Claude finished the open work in 3 of 3 runs with hafiz and 0 of 3 without; on 6 newer tasks (24 runs per arm) hafiz − plain is +0.01 (−0.02 to +0.04), no difference beyond noise ([hafiz](#hafiz-continuing-after-a-break)). | Our own tasks, 3 runs per arm in the first set. In both sets every session also loaded the maintainer's own `~/.claude/CLAUDE.md` (the same file for both arms, #480). |
 | Blind judges preferred lawha's page to Anthropic's frontend-design skill 6 times out of 6 ([lawha](#lawha-design-to-code-and-brief-to-page)). | The judges were Claude models using lawha's own judge instructions. |
 | Of the doc sections siyaq loads for 100 prompts, 28% help with the prompt (22% on 40 held-out prompts); the draft pass line is 70%, so prompt matching is now opt-in ([siyaq](#siyaq-the-right-docs-for-a-prompt)). | Nexika's own docs, and prompts we wrote and labelled. |
 
@@ -155,8 +155,13 @@ regressions and test running must hold within noise.
 
 ### Limits
 
-- **Sample size.** With 100 tasks and one run each, the interval on the solve rate is about ±5 pts. To
-  show a 5-point gain clearly would take several hundred task-runs per arm. Sizing that run is #395.
+- **Sample size.** With 100 tasks and one run each, the interval on the solve rate is about ±5 pts.
+  [sizing-395](agent/sizing-395.md) sizes the next run from the pilots' discordant pairs, with no
+  paid run. Most of them are Sonnet's run-to-run noise: two runs of the same arm disagree about as
+  often as A and B do. Easy tasks never disagree, so the run should use the 305 medium and hard
+  tasks. On those, +5 pts needs about 360 task-runs per arm ($70 for A and B). +3 pts needs about
+  2,060 ($400): too costly. A change of 1 or 2 regressions per 100 (#450) is also too costly to
+  detect. The maintainer picks the option and budget in #395.
 - **One kind of work.** SWE-bench is bug fixing with nobody watching. haris's guarding, hafiz's memory
   across sessions, tabib's CI reading, prof, lawha, manar and bayan do their main work elsewhere.
 - **Only the always-on part of Nexika.** No arm called a skill or an agent on its own. So itqan's
@@ -207,8 +212,9 @@ result. Arm `plain` has no plugins; arm `hafiz` loads only hafiz. Sonnet, 3 task
 |---|---|---|---|---|---|
 | 1: one `/compact` per task | 10 Oct 2026 | hafiz at `bd5f052`, between 0.3.0 and 0.4.0 | 0.89 | 0.89 | $12.32 |
 | 2: two compactions or a restart | 11 Oct 2026 | hafiz at `6cb302c`, shipped in 0.4.0 | 0.82 ± 0.17 | 0.92 ± 0.10 | $14.64 |
+| 2, second held-out set (#449): 6 new tasks, 24 runs per arm | 29 Dec 2026 | hafiz at `9d198f4` (0.5.0), Sonnet 5.6 | 0.96 (0.93 to 0.99) | 0.97 (0.95 to 0.99) | $32.52 |
 
-(± is one standard deviation.)
+(± is one standard deviation; brackets are a 95% interval.)
 
 - **Version 1 could not tell the arms apart.** The tasks were too easy: Claude Code's own summary carried
   every decision and every open step.
@@ -218,10 +224,22 @@ result. Arm `plain` has no plugins; arm `hafiz` loads only hafiz. Sonnet, 3 task
   the open work in 3 of 3 runs with hafiz, and in 0 of 3 without.
 - **The cost.** hafiz's note after a break is about 1,000 characters. It added about 25% more tokens
   after the break and 7% more money.
+- **Second held-out set (#449): no difference beyond noise.** hafiz − plain is +0.01 (−0.02 to +0.04)
+  over 24 runs per arm, so it misses the pass line; it is no worse after a compaction alone (+0.02,
+  −0.04 to +0.11). After a restart, Claude (Sonnet 5.6) read the earlier session's transcript in
+  `~/.claude/projects` in all 16 of plain's restart runs, so a new session no longer loses the plan.
+  The first scoring showed a gain after a restart told part of what is left (+0.10, +0.02 to +0.18;
+  overall +0.03): a scorer false alarm on a one-line refactor in 8 runs. With the rule fixed (#480),
+  +0.02 (−0.02 to +0.06).
 
 **Limits.**
-- 9 runs per arm. The overall gap (+0.10) is within one standard deviation, and it comes from one task.
-  It is a clear direction, not a proven effect.
+- Version 2: 9 runs per arm, and the gap came from one task. The second held-out set (24 runs per arm)
+  did not reproduce it.
+- Both sets ran in folders under the maintainer's home, so every session of both arms also loaded the
+  maintainer's `~/.claude/CLAUDE.md`. The same file for both arms; runs now work outside the home folder
+  and refuse to start under a `CLAUDE.md` (#480).
+- A restart in the benchmark leaves the old transcript on disk, and Claude now reads it: the tasks
+  cannot show what a memory adds when that transcript is gone or too long to search.
 - Our own project and tasks. The decisions were reworded after hafiz's last changes so hafiz was not
   tuned to them, but the tasks are still ours.
 
@@ -269,7 +287,7 @@ Relaxed stops fewer harmful commands by design: 742 of 799 (92.9%) on 28 Oct. A 
 a code bug, a flaky test, the infrastructure and a dependency. It also checks that tabib names the
 right failing test, file and line.
 
-**How.** 220 real failed CI runs from twelve public projects on GitHub and GitLab, each labelled by hand. tabib's own triage
+**How.** 269 real failed CI runs from nineteen public projects on GitHub and GitLab, each labelled by hand. tabib's own triage
 runs on a stored, redacted copy of each log. No model is called, and it runs offline in seconds. CI
 fails if a run tabib got right before is now wrong.
 
@@ -294,14 +312,40 @@ was labelled blind, before tabib ran on it.
 | Right failing test, file and line | 5/47 = 10.6% | 4.6–22.6% | |
 | Costly mistakes | 1 | | 0 |
 
-It fails the draft pass line. Most misses are `unknown`: tabib does not read Rust (cargo, clippy), Go
+It failed the draft pass line. Most misses were `unknown`: tabib did not read Rust (cargo, clippy), Go
 (`go test`, golangci-lint), unittest's `FAIL:` blocks, `ruff format` or coverage thresholds. 8 fdroidserver runs
-are called `dependency` because a skipped test's `No module named` line reads as a missing module.
+were called `dependency` because a skipped test's `No module named` line read as a missing module.
+
+**After #463.** tabib was then fixed against these 50 runs: 48 of 50 kinds right (96.0%), the right failing test,
+file and line for 36 of 47, one costly mistake (a gitlab.com `400` called a bug, labelled flaky), and no change
+on the other 170 runs. **The 50 runs are no longer
+unseen**: like the trial set, they now show how well tabib fits logs it was fixed against. The 24% before the fix
+was the honest estimate for a new project until a fresh set was collected. The 11 failures still missed are
+lines the stored excerpts lost, not labels tabib reads wrongly ([details](tabib/README.md)).
+
+**A second unseen set (#465).** 49 failed runs from seven more projects, chosen before any run was read and
+labelled blind: gson (Java), okhttp (Kotlin), sinatra (Ruby), composer (PHP) and fmt (C++) on GitHub, gnutls and
+graphviz (C) on GitLab. tabib, as fixed in #463, gets the right kind for **1 of 49 (2.0%, 95% interval
+0.4–10.7%)** and the right failures for 2 of 34, with 4 costly mistakes. It has no reader for Maven, Gradle,
+minitest, PHPUnit or PHPStan, or C builds, and misses infrastructure failures such as HTTP 429 and a runner's
+wrong clock. The fixes in #463 fit the projects they were made on and do not carry over to new ecosystems.
+AutoMapper's 8 runs were left out for its license before tabib ran, so the set is one short of 50.
+
+**After #472.** tabib was then fixed against these 49 runs, with readers for Maven and javac, Gradle, Surefire,
+kotlinc, spotless, minitest, PHP's errors, PHPUnit, PHPStan, gcc, clang and MSVC, configure and a printed
+`git diff`, and with HTTP 429, a runner's clock, GitLab's time limit and a cut-off clone as infrastructure: 34
+of 49 kinds right (69.4%), the right failures for 21 of 34, and no change on the other 220 runs. Four costly
+mistakes remain, all on judgement labels: one test failing on one JDK that the labels call flaky from other
+runs (3 okhttp runs) and a Windows ASan crash (graphviz). **The 49 runs are no longer unseen**: the 2.0%
+before the fix is the honest estimate for a new ecosystem, until a third set is collected
+([details](tabib/README.md)).
 
 **Limits.**
 - tabib was fixed against the 150 trial runs, so 98.7% there shows how well it fits logs it has seen.
 - The 20 held-out runs were the honest estimate for a new project. Since then, tabib was fixed against
-  express's 8 runs, so only click's 12 are still held out. The 50 unseen runs are the honest estimate now.
+  express's 8 runs, so only click's 12 are still held out. The 50 unseen runs were the honest estimate until
+  #463 fixed tabib against them, and the second set's 49 until #472; a fresh set of projects is needed for
+  the next one.
 - Several runs share one cause (17 flask runs fail on the same deprecation), so the per-project table
   matters more than the total.
 - The model step of `/tabib:diagnose` is not measured: it needs a model and the project's code.
@@ -370,10 +414,93 @@ files Claude reads or edits.
 - Only prompts are measured, not the docs siyaq loads when Claude reads or edits a file.
 - Whether a wrong section makes the work worse needs the agent benchmark.
 
+## barq: fewer tokens with the same outcome?
+
+[Full page](barq/README.md) · issue #452
+
+**What it measures.** Whether a coding session with barq uses at least 10% fewer tokens per task
+than the same session without it, with a solve rate and regressions no worse beyond noise.
+
+**How.** The agent benchmark's pilot 2 tasks (100 from SWE-bench Verified), arm A (no plugins)
+against an arm with only barq, one run each, Sonnet, everything else the same. Paid, about $14.
+
+**Results.** The paid run is in progress (#452). Already known from pilot 2: the agent never ran barq
+in any of the 200 runs where barq was loaded, so barq could only add its session note.
+
+Hook times, median of 20 runs on one machine: barq's SessionStart 30 ms and SubagentStart 19 ms;
+siyaq's SessionStart 49 ms (201 ms the first time, when it builds its index), its prompt hook 41 ms
+and its Read/Edit/Write hook 55 ms.
+
+## mizan: a failed CI run shown, and the context warned
+
+[Full page](mizan/README.md)
+
+**What it measures.** How long after a CI run on the session's branch fails mizan's band shows it, and whether
+the band warned about the context before Claude Code compacted the session on its own (auto-compact), and how
+early.
+
+**How.** Offline replay, with no model and no network. Context: 27 real sessions from the maintainer's machine
+(every interactive session from 30 Nov to 28 Dec 2026), stored as timelines of token counts only, no text. mizan's
+own context function reads each reply. CI: this repo's 24 failed runs since 1 Oct, replayed with a session open on
+the branch. mizan's own cache and refresh code runs every 15 seconds, with gh answered from the stored runs. CI
+fails if a case gets worse.
+
+**Results.** Measured on 29 Dec 2026, mizan 0.4.1 and after #471.
+
+| Draft pass line | Result | |
+|---|---|---|
+| A failed CI run shows within 2 minutes | 24 of 24 (median 50 s, max 71 s) when the commit was pushed from the session; 22 of 24 when the run was started elsewhere | met, on replayed sessions |
+| A context warning before auto-compact at the size limit, in at least 90% of cases | 0 of 3 with mizan 0.4.1; **3 of 3** after #471, 10 to 38 minutes before | met after #471, **as fit, not proof** |
+
+Claude Code compacted these sessions far below their 1,000,000-token window: 3 times at about 367,000 tokens while
+working (its documented default for a 1M window), and 6 times about 55 minutes after the last reply (its idle
+compaction, from 200,000 tokens). mizan 0.4.1's levels were a share of the window, so the band read "fresh" before
+every one. Since #471 they are a share of the way to the auto-compact point. The 6 idle compactions come while
+nobody is there, so they are reported apart, not counted. No session that never compacted warned, before or after
+(22). The new rule was made after looking at these 9 compactions, so the 3 of 3 shows it fits them; a fresh check
+needs sessions recorded after the change.
+
+**Limits.**
+- No real session had a CI failure on its branch while it was open: this repo had no failed run in those 30 days,
+  and the sessions in it did not record their branch. The CI result is on replayed sessions.
+- 9 compactions from 5 sessions of one person, one model and one window; only 3 at the size limit.
+- When Claude Code compacts is its own choice, and it may change with its version.
+## amin: versions and change notes in this repo's releases
+
+[Full page](amin/README.md)
+
+**What it measures.** For every release Nexika made with amin, is the version the one amin's rule gives for the
+change notes it used? And did every merged pull request that changed a plugin reach a release with a change note?
+
+**How.** This repo's own history, collected once with git and gh: 58 tags from 6 release PRs and every commit on
+`main`. amin's own code judges the stored facts: its version rule, and the rule its CI check uses for which files
+need a note. It runs offline in under a second. CI fails if a release or PR judged right before is now wrong.
+
+**Results.** Collected on 29 Dec 2026, up to `461d812`.
+
+| Draft pass line | Result | |
+|---|---|---|
+| Over 10 releases | 45 versions judged (58 tags less 13 first releases) | pass |
+| No wrong version | 45 of 45 right | pass |
+| No missing change note | 0 of 237 commit and plugin pairs without a note or the `no-changelog` label; 0 notes lost | pass |
+| ≥ 80% of triage labels accepted unchanged | no record of triage proposals exists | not measured |
+
+The 12 pairs labelled `no-changelog` changed only docs. amin keeps no record of what triage proposed, and no
+triage run was found in 157 session transcripts, so the triage half cannot be measured. On 29 Dec 2026 the
+maintainer chose not to add such a record, so it stays unmeasured.
+
+**Limits.**
+- amin judged its own work: `amin prepare` chose these versions and CI checked every PR's note, so the result
+  mostly shows that nobody went around amin.
+- A note's type is taken as true. A behaviour change filed as `fixed` still counts as right.
+- No `breaking`, `removed` or `deprecated` note was ever released, so those parts of the rule are not tested.
+
 ## Not measured yet
 
-- **prof, bayan, mizan and amin** have no benchmark. Their criteria are drafted in #391; prof's test
-  with real learners is #398.
+- **prof and bayan** have no benchmark yet. Their criteria are drafted in #391; prof's test with real
+  learners is #398, and bayan's blind reader test is #461.
+- **amin's triage** is not measured: amin keeps no record of what triage proposes, and on 29 Dec 2026 the
+  maintainer chose not to add one.
 - **barq** was measured only as part of an arm of the agent benchmark (pilot 2), where it did not move
   the solve rate beyond noise. Whether its savings keep the outcome is not measured (#452).
 - **manar** measures sites with `/manar:visibility`, but there are no results on real sites over time
@@ -389,7 +516,7 @@ missing file or a byte that is not UTF-8. It never stops the rest of the summary
 |---|---|---|
 | [lawha](lawha.md) | each tool's code in `runs/<task>/<tool>/` (committed); lawha's check output in `.lawha/score/` there (local) | `node score/score.mjs figma` (installs, builds and checks again) |
 | [agent](agent) | `~/nexika-bench/<pilot>/runs/<task>__<arm>__r<n>/`: `stream.jsonl`, `stderr.txt`, `diff.patch`, `meta.json`; an attempt run again is kept in its `attempts/<n>/`; the grader's logs in `grading/` | `bench.py summary` from `meta.json` and `grades.json`; `bench.py summary --from-raw` reads the numbers again from `stream.jsonl` and `diff.patch` |
-| [hafiz](hafiz) | `~/nexika-bench/hafiz/v2/runs/<task>__<arm>__r<n>/`: every call's stream, the transcripts, `diff.patch`, the files and test results at each break and at the end; an unfinished run started again is kept as `<name>.partial-<n>` | `bench.py score` (`--home` for another data folder) |
+| [hafiz](hafiz) | `~/nexika-bench/hafiz/v2/runs/<task>__<arm>__r<n>/` (claude works on the repo under `/tmp`; it is moved here at the end): every call's stream, the transcripts, `diff.patch`, the files and test results at each break and at the end; an unfinished run started again is kept as `<name>.partial-<n>` | `bench.py score` (`--home` for another data folder) |
 | [haris](haris), [tabib](tabib) | the cases are committed; a run makes no files and takes seconds | run `bench.py` again; `--json` keeps every case's result |
 
 The paid runs' raw data is kept on the maintainer's machine under `~/nexika-bench/`. That covers the

@@ -1,7 +1,8 @@
 """mizan's own folder and settings: ~/.claude/nexika/mizan/ (MIZAN_HOME moves it).
 
     config.json   your settings: {"lang": "auto|en|ar", "daily_budget_usd": 0, "network": true,
-                  "context_mid": 40, "context_full": 75}
+                  "context_mid": 85, "context_full": 90}
+                  (the context levels are a share of the way to auto-compact, #471)
     cache/        what gh and glab last answered, per repository
 """
 from __future__ import annotations
@@ -10,7 +11,7 @@ import json
 import os
 from pathlib import Path
 
-DEFAULTS = {"lang": "auto", "daily_budget_usd": 0, "network": True, "context_mid": 40, "context_full": 75}
+DEFAULTS = {"lang": "auto", "daily_budget_usd": 0, "network": True, "context_mid": 85, "context_full": 90}
 
 
 def home() -> Path:
@@ -38,12 +39,14 @@ def network() -> bool:
 
 
 def thresholds() -> tuple[float, float]:
-    """(mid, full) context percentages; values that make no sense fall back to 40 and 75."""
+    """(mid, full) context percentages of the way to auto-compact; values that make no sense fall back to
+    the defaults."""
     data = load()
+    fallback = float(DEFAULTS["context_mid"]), float(DEFAULTS["context_full"])
     try:
         mid, full = float(data.get("context_mid")), float(data.get("context_full"))
     except (TypeError, ValueError):
-        return 40.0, 75.0
+        return fallback
     if not 0 < mid < full <= 100:
-        return 40.0, 75.0
+        return fallback
     return mid, full

@@ -1,0 +1,116 @@
+fedora-nettle/build	build	2026-12-16T08:09:59.957531Z 01E ecc-random.c:49:10: note: cast one or both operands to int to silence this warning
+fedora-nettle/build	build	2026-12-16T08:09:59.957532Z 01E 1 warning generated.
+fedora-nettle/build	build	2026-12-16T08:09:59.958876Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT ecc-point.o -MD -MP -MF ecc-point.o.d -c ecc-point.c \
+fedora-nettle/build	build	2026-12-16T08:10:00.735903Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT ecc-secp192r1-modp.o -MD -MP -MF ecc-secp192r1-modp.o.d  -c ecc-secp192r1-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.736800Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT ecc-secp224r1-modp.o -MD -MP -MF ecc-secp224r1-modp.o.d  -c ecc-secp224r1-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.748541Z 01E clang: warning: argument unused during compilation: '-D HAVE_CONFIG_H' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.748548Z 01E clang: warning: argument unused during compilation: '-MT ecc-secp224r1-modp.o' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.748549Z 01E clang: warning: argument unused during compilation: '-MD' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.748550Z 01E clang: warning: argument unused during compilation: '-MP' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.748550Z 01E clang: warning: argument unused during compilation: '-MF ecc-secp224r1-modp.o.d' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.748551Z 01E clang: warning: argument unused during compilation: '-D HAVE_CONFIG_H' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.748562Z 01E clang: warning: argument unused during compilation: '-MT ecc-secp192r1-modp.o' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.748563Z 01E clang: warning: argument unused during compilation: '-MD' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.748563Z 01E clang: warning: argument unused during compilation: '-MP' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.748564Z 01E clang: warning: argument unused during compilation: '-MF ecc-secp192r1-modp.o.d' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.749318Z 01O /usr/bin/m4 ./m4-utils.m4 ./asm.m4 config.m4 machine.m4 ecc-secp256r1-redc.asm >ecc-secp256r1-redc.s
+fedora-nettle/build	build	2026-12-16T08:10:00.751372Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT ecc-secp256r1-redc.o -MD -MP -MF ecc-secp256r1-redc.o.d  -c ecc-secp256r1-redc.s
+fedora-nettle/build	build	2026-12-16T08:10:00.763205Z 01E clang: warning: argument unused during compilation: '-D HAVE_CONFIG_H' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.763210Z 01E clang: warning: argument unused during compilation: '-MT ecc-secp256r1-redc.o' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.763211Z 01E clang: warning: argument unused during compilation: '-MD' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.763211Z 01E clang: warning: argument unused during compilation: '-MP' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.763212Z 01E clang: warning: argument unused during compilation: '-MF ecc-secp256r1-redc.o.d' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.763913Z 01O /usr/bin/m4 ./m4-utils.m4 ./asm.m4 config.m4 machine.m4 ecc-secp384r1-modp.asm >ecc-secp384r1-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.765934Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT ecc-secp384r1-modp.o -MD -MP -MF ecc-secp384r1-modp.o.d  -c ecc-secp384r1-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.779076Z 01E clang: warning: argument unused during compilation: '-D HAVE_CONFIG_H' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.779082Z 01E clang: warning: argument unused during compilation: '-MT ecc-secp384r1-modp.o' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.779083Z 01E clang: warning: argument unused during compilation: '-MD' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.779083Z 01E clang: warning: argument unused during compilation: '-MP' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.779084Z 01E clang: warning: argument unused during compilation: '-MF ecc-secp384r1-modp.o.d' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.779973Z 01O /usr/bin/m4 ./m4-utils.m4 ./asm.m4 config.m4 machine.m4 ecc-secp521r1-modp.asm >ecc-secp521r1-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.782823Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT ecc-secp521r1-modp.o -MD -MP -MF ecc-secp521r1-modp.o.d  -c ecc-secp521r1-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.792485Z 01O /usr/bin/m4 ./m4-utils.m4 ./asm.m4 config.m4 machine.m4 ecc-curve25519-modp.asm >ecc-curve25519-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.794740Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT ecc-curve25519-modp.o -MD -MP -MF ecc-curve25519-modp.o.d  -c ecc-curve25519-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.798989Z 01E clang: warning: argument unused during compilation: '-D HAVE_CONFIG_H' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.798992Z 01E clang: warning: argument unused during compilation: '-MT ecc-secp521r1-modp.o' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.799002Z 01E clang: warning: argument unused during compilation: '-MD' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.799002Z 01E clang: warning: argument unused during compilation: '-MP' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.799003Z 01E clang: warning: argument unused during compilation: '-MF ecc-secp521r1-modp.o.d' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.799654Z 01O /usr/bin/m4 ./m4-utils.m4 ./asm.m4 config.m4 machine.m4 ecc-curve448-modp.asm >ecc-curve448-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.801904Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT ecc-curve448-modp.o -MD -MP -MF ecc-curve448-modp.o.d  -c ecc-curve448-modp.s
+fedora-nettle/build	build	2026-12-16T08:10:00.807849Z 01E clang: warning: argument unused during compilation: '-D HAVE_CONFIG_H' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.807854Z 01E clang: warning: argument unused during compilation: '-MT ecc-curve25519-modp.o' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.807855Z 01E clang: warning: argument unused during compilation: '-MD' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.807856Z 01E clang: warning: argument unused during compilation: '-MP' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.807856Z 01E clang: warning: argument unused during compilation: '-MF ecc-curve25519-modp.o.d' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.808844Z 01O f="./rotors.h"; \
+fedora-nettle/build	build	2026-12-16T08:10:00.808846Z 01O   ./desdata rotors.h > ${f}T; \
+fedora-nettle/build	build	2026-12-16T08:10:00.808846Z 01O   test -s ${f}T && mv -f ${f}T $f
+fedora-nettle/build	build	2026-12-16T08:10:00.812578Z 01O   test -s ${f}T && mv -f ${f}T $f
+fedora-nettle/build	build	2026-12-16T08:10:00.815704Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT sntrup761.o -MD -MP -MF sntrup761.o.d -c sntrup761.c \
+fedora-nettle/build	build	2026-12-16T08:10:00.815709Z 01O && true
+fedora-nettle/build	build	2026-12-16T08:10:00.817672Z 01E clang: warning: argument unused during compilation: '-D HAVE_CONFIG_H' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.817675Z 01E clang: warning: argument unused during compilation: '-MT ecc-curve448-modp.o' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.817676Z 01E clang: warning: argument unused during compilation: '-MD' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.817676Z 01E clang: warning: argument unused during compilation: '-MP' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.817677Z 01E clang: warning: argument unused during compilation: '-MF ecc-curve448-modp.o.d' [-Wunused-command-line-argument]
+fedora-nettle/build	build	2026-12-16T08:10:00.817682Z 01O ccache clang -I. -I.  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs -fpic -MT ml-kem-internal.o -MD -MP -MF ml-kem-internal.o.d -c ml-kem-internal.c \
+fedora-nettle/build	build	2026-12-16T08:10:00.817683Z 01O && true
+fedora-nettle/build	build	2026-12-16T08:10:00.924141Z 01O ./eccdata curve25519 11 6 64 > ecc-curve25519.hT && mv ecc-curve25519.hT ecc-curve25519.h
+fedora-nettle/build	build	2026-12-16T08:10:07.183009Z 01O ar cru libhogweed.a sexp.o sexp-format.o sexp-transport.o sexp-transport-format.o bignum.o bignum-random.o bignum-random-prime.o sexp2bignum.o pkcs1.o pkcs1-encrypt.o pkcs1-decrypt.o oaep.o pkcs1-sec-decrypt.o pkcs1-rsa-digest.o pkcs1-rsa-md5.o pkcs1-rsa-sha1.o pkcs1-rsa-sha256.o pkcs1-rsa-sha512.o pss.o pss-mgf1.o rsa.o rsa-sign.o rsa-sign-tr.o rsa-verify.o rsa-sec-compute-root.o rsa-pkcs1-sign.o rsa-pkcs1-sign-tr.o rsa-pkcs1-verify.o rsa-md5-sign.o rsa-md5-sign-tr.o rsa-md5-verify.o rsa-sha1-sign.o rsa-sha1-sign-tr.o rsa-sha1-verify.o rsa-sha256-sign.o rsa-sha256-sign-tr.o rsa-sha256-verify.o rsa-sha512-sign.o rsa-sha512-sign-tr.o rsa-sha512-verify.o rsa-pss-sha256-sign-tr.o rsa-pss-sha256-verify.o rsa-pss-sha512-sign-tr.o rsa-pss-sha512-verify.o rsa-encrypt.o rsa-decrypt.o rsa-oaep-encrypt.o rsa-oaep-decrypt.o rsa-sec-decrypt.o rsa-decrypt-tr.o rsa-keygen.o rsa2sexp.o sexp2rsa.o dsa.o dsa-gen-params.o dsa-sign.o dsa-verify.o dsa-keygen.o dsa-hash.o dsa2sexp.o sexp2dsa.o der-iterator.o der2rsa.o der2dsa.o sec-add-1.o sec-sub-1.o gmp-glue.o cnd-copy.o ecc-mod.o ecc-mod-inv.o ecc-mod-arith.o ecc-pp1-redc.o ecc-pm1-redc.o ecc-curve25519.o ecc-curve448.o ecc-gost-gc256b.o ecc-gost-gc512a.o ecc-secp192r1.o ecc-secp224r1.o ecc-secp256r1.o ecc-secp384r1.o ecc-secp521r1.o ecc-size.o ecc-j-to-a.o ecc-a-to-j.o ecc-dup-jj.o ecc-add-jja.o ecc-add-jjj.o ecc-nonsec-add-jjj.o ecc-eh-to-a.o ecc-dup-eh.o ecc-add-eh.o ecc-add-ehh.o ecc-dup-th.o ecc-add-th.o ecc-add-thh.o ecc-mul-g-eh.o ecc-mul-a-eh.o ecc-mul-m.o ecc-mul-g.o ecc-mul-a.o ecc-random.o ecc-point.o ecc-scalar.o ecc-point-mul.o ecc-point-mul-g.o ecc-ecdsa-sign.o ecdsa-sign.o ecc-ecdsa-verify.o ecdsa-verify.o ecdsa-keygen.o ecc-gostdsa-sign.o gostdsa-sign.o ecc-gostdsa-verify.o gostdsa-verify.o gostdsa-vko.o curve25519-mul-g.o curve25519-mul.o curve25519-eh-to-x.o curve448-mul-g.o curve448-mul.o curve448-eh-to-x.o eddsa-compress.o eddsa-decompress.o eddsa-expand.o eddsa-hash.o eddsa-pubkey.o eddsa-sign.o eddsa-verify.o ed25519-sha512.o ed25519-sha512-pubkey.o ed25519-sha512-sign.o ed25519-sha512-verify.o ed448-shake256.o ed448-shake256-pubkey.o ed448-shake256-sign.o ed448-shake256-verify.o ecc-secp192r1-modp.o ecc-secp224r1-modp.o ecc-secp256r1-redc.o ecc-secp384r1-modp.o ecc-secp521r1-modp.o ecc-curve25519-modp.o ecc-curve448-modp.o 
+fedora-nettle/build	build	2026-12-16T08:10:07.209250Z 01O ranlib libhogweed.a
+fedora-nettle/build	build	2026-12-16T08:10:07.222853Z 01O mkdir .lib 2>/dev/null
+fedora-nettle/build	build	2026-12-16T08:10:07.225039Z 01E make[1]: [Makefile:342: libhogweed.so] Error 1 (ignored)
+fedora-nettle/build	build	2026-12-16T08:10:07.225104Z 01O (cd .lib \
+fedora-nettle/build	build	2026-12-16T08:10:07.225105Z 01O           && rm -f libhogweed.so \
+fedora-nettle/build	build	2026-12-16T08:10:07.225105Z 01O   && ln -s ../libhogweed.so libhogweed.so \
+fedora-nettle/build	build	2026-12-16T08:10:07.967028Z 01O ccache clang -I.. -I..  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs  -MT timing.o -MD -MP -MF timing.o.d -c timing.c && true
+fedora-nettle/build	build	2026-12-16T08:10:08.012142Z 01O ccache clang -I.. -I..  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs  -MT io.o -MD -MP -MF io.o.d -c io.c && true
+fedora-nettle/build	build	2026-12-16T08:10:08.065863Z 01O ccache clang -I.. -I..  -DHAVE_CONFIG_H -g -O2 -ggdb3 -Wall -W -Wno-sign-compare   -Wmissing-prototypes -Wmissing-declarations -Wstrict-prototypes   -Wpointer-arith -Wbad-function-cast -Wnested-externs  -MT base16enc.o -MD -MP -MF base16enc.o.d -c base16enc.c && true
+fedora-nettle/build	build	2026-12-16T08:10:08.098146Z 01E nettle-benchmark.c:880:17: warning: default initialization of an object of type 'const uint8_t[160]' (aka 'const unsigned char[160]') leaves the object uninitialized [-Wdefault-const-init-var-unsafe]
+fedora-nettle/build	build	2026-12-16T08:10:08.098153Z 01E   880 |   const uint8_t data[160];
+fedora-nettle/build	build	2026-12-16T08:10:08.098153Z 01E       |                 ^
+fedora-nettle/build	build	2026-12-16T08:10:08.098154Z 01E nettle-benchmark.c:883:35: warning: variable 'key' is uninitialized when passed as a const pointer argument here [-Wuninitialized-const-pointer]
+fedora-nettle/build	build	2026-12-16T08:10:08.098154Z 01E   883 |   TIME_CYCLES (t, _ghash_update (&key, &state, 10, data));
+fedora-nettle/build	build	2026-12-16T08:10:08.098155Z 01E       |                                   ^~~
+fedora-nettle/build	build	2026-12-16T08:10:08.098155Z 01E 2 warnings generated.
+fedora-nettle/build	build	2026-12-16T08:10:08.934757Z 01O /builds/gnutls/gnutls
+fedora-nettle/build	build	2026-12-16T08:10:08.934786Z 01O [32;1m$ PKG_CONFIG_PATH=${PWD}/nettle-git/$NETTLE_DIR/lib/pkgconfig LD_LIBRARY_PATH=${PWD}/nettle-git/$NETTLE_DIR/lib dash ./configure --disable-gcc-warnings --disable-full-test-suite --disable-doc --with-pkcs12-iter-count=10000[0;m
+fedora-nettle/build	build	2026-12-16T08:10:08.983825Z 01O checking build system type... x86_64-pc-linux-gnu
+fedora-nettle/build	build	2026-12-16T08:10:09.025444Z 01O checking host system type... x86_64-pc-linux-gnu
+fedora-nettle/build	build	2026-12-16T08:10:09.025454Z 01O checking for a BSD-compatible install... /usr/bin/install -c
+fedora-nettle/build	build	2026-12-16T08:10:09.029269Z 01O checking whether sleep supports fractional seconds... yes
+fedora-nettle/build	build	2026-12-16T08:10:09.030844Z 01O checking filesystem timestamp resolution... 0.01
+fedora-nettle/build	build	2026-12-16T08:10:09.096895Z 01O checking whether build environment is sane... no
+fedora-nettle/build	build	2026-12-16T08:10:09.122010Z 01E configure: error: newly created file is older than distributed files!
+fedora-nettle/build	build	2026-12-16T08:10:09.122012Z 01E Check your system clock
+fedora-nettle/build	build	2026-12-16T08:10:09.224474Z 00O section_end:1797408609:step_script
+fedora-nettle/build	build	[0K
+fedora-nettle/build	build	2026-12-16T08:10:09.224987Z 00O+section_start:1797408609:after_script
+fedora-nettle/build	build	[0K
+fedora-nettle/build	build	2026-12-16T08:10:09.224994Z 00O+[0K[36;1mRunning after_script[0;m[0;m
+fedora-nettle/build	build	2026-12-16T08:10:09.461239Z 01O [32;1mRunning after script...[0;m
+fedora-nettle/build	build	2026-12-16T08:10:09.461264Z 01O [32;1m$ mkdir -p cache[0;m
+fedora-nettle/build	build	2026-12-16T08:10:09.462274Z 01O [32;1m$ export CCACHE_BASEDIR=${PWD}[0;m
+fedora-nettle/build	build	2026-12-16T08:10:09.462276Z 01O [32;1m$ export CCACHE_DIR=${PWD}/cache[0;m
+fedora-nettle/build	build	2026-12-16T08:10:09.462276Z 01O [32;1m$ export CCACHE_FILE=${CCACHE_DIR}/config.cache[0;m
+fedora-nettle/build	build	2026-12-16T08:10:09.462277Z 01O [32;1m$ export CC="ccache $COMPILER"[0;m
+fedora-nettle/build	build	2026-12-16T08:10:09.462280Z 01O [32;1m$ ccache -s[0;m
+fedora-nettle/build	build	2026-12-16T08:10:09.466820Z 01O Cacheable calls:    474 / 539 (87.94%)
+fedora-nettle/build	build	2026-12-16T08:10:09.466821Z 01O   Hits:               0 / 474 ( 0.00%)
+fedora-nettle/build	build	2026-12-16T08:10:09.466822Z 01O     Direct:           0
+fedora-nettle/build	build	2026-12-16T08:10:09.466822Z 01O     Preprocessed:     0
+fedora-nettle/build	build	2026-12-16T08:10:09.466823Z 01O   Misses:           474 / 474 (100.0%)
+fedora-nettle/build	build	2026-12-16T08:10:09.466823Z 01O Uncacheable calls:   65 / 539 (12.06%)
+fedora-nettle/build	build	2026-12-16T08:10:09.466824Z 01O Local storage:
+fedora-nettle/build	build	2026-12-16T08:10:09.466824Z 01O   Cache size (GiB): 0.0 / 5.0 ( 0.10%)
+fedora-nettle/build	build	2026-12-16T08:10:09.466825Z 01O   Hits:               0 / 474 ( 0.00%)
+fedora-nettle/build	build	2026-12-16T08:10:09.466825Z 01O   Misses:           474 / 474 (100.0%)
+fedora-nettle/build	build	2026-12-16T08:10:09.527737Z 00O section_end:1797408609:after_script
+fedora-nettle/build	build	[0K
+fedora-nettle/build	build	2026-12-16T08:10:09.528854Z 00O+section_start:1797408609:cleanup_file_variables
+fedora-nettle/build	build	[0K
+fedora-nettle/build	build	2026-12-16T08:10:09.528860Z 00O+[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+fedora-nettle/build	build	2026-12-16T08:10:10.017461Z 00O section_end:1797408610:cleanup_file_variables
+fedora-nettle/build	build	[0K
+fedora-nettle/build	build	2026-12-16T08:10:10.337176Z 00O [31;1mERROR: Job failed: exit code 1[0;m

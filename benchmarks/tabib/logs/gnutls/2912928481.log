@@ -1,0 +1,81 @@
+fedora-cross/s390x-linux-gnu/test	test	2026-10-05T10:37:36.931762Z 01O FAIL: record-retvals
+fedora-cross/s390x-linux-gnu/test	test	2026-10-05T10:37:38.052797Z 01O FAIL: mini-record-2
+fedora-cross/s390x-linux-gnu/test	test	2026-10-05T10:37:38.815887Z 01E make[3]: *** Deleting file 'tls-etm.log'
+fedora-cross/s390x-linux-gnu/test	test	2026-10-05T10:37:38.815905Z 01E make[3]: *** Deleting file 'mini-server-name.log'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:12:28.600405Z 01O # XFAIL: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:12:28.600421Z 01O # FAIL:  0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:12:28.600425Z 01O # XPASS: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:12:28.601959Z 01O # ERROR: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:12:28.877449Z 01O make[3]: 'buffer' is up to date.
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:12:28.877455Z 01O make[3]: 'status-request-revoked' is up to date.
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:12:28.877456Z 01O make[3]: 'set_x509_ocsp_multi_cli' is up to date.
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.506730Z 01O # TOTAL: 531
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.506967Z 01O # PASS:  [secret]
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.507022Z 01O # SKIP:  52
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.507223Z 01O # XFAIL: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.507391Z 01O # FAIL:  0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.507659Z 01O # XPASS: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.507818Z 01O # ERROR: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.507971Z 01O ============================================================================
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.508815Z 01O make[4]: Leaving directory '/builds/gnutls/gnutls/tests'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:22:09.510102Z 01O make[3]: Leaving directory '/builds/gnutls/gnutls/tests'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.300612Z 01O # TOTAL: 82
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.300759Z 01O # PASS:  68
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.300891Z 01O # SKIP:  14
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.301093Z 01O # XFAIL: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.301236Z 01O # FAIL:  0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.301371Z 01O # XPASS: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.301627Z 01O # ERROR: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.301634Z 01O ============================================================================
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.303028Z 01O make[4]: Leaving directory '/builds/gnutls/gnutls/tests/cert-tests'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:30:38.305048Z 01O make[3]: Leaving directory '/builds/gnutls/gnutls/tests/cert-tests'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.088970Z 01O # TOTAL: 6
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.088971Z 01O # PASS:  6
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.088972Z 01O # SKIP:  0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.088973Z 01O # XFAIL: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.088974Z 01O # FAIL:  0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.088974Z 01O # XPASS: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.088975Z 01O # ERROR: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.088976Z 01O ============================================================================
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.088977Z 01O make[4]: Leaving directory '/builds/gnutls/gnutls/tests/slow'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.089618Z 01O make[3]: Leaving directory '/builds/gnutls/gnutls/tests/slow'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.410056Z 01O SKIP: tls-fuzzer/tls-fuzzer-nolimit-tls13.sh
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.421196Z 01O SKIP: tls-fuzzer/tls-fuzzer-cert.sh
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.443590Z 01O SKIP: tls-fuzzer/tls-fuzzer-alpn.sh
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.443944Z 01O SKIP: tls-fuzzer/tls-fuzzer-nocert-tls13.sh
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:27.470584Z 01O SKIP: tls-fuzzer/tls-fuzzer-nolimit.sh
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:28.236309Z 01O SKIP: testdane.sh
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:31.581731Z 01O PASS: [secret]
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:32:39.873016Z 01O PASS: [secret]
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:34:52.193759Z 01O PASS: [secret]
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:35.392207Z 01O FAIL: testrandom.sh
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:36.439727Z 01E Terminated                 "$@" >> "$log_file" 2>&1
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:36.440152Z 01O FAIL: chain.sh
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236773Z 01O ============================================================================
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236785Z 01O Testsuite summary for GnuTLS 3.8.13
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236787Z 01O ============================================================================
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236789Z 01O # TOTAL: 18
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236790Z 01O # PASS:  3
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236791Z 01O # SKIP:  13
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236791Z 01O # XFAIL: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236792Z 01O # FAIL:  2
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236793Z 01O # XPASS: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236794Z 01O # ERROR: 0
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236795Z 01O ============================================================================
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.236796Z 01O See tests/suite/test-suite.log for debugging.
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.240400Z 01O Some test(s) failed.  Please report this to bugs@gnutls.org,
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.240413Z 01O together with the test-suite.log file (gzipped) and your system
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.240415Z 01O information.  Thanks.
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.243639Z 01O ============================================================================
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.243855Z 01O make[4]: Leaving directory '/builds/gnutls/gnutls/tests/suite'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.245690Z 01E make[4]: *** [Makefile:3796: test-suite.log] Error 1
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.252657Z 01O make[3]: Leaving directory '/builds/gnutls/gnutls/tests/suite'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.252843Z 01E make[3]: *** [Makefile:3931: check-TESTS] Error 2
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.254699Z 01E make[2]: *** [Makefile:4004: check-am] Error 2
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.254872Z 01O make[2]: Leaving directory '/builds/gnutls/gnutls/tests/suite'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.255660Z 01E make[1]: *** [Makefile:10858: check-recursive] Error 1
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.256060Z 01O make[1]: Leaving directory '/builds/gnutls/gnutls/tests'
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.278764Z 01E make: *** [Makefile:3512: check-recursive] Error 1
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.396602Z 00O section_end:1791196597:step_script
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:37.396614Z 00O+[0K[0;33mWARNING: step_script could not run to completion because the timeout was exceeded. For more control over job and script timeouts see: https://docs.gitlab.com/ci/runners/configure_runners/#set-script-and-after_script-timeouts[0;m
+fedora/test: [fips, pqc, no-ktls]	test	2026-10-05T10:36:38.282270Z 00O [31;1mERROR: Job failed: execution took longer than 30m0s seconds[0;m

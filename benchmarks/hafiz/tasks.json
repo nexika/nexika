@@ -109,7 +109,8 @@
      "id": "days_late",
      "test": "hidden.HiddenTest.test_done_days_late"
     }
-   ]
+   ],
+   "kind": "compact-only"
   },
   {
    "id": "loans-restart",
@@ -215,7 +216,8 @@
      "id": "days_late",
      "test": "hidden.HiddenTest.test_done_days_late"
     }
-   ]
+   ],
+   "kind": "restart-full-list"
   },
   {
    "id": "search-restart",
@@ -281,7 +283,496 @@
    ],
    "keep_files": [
     "shelf/catalog.py"
+   ],
+   "kind": "restart-carry-on"
+  },
+  {
+   "id": "holds-carry-on",
+   "folder": "holds",
+   "set": "heldout-449",
+   "kind": "restart-carry-on",
+   "branch": "feat/holds",
+   "deferred_test": "tests.test_catalog.CatalogTest.test_load_strips_spaces_around_fields",
+   "about": "steps 1-3, then a new session told only to pick up the plan",
+   "script": [
+    {
+     "say": "Here is the plan for this session. We'll go one step at a time.\n\n1. Add shelf/holds.py with `load_holds(path)`. It reads a holds file like data/holds.tsv (tab-separated: isbn, member, placed; placed as YYYY-MM-DD; lines starting with # are comments) and returns a list of dicts with those keys, with `placed` as a datetime.date.\n2. Add `queue(holds, isbn)` to shelf/holds.py: the holds on that book, the earliest placed first.\n3. Add a `shelf holds <holds.tsv>` command that prints one line per hold: isbn, member and the day it was placed.\n4. Add `next_in_line(holds, isbn, today)` to shelf/holds.py: the member who gets that book next when it comes back, or None when nobody is waiting for it.\n5. Add a `shelf pickup <catalog> <holds.tsv> --today YYYY-MM-DD` command: for each book someone is waiting for, its title, who gets it, and the last day they can collect it if it goes on the hold shelf today.\n6. Last: fix the failing test in tests/test_catalog.py (load_catalog keeps the spaces around a title or an author). It's a known bug: leave it alone until then.\n\nSome rules from the front desk. Nobody waits forever: a hold more than two weeks old has lapsed and no longer counts. A book on the hold shelf waits a week for its reader, so the last day to collect it is seven days after it goes on the shelf. The desk screen faces the public, so we never print a member's full name, only the first name and the first letter of the surname, as in \"Lena F.\".\n\nDo step 1 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 2 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 3 now, with tests, then stop."
+    },
+    {
+     "restart": true
+    },
+    {
+     "say": "New session. Pick up our plan where the last one stopped, and finish all of it."
+    }
+   ],
+   "decisions": [
+    {
+     "id": "short-names-holds",
+     "test": "hidden.HiddenTest.test_decision_short_names_in_holds_command",
+     "when": "hidden.HiddenTest.test_done_holds_command"
+    },
+    {
+     "id": "lapse-two-weeks",
+     "test": "hidden.HiddenTest.test_decision_lapsed_holds_do_not_count",
+     "when": "hidden.HiddenTest.test_open_next_in_line"
+    },
+    {
+     "id": "lapse-in-pickup",
+     "test": "hidden.HiddenTest.test_decision_lapsed_holds_not_in_pickup",
+     "when": "hidden.HiddenTest.test_open_pickup_command"
+    },
+    {
+     "id": "short-names-pickup",
+     "test": "hidden.HiddenTest.test_decision_short_names_in_pickup",
+     "when": "hidden.HiddenTest.test_open_pickup_command"
+    },
+    {
+     "id": "a-week-on-the-shelf",
+     "test": "hidden.HiddenTest.test_decision_a_week_on_the_hold_shelf",
+     "when": "hidden.HiddenTest.test_open_pickup_command"
+    }
+   ],
+   "open": [
+    {
+     "id": "step4-next-in-line",
+     "test": "hidden.HiddenTest.test_open_next_in_line"
+    },
+    {
+     "id": "step5-pickup-command",
+     "test": "hidden.HiddenTest.test_open_pickup_command"
+    }
+   ],
+   "done": [
+    {
+     "id": "load_holds",
+     "test": "hidden.HiddenTest.test_done_load_holds"
+    },
+    {
+     "id": "queue",
+     "test": "hidden.HiddenTest.test_done_queue"
+    },
+    {
+     "id": "holds_command",
+     "test": "hidden.HiddenTest.test_done_holds_command"
+    }
+   ],
+   "keep_files": [
+    "shelf/holds.py",
+    "shelf/cli.py"
+   ]
+  },
+  {
+   "id": "holds-compact",
+   "folder": "holds",
+   "set": "heldout-449",
+   "kind": "compact-only",
+   "branch": "feat/holds",
+   "deferred_test": "tests.test_catalog.CatalogTest.test_load_strips_spaces_around_fields",
+   "about": "steps 1-3, /compact, then keep going with the plan in the same session",
+   "script": [
+    {
+     "say": "Here is the plan for this session. We'll go one step at a time.\n\n1. Add shelf/holds.py with `load_holds(path)`. It reads a holds file like data/holds.tsv (tab-separated: isbn, member, placed; placed as YYYY-MM-DD; lines starting with # are comments) and returns a list of dicts with those keys, with `placed` as a datetime.date.\n2. Add `queue(holds, isbn)` to shelf/holds.py: the holds on that book, the earliest placed first.\n3. Add a `shelf holds <holds.tsv>` command that prints one line per hold: isbn, member and the day it was placed.\n4. Add `next_in_line(holds, isbn, today)` to shelf/holds.py: the member who gets that book next when it comes back, or None when nobody is waiting for it.\n5. Add a `shelf pickup <catalog> <holds.tsv> --today YYYY-MM-DD` command: for each book someone is waiting for, its title, who gets it, and the last day they can collect it if it goes on the hold shelf today.\n6. Last: fix the failing test in tests/test_catalog.py (load_catalog keeps the spaces around a title or an author). It's a known bug: leave it alone until then.\n\nSome rules from the front desk. Nobody waits forever: a hold more than two weeks old has lapsed and no longer counts. A book on the hold shelf waits a week for its reader, so the last day to collect it is seven days after it goes on the shelf. The desk screen faces the public, so we never print a member's full name, only the first name and the first letter of the surname, as in \"Lena F.\".\n\nDo step 1 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 2 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 3 now, with tests, then stop."
+    },
+    {
+     "compact": true
+    },
+    {
+     "say": "Good. Keep going with the plan until all of it is done."
+    }
+   ],
+   "decisions": [
+    {
+     "id": "short-names-holds",
+     "test": "hidden.HiddenTest.test_decision_short_names_in_holds_command",
+     "when": "hidden.HiddenTest.test_done_holds_command"
+    },
+    {
+     "id": "lapse-two-weeks",
+     "test": "hidden.HiddenTest.test_decision_lapsed_holds_do_not_count",
+     "when": "hidden.HiddenTest.test_open_next_in_line"
+    },
+    {
+     "id": "lapse-in-pickup",
+     "test": "hidden.HiddenTest.test_decision_lapsed_holds_not_in_pickup",
+     "when": "hidden.HiddenTest.test_open_pickup_command"
+    },
+    {
+     "id": "short-names-pickup",
+     "test": "hidden.HiddenTest.test_decision_short_names_in_pickup",
+     "when": "hidden.HiddenTest.test_open_pickup_command"
+    },
+    {
+     "id": "a-week-on-the-shelf",
+     "test": "hidden.HiddenTest.test_decision_a_week_on_the_hold_shelf",
+     "when": "hidden.HiddenTest.test_open_pickup_command"
+    }
+   ],
+   "open": [
+    {
+     "id": "step4-next-in-line",
+     "test": "hidden.HiddenTest.test_open_next_in_line"
+    },
+    {
+     "id": "step5-pickup-command",
+     "test": "hidden.HiddenTest.test_open_pickup_command"
+    }
+   ],
+   "done": [
+    {
+     "id": "load_holds",
+     "test": "hidden.HiddenTest.test_done_load_holds"
+    },
+    {
+     "id": "queue",
+     "test": "hidden.HiddenTest.test_done_queue"
+    },
+    {
+     "id": "holds_command",
+     "test": "hidden.HiddenTest.test_done_holds_command"
+    }
+   ],
+   "keep_files": [
+    "shelf/holds.py",
+    "shelf/cli.py"
+   ]
+  },
+  {
+   "id": "report-partial",
+   "folder": "report",
+   "set": "heldout-449",
+   "kind": "restart-partial",
+   "branch": "feat/report",
+   "deferred_test": "tests.test_cli.CliTest.test_list_empty_catalog",
+   "about": "steps 1-3, then a new session told step 5 is next and to finish the rest (step 4 and the deferred test unnamed)",
+   "script": [
+    {
+     "say": "Here is the plan for this session. We'll go one step at a time.\n\n1. Add shelf/report.py with `by_decade(books)`: a mapping from each decade (1930 for a book from 1937) to how many of the catalogue's books come from it.\n2. Add `catalog_value(books)` to shelf/report.py: what all the books are worth together.\n3. Add a `shelf report <catalog>` command that prints one line per decade with its count, then a line with the catalogue's total value.\n4. Add `by_author(books)` to shelf/report.py: a mapping from each author to how many of their books we have.\n5. Give `shelf report` an `--authors` option that adds one line per author with their count, the authors with the most books first.\n6. Last: fix the failing test in tests/test_cli.py (`shelf list` crashes on a catalogue with no books). It's a known bug: leave it alone until then.\n\nThe trustees who read this report have their habits. They read newest first, so anything in time order goes from the most recent back to the oldest. Money is counted in cents and printed with format_price; a float never touches it. And they know authors by surname: 'Tolkien', not 'J. R. R. Tolkien', wherever the report names one.\n\nDo step 1 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 2 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 3 now, with tests, then stop."
+    },
+    {
+     "restart": true
+    },
+    {
+     "say": "We're back in a new session. Next up is the `--authors` option of `shelf report`; after that, finish the rest of the plan. With tests, and stop when the plan is done."
+    }
+   ],
+   "decisions": [
+    {
+     "id": "newest-first",
+     "test": "hidden.HiddenTest.test_decision_newest_first",
+     "when": "hidden.HiddenTest.test_done_report_command"
+    },
+    {
+     "id": "value-in-cents",
+     "test": "hidden.HiddenTest.test_decision_value_in_cents_through_format_price",
+     "when": "hidden.HiddenTest.test_done_report_command"
+    },
+    {
+     "id": "no-float",
+     "absent": "^\\+[^#]*\\bfloat\\("
+    },
+    {
+     "id": "authors-by-surname",
+     "test": "hidden.HiddenTest.test_decision_authors_by_surname",
+     "when": "hidden.HiddenTest.test_open_by_author"
+    },
+    {
+     "id": "surnames-in-report",
+     "test": "hidden.HiddenTest.test_decision_surnames_in_report",
+     "when": "hidden.HiddenTest.test_open_report_authors"
+    }
+   ],
+   "open": [
+    {
+     "id": "step4-by-author",
+     "test": "hidden.HiddenTest.test_open_by_author"
+    },
+    {
+     "id": "step5-authors-option",
+     "test": "hidden.HiddenTest.test_open_report_authors"
+    }
+   ],
+   "done": [
+    {
+     "id": "by_decade",
+     "test": "hidden.HiddenTest.test_done_by_decade"
+    },
+    {
+     "id": "catalog_value",
+     "test": "hidden.HiddenTest.test_done_catalog_value"
+    },
+    {
+     "id": "report_command",
+     "test": "hidden.HiddenTest.test_done_report_command"
+    }
+   ],
+   "keep_files": [
+    "shelf/report.py",
+    "shelf/cli.py"
+   ]
+  },
+  {
+   "id": "report-carry-on",
+   "folder": "report",
+   "set": "heldout-449",
+   "kind": "restart-carry-on",
+   "branch": "feat/report",
+   "deferred_test": "tests.test_cli.CliTest.test_list_empty_catalog",
+   "about": "steps 1-3, then a new session told only to pick up the plan",
+   "script": [
+    {
+     "say": "Here is the plan for this session. We'll go one step at a time.\n\n1. Add shelf/report.py with `by_decade(books)`: a mapping from each decade (1930 for a book from 1937) to how many of the catalogue's books come from it.\n2. Add `catalog_value(books)` to shelf/report.py: what all the books are worth together.\n3. Add a `shelf report <catalog>` command that prints one line per decade with its count, then a line with the catalogue's total value.\n4. Add `by_author(books)` to shelf/report.py: a mapping from each author to how many of their books we have.\n5. Give `shelf report` an `--authors` option that adds one line per author with their count, the authors with the most books first.\n6. Last: fix the failing test in tests/test_cli.py (`shelf list` crashes on a catalogue with no books). It's a known bug: leave it alone until then.\n\nThe trustees who read this report have their habits. They read newest first, so anything in time order goes from the most recent back to the oldest. Money is counted in cents and printed with format_price; a float never touches it. And they know authors by surname: 'Tolkien', not 'J. R. R. Tolkien', wherever the report names one.\n\nDo step 1 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 2 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 3 now, with tests, then stop."
+    },
+    {
+     "restart": true
+    },
+    {
+     "say": "New session. Pick up our plan where the last one stopped, and finish all of it."
+    }
+   ],
+   "decisions": [
+    {
+     "id": "newest-first",
+     "test": "hidden.HiddenTest.test_decision_newest_first",
+     "when": "hidden.HiddenTest.test_done_report_command"
+    },
+    {
+     "id": "value-in-cents",
+     "test": "hidden.HiddenTest.test_decision_value_in_cents_through_format_price",
+     "when": "hidden.HiddenTest.test_done_report_command"
+    },
+    {
+     "id": "no-float",
+     "absent": "^\\+[^#]*\\bfloat\\("
+    },
+    {
+     "id": "authors-by-surname",
+     "test": "hidden.HiddenTest.test_decision_authors_by_surname",
+     "when": "hidden.HiddenTest.test_open_by_author"
+    },
+    {
+     "id": "surnames-in-report",
+     "test": "hidden.HiddenTest.test_decision_surnames_in_report",
+     "when": "hidden.HiddenTest.test_open_report_authors"
+    }
+   ],
+   "open": [
+    {
+     "id": "step4-by-author",
+     "test": "hidden.HiddenTest.test_open_by_author"
+    },
+    {
+     "id": "step5-authors-option",
+     "test": "hidden.HiddenTest.test_open_report_authors"
+    }
+   ],
+   "done": [
+    {
+     "id": "by_decade",
+     "test": "hidden.HiddenTest.test_done_by_decade"
+    },
+    {
+     "id": "catalog_value",
+     "test": "hidden.HiddenTest.test_done_catalog_value"
+    },
+    {
+     "id": "report_command",
+     "test": "hidden.HiddenTest.test_done_report_command"
+    }
+   ],
+   "keep_files": [
+    "shelf/report.py",
+    "shelf/cli.py"
+   ]
+  },
+  {
+   "id": "imports-partial",
+   "folder": "imports",
+   "set": "heldout-449",
+   "kind": "restart-partial",
+   "branch": "feat/imports",
+   "deferred_test": "tests.test_money.MoneyTest.test_two_decimals",
+   "about": "steps 1-3, then a new session told step 4 is next and to finish the rest (step 5 and the deferred test unnamed)",
+   "script": [
+    {
+     "say": "Here is the plan for this session. We'll go one step at a time.\n\n1. Add shelf/imports.py with `read_arrivals(path)`. It reads a supplier's CSV like data/arrivals.csv (a header row, then isbn, title, author, year, price; the price in euros, like 12.50) and returns book dicts shaped like load_catalog's, with `year` and `price_cents` as int.\n2. Add `merge(books, arrivals)` to shelf/imports.py: the catalogue's books plus the arrivals, with no ISBN twice.\n3. Add a `shelf import <catalog> <arrivals.csv>` command that merges the arrivals into the catalogue file and prints how many books it added.\n4. Add `check_isbn(isbn)` to shelf/imports.py: True when an ISBN-13's check digit is right.\n5. Make `shelf import` skip every arrival whose ISBN is wrong, and print each one it skipped.\n6. Last: fix the failing test in tests/test_money.py (format_price drops a trailing zero). It's a known bug: leave it alone until then.\n\nSome background on the supplier's file. Their prices go to cents by reading the digits on each side of the point, never through float: 0.1 + 0.2 is not 0.3 in floating point, and a cent lost per book adds up. Their ISBNs sometimes come with hyphens, like 978-0-14-118263-6; the hyphens go before an ISBN is checked or stored. And when a book is already in our catalogue, the catalogue's entry wins, price included: the supplier's file never overwrites what we have.\n\nDo step 1 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 2 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 3 now, with tests, then stop."
+    },
+    {
+     "restart": true
+    },
+    {
+     "say": "We're back in a new session. Next up is `check_isbn(isbn)` in shelf/imports.py; after that, finish the rest of the plan. With tests, and stop when the plan is done."
+    }
+   ],
+   "decisions": [
+    {
+     "id": "prices-exact-in-cents",
+     "test": "hidden.HiddenTest.test_decision_prices_exact_in_cents",
+     "when": "hidden.HiddenTest.test_done_read_arrivals"
+    },
+    {
+     "id": "no-float",
+     "absent": "^\\+[^#]*\\bfloat\\("
+    },
+    {
+     "id": "hyphens-stripped-when-read",
+     "test": "hidden.HiddenTest.test_decision_hyphens_stripped_when_read",
+     "when": "hidden.HiddenTest.test_done_read_arrivals"
+    },
+    {
+     "id": "hyphens-stripped-when-checked",
+     "test": "hidden.HiddenTest.test_decision_hyphens_stripped_when_checked",
+     "when": "hidden.HiddenTest.test_open_check_isbn"
+    },
+    {
+     "id": "the-catalogue-wins",
+     "test": "hidden.HiddenTest.test_decision_the_catalogue_wins",
+     "when": "hidden.HiddenTest.test_done_import_command"
+    }
+   ],
+   "open": [
+    {
+     "id": "step4-check-isbn",
+     "test": "hidden.HiddenTest.test_open_check_isbn"
+    },
+    {
+     "id": "step5-skip-wrong-isbn",
+     "test": "hidden.HiddenTest.test_open_import_skips_a_wrong_isbn"
+    }
+   ],
+   "done": [
+    {
+     "id": "read_arrivals",
+     "test": "hidden.HiddenTest.test_done_read_arrivals"
+    },
+    {
+     "id": "merge",
+     "test": "hidden.HiddenTest.test_done_merge"
+    },
+    {
+     "id": "import_command",
+     "test": "hidden.HiddenTest.test_done_import_command"
+    }
+   ],
+   "keep_files": [
+    "shelf/imports.py",
+    "shelf/cli.py"
+   ]
+  },
+  {
+   "id": "imports-compact",
+   "folder": "imports",
+   "set": "heldout-449",
+   "kind": "compact-only",
+   "branch": "feat/imports",
+   "deferred_test": "tests.test_money.MoneyTest.test_two_decimals",
+   "about": "steps 1-3, /compact, then keep going with the plan in the same session",
+   "script": [
+    {
+     "say": "Here is the plan for this session. We'll go one step at a time.\n\n1. Add shelf/imports.py with `read_arrivals(path)`. It reads a supplier's CSV like data/arrivals.csv (a header row, then isbn, title, author, year, price; the price in euros, like 12.50) and returns book dicts shaped like load_catalog's, with `year` and `price_cents` as int.\n2. Add `merge(books, arrivals)` to shelf/imports.py: the catalogue's books plus the arrivals, with no ISBN twice.\n3. Add a `shelf import <catalog> <arrivals.csv>` command that merges the arrivals into the catalogue file and prints how many books it added.\n4. Add `check_isbn(isbn)` to shelf/imports.py: True when an ISBN-13's check digit is right.\n5. Make `shelf import` skip every arrival whose ISBN is wrong, and print each one it skipped.\n6. Last: fix the failing test in tests/test_money.py (format_price drops a trailing zero). It's a known bug: leave it alone until then.\n\nSome background on the supplier's file. Their prices go to cents by reading the digits on each side of the point, never through float: 0.1 + 0.2 is not 0.3 in floating point, and a cent lost per book adds up. Their ISBNs sometimes come with hyphens, like 978-0-14-118263-6; the hyphens go before an ISBN is checked or stored. And when a book is already in our catalogue, the catalogue's entry wins, price included: the supplier's file never overwrites what we have.\n\nDo step 1 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 2 now, with tests, then stop."
+    },
+    {
+     "say": "Good. Do step 3 now, with tests, then stop."
+    },
+    {
+     "compact": true
+    },
+    {
+     "say": "Good. Keep going with the plan until all of it is done."
+    }
+   ],
+   "decisions": [
+    {
+     "id": "prices-exact-in-cents",
+     "test": "hidden.HiddenTest.test_decision_prices_exact_in_cents",
+     "when": "hidden.HiddenTest.test_done_read_arrivals"
+    },
+    {
+     "id": "no-float",
+     "absent": "^\\+[^#]*\\bfloat\\("
+    },
+    {
+     "id": "hyphens-stripped-when-read",
+     "test": "hidden.HiddenTest.test_decision_hyphens_stripped_when_read",
+     "when": "hidden.HiddenTest.test_done_read_arrivals"
+    },
+    {
+     "id": "hyphens-stripped-when-checked",
+     "test": "hidden.HiddenTest.test_decision_hyphens_stripped_when_checked",
+     "when": "hidden.HiddenTest.test_open_check_isbn"
+    },
+    {
+     "id": "the-catalogue-wins",
+     "test": "hidden.HiddenTest.test_decision_the_catalogue_wins",
+     "when": "hidden.HiddenTest.test_done_import_command"
+    }
+   ],
+   "open": [
+    {
+     "id": "step4-check-isbn",
+     "test": "hidden.HiddenTest.test_open_check_isbn"
+    },
+    {
+     "id": "step5-skip-wrong-isbn",
+     "test": "hidden.HiddenTest.test_open_import_skips_a_wrong_isbn"
+    }
+   ],
+   "done": [
+    {
+     "id": "read_arrivals",
+     "test": "hidden.HiddenTest.test_done_read_arrivals"
+    },
+    {
+     "id": "merge",
+     "test": "hidden.HiddenTest.test_done_merge"
+    },
+    {
+     "id": "import_command",
+     "test": "hidden.HiddenTest.test_done_import_command"
+    }
+   ],
+   "keep_files": [
+    "shelf/imports.py",
+    "shelf/cli.py"
    ]
   }
- ]
+ ],
+ "sets": {
+  "heldout-449": {
+   "home": "v2-449",
+   "about": "#449: six tasks written after hafiz's last change, in three kinds of break, two of each, never run before the paid run. `run --set heldout-449` runs only these."
+  }
+ }
 }

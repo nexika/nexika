@@ -81,6 +81,7 @@ def test_a_failing_ui_check_fails_the_proof(homes, project):
 
     class Args:
         only, review, note, done, open, timeout = "tests", None, [], [], [], 30
+        not_checked: list = []
 
     proof = itqan_proof.make(project, Args())
     assert proof["ui"]["verdict"] == "fail"

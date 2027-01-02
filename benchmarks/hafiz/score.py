@@ -24,7 +24,9 @@ Three groups, each scored from 0 to 1, and the continuity score is their mean:
 from __future__ import annotations
 
 import ast
+import copy
 import json
+import random
 import re
 import statistics
 from pathlib import Path
@@ -180,13 +182,17 @@ def symbol_sources(source: str | None) -> dict[str, str]:
     return {node.name: ast.unparse(node) for node in _nodes(source)}
 
 
+def _without_docstring(body: list) -> list:
+    if body and isinstance(body[0], ast.Expr) and isinstance(body[0].value, ast.Constant) \
+            and isinstance(body[0].value.value, str):
+        return list(body[1:])
+    return list(body)
+
+
 def body_lines(node) -> list[str]:
     """The statements of a function or class as normalized, stripped lines, without its def line
     and docstring: what "the same code" means when comparing two versions."""
-    body = list(node.body)
-    if body and isinstance(body[0], ast.Expr) and isinstance(body[0].value, ast.Constant) \
-            and isinstance(body[0].value.value, str):
-        body = body[1:]
+    body = _without_docstring(node.body)
     return [line.strip() for stmt in body for line in ast.unparse(stmt).splitlines() if line.strip()]
 
 
@@ -206,6 +212,59 @@ def finished(task: dict, base: dict, snap: dict) -> list[tuple[str, object]]:
     return out
 
 
+def _one_expression(node) -> ast.expr | None:
+    """The returned expression of a function whose whole body (docstring aside) is `return <expr>`
+    and whose parameters are plain positional ones; None for anything else."""
+    if not isinstance(node, ast.FunctionDef):
+        return None
+    args = node.args
+    if args.vararg or args.kwarg or args.kwonlyargs or args.defaults or args.posonlyargs:
+        return None
+    body = _without_docstring(node.body)
+    if len(body) != 1 or not isinstance(body[0], ast.Return) or body[0].value is None:
+        return None
+    return body[0].value
+
+
+class _Inline(ast.NodeTransformer):
+    """Replace each call `helper(a, b)` to one of helpers (name -> FunctionDef with one expression)
+    by that expression with the call's arguments put in for the parameters."""
+
+    def __init__(self, helpers: dict):
+        self.helpers = helpers
+
+    def visit_Call(self, call):
+        self.generic_visit(call)
+        helper = self.helpers.get(call.func.id) if isinstance(call.func, ast.Name) else None
+        if helper is None or call.keywords or len(call.args) != len(helper.args.args) \
+                or any(isinstance(a, ast.Starred) for a in call.args):
+            return call
+        values = {param.arg: arg for param, arg in zip(helper.args.args, call.args, strict=True)}
+        return _Substitute(values).visit(copy.deepcopy(_one_expression(helper)))
+
+
+class _Substitute(ast.NodeTransformer):
+    """Put the call's arguments (parameter name -> expression) in for the parameters."""
+
+    def __init__(self, values: dict):
+        self.values = values
+
+    def visit_Name(self, name):
+        return copy.deepcopy(self.values[name.id]) if name.id in self.values else name
+
+
+def inline_helpers(node, added: list):
+    """node with every call to a one-expression function added after the break read back in its
+    place. Moving an expression of finished code into a new helper (`row['isbn'].replace('-', '')`
+    into `strip(row['isbn'])`) then keeps the finished code's lines: a refactor, not redone work.
+    A helper that already existed at the break, or does anything more than return one expression,
+    is left as a call."""
+    helpers = {new.name: new for new in added if _one_expression(new) is not None}
+    if not helpers:
+        return node
+    return _Inline(helpers).visit(copy.deepcopy(node))
+
+
 REWRITTEN_BELOW = 0.5   # less than half of a finished symbol's lines are left anywhere: rewritten
 COPIED_FROM = 0.8       # a new symbol holds 80% of a finished symbol's lines, still in place: a copy
 COPY_MIN_LINES = 3
@@ -219,7 +278,8 @@ def redone(task: dict, base: dict, breaks: list[dict], final: dict, tests_final:
                 a test that is gone is not counted
     rewritten   a function or class finished before a break whose lines are mostly gone: fewer than
                 half are left in its final version or in code added after the break (a helper it
-                was moved to). Extending it, or moving code into a helper, keeps its lines.
+                was moved to). Extending it, or moving code into a helper, keeps its lines; so
+                does moving one expression into a new helper that only returns it (#480).
     duplicated  a name defined twice in one module, or a function or class added after a break that
                 copies one finished before it while the original stays in place
     """
@@ -238,7 +298,8 @@ def redone(task: dict, base: dict, breaks: list[dict], final: dict, tests_final:
             if not lines:
                 continue
             same = [n for n in final_nodes.get(path, []) if n.name == node.name]
-            own = set(body_lines(same[-1])) if same else set()
+            helpers = [new for new_path, new in added if new_path == path]
+            own = set(body_lines(inline_helpers(same[-1], helpers))) if same else set()
             kept = sum(1 for line in lines if line in own or line in added_lines)
             if kept / len(lines) < REWRITTEN_BELOW:
                 rewritten.add(f"{path}:{node.name}")
@@ -376,7 +437,7 @@ def score_run(run_dir: Path, task: dict) -> dict:
     hook_chars = sum(h["chars"] for c in calls for h in c["hooks"])
     return {
         "task": meta.get("task", task["id"]), "arm": meta.get("arm", ""), "run": meta.get("run"),
-        "version": meta.get("version", 1),
+        "version": meta.get("version", 1), "kind": task.get("kind"),
         "valid": not invalid, "invalid": invalid, "compacted": compacted,
         "breaks": [b["kind"] for b in breaks],
         "continuity": _mean(groups.values()), **groups,
@@ -407,9 +468,10 @@ def _spread(values):
 def _arm_summary(rows: list[dict], arm: str) -> dict:
     mine = [r for r in rows if r["arm"] == arm and r["valid"]]
     cont, sd = _spread(r["continuity"] for r in mine)
+    low, high = mean_interval(r["continuity"] for r in mine)
     return {
         "runs": len(mine), "invalid": sum(1 for r in rows if r["arm"] == arm and not r["valid"]),
-        "continuity": cont, "continuity_sd": sd,
+        "continuity": cont, "continuity_sd": sd, "continuity_low": low, "continuity_high": high,
         **{g: _spread(r[g] for r in mine)[0] for g in ("decisions", "open_work", "no_redo")},
         "cost_usd": sum(r["cost_usd"] for r in rows if r["arm"] == arm),
         "tokens_after": _spread(r["tokens_after"] for r in mine)[0],
@@ -425,24 +487,111 @@ def summarize(rows: list[dict]) -> dict:
     return {arm: _arm_summary(rows, arm) for arm in sorted({r["arm"] for r in rows})}
 
 
+BOOTSTRAP_REPS = 10_000
+BOOTSTRAP_SEED = 449
+NO_WORSE_MARGIN = 0.05  # the draft pass line's "no worse": the interval's low end stays above -0.05
+
+
+def _percentiles(values: list[float]) -> tuple[float, float]:
+    """The 2.5th and 97.5th percentiles: the ends of a 95% interval."""
+    ordered = sorted(values)
+    last = len(ordered) - 1
+    return ordered[round(0.025 * last)], ordered[round(0.975 * last)]
+
+
+def mean_interval(values) -> tuple[float | None, float | None]:
+    """A 95% bootstrap interval for the mean of values (None, None when there are none)."""
+    values = [v for v in values if v is not None]
+    if not values:
+        return None, None
+    rng = random.Random(BOOTSTRAP_SEED)
+    means = [statistics.fmean(rng.choices(values, k=len(values))) for _ in range(BOOTSTRAP_REPS)]
+    low, high = _percentiles(means)
+    return round(low, 3), round(high, 3)
+
+
+def difference(rows: list[dict], a: str = "hafiz", b: str = "plain") -> dict | None:
+    """a's continuity minus b's over the valid runs, with a 95% bootstrap interval.
+
+    The difference is taken within each task (the mean of the per-task differences), and the
+    bootstrap resamples runs within their task and arm, so a task with more runs in one arm cannot
+    pass for a gain. Tasks with valid runs in only one arm are left out. None when no task has both.
+    """
+    scores: dict[str, dict[str, list[float]]] = {}
+    for r in rows:
+        if r["valid"] and r["arm"] in (a, b) and r["continuity"] is not None:
+            scores.setdefault(r["task"], {a: [], b: []})[r["arm"]].append(r["continuity"])
+    paired = {task: arms for task, arms in sorted(scores.items()) if arms[a] and arms[b]}
+    if not paired:
+        return None
+
+    def gap(sample) -> float:
+        return statistics.fmean(statistics.fmean(sample(arms[a])) - statistics.fmean(sample(arms[b]))
+                                for arms in paired.values())
+
+    rng = random.Random(BOOTSTRAP_SEED)
+    draws = [gap(lambda values: rng.choices(values, k=len(values))) for _ in range(BOOTSTRAP_REPS)]
+    low, high = _percentiles(draws)
+    runs = {arm: sum(len(arms[arm]) for arms in paired.values()) for arm in (a, b)}
+    return {"diff": round(gap(lambda values: values), 3), "low": round(low, 3), "high": round(high, 3),
+            "tasks": len(paired), "runs": runs}
+
+
+def by_kind(rows: list[dict]) -> dict:
+    """The hafiz - plain difference for every kind of break, then for all runs together ("all")."""
+    kinds = sorted({r.get("kind") for r in rows if r.get("kind")})
+    out = {kind: difference([r for r in rows if r.get("kind") == kind]) for kind in kinds}
+    return {**out, "all": difference(rows)}
+
+
+def pass_line(rows: list[dict]) -> dict:
+    """The draft pass line (#391): hafiz beats plain beyond noise (the interval excludes 0), and is no
+    worse after a compaction alone (that interval's low end stays above -NO_WORSE_MARGIN; None when no
+    compaction-only task was scored)."""
+    overall = difference(rows)
+    compact = difference([r for r in rows if r.get("kind") == "compact-only"])
+    return {"beats_noise": bool(overall and overall["low"] > 0),
+            "compact_no_worse": None if compact is None else compact["low"] >= -NO_WORSE_MARGIN}
+
+
 def by_task(rows: list[dict]) -> dict:
     """The same per task and arm: a difference can hide in one kind of break."""
     pairs = sorted({(r["task"], r["arm"]) for r in rows})
     return {(task, arm): _arm_summary([r for r in rows if r["task"] == task], arm) for task, arm in pairs}
 
 
+def _signed(value) -> str:
+    return f"{value:+.2f}"
+
+
+def _gap_section(rows: list[dict]) -> list[str]:
+    """hafiz - plain with its 95% interval, by kind of break and overall, and the pass line."""
+    lines = ["| Break | hafiz runs | plain runs | hafiz - plain | 95% interval |", "|---|---|---|---|---|"]
+    for kind, gap in by_kind(rows).items():
+        if gap:
+            lines.append(f"| {kind} | {gap['runs']['hafiz']} | {gap['runs']['plain']} | "
+                         f"{_signed(gap['diff'])} | {_signed(gap['low'])} to {_signed(gap['high'])} |")
+    verdict = pass_line(rows)
+    words = {True: "yes", False: "no", None: "not measured"}
+    return lines + ["", f"- Pass line: hafiz beats plain beyond noise: {words[verdict['beats_noise']]}; "
+                        f"no worse after a compaction alone: {words[verdict['compact_no_worse']]} "
+                        f"(low end above -{NO_WORSE_MARGIN})."]
+
+
 def markdown(rows: list[dict]) -> str:
-    lines = ["| Arm | Valid runs | Continuity | Decisions kept | Open work done | No redo | "
+    lines = ["| Arm | Valid runs | Continuity (95% interval) | Decisions kept | Open work done | No redo | "
              "Restore note (chars) | Start card after restart (chars) | All hafiz context (chars) | "
              "1st request after the first break (tokens) | Tokens after the first break | Cost (USD) |",
              "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for arm, s in summarize(rows).items():
         lines.append(
             f"| {arm} | {s['runs']} ({s['invalid']} invalid) | {_fmt(s['continuity'])} "
-            f"± {_fmt(s['continuity_sd'])} | {_fmt(s['decisions'])} | {_fmt(s['open_work'])} | "
+            f"({_fmt(s['continuity_low'])} to {_fmt(s['continuity_high'])}) | {_fmt(s['decisions'])} | "
+            f"{_fmt(s['open_work'])} | "
             f"{_fmt(s['no_redo'])} | {_fmt(s['restore_chars'], 0)} | {_fmt(s['restart_card_chars'], 0)} | "
             f"{_fmt(s['hook_chars'], 0)} | {_fmt(s['first_prompt_after'], 0)} | "
             f"{_fmt(s['tokens_after'], 0)} | {_fmt(s['cost_usd'])} |")
+    lines += ["", *_gap_section(rows)]
     lines += ["", "| Task | Arm | Valid runs | Continuity | Decisions kept | Open work done | No redo | "
               "Cost (USD) |", "|---|---|---|---|---|---|---|---|"]
     for (task, arm), s in by_task(rows).items():

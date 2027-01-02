@@ -1,0 +1,1327 @@
+fedora-interop/test: [nss, 2way, 1, 2]	test	2026-09-14T11:54:02.388050Z 01E Error: No such option: --feeling-safe
+fedora-interop/test: [nss, 2way, 1, 2]	test	2026-09-14T11:54:02.673019Z 00O section_end:1789386842:step_script
+fedora-interop/test: [nss, 2way, 1, 2]	test	[0K
+fedora-interop/test: [nss, other, 0, 1]	test	[0K
+fedora-interop/test: [nss, other, 0, 1]	test	2026-09-14T11:54:24.430308Z 00O [31;1mERROR: Job failed: exit code 2[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:25.175727Z 00O [0KRunning with gitlab-runner 19.0.1 (c2831b75)[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:25.175763Z 00O [0K  on asosedki-alpha-runner-project oMp_5Hnht, system ID: s_4e7836e4174a[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:25.175771Z 00O [0K  feature flags: FF_NETWORK_PER_BUILD:true[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:25.175799Z 00O [0K[36;1mResolving secrets[0;m[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:25.176012Z 00O section_start:1789386745:prepare_executor
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:25.176013Z 00O+[0K[0K[36;1mPreparing the "docker" executor[0;m[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:25.696980Z 00O [0KUsing Docker executor with image registry.gitlab.com/gnutls/build-images:buildenv-fedora43 ...[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:30.657506Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/gnutls/build-images:buildenv-fedora43[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:30.663574Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:30.663593Z 00O [0KPulling docker image registry.gitlab.com/gnutls/build-images:buildenv-fedora43 ...[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:32.368193Z 00O [0KUsing docker image sha256:5a75187e6b136938109e6c483eda50024fcc203caeca3b9333bfcc9972d5c164 for registry.gitlab.com/gnutls/build-images:buildenv-fedora43 with digest registry.gitlab.com/gnutls/build-images@sha256:335923fa8e49d2354971966b6ea871b3f79a8f9be745127750b84113364913c7 ...[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:32.368203Z 00O section_end:1789386752:prepare_executor
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:32.368203Z 00O+[0Ksection_start:1789386752:prepare_script
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:32.368284Z 00O+[0K[0K[36;1mPreparing environment[0;m[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:52:32.369970Z 00O [0KUsing effective pull policy of [always] for container sha256:8a069a9f5e607fd20f1b8436847c91ef23e16ffaac66740e680182a8df822528[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:54:25.693886Z 00O+[0K[0K[36;1mRestoring cache[0;m[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:54:25.965546Z 01O [32;1mChecking cache for fedora-interop/test: [openssl, other, 0, 1]-ver47-10-protected...[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:54:26.022186Z 01E No URL provided, cache will not be downloaded from shared cache server. Instead a local version of cache will be extracted.[0;m 
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.412780Z 01O     Direct:            4 /    7 (57.14%)
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.412780Z 01O     Preprocessed:      3 /    7 (42.86%)
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.412780Z 01O   Misses:           1557 / 1564 (99.55%)
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.412781Z 01O Uncacheable calls:  1257 / 2821 (44.56%)
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.412781Z 01O Local storage:
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.412781Z 01O   Cache size (GiB):  0.0 /  5.0 ( 0.99%)
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.412782Z 01O   Hits:                7 / 1564 ( 0.45%)
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.412782Z 01O   Misses:           1557 / 1564 (99.55%)
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.483678Z 00O section_end:1789386911:after_script
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.483684Z 00O+[0Ksection_start:1789386911:upload_artifacts_on_failure
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.484596Z 00O+[0K[0K[36;1mUploading artifacts for failed job[0;m[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.806654Z 01O [32;1mUploading artifacts...[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.838308Z 01E ./*.log: found 1 matching artifact files and directories[0;m 
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:11.907848Z 01E ./**/*.log: found 9 matching artifact files and directories[0;m 
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:13.436457Z 01E Uploading artifacts as "archive" to coordinator... 201 Created[0;m  correlation_id[0;m=a3af329d7e8ef988-PRG id[0;m=16483265075 status[0;m=201 token[0;m=73_DWPBYo
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:13.496658Z 00O section_end:1789386913:upload_artifacts_on_failure
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:13.496664Z 00O+[0Ksection_start:1789386913:cleanup_file_variables
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:13.496752Z 00O+[0K[0K[36;1mCleaning up project directory and file based variables[0;m[0;m
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:13.853259Z 00O section_end:1789386913:cleanup_file_variables
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:13.853265Z 00O+[0K
+fedora-interop/test: [openssl, other, 0, 1]	test	2026-09-14T11:55:14.188351Z 00O [31;1mERROR: Job failed: exit code 1[0;m
+fedora-interop/test: [openssl, basic, 0, 1]	test	2026-09-14T11:52:24.976086Z 00O [0KRunning with gitlab-runner 19.0.1 (c2831b75)[0;m
+fedora-interop/test: [openssl, basic, 0, 1]	test	2026-09-14T11:52:24.976131Z 00O [0K  on asosedki-alpha-runner-group IFGF9DT_k, system ID: s_4e7836e4174a[0;m
+fedora-interop/test: [openssl, basic, 0, 1]	test	2026-09-14T11:52:24.976143Z 00O [0K  feature flags: FF_NETWORK_PER_BUILD:true[0;m
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:53:56.943110Z 01O # XFAIL: 0
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:53:56.943118Z 01O # FAIL:  0
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:53:56.943126Z 01O # XPASS: 0
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:53:56.943133Z 01O # ERROR: 0
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:54:17.296599Z 01O FAIL: naked-alerts
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:54:17.344224Z 01O PASS: [secret]
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:54:17.349630Z 01O PASS: [secret]
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:55:38.421643Z 01O # FAIL:  1
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:55:38.421667Z 01O # XPASS: 0
+fedora/test: [fips, no-pqc, ktls]	test	2026-09-14T11:55:38.421690Z 01O # ERROR: 0
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572410Z 01E In file included from ./../errors.h:27,
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572423Z 01E                  from ./../str.h:29,
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572425Z 01E                  from ./../gnutls_int.h:370,
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572426Z 01E                  from key_encode.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572427Z 01E key_encode.c: In function '_gnutls_x509_write_rsa_pubkey':
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572429Z 01E ./../global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572432Z 01E key_encode.c:69:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572433Z 01E    69 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572434Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572439Z 01E key_encode.c:371:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572440Z 01E   371 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572441Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572470Z 01E key_encode.c:429:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572471Z 01E   429 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572472Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572477Z 01E key_encode.c:483:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572478Z 01E   483 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572479Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572483Z 01E key_encode.c:515:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572484Z 01E   515 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572484Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572489Z 01E key_encode.c:594:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572490Z 01E   594 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572491Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572495Z 01E key_encode.c:626:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572496Z 01E   626 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572497Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572501Z 01E key_encode.c:721:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572502Z 01E   721 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572503Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572514Z 01E key_encode.c:817:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572515Z 01E   817 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572516Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572521Z 01E key_encode.c:876:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572522Z 01E   876 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572523Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572527Z 01E key_encode.c:987:40: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572528Z 01E   987 |         if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572529Z 01E       |                                        ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572534Z 01E key_encode.c:1085:40: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572535Z 01E  1085 |         if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572536Z 01E       |                                        ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572541Z 01E key_encode.c:1120:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572542Z 01E  1120 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572543Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572547Z 01E key_encode.c:1196:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572548Z 01E  1196 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:30:56.572549Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110266Z 01E                  from common.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110267Z 01E common.c: In function 'decode_complex_string':
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110268Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110272Z 01E common.c:343:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110273Z 01E   343 |         if ((result = asn1_create_element(_gnutls_get_pkix(), oentry->asn_desc,
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110274Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110278Z 01E common.c:907:51: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110279Z 01E   907 |                 if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110280Z 01E       |                                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110285Z 01E common.c:1110:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110286Z 01E  1110 |         ret = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Certificate",
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110287Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110291Z 01E common.c:1374:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110292Z 01E  1374 |         result = asn1_create_element(_gnutls_get_pkix(), oentry->asn_desc, &c2);
+fedora-sanitizers/build	build	2026-09-14T11:31:01.110293Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323796Z 01E                  from key_decode.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323797Z 01E key_decode.c: In function '_gnutls_x509_read_rsa_pubkey':
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323798Z 01E ./../global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323826Z 01E key_decode.c:64:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323827Z 01E    64 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323828Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323833Z 01E key_decode.c:183:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323834Z 01E   183 |         if ((result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Dss-Parms",
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323835Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323839Z 01E key_decode.c:247:40: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323840Z 01E   247 |         if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323841Z 01E       |                                        ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323845Z 01E key_decode.c:329:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323847Z 01E   329 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323847Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323872Z 01E key_decode.c:384:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323873Z 01E   384 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323874Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323879Z 01E key_decode.c:527:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323880Z 01E   527 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323881Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323893Z 01E key_decode.c:604:40: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323894Z 01E   604 |         if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:01.323895Z 01E       |                                        ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:09.353617Z 01E                  from crl.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:31:09.353618Z 01E crl.c: In function 'crl_reinit':
+fedora-sanitizers/build	build	2026-09-14T11:31:09.353619Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:09.353622Z 01E crl.c:42:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:09.353623Z 01E    42 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:09.353624Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:09.353628Z 01E crl.c:842:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:09.353629Z 01E   842 |         ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:09.353630Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:14.746144Z 01E                  from dn.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:31:14.746145Z 01E dn.c: In function 'gnutls_x509_rdn_get_by_oid':
+fedora-sanitizers/build	build	2026-09-14T11:31:14.746146Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:14.746150Z 01E dn.c:853:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:14.746151Z 01E   853 |         if ((result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Name",
+fedora-sanitizers/build	build	2026-09-14T11:31:14.746152Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:14.746156Z 01E dn.c:904:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:14.746157Z 01E   904 |         if ((result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Name",
+fedora-sanitizers/build	build	2026-09-14T11:31:14.746158Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:17.278780Z 01E                  from prov-seed.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:31:17.278781Z 01E prov-seed.c: In function '_x509_encode_provable_seed':
+fedora-sanitizers/build	build	2026-09-14T11:31:17.278782Z 01E ./../global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:17.278786Z 01E prov-seed.c:46:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:17.278787Z 01E    46 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:17.278788Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:17.278792Z 01E prov-seed.c:93:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:17.278793Z 01E    93 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:17.278795Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961198Z 01E                  from extensions.c:26:
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961199Z 01E extensions.c: In function '_gnutls_x509_crq_set_extension':
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961200Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961204Z 01E extensions.c:520:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961205Z 01E   520 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Extensions",
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961206Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961211Z 01E extensions.c:578:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961212Z 01E   578 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961213Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961217Z 01E extensions.c:615:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961218Z 01E   615 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:20.961219Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180262Z 01E                  from crq.c:29:
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180263Z 01E crq.c: In function 'gnutls_x509_crq_init':
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180264Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180267Z 01E crq.c:64:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180268Z 01E    64 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180269Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180287Z 01E crq.c:217:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180288Z 01E   217 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180289Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180294Z 01E crq.c:1319:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180295Z 01E  1319 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Extensions",
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180296Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180300Z 01E crq.c:1476:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180301Z 01E  1476 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Extensions",
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180302Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180306Z 01E crq.c:1667:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180307Z 01E  1667 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.SubjectAltName",
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180308Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180312Z 01E crq.c:2232:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180337Z 01E  2232 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180338Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180342Z 01E crq.c:2330:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180343Z 01E  2330 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180344Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180348Z 01E crq.c:2679:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180349Z 01E  2679 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:22.180350Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:23.279941Z 01E                  from mpi.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:31:23.279942Z 01E mpi.c: In function '_gnutls_x509_read_der_int':
+fedora-sanitizers/build	build	2026-09-14T11:31:23.279943Z 01E ./../global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:23.279946Z 01E mpi.c:43:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:23.279947Z 01E    43 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:23.279948Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:23.279953Z 01E mpi.c:77:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:23.279954Z 01E    77 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:23.279955Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717198Z 01E                  from pkcs12.c:28:
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717199Z 01E pkcs12.c: In function '_decode_pkcs12_auth_safe':
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717200Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717203Z 01E pkcs12.c:83:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717204Z 01E    83 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717230Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717234Z 01E pkcs12.c:128:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717235Z 01E   128 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.pkcs-12-PFX",
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717236Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717241Z 01E pkcs12.c:368:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717242Z 01E   368 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717243Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717247Z 01E pkcs12.c:676:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717248Z 01E   676 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717249Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717254Z 01E pkcs12.c:1447:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717255Z 01E  1447 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:42.717256Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082873Z 01E                  from pkcs12_bag.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082874Z 01E pkcs12_bag.c: In function '_pkcs12_decode_crt_bag':
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082876Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082879Z 01E pkcs12_bag.c:167:48: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082880Z 01E   167 |                 if ((ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082910Z 01E       |                                                ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082914Z 01E pkcs12_bag.c:191:48: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082915Z 01E   191 |                 if ((ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082916Z 01E       |                                                ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082920Z 01E pkcs12_bag.c:215:48: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082921Z 01E   215 |                 if ((ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082922Z 01E       |                                                ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082927Z 01E pkcs12_bag.c:262:48: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082928Z 01E   262 |                 if ((ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082929Z 01E       |                                                ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082932Z 01E pkcs12_bag.c:286:48: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082933Z 01E   286 |                 if ((ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082934Z 01E       |                                                ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082938Z 01E pkcs12_bag.c:310:48: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082939Z 01E   310 |                 if ((ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:31:46.082940Z 01E       |                                                ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:31:46.361280Z 01E                  from output.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:31:46.361281Z 01E output.c: In function 'print_issuer_sign_tool':
+fedora-sanitizers/build	build	2026-09-14T11:31:46.361282Z 01E ./../global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:31:46.361286Z 01E output.c:1034:33: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:31:46.361287Z 01E  1034 |         if (asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:31:46.361309Z 01E       |                                 ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034700Z 01E                  from pkcs7-crypt.c:25:
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034701Z 01E pkcs7-crypt.c: In function '_gnutls_pkcs7_decrypt_data':
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034702Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034705Z 01E pkcs7-crypt.c:331:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034706Z 01E   331 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034707Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034712Z 01E pkcs7-crypt.c:422:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034713Z 01E   422 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034714Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034719Z 01E pkcs7-crypt.c:518:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034720Z 01E   518 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034720Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034725Z 01E pkcs7-crypt.c:666:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034726Z 01E   666 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034727Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034731Z 01E pkcs7-crypt.c:831:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034732Z 01E   831 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034733Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034762Z 01E pkcs7-crypt.c:915:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034763Z 01E   915 |         if ((result = asn1_create_element(_gnutls_get_pkix(), p->desc,
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034764Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034769Z 01E pkcs7-crypt.c:965:51: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034770Z 01E   965 |                 if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034771Z 01E       |                                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034775Z 01E pkcs7-crypt.c:1023:51: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034776Z 01E  1023 |                 if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034777Z 01E       |                                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034785Z 01E pkcs7-crypt.c:1302:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034786Z 01E  1302 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034787Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034792Z 01E pkcs7-crypt.c:1405:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034793Z 01E  1405 |         if ((result = asn1_create_element(_gnutls_get_pkix(), p->desc,
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034794Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034798Z 01E pkcs7-crypt.c:1610:51: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034799Z 01E  1610 |                 if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034800Z 01E       |                                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034811Z 01E pkcs7-crypt.c:1640:51: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034812Z 01E  1640 |                 if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034813Z 01E       |                                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034817Z 01E pkcs7-crypt.c:1788:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034818Z 01E  1788 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034819Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034824Z 01E pkcs7-crypt.c:1867:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034825Z 01E  1867 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:02.034826Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242012Z 01E                  from pkcs7.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242013Z 01E pkcs7.c: In function '_decode_pkcs7_signed_data':
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242014Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242017Z 01E pkcs7.c:70:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242018Z 01E    70 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242019Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242023Z 01E pkcs7.c:178:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242024Z 01E   178 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242025Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242054Z 01E pkcs7.c:495:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242055Z 01E   495 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Time", &c2);
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242056Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242060Z 01E pkcs7.c:1596:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242061Z 01E  1596 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242062Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242069Z 01E pkcs7.c:2340:46: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242070Z 01E  2340 |                 result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:04.242071Z 01E       |                                              ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633862Z 01E                  from privkey.c:25:
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633863Z 01E privkey.c: In function '_gnutls_privkey_decode_pkcs1_rsa_key':
+[secret]	build	2026-09-14T11:32:11.633864Z 01E ./../global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633867Z 01E privkey.c:135:33: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633868Z 01E   135 |         if (asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633869Z 01E       |                                 ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633874Z 01E privkey.c:237:40: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633875Z 01E   237 |         if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633876Z 01E       |                                        ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633901Z 01E privkey.c:430:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633902Z 01E   430 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633903Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633907Z 01E privkey.c:456:33: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633908Z 01E   456 |         if (asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633909Z 01E       |                                 ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633910Z 01E In file included from ./../gnutls_int.h:77:
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633911Z 01E privkey.c: In function 'gnutls_x509_privkey_generate2':
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633912Z 01E ./../includes/gnutls/gnutls.h:1185:39: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633915Z 01E privkey.c:2036:21: note: in expansion of macro 'GNUTLS_BITS_ARE_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633916Z 01E  2036 |                 if (GNUTLS_BITS_ARE_CURVE(bits))
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633917Z 01E       |                     ^~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633921Z 01E privkey.c:2037:32: note: in expansion of macro 'GNUTLS_BITS_TO_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633922Z 01E  2037 |                         bits = GNUTLS_BITS_TO_CURVE(bits);
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633923Z 01E       |                                ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633927Z 01E privkey.c:2051:21: note: in expansion of macro 'GNUTLS_BITS_ARE_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633928Z 01E  2051 |                 if (GNUTLS_BITS_ARE_CURVE(bits))
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633929Z 01E       |                     ^~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633932Z 01E privkey.c:2052:32: note: in expansion of macro 'GNUTLS_BITS_TO_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633933Z 01E  2052 |                         bits = GNUTLS_BITS_TO_CURVE(bits);
+fedora-sanitizers/build	build	2026-09-14T11:32:11.633934Z 01E       |                                ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:13.577473Z 01E                  from privkey_pkcs8_pbes1.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:32:13.577494Z 01E privkey_pkcs8_pbes1.c: In function '_gnutls_read_pbkdf1_params':
+fedora-sanitizers/build	build	2026-09-14T11:32:13.577496Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:32:13.577499Z 01E privkey_pkcs8_pbes1.c:50:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:13.577500Z 01E    50 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:13.577501Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401414Z 01E                  from privkey_pkcs8.c:25:
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401415Z 01E privkey_pkcs8.c: In function 'encode_ml_dsa_inner_private_key':
+[secret]	build	2026-09-14T11:32:19.401417Z 01E ./../global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401420Z 01E privkey_pkcs8.c:104:46: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401421Z 01E   104 |                 result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401422Z 01E       |                                              ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401426Z 01E privkey_pkcs8.c:205:48: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401427Z 01E   205 |                 if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401428Z 01E       |                                                ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401432Z 01E privkey_pkcs8.c:243:48: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401433Z 01E   243 |                 if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401461Z 01E       |                                                ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401466Z 01E privkey_pkcs8.c:304:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401467Z 01E   304 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401468Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401473Z 01E privkey_pkcs8.c:453:22: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401474Z 01E   453 |                      _gnutls_get_pkix(), "PKIX1.pkcs-8-EncryptedPrivateKeyInfo",
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401475Z 01E       |                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401479Z 01E privkey_pkcs8.c:904:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401480Z 01E   904 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401481Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401486Z 01E privkey_pkcs8.c:943:22: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401487Z 01E   943 |                      _gnutls_get_pkix(), "PKIX1.pkcs-8-EncryptedPrivateKeyInfo",
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401488Z 01E       |                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401492Z 01E privkey_pkcs8.c:1033:22: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401493Z 01E  1033 |                      _gnutls_get_pkix(), "PKIX1.pkcs-8-EncryptedPrivateKeyInfo",
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401494Z 01E       |                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401499Z 01E privkey_pkcs8.c:1363:48: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401500Z 01E  1363 |                 if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401506Z 01E       |                                                ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401511Z 01E privkey_pkcs8.c:1394:48: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401512Z 01E  1394 |                 if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401513Z 01E       |                                                ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401517Z 01E privkey_pkcs8.c:1609:46: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401518Z 01E  1609 |                 result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401519Z 01E       |                                              ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401524Z 01E privkey_pkcs8.c:1825:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401525Z 01E  1825 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:19.401526Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485345Z 01E                  from x509.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485346Z 01E x509.c: In function 'crt_reinit':
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485347Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485351Z 01E x509.c:56:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485352Z 01E    56 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Certificate",
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485353Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485357Z 01E x509.c:211:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485358Z 01E   211 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Certificate",
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485359Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485387Z 01E x509.c:433:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485388Z 01E   433 |         gnutls_free(e);
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485389Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485394Z 01E x509.c:4271:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485394Z 01E  4271 |         ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:32:47.485395Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:49.515159Z 01E In file included from ./../includes/gnutls/abstract.h:28,
+fedora-sanitizers/build	build	2026-09-14T11:32:49.515174Z 01E                  from ./../gnutls_int.h:79,
+fedora-sanitizers/build	build	2026-09-14T11:32:49.515175Z 01E                  from verify.c:29:
+fedora-sanitizers/build	build	2026-09-14T11:32:49.515176Z 01E verify.c: In function 'is_level_acceptable':
+fedora-sanitizers/build	build	2026-09-14T11:32:49.515177Z 01E ./../includes/gnutls/x509.h:941:40: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:32:49.515181Z 01E verify.c:469:17: note: in expansion of macro 'GNUTLS_VFLAGS_TO_PROFILE'
+fedora-sanitizers/build	build	2026-09-14T11:32:49.515182Z 01E   469 |                 GNUTLS_VFLAGS_TO_PROFILE(flags);
+fedora-sanitizers/build	build	2026-09-14T11:32:49.515183Z 01E       |                 ^~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:32:53.571444Z 01E                  from x509_dn.c:25:
+fedora-sanitizers/build	build	2026-09-14T11:32:53.571445Z 01E x509_dn.c: In function 'gnutls_x509_dn_init':
+fedora-sanitizers/build	build	2026-09-14T11:32:53.571446Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:32:53.571450Z 01E x509_dn.c:410:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:32:53.571451Z 01E   410 |         if ((result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.Name",
+fedora-sanitizers/build	build	2026-09-14T11:32:53.571468Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:23.931209Z 01E                  from krb5.c:29:
+fedora-sanitizers/build	build	2026-09-14T11:33:23.931211Z 01E krb5.c: In function '_gnutls_krb5_principal_to_der':
+fedora-sanitizers/build	build	2026-09-14T11:33:23.931212Z 01E ./../global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:33:23.931216Z 01E krb5.c:152:38: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:33:23.931217Z 01E   152 |         result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:33:23.931218Z 01E       |                                      ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:23.931243Z 01E krb5.c:296:38: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:33:23.931244Z 01E   296 |         result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:33:23.931245Z 01E       |                                      ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383272Z 01E                  from x509_ext.c:25:
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383273Z 01E x509_ext.c: In function 'gnutls_x509_ext_import_subject_alt_names':
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383275Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383278Z 01E x509_ext.c:214:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383279Z 01E   214 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.GeneralNames",
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383280Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383285Z 01E x509_ext.c:290:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383286Z 01E   290 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.GeneralNames",
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383287Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383291Z 01E x509_ext.c:363:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383292Z 01E   363 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383293Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383298Z 01E x509_ext.c:447:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383299Z 01E   447 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383300Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383304Z 01E x509_ext.c:589:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383305Z 01E   589 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383306Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383333Z 01E x509_ext.c:636:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383334Z 01E   636 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383335Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383340Z 01E x509_ext.c:859:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383341Z 01E   859 |         ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383341Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383346Z 01E x509_ext.c:959:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383347Z 01E   959 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383348Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383352Z 01E x509_ext.c:1049:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383353Z 01E  1049 |         if ((result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.KeyUsage",
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383354Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383359Z 01E x509_ext.c:1124:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383360Z 01E  1124 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.KeyUsage", &c2);
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383361Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383366Z 01E x509_ext.c:1206:38: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383367Z 01E  1206 |         result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383368Z 01E       |                                      ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383378Z 01E x509_ext.c:1255:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383379Z 01E  1255 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383380Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383385Z 01E x509_ext.c:1308:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383386Z 01E  1308 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383386Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383391Z 01E x509_ext.c:1360:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383392Z 01E  1360 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383393Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383397Z 01E x509_ext.c:1431:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383398Z 01E  1431 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383399Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383404Z 01E x509_ext.c:1499:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383405Z 01E  1499 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383406Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383410Z 01E x509_ext.c:1589:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383411Z 01E  1589 |         result = asn1_create_element(_gnutls_get_pkix(), "PKIX1.ProxyCertInfo",
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383412Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383422Z 01E x509_ext.c:1650:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383527Z 01E  1650 |         ret = asn1_create_element(_gnutls_get_pkix(), "PKIX1.UserNotice", &c2);
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383528Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383533Z 01E x509_ext.c:1866:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383534Z 01E  1866 |         ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383535Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383539Z 01E x509_ext.c:2000:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383540Z 01E  2000 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383541Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383546Z 01E x509_ext.c:2067:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383546Z 01E  2067 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383547Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383552Z 01E x509_ext.c:2370:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383553Z 01E  2370 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383554Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383574Z 01E x509_ext.c:2470:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383575Z 01E  2470 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383575Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383580Z 01E x509_ext.c:2819:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383581Z 01E  2819 |         ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383582Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383586Z 01E x509_ext.c:2864:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383587Z 01E  2864 |         ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383588Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383593Z 01E x509_ext.c:3039:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383594Z 01E  3039 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383595Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383599Z 01E x509_ext.c:3108:38: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383600Z 01E  3108 |         result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383601Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383606Z 01E x509_ext.c:3175:37: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383606Z 01E  3175 |                 asn1_create_element(_gnutls_get_pkix(), "PKIX1.Extension", &c2);
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383608Z 01E       |                                     ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383618Z 01E x509_ext.c:3321:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383619Z 01E  3321 |         ret = asn1_create_element(_gnutls_get_pkix(), "PKIX1.TlsFeatures", &c2);
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383620Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383624Z 01E x509_ext.c:3370:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383625Z 01E  3370 |         ret = asn1_create_element(_gnutls_get_pkix(), "PKIX1.TlsFeatures", &c2);
+fedora-sanitizers/build	build	2026-09-14T11:33:27.383626Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307821Z 01E                  from ocsp.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307822Z 01E ocsp.c: In function 'gnutls_ocsp_req_init':
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307823Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307826Z 01E ocsp.c:76:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307827Z 01E    76 |         ret = asn1_create_element(_gnutls_get_pkix(), "PKIX1.OCSPRequest",
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307828Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307833Z 01E ocsp.c:125:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307834Z 01E   125 |         ret = asn1_create_element(_gnutls_get_pkix(), "PKIX1.OCSPResponse",
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307835Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307838Z 01E ocsp.c:133:35: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307839Z 01E   133 |         ret = asn1_create_element(_gnutls_get_pkix(), "PKIX1.BasicOCSPResponse",
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307840Z 01E       |                                   ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307868Z 01E ocsp.c:198:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307869Z 01E   198 |                 ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307870Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307875Z 01E ocsp.c:279:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307876Z 01E   279 |                 ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307877Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307880Z 01E ocsp.c:287:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307881Z 01E   287 |                 ret = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:33.307882Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622406Z 01E In file included from ./../str.h:29,
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622420Z 01E                  from ./../gnutls_int.h:370,
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622421Z 01E                  from dh_common.c:28:
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622422Z 01E dh_common.c: In function '_gnutls_proc_dh_common_server_kx':
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622424Z 01E dh_common.c:332:33: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622428Z 01E ./../errors.h:146:40: note: in definition of macro 'LEVEL'
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622429Z 01E   146 |                         _gnutls_log(l, __VA_ARGS__);  \
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622430Z 01E       |                                        ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622430Z 01E dh_common.c:330:25: note: in expansion of macro '_gnutls_debug_log'
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622431Z 01E   330 |                         _gnutls_debug_log(
+fedora-sanitizers/build	build	2026-09-14T11:33:37.622432Z 01E       |                         ^~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:33:54.276206Z 01E                  from cert.c:28:
+fedora-sanitizers/build	build	2026-09-14T11:33:54.276207Z 01E cert.c: In function 'cert_get_issuer_dn':
+fedora-sanitizers/build	build	2026-09-14T11:33:54.276208Z 01E ./../global.h:39:29: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:33:54.276211Z 01E cert.c:146:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:33:54.276212Z 01E   146 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:33:54.276213Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:02.300801Z 01E In file included from ./../gnutls_int.h:77,
+fedora-sanitizers/build	build	2026-09-14T11:34:02.300815Z 01E                  from safe_renegotiation.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:34:02.300817Z 01E safe_renegotiation.c: In function '_gnutls_sr_deinit_data':
+fedora-sanitizers/build	build	2026-09-14T11:34:02.300818Z 01E ./../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:34:02.300821Z 01E safe_renegotiation.c:394:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:34:02.300822Z 01E   394 |         gnutls_free(priv);
+fedora-sanitizers/build	build	2026-09-14T11:34:02.300823Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:04.622371Z 01E                  from signature.c:28:
+fedora-sanitizers/build	build	2026-09-14T11:34:04.622372Z 01E signature.c: In function 'signature_algorithms_deinit_data':
+fedora-sanitizers/build	build	2026-09-14T11:34:04.622374Z 01E ./../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:34:04.622377Z 01E signature.c:456:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:34:04.622378Z 01E   456 |         gnutls_free(priv);
+fedora-sanitizers/build	build	2026-09-14T11:34:04.622379Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092829Z 01E In file included from ./../audit.h:22,
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092880Z 01E                  from key_share.c:39:
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092881Z 01E key_share.c: In function 'client_gen_key_share':
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092883Z 01E ./../crau/crau.h:48:29: warning: useless cast to type 'long int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092886Z 01E ./../audit.h:29:46: note: in expansion of macro 'CRAU_AUTO_CONTEXT'
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092887Z 01E    29 |         _gnutls_audit_push_context_with_data(CRAU_AUTO_CONTEXT, __VA_ARGS__)
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092888Z 01E       |                                              ^~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092889Z 01E key_share.c:256:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092890Z 01E   256 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING,
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092891Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092899Z 01E key_share.c:383:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092900Z 01E   383 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING,
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092901Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092908Z 01E key_share.c:635:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092909Z 01E   635 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING,
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092910Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092918Z 01E key_share.c:829:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092919Z 01E   829 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING,
+fedora-sanitizers/build	build	2026-09-14T11:34:27.092950Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:37.057111Z 01E                  from alpn.c:22:
+fedora-sanitizers/build	build	2026-09-14T11:34:37.057112Z 01E alpn.c: In function '_gnutls_alpn_deinit_data':
+fedora-sanitizers/build	build	2026-09-14T11:34:37.057113Z 01E ./../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:34:37.057116Z 01E alpn.c:308:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:34:37.057117Z 01E   308 |         gnutls_free(priv);
+fedora-sanitizers/build	build	2026-09-14T11:34:37.057118Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:37.888242Z 01E                  from srtp.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:34:37.888244Z 01E srtp.c: In function '_gnutls_srtp_deinit_data':
+fedora-sanitizers/build	build	2026-09-14T11:34:37.888245Z 01E ./../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:34:37.888248Z 01E srtp.c:575:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:34:37.888249Z 01E   575 |         gnutls_free(priv);
+fedora-sanitizers/build	build	2026-09-14T11:34:37.888250Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:34:55.812413Z 01E In file included from ./../../gnutls_int.h:77,
+fedora-sanitizers/build	build	2026-09-14T11:34:55.812428Z 01E                  from ./../../errors.h:26,
+fedora-sanitizers/build	build	2026-09-14T11:34:55.812430Z 01E                  from sha-x86-ssse3.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:34:55.812431Z 01E sha-x86-ssse3.c: In function 'wrap_x86_hash_deinit':
+fedora-sanitizers/build	build	2026-09-14T11:34:55.812432Z 01E ./../../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:34:55.812436Z 01E sha-x86-ssse3.c:70:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:34:55.812437Z 01E    70 |         gnutls_free(hd);
+fedora-sanitizers/build	build	2026-09-14T11:34:55.812438Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439212Z 01E In file included from ./../../gnutls_int.h:28,
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439226Z 01E                  from ./../../errors.h:26,
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439228Z 01E                  from aes-ccm-x86-aesni.c:28:
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439229Z 01E aes-ccm-x86-aesni.c: In function 'aes_ccm_aead_encrypt':
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439230Z 01E ../../../config.h:3325:37: warning: a label can only be part of a statement and a declaration is not a statement [-Wfree-labels]
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439235Z 01E ./../../../gl/attribute.h:210:21: note: in expansion of macro '_GL_ATTRIBUTE_FALLTHROUGH'
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439236Z 01E   210 | #define FALLTHROUGH _GL_ATTRIBUTE_FALLTHROUGH
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439237Z 01E       |                     ^~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439238Z 01E aes-ccm-x86-aesni.c:103:17: note: in expansion of macro 'FALLTHROUGH'
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439239Z 01E   103 |                 FALLTHROUGH;
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439240Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439271Z 01E aes-ccm-x86-aesni.c:148:17: note: in expansion of macro 'FALLTHROUGH'
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439272Z 01E   148 |                 FALLTHROUGH;
+fedora-sanitizers/build	build	2026-09-14T11:35:01.439272Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:04.304525Z 01E                  from sha-padlock.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:35:04.304527Z 01E sha-padlock.c: In function 'wrap_padlock_hash_deinit':
+fedora-sanitizers/build	build	2026-09-14T11:35:04.304528Z 01E ./../../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:35:04.304532Z 01E sha-padlock.c:70:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:04.304533Z 01E    70 |         gnutls_free(hd);
+fedora-sanitizers/build	build	2026-09-14T11:35:04.304533Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584390Z 01E                  from ./../datum.h:26,
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584392Z 01E                  from p11_pk.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584393Z 01E p11_pk.c: In function 'generate_dh_params':
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584394Z 01E ./../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584423Z 01E p11_pk.c:341:17: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584424Z 01E   341 |                 gnutls_free(param[i].value);
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584425Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584430Z 01E p11_pk.c:424:17: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584431Z 01E   424 |                 gnutls_free(priv[i].value);
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584431Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584436Z 01E p11_pk.c:532:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584437Z 01E   532 |         gnutls_free(pub[0].value);
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584438Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584441Z 01E p11_pk.c:533:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584442Z 01E   533 |         gnutls_free(priv[0].value);
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584443Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584448Z 01E p11_pk.c:644:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584448Z 01E   644 |         gnutls_free(pub[0].value);
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584449Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584453Z 01E p11_pk.c:645:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584454Z 01E   645 |         gnutls_free(priv[0].value);
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584455Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584459Z 01E p11_pk.c:707:17: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584460Z 01E   707 |                 gnutls_free(secret[0].value);
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584461Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584505Z 01E p11_pk.c:1258:40: note: in expansion of macro 'GNUTLS_BITS_TO_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584506Z 01E  1258 |                                        GNUTLS_BITS_TO_CURVE(level));
+fedora-sanitizers/build	build	2026-09-14T11:35:20.584507Z 01E       |                                        ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088266Z 01E                  from mpi.c:26:
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088267Z 01E mpi.c: In function 'wrap_nettle_mpi_init_multi':
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088268Z 01E ./../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088271Z 01E mpi.c:123:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088272Z 01E   123 |         gnutls_free(*w);
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088273Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088276Z 01E mpi.c:131:25: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088277Z 01E   131 |                         gnutls_free(*next);
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088278Z 01E       |                         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088282Z 01E mpi.c:211:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088283Z 01E   211 |         gnutls_free(a);
+fedora-sanitizers/build	build	2026-09-14T11:35:22.088284Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:26.369139Z 01E                  from mac.c:26:
+fedora-sanitizers/build	build	2026-09-14T11:35:26.369141Z 01E mac.c: In function 'wrap_nettle_hash_deinit':
+fedora-sanitizers/build	build	2026-09-14T11:35:26.369142Z 01E ./../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:35:26.369145Z 01E mac.c:656:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:26.369146Z 01E   656 |         gnutls_free(hd);
+fedora-sanitizers/build	build	2026-09-14T11:35:26.369147Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325273Z 01E In file included from ./../gnutls_int.h:28,
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325274Z 01E                  from cipher.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325275Z 01E cipher.c: In function 'wrap_nettle_cipher_aead_encrypt':
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325276Z 01E ../../config.h:3325:37: warning: a label can only be part of a statement and a declaration is not a statement [-Wfree-labels]
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325279Z 01E ./../../gl/attribute.h:210:21: note: in expansion of macro '_GL_ATTRIBUTE_FALLTHROUGH'
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325280Z 01E   210 | #define FALLTHROUGH _GL_ATTRIBUTE_FALLTHROUGH
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325281Z 01E       |                     ^~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325282Z 01E cipher.c:1484:33: note: in expansion of macro 'FALLTHROUGH'
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325283Z 01E  1484 |                                 FALLTHROUGH;
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325284Z 01E       |                                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325321Z 01E cipher.c:1575:33: note: in expansion of macro 'FALLTHROUGH'
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325322Z 01E  1575 |                                 FALLTHROUGH;
+fedora-sanitizers/build	build	2026-09-14T11:35:29.325323Z 01E       |                                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666153Z 01E                  from pk.c:70:
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666155Z 01E pk.c: In function '_wrap_nettle_pk_derive':
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666156Z 01E ./../crau/crau.h:48:29: warning: useless cast to type 'long int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666203Z 01E pk.c:305:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666204Z 01E   305 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "pk::derive",
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666205Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666213Z 01E pk.c:962:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666214Z 01E   962 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING,
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666215Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666222Z 01E pk.c:1000:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666223Z 01E  1000 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING,
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666224Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666232Z 01E pk.c:1098:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666233Z 01E  1098 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "pk::encrypt",
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666234Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666266Z 01E pk.c:1292:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666267Z 01E  1292 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "pk::decrypt",
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666268Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666276Z 01E pk.c:1493:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666277Z 01E  1493 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "pk::decrypt",
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666278Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666279Z 01E In file included from pk.c:29:
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666280Z 01E ./../gnutls_int.h:1778:40: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666281Z 01E  1778 | #define CONSTCHECK_NOT_EQUAL(a, b) ((-((uint32_t)(a) ^ (uint32_t)(b))) >> 31)
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666283Z 01E pk.c:1558:18: note: in expansion of macro 'CONSTCHECK_NOT_EQUAL'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666284Z 01E  1558 |         is_err = CONSTCHECK_NOT_EQUAL(is_err, 0);
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666285Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666292Z 01E pk.c:1986:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666293Z 01E  1986 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "pk::sign",
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666294Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666302Z 01E pk.c:2506:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666303Z 01E  2506 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "pk::verify",
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666304Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666316Z 01E pk.c:3883:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666317Z 01E  3883 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "pk::generate",
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666334Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666335Z 01E In file included from ./../gnutls_int.h:28:
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666336Z 01E ../../config.h:3325:37: warning: a label can only be part of a statement and a declaration is not a statement [-Wfree-labels]
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666337Z 01E  3325 | #  define _GL_ATTRIBUTE_FALLTHROUGH __attribute__ ((__fallthrough__))
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666342Z 01E pk.c:3940:17: note: in expansion of macro 'FALLTHROUGH'
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666342Z 01E  3940 |                 FALLTHROUGH;
+fedora-sanitizers/build	build	2026-09-14T11:35:31.666343Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:35:33.614197Z 01E                  from rnd.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:35:33.614198Z 01E rnd.c: In function 'wrap_nettle_rnd_deinit':
+fedora-sanitizers/build	build	2026-09-14T11:35:33.614199Z 01E ./../includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:35:33.614202Z 01E rnd.c:83:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:35:33.614203Z 01E    83 |         gnutls_free(_ctx);
+fedora-sanitizers/build	build	2026-09-14T11:35:33.614204Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979585Z 01E In file included from str.h:29,
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979599Z 01E                  from gnutls_int.h:370,
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979601Z 01E                  from record.c:33:
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979602Z 01E record.c: In function '_gnutls_send_tlen_int':
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979603Z 01E record.c:593:26: warning: useless cast to type 'long unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979606Z 01E errors.h:146:40: note: in definition of macro 'LEVEL'
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979607Z 01E   146 |                         _gnutls_log(l, __VA_ARGS__);  \
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979608Z 01E       |                                        ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979609Z 01E record.c:591:9: note: in expansion of macro '_gnutls_record_log'
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979610Z 01E   591 |         _gnutls_record_log(
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979611Z 01E       |         ^~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979625Z 01E record.c:1447:33: note: in expansion of macro '_gnutls_record_log'
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979626Z 01E  1447 |                                 _gnutls_record_log(
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979627Z 01E       |                                 ^~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979675Z 01E record.c:1481:33: note: in expansion of macro '_gnutls_record_log'
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979676Z 01E  1481 |                                 _gnutls_record_log(
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979677Z 01E       |                                 ^~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979683Z 01E record.c:1491:17: note: in expansion of macro '_gnutls_record_log'
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979684Z 01E  1491 |                 _gnutls_record_log(
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979685Z 01E       |                 ^~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979691Z 01E record.c:1502:17: note: in expansion of macro '_gnutls_record_log'
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979692Z 01E  1502 |                 _gnutls_record_log(
+fedora-sanitizers/build	build	2026-09-14T11:36:40.979693Z 01E       |                 ^~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:44.930826Z 01E                  from buffers.c:42:
+fedora-sanitizers/build	build	2026-09-14T11:36:44.930828Z 01E buffers.c: In function '_gnutls_io_check_recv':
+fedora-sanitizers/build	build	2026-09-14T11:36:44.930829Z 01E buffers.c:728:25: warning: useless cast to type 'int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:36:44.930836Z 01E buffers.c:726:17: note: in expansion of macro '_gnutls_read_log'
+fedora-sanitizers/build	build	2026-09-14T11:36:44.930837Z 01E   726 |                 _gnutls_read_log(
+fedora-sanitizers/build	build	2026-09-14T11:36:44.930838Z 01E       |                 ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081095Z 01E In file included from gnutls_int.h:77,
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081108Z 01E                  from errors.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081110Z 01E errors.c: In function '_gnutls_mpi_log':
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081111Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081115Z 01E errors.c:607:17: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081116Z 01E   607 |                 gnutls_free(binbuf);
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081117Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081146Z 01E errors.c:618:17: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081147Z 01E   618 |                 gnutls_free(binbuf);
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081148Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081151Z 01E errors.c:628:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081152Z 01E   628 |         gnutls_free(binbuf);
+fedora-sanitizers/build	build	2026-09-14T11:36:46.081153Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467951Z 01E In file included from errors.h:27,
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467967Z 01E                  from str.h:29,
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467969Z 01E                  from gnutls_int.h:370,
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467970Z 01E                  from dh.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467971Z 01E dh.c: In function 'gnutls_dh_params_import_pkcs3':
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467973Z 01E global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467976Z 01E dh.c:550:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467977Z 01E   550 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467978Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467986Z 01E dh.c:717:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467987Z 01E   717 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:36:49.467988Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654962Z 01E In file included from audit.h:22,
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654978Z 01E                  from handshake.c:62:
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654980Z 01E handshake.c: In function 'gnutls_handshake':
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654981Z 01E crau/crau.h:48:29: warning: useless cast to type 'long int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654985Z 01E audit.h:29:46: note: in expansion of macro 'CRAU_AUTO_CONTEXT'
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654986Z 01E    29 |         _gnutls_audit_push_context_with_data(CRAU_AUTO_CONTEXT, __VA_ARGS__)
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654987Z 01E       |                                              ^~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654988Z 01E handshake.c:2900:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654989Z 01E  2900 |         _gnutls_audit_new_context_with_data(
+fedora-sanitizers/build	build	2026-09-14T11:38:14.654990Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991226Z 01E In file included from x509_b64.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991227Z 01E x509_b64.c: In function '_gnutls_fbase64_decode':
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991228Z 01E gnutls_int.h:242:23: warning: useless cast to type 'long int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991231Z 01E x509_b64.c:341:22: note: in expansion of macro 'MEMSUB'
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991232Z 01E   341 |         data_size -= MEMSUB(rdata, data);
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991233Z 01E       |                      ^~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991236Z 01E x509_b64.c:357:22: note: in expansion of macro 'MEMSUB'
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991237Z 01E   357 |         data_size -= MEMSUB(kdata, rdata);
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991238Z 01E       |                      ^~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991242Z 01E x509_b64.c:371:22: note: in expansion of macro 'MEMSUB'
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991242Z 01E   371 |         rdata_size = MEMSUB(kdata, rdata);
+fedora-sanitizers/build	build	2026-09-14T11:38:26.991243Z 01E       |                      ^~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:34.986178Z 01E                  from auth.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:38:34.986206Z 01E auth.c: In function '_gnutls_free_auth_info':
+fedora-sanitizers/build	build	2026-09-14T11:38:34.986208Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:38:34.986212Z 01E auth.c:411:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:38:34.986213Z 01E   411 |         gnutls_free(session->key.auth_info);
+fedora-sanitizers/build	build	2026-09-14T11:38:34.986213Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209372Z 01E                  from pk.c:28:
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209373Z 01E pk.c: In function '_gnutls_encode_ber_rs_raw':
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209374Z 01E global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209378Z 01E pk.c:75:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209379Z 01E    75 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209380Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209384Z 01E pk.c:138:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209385Z 01E   138 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209386Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209391Z 01E pk.c:176:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209392Z 01E   176 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209393Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209397Z 01E pk.c:248:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209398Z 01E   248 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209399Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209404Z 01E pk.c:614:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209404Z 01E   614 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209405Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209410Z 01E pk.c:732:43: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209435Z 01E   732 |         if ((result = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:38:51.209436Z 01E       |                                           ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:12.583185Z 01E                  from mem.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:39:12.583186Z 01E mem.c: In function 'gnutls_realloc_fast':
+fedora-sanitizers/build	build	2026-09-14T11:39:12.583187Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:39:12.583191Z 01E mem.c:48:17: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:39:12.583192Z 01E    48 |                 gnutls_free(ptr);
+fedora-sanitizers/build	build	2026-09-14T11:39:12.583193Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:12.583197Z 01E mem.c:65:17: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:39:12.583198Z 01E    65 |                 gnutls_free(ptr);
+fedora-sanitizers/build	build	2026-09-14T11:39:12.583199Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645363Z 01E                  from tls-sig.c:42:
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645365Z 01E tls-sig.c: In function '_gnutls_handshake_sign_data':
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645366Z 01E crau/crau.h:48:29: warning: useless cast to type 'long int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645374Z 01E tls-sig.c:205:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645375Z 01E   205 |         _gnutls_audit_new_context_with_data(
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645376Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645383Z 01E tls-sig.c:370:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645384Z 01E   370 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "tls::verify",
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645408Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645416Z 01E tls-sig.c:633:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645417Z 01E   633 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "tls::verify",
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645418Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645425Z 01E tls-sig.c:858:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645426Z 01E   858 |         _gnutls_audit_new_context_with_data("name", CRAU_STRING, "tls::sign",
+fedora-sanitizers/build	build	2026-09-14T11:39:16.645427Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:21.574166Z 01E                  from system.h:27,
+fedora-sanitizers/build	build	2026-09-14T11:39:21.574168Z 01E                  from str-iconv.c:25:
+fedora-sanitizers/build	build	2026-09-14T11:39:21.574170Z 01E str-iconv.c: In function '_gnutls_ucs2_to_utf8':
+fedora-sanitizers/build	build	2026-09-14T11:39:21.574171Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:39:21.574174Z 01E str-iconv.c:116:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:39:21.574175Z 01E   116 |         gnutls_free(src);
+fedora-sanitizers/build	build	2026-09-14T11:39:21.574176Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177592Z 01E In file included from str.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177606Z 01E str.c: In function 'buffer_resize_no_reclaim':
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177608Z 01E gnutls_int.h:242:23: warning: useless cast to type 'long int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177612Z 01E str.c:142:18: note: in expansion of macro 'MEMSUB'
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177613Z 01E   142 |         unused = MEMSUB(dest->data, dest->allocd);
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177615Z 01E       |                  ^~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177659Z 01E str.c:173:33: note: in expansion of macro 'MEMSUB'
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177660Z 01E   173 |                 size_t unused = MEMSUB(dest->data, dest->allocd);
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177661Z 01E       |                                 ^~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177664Z 01E str.c:180:33: note: in expansion of macro 'MEMSUB'
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177665Z 01E   180 |                 size_t unused = MEMSUB(dest->data, dest->allocd);
+fedora-sanitizers/build	build	2026-09-14T11:39:30.177666Z 01E       |                                 ^~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893384Z 01E In file included from ./includes/gnutls/abstract.h:28,
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893398Z 01E                  from gnutls_int.h:79,
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893399Z 01E                  from priority.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893400Z 01E priority.c: In function 'check_level':
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893402Z 01E ./includes/gnutls/x509.h:941:40: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893405Z 01E priority.c:743:19: note: in expansion of macro 'GNUTLS_VFLAGS_TO_PROFILE'
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893406Z 01E   743 |         profile = GNUTLS_VFLAGS_TO_PROFILE(                \
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893407Z 01E       |                   ^~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893408Z 01E priority.c:790:33: note: in expansion of macro 'SET_PROFILE'
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893409Z 01E   790 |                                 SET_PROFILE(
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893410Z 01E       |                                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893414Z 01E priority.c:749:25: note: in expansion of macro 'GNUTLS_PROFILE_TO_VFLAGS'
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893415Z 01E   749 |                         GNUTLS_PROFILE_TO_VFLAGS(to_set);  \
+fedora-sanitizers/build	build	2026-09-14T11:39:58.893416Z 01E       |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:06.204222Z 01E In file included from gnutls_int.h:79,
+fedora-sanitizers/build	build	2026-09-14T11:40:06.204236Z 01E                  from privkey.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:40:06.204237Z 01E privkey.c: In function '_gnutls_privkey_compatible_with_sig':
+fedora-sanitizers/build	build	2026-09-14T11:40:06.204239Z 01E ./includes/gnutls/abstract.h:105:40: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:40:06.204242Z 01E privkey.c:2012:33: note: in expansion of macro 'GNUTLS_SIGN_ALGO_TO_FLAGS'
+fedora-sanitizers/build	build	2026-09-14T11:40:06.204243Z 01E  2012 |                                 GNUTLS_SIGN_ALGO_TO_FLAGS(sign) |
+fedora-sanitizers/build	build	2026-09-14T11:40:06.204244Z 01E       |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:07.858729Z 01E                  from crypto-api.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:40:07.858731Z 01E crypto-api.c: In function 'iov_store_free':
+fedora-sanitizers/build	build	2026-09-14T11:40:07.858732Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:40:07.858737Z 01E crypto-api.c:1353:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:40:07.858738Z 01E  1353 |         gnutls_free(s->data);
+fedora-sanitizers/build	build	2026-09-14T11:40:07.858738Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543251Z 01E                  from errors.h:26,
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543252Z 01E                  from crypto-backend.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543254Z 01E crypto-backend.c: In function '_algo_register':
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543255Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543259Z 01E crypto-backend.c:106:17: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543260Z 01E   106 |                 gnutls_free(s);
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543260Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543265Z 01E crypto-backend.c:142:25: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543266Z 01E   142 |                         gnutls_free(cl->alg_data);
+fedora-sanitizers/build	build	2026-09-14T11:40:18.543267Z 01E       |                         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663682Z 01E                  from pubkey.c:22:
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663683Z 01E pubkey.c: In function '_gnutls_pubkey_parse_ecc_eddsa_params':
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663684Z 01E global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663687Z 01E pubkey.c:389:35: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663688Z 01E   389 |         ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663689Z 01E       |                                   ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663694Z 01E pubkey.c:559:35: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663695Z 01E   559 |         ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663696Z 01E       |                                   ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663700Z 01E pubkey.c:813:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663701Z 01E   813 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663702Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663730Z 01E pubkey.c:872:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663731Z 01E   872 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663732Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663736Z 01E pubkey.c:1470:43: note: in expansion of macro '_gnutls_get_pkix'
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663737Z 01E  1470 |         if ((result = asn1_create_element(_gnutls_get_pkix(),
+fedora-sanitizers/build	build	2026-09-14T11:40:19.663738Z 01E       |                                           ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:40.403185Z 01E                  from tpm.c:35:
+fedora-sanitizers/build	build	2026-09-14T11:40:40.403187Z 01E tpm.c: In function 'tss_err_pwd':
+[secret]	build	2026-09-14T11:40:40.403188Z 01E tpm.c:230:27: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:40:40.403194Z 01E tpm.c:228:9: note: in expansion of macro '_gnutls_debug_log'
+fedora-sanitizers/build	build	2026-09-14T11:40:40.403195Z 01E   228 |         _gnutls_debug_log("TPM (%s) error: %s (%x)\n", pTrspi_Error_Layer(err),
+fedora-sanitizers/build	build	2026-09-14T11:40:40.403196Z 01E       |         ^~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:40.443138Z 01O   CC       dh-primes.lo
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046871Z 01E                  from crypto-selftests-pk.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046873Z 01E crypto-selftests-pk.c: In function 'test_sig':
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046890Z 01E ./includes/gnutls/gnutls.h:1183:9: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046918Z 01E crypto-selftests-pk.c:444:22: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046919Z 01E   444 |                 case GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_SECP256R1):
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046920Z 01E       |                      ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046924Z 01E crypto-selftests-pk.c:448:22: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046925Z 01E   448 |                 case GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_SECP384R1):
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046926Z 01E       |                      ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046930Z 01E crypto-selftests-pk.c:452:22: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046931Z 01E   452 |                 case GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_SECP521R1):
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046932Z 01E       |                      ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046936Z 01E crypto-selftests-pk.c:462:52: note: in expansion of macro 'GNUTLS_BITS_TO_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046937Z 01E   462 |                          gnutls_ecc_curve_get_name(GNUTLS_BITS_TO_CURVE(bits)));
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046938Z 01E       |                                                    ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046942Z 01E crypto-selftests-pk.c:468:52: note: in expansion of macro 'GNUTLS_BITS_TO_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046943Z 01E   468 |                          gnutls_ecc_curve_get_name(GNUTLS_BITS_TO_CURVE(bits)));
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046944Z 01E       |                                                    ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046948Z 01E crypto-selftests-pk.c:474:52: note: in expansion of macro 'GNUTLS_BITS_TO_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046949Z 01E   474 |                          gnutls_ecc_curve_get_name(GNUTLS_BITS_TO_CURVE(bits)));
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046950Z 01E       |                                                    ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046993Z 01E crypto-selftests-pk.c:480:52: note: in expansion of macro 'GNUTLS_BITS_TO_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046995Z 01E   480 |                          gnutls_ecc_curve_get_name(GNUTLS_BITS_TO_CURVE(bits)));
+fedora-sanitizers/build	build	2026-09-14T11:40:45.046996Z 01E       |                                                    ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047001Z 01E crypto-selftests-pk.c:559:52: note: in expansion of macro 'GNUTLS_BITS_TO_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047002Z 01E   559 |                          gnutls_ecc_curve_get_name(GNUTLS_BITS_TO_CURVE(bits)));
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047003Z 01E       |                                                    ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047004Z 01E In file included from gnutls_int.h:28:
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047005Z 01E crypto-selftests-pk.c: In function 'gnutls_pk_self_test':
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047006Z 01E ../config.h:3325:37: warning: a label can only be part of a statement and a declaration is not a statement [-Wfree-labels]
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047009Z 01E ./../gl/attribute.h:210:21: note: in expansion of macro '_GL_ATTRIBUTE_FALLTHROUGH'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047010Z 01E   210 | #define FALLTHROUGH _GL_ATTRIBUTE_FALLTHROUGH
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047011Z 01E       |                     ^~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047012Z 01E crypto-selftests-pk.c:1047:17: note: in expansion of macro 'FALLTHROUGH'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047013Z 01E  1047 |                 FALLTHROUGH;
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047013Z 01E       |                 ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047017Z 01E crypto-selftests-pk.c:695:34: note: in definition of macro 'PK_KNOWN_TEST'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047018Z 01E   695 |         ret = test_known_sig(pk, bits, dig, pkey, sizeof(pkey) - 1, sig, \
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047019Z 01E       |                                  ^~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047020Z 01E crypto-selftests-pk.c:1120:39: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047021Z 01E  1120 |                                       GNUTLS_CURVE_TO_BITS(
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047022Z 01E       |                                       ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047025Z 01E crypto-selftests-pk.c:688:24: note: in definition of macro 'PK_TEST'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047026Z 01E   688 |         ret = func(pk, bits, sigalgo);   \
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047027Z 01E       |                        ^~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047028Z 01E crypto-selftests-pk.c:1128:33: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047029Z 01E  1128 |                                 GNUTLS_CURVE_TO_BITS(
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047045Z 01E       |                                 ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047059Z 01E crypto-selftests-pk.c:1138:39: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047060Z 01E  1138 |                                       GNUTLS_CURVE_TO_BITS(
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047061Z 01E       |                                       ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047068Z 01E crypto-selftests-pk.c:1146:33: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047069Z 01E  1146 |                                 GNUTLS_CURVE_TO_BITS(
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047069Z 01E       |                                 ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047076Z 01E crypto-selftests-pk.c:1153:39: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047077Z 01E  1153 |                                       GNUTLS_CURVE_TO_BITS(
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047078Z 01E       |                                       ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047084Z 01E crypto-selftests-pk.c:1161:33: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047085Z 01E  1161 |                                 GNUTLS_CURVE_TO_BITS(
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047086Z 01E       |                                 ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047206Z 01E crypto-selftests-pk.c:1202:25: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047207Z 01E  1202 |                         GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_GOST256CPA),
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047208Z 01E       |                         ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047226Z 01E crypto-selftests-pk.c:1211:25: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047227Z 01E  1211 |                         GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_GOST256CPA),
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047228Z 01E       |                         ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047234Z 01E crypto-selftests-pk.c:1220:25: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047235Z 01E  1220 |                         GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_GOST512A),
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047236Z 01E       |                         ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047243Z 01E crypto-selftests-pk.c:1229:31: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047244Z 01E  1229 |                               GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_ED25519),
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047245Z 01E       |                               ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047251Z 01E crypto-selftests-pk.c:1239:31: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047252Z 01E  1239 |                               GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_ED448),
+fedora-sanitizers/build	build	2026-09-14T11:40:45.047253Z 01E       |                               ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:47.817762Z 01E In file included from extv.c:23:
+fedora-sanitizers/build	build	2026-09-14T11:40:47.817777Z 01E extv.c: In function '_gnutls_extv_parse':
+fedora-sanitizers/build	build	2026-09-14T11:40:47.817779Z 01E gnutls_int.h:257:25: warning: comparison of integer expressions of different signedness: 'size_t' {aka 'long unsigned int'} and 'int' [-Wsign-compare]
+fedora-sanitizers/build	build	2026-09-14T11:40:47.817809Z 01E gnutls_int.h:254:38: note: in expansion of macro 'DECR_LENGTH_COM'
+fedora-sanitizers/build	build	2026-09-14T11:40:47.817811Z 01E   254 | #define DECR_LENGTH_RET(len, x, RET) DECR_LENGTH_COM(len, x, return RET)
+fedora-sanitizers/build	build	2026-09-14T11:40:47.817812Z 01E       |                                      ^~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:47.817813Z 01E extv.c:46:9: note: in expansion of macro 'DECR_LENGTH_RET'
+fedora-sanitizers/build	build	2026-09-14T11:40:47.817814Z 01E    46 |         DECR_LENGTH_RET(data_size, next, GNUTLS_E_UNEXPECTED_EXTENSIONS_LENGTH);
+fedora-sanitizers/build	build	2026-09-14T11:40:47.817815Z 01E       |         ^~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:40:48.801953Z 01E                  from hello_ext_lib.c:26:
+fedora-sanitizers/build	build	2026-09-14T11:40:48.801955Z 01E hello_ext_lib.c: In function '_gnutls_hello_ext_default_deinit':
+fedora-sanitizers/build	build	2026-09-14T11:40:48.801956Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:40:48.801959Z 01E hello_ext_lib.c:32:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:40:48.801960Z 01E    32 |         gnutls_free(priv);
+fedora-sanitizers/build	build	2026-09-14T11:40:48.801961Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:00.642206Z 01E                  from vko.c:26:
+fedora-sanitizers/build	build	2026-09-14T11:41:00.642207Z 01E vko.c: In function '_gnutls_gost_keytrans_encrypt':
+fedora-sanitizers/build	build	2026-09-14T11:41:00.642208Z 01E global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:00.642211Z 01E vko.c:101:35: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:41:00.642212Z 01E   101 |         ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:41:00.642213Z 01E       |                                   ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:00.642218Z 01E vko.c:182:40: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:41:00.642219Z 01E   182 |         if ((ret = asn1_create_element(_gnutls_get_gnutls_asn(),
+fedora-sanitizers/build	build	2026-09-14T11:41:00.642220Z 01E       |                                        ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:03.420281Z 01E                  from tls13-sig.c:32:
+fedora-sanitizers/build	build	2026-09-14T11:41:03.420282Z 01E tls13-sig.c: In function '_gnutls13_handshake_verify_data':
+fedora-sanitizers/build	build	2026-09-14T11:41:03.420284Z 01E crau/crau.h:48:29: warning: useless cast to type 'long int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:03.420291Z 01E tls13-sig.c:87:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:41:03.420292Z 01E    87 |         _gnutls_audit_new_context_with_data(
+fedora-sanitizers/build	build	2026-09-14T11:41:03.420293Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:03.420326Z 01E tls13-sig.c:171:9: note: in expansion of macro '_gnutls_audit_new_context_with_data'
+fedora-sanitizers/build	build	2026-09-14T11:41:03.420327Z 01E   171 |         _gnutls_audit_new_context_with_data(
+fedora-sanitizers/build	build	2026-09-14T11:41:03.420328Z 01E       |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648682Z 01E In file included from pkcs11_int.h:27,
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648696Z 01E                  from pkcs11x.c:28:
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648697Z 01E pkcs11x.c: In function 'pkcs11_override_cert_exts':
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648698Z 01E /usr/include/p11-kit-1/p11-kit/pkcs11.h:593:50: warning: useless cast to type 'long unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648703Z 01E /usr/include/p11-kit-1/p11-kit/pkcs11x.h:125:25: note: in expansion of macro 'CKA_VENDOR_DEFINED'
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648704Z 01E   125 | #define CKO_X_VENDOR   (CKA_VENDOR_DEFINED | 0x58444700UL)
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648705Z 01E       |                         ^~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648706Z 01E /usr/include/p11-kit-1/p11-kit/pkcs11x.h:139:55: note: in expansion of macro 'CKO_X_VENDOR'
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648707Z 01E   139 | #define CKO_X_CERTIFICATE_EXTENSION                  (CKO_X_VENDOR + 200)
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648708Z 01E       |                                                       ^~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648709Z 01E pkcs11x.c:92:17: note: in expansion of macro 'CKO_X_CERTIFICATE_EXTENSION'
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648710Z 01E    92 |         class = CKO_X_CERTIFICATE_EXTENSION;
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648711Z 01E       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648722Z 01E pkcs11x.c:204:17: note: in expansion of macro 'CKO_X_CERTIFICATE_EXTENSION'
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648766Z 01E   204 |         class = CKO_X_CERTIFICATE_EXTENSION;
+fedora-sanitizers/build	build	2026-09-14T11:41:14.648768Z 01E       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:20.179973Z 01E In file included from ./../gl/minmax.h:39,
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180000Z 01E                  from gnutls_int.h:52,
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180002Z 01E                  from pkcs11_privkey.c:22:
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180003Z 01E pkcs11_privkey.c: In function '_gnutls_pkcs11_privkey_decrypt_data2':
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180005Z 01E pkcs11_privkey.c:843:36: warning: useless cast to type 'long unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180011Z 01E In file included from gnutls_int.h:77:
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180012Z 01E pkcs11_privkey.c: In function 'gnutls_pkcs11_privkey_generate3':
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180013Z 01E ./includes/gnutls/gnutls.h:1185:39: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180016Z 01E pkcs11_privkey.c:1246:21: note: in expansion of macro 'GNUTLS_BITS_ARE_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180017Z 01E  1246 |                 if (GNUTLS_BITS_ARE_CURVE(bits)) {
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180018Z 01E       |                     ^~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180022Z 01E pkcs11_privkey.c:1247:32: note: in expansion of macro 'GNUTLS_BITS_TO_CURVE'
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180023Z 01E  1247 |                         bits = GNUTLS_BITS_TO_CURVE(bits);
+fedora-sanitizers/build	build	2026-09-14T11:41:20.180024Z 01E       |                                ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753083Z 01E                  from pkcs11_write.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753084Z 01E pkcs11_write.c: In function 'mark_flags':
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753086Z 01E /usr/include/p11-kit-1/p11-kit/pkcs11.h:593:50: warning: useless cast to type 'long unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753090Z 01E /usr/include/p11-kit-1/p11-kit/pkcs11x.h:124:25: note: in expansion of macro 'CKA_VENDOR_DEFINED'
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753091Z 01E   124 | #define CKA_X_VENDOR   (CKA_VENDOR_DEFINED | 0x58444700UL)
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753092Z 01E       |                         ^~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753093Z 01E /usr/include/p11-kit-1/p11-kit/pkcs11x.h:131:55: note: in expansion of macro 'CKA_X_VENDOR'
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753094Z 01E   131 | #define CKA_X_DISTRUSTED                             (CKA_X_VENDOR + 100)
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753095Z 01E       |                                                       ^~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753096Z 01E pkcs11_write.c:52:42: note: in expansion of macro 'CKA_X_DISTRUSTED'
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753097Z 01E    52 |                         a[*a_val].type = CKA_X_DISTRUSTED;
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753123Z 01E       |                                          ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753125Z 01E                  from pkcs11_write.c:21:
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753126Z 01E pkcs11_write.c: In function 'clean_pubkey':
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753127Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753130Z 01E pkcs11_write.c:268:25: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753131Z 01E   268 |                         gnutls_free(a[i].value);
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753132Z 01E       |                         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753144Z 01E pkcs11_write.c:605:17: note: in expansion of macro 'CKO_X_CERTIFICATE_EXTENSION'
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753145Z 01E   605 |         class = CKO_X_CERTIFICATE_EXTENSION;
+fedora-sanitizers/build	build	2026-09-14T11:41:26.753146Z 01E       |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:30.128743Z 01E                  from pkcs11_int.c:26:
+fedora-sanitizers/build	build	2026-09-14T11:41:30.128745Z 01E pkcs11_int.c: In function 'pkcs11_get_attribute_avalue':
+fedora-sanitizers/build	build	2026-09-14T11:41:30.128746Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:30.128750Z 01E pkcs11_int.c:148:25: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:41:30.128751Z 01E   148 |                         gnutls_free(t);
+fedora-sanitizers/build	build	2026-09-14T11:41:30.128752Z 01E       |                         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845260Z 01E In file included from ./gnutls_int.h:79,
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845299Z 01E                  from tpm2/tpm2.c:27:
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845301Z 01E tpm2/tpm2.c: In function 'rsa_key_info':
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845303Z 01E ./includes/gnutls/abstract.h:106:42: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845306Z 01E tpm2/tpm2.c:51:48: note: in expansion of macro 'GNUTLS_FLAGS_TO_SIGN_ALGO'
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845307Z 01E    51 |                 gnutls_sign_algorithm_t algo = GNUTLS_FLAGS_TO_SIGN_ALGO(flags);
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845309Z 01E       |                                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845313Z 01E tpm2/tpm2.c:90:48: note: in expansion of macro 'GNUTLS_FLAGS_TO_SIGN_ALGO'
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845314Z 01E    90 |                 gnutls_sign_algorithm_t algo = GNUTLS_FLAGS_TO_SIGN_ALGO(flags);
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845315Z 01E       |                                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845316Z 01E In file included from ./errors.h:27,
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845317Z 01E                  from ./str.h:29,
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845318Z 01E                  from ./gnutls_int.h:370:
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845319Z 01E tpm2/tpm2.c: In function '_gnutls_load_tpm2_key':
+[secret]	build	2026-09-14T11:41:49.845320Z 01E ./global.h:38:35: warning: useless cast to type 'asn1_node_st *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845323Z 01E tpm2/tpm2.c:167:35: note: in expansion of macro '_gnutls_get_gnutls_asn'
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845324Z 01E   167 |         err = asn1_create_element(_gnutls_get_gnutls_asn(), "GNUTLS.TPMKey",
+fedora-sanitizers/build	build	2026-09-14T11:41:49.845325Z 01E       |                                   ^~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:41:59.372178Z 01E In file included from ./includes/gnutls/abstract.h:27,
+fedora-sanitizers/build	build	2026-09-14T11:41:59.372192Z 01E                  from tpm2/callbacks/ecdh/ecdh_callbacks.c:25:
+fedora-sanitizers/build	build	2026-09-14T11:41:59.372194Z 01E tpm2/callbacks/ecdh/ecdh_callbacks.c: In function '_gnutls_get_ecdh_point':
+fedora-sanitizers/build	build	2026-09-14T11:41:59.372196Z 01E ./includes/gnutls/gnutls.h:1183:9: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:41:59.372199Z 01E tpm2/callbacks/ecdh/ecdh_callbacks.c:80:39: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:41:59.372200Z 01E    80 |                                       GNUTLS_CURVE_TO_BITS(curve), 0);
+fedora-sanitizers/build	build	2026-09-14T11:41:59.372202Z 01E       |                                       ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883165Z 01E                  from pkcs11.c:28:
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883167Z 01E pkcs11.c: In function 'pkcs11_provider_deinit':
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883169Z 01E ./includes/gnutls/gnutls.h:2312:36: warning: useless cast to type 'void *' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883173Z 01E pkcs11.c:269:9: note: in expansion of macro 'gnutls_free'
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883174Z 01E   269 |         gnutls_free(provider->init_args.reserved);
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883175Z 01E       |         ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883177Z 01E                  from gnutls_int.h:370:
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883178Z 01E pkcs11.c: In function '_gnutls_pkcs11_reinit':
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883179Z 01E pkcs11.c:1126:41: warning: useless cast to type 'int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883185Z 01E pkcs11.c:1124:33: note: in expansion of macro '_gnutls_debug_log'
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883186Z 01E  1124 |                                 _gnutls_debug_log(
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883187Z 01E       |                                 ^~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883188Z 01E                  from pkcs11.c:38:
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883189Z 01E pkcs11.c: In function 'pkcs11_type_to_class':
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883215Z 01E /usr/include/p11-kit-1/p11-kit/pkcs11.h:593:50: warning: useless cast to type 'long unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883225Z 01E pkcs11.c:1737:24: note: in expansion of macro 'CKO_X_CERTIFICATE_EXTENSION'
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883226Z 01E  1737 |                 return CKO_X_CERTIFICATE_EXTENSION;
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883228Z 01E       |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883239Z 01E pkcs11.c:1756:14: note: in expansion of macro 'CKO_X_CERTIFICATE_EXTENSION'
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883240Z 01E  1756 |         case CKO_X_CERTIFICATE_EXTENSION:
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883241Z 01E       |              ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883252Z 01E pkcs11.c:2336:29: note: in expansion of macro 'CKA_X_DISTRUSTED'
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883253Z 01E  2336 |                 a[0].type = CKA_X_DISTRUSTED;
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883254Z 01E       |                             ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883278Z 01E pkcs11.c:3453:38: note: in expansion of macro 'CKA_X_DISTRUSTED'
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883279Z 01E  3453 |                 a[tot_values].type = CKA_X_DISTRUSTED;
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883280Z 01E       |                                      ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883281Z 01E In file included from pkcs11.c:35:
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883282Z 01E ./../gl/xsize.h:114:33: warning: useless cast to type 'long unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883283Z 01E   114 |   ((N) <= SIZE_MAX / (ELSIZE) ? (size_t) (N) * (ELSIZE) : SIZE_MAX)
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883285Z 01E pkcs11.c:3512:38: note: in expansion of macro 'xtimes'
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883286Z 01E  3512 |                         alloc_size = xtimes(xsum(alloc_size, 1), 2);
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883287Z 01E       |                                      ^~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883298Z 01E pkcs11.c:4383:42: note: in expansion of macro 'CKA_X_DISTRUSTED'
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883299Z 01E  4383 |                         a[a_vals].type = CKA_X_DISTRUSTED;
+fedora-sanitizers/build	build	2026-09-14T11:42:43.883300Z 01E       |                                          ^~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:42:57.963064Z 01O       --keyword=_ --keyword=N_ --flag=_:1:pass-c-format --flag=N_:1:pass-c-format --flag=error:3:c-format --flag=error_at_line:5:c-format ${end_of_xgettext_options+}  --flag=asprintf:2:c-format --flag=vasprintf:2:c-format --flag=error:3:c-format --flag=error_at_line:5:c-format --flag=asprintf:2:c-format --flag=vasprintf:2:c-format \
+fedora-sanitizers/build	build	2026-09-14T11:42:57.963067Z 01O     ;; \
+fedora-sanitizers/build	build	2026-09-14T11:42:57.963067Z 01O   *) \
+fedora-sanitizers/build	build	2026-09-14T11:44:34.362296Z 01E In file included from certtool.c:24:
+fedora-sanitizers/build	build	2026-09-14T11:44:34.362298Z 01E ./../lib/includes/gnutls/gnutls.h:1183:9: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:44:34.362299Z 01E  1183 |         (unsigned int)(((unsigned int)1 << 31) | ((unsigned int)(curve)))
+fedora-sanitizers/build	build	2026-09-14T11:44:34.362301Z 01E certtool.c:1449:30: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:44:34.362302Z 01E  1449 |                 cinfo.bits = GNUTLS_CURVE_TO_BITS(curve);
+fedora-sanitizers/build	build	2026-09-14T11:44:34.362303Z 01E       |                              ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:44:37.903174Z 01E In file included from cfg.c:32:
+fedora-sanitizers/build	build	2026-09-14T11:44:37.903188Z 01E cfg.c: In function 'buffer_append':
+fedora-sanitizers/build	build	2026-09-14T11:44:37.903190Z 01E ./gl/xsize.h:114:33: warning: useless cast to type 'long unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:44:37.903195Z 01E cfg.c:86:32: note: in expansion of macro 'xtimes'
+fedora-sanitizers/build	build	2026-09-14T11:44:37.903196Z 01E    86 |                 new_capacity = xtimes(xsum(buffer->capacity, 1), 2);
+fedora-sanitizers/build	build	2026-09-14T11:44:37.903197Z 01E       |                                ^~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:44:37.903201Z 01E cfg.c:345:32: note: in expansion of macro 'xtimes'
+fedora-sanitizers/build	build	2026-09-14T11:44:37.903202Z 01E   345 |                 new_capacity = xtimes(xsum(options->capacity, 1), 2);
+fedora-sanitizers/build	build	2026-09-14T11:44:37.903203Z 01E       |                                ^~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:47:38.930263Z 01E In file included from p11tool.c:26:
+fedora-sanitizers/build	build	2026-09-14T11:47:38.930278Z 01E p11tool.c: In function 'cmd_parser':
+fedora-sanitizers/build	build	2026-09-14T11:47:38.930280Z 01E ./../lib/includes/gnutls/gnutls.h:1183:9: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:47:38.930284Z 01E p11tool.c:270:24: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:47:38.930285Z 01E   270 |                 bits = GNUTLS_CURVE_TO_BITS(curve);
+fedora-sanitizers/build	build	2026-09-14T11:47:38.930286Z 01E       |                        ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:48:41.823291Z 01E pkcs11/pkcs11-mock5.c:68:43: note: in definition of macro 'dbg'
+fedora-sanitizers/build	build	2026-09-14T11:48:41.823292Z 01E    68 |                         fprintf(stderr, ##__VA_ARGS__); \
+fedora-sanitizers/build	build	2026-09-14T11:48:41.823293Z 01E       |                                           ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:48:46.933873Z 01E In file included from pkcs11/pkcs11-mock.h:34,
+fedora-sanitizers/build	build	2026-09-14T11:48:46.933874Z 01E                  from pkcs11/pkcs11-mock.c:22:
+fedora-sanitizers/build	build	2026-09-14T11:48:46.933875Z 01E pkcs11/pkcs11-mock.c: In function 'C_FindObjectsInit':
+fedora-sanitizers/build	build	2026-09-14T11:48:46.933876Z 01E /usr/include/p11-kit-1/p11-kit/pkcs11.h:593:50: warning: useless cast to type 'long unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:48:46.933886Z 01E pkcs11/pkcs11-mock.c:1298:30: note: in expansion of macro 'CKO_X_CERTIFICATE_EXTENSION'
+fedora-sanitizers/build	build	2026-09-14T11:48:46.933887Z 01E  1298 |                         case CKO_X_CERTIFICATE_EXTENSION:
+fedora-sanitizers/build	build	2026-09-14T11:48:46.933888Z 01E       |                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:52:27.664268Z 01E In file included from sign-verify-ext4.c:40:
+fedora-sanitizers/build	build	2026-09-14T11:52:27.664285Z 01E sign-verify-ext4.c: In function 'key_cb_info_func':
+fedora-sanitizers/build	build	2026-09-14T11:52:27.664287Z 01E ../lib/includes/gnutls/abstract.h:106:42: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:52:27.664292Z 01E sign-verify-ext4.c:81:32: note: in expansion of macro 'GNUTLS_FLAGS_TO_SIGN_ALGO'
+fedora-sanitizers/build	build	2026-09-14T11:52:27.664293Z 01E    81 |                 unsigned sig = GNUTLS_FLAGS_TO_SIGN_ALGO(flags);
+fedora-sanitizers/build	build	2026-09-14T11:52:27.664294Z 01E       |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:52:29.744478Z 01E In file included from tls-neg-ext4-key.c:40:
+fedora-sanitizers/build	build	2026-09-14T11:52:29.744494Z 01E tls-neg-ext4-key.c: In function 'key_cb_info_func':
+fedora-sanitizers/build	build	2026-09-14T11:52:29.744496Z 01E ../lib/includes/gnutls/abstract.h:106:42: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:52:29.744500Z 01E tls-neg-ext4-key.c:70:32: note: in expansion of macro 'GNUTLS_FLAGS_TO_SIGN_ALGO'
+fedora-sanitizers/build	build	2026-09-14T11:52:29.744501Z 01E    70 |                 unsigned sig = GNUTLS_FLAGS_TO_SIGN_ALGO(flags);
+fedora-sanitizers/build	build	2026-09-14T11:52:29.744503Z 01E       |                                ^~~~~~~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:52:32.850594Z 01E In file included from mini-dtls-record.c:51:
+fedora-sanitizers/build	build	2026-09-14T11:52:32.850595Z 01E mini-dtls-record.c:245:38: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:52:32.850596Z 01E   245 |                                      (unsigned)current, (unsigned)useq,
+fedora-sanitizers/build	build	2026-09-14T11:52:32.850598Z 01E utils.h:87:55: note: in definition of macro 'fail'
+fedora-sanitizers/build	build	2026-09-14T11:52:32.850599Z 01E    87 |         _fail("%s:%d: " format, __func__, __LINE__, ##__VA_ARGS__)
+fedora-sanitizers/build	build	2026-09-14T11:52:32.850600Z 01E       |                                                       ^~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316931Z 01E In file included from x509sign-verify-ecdsa.c:38:
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316945Z 01E x509sign-verify-ecdsa.c: In function 'doit':
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316947Z 01E ../lib/includes/gnutls/gnutls.h:1183:9: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316951Z 01E x509sign-verify-ecdsa.c:54:18: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316952Z 01E    54 |                  GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_SECP256R1));
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316953Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316958Z 01E x509sign-verify-ecdsa.c:56:18: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316959Z 01E    56 |                  GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_SECP256R1));
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316960Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316963Z 01E x509sign-verify-ecdsa.c:58:18: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316965Z 01E    58 |                  GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_SECP384R1));
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316966Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316994Z 01E x509sign-verify-ecdsa.c:60:18: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316995Z 01E    60 |                  GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_SECP521R1));
+fedora-sanitizers/build	build	2026-09-14T11:53:12.316997Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296678Z 01E In file included from x509sign-verify-gost.c:39:
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296692Z 01E x509sign-verify-gost.c: In function 'doit':
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296694Z 01E ../lib/includes/gnutls/gnutls.h:1183:9: warning: useless cast to type 'unsigned int' [-Wuseless-cast]
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296698Z 01E x509sign-verify-gost.c:58:18: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296699Z 01E    58 |                  GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_GOST256CPA));
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296700Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296704Z 01E x509sign-verify-gost.c:60:18: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296705Z 01E    60 |                  GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_GOST256CPA));
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296706Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296709Z 01E x509sign-verify-gost.c:62:18: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296710Z 01E    62 |                  GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_GOST256CPXA));
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296711Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296715Z 01E x509sign-verify-gost.c:64:18: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296716Z 01E    64 |                  GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_GOST256CPXA));
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296717Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296721Z 01E x509sign-verify-gost.c:66:18: note: in expansion of macro 'GNUTLS_CURVE_TO_BITS'
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296722Z 01E    66 |                  GNUTLS_CURVE_TO_BITS(GNUTLS_ECC_CURVE_GOST512A));
+fedora-sanitizers/build	build	2026-09-14T11:53:13.296723Z 01E       |                  ^~~~~~~~~~~~~~~~~~~~
+fedora-sanitizers/build	build	2026-09-14T11:53:41.281047Z 01E gcc: fatal error: Terminated signal terminated program cc1
+fedora-sanitizers/build	build	2026-09-14T11:53:41.281062Z 01E compilation terminated.
+fedora-sanitizers/build	build	2026-09-14T11:53:41.283973Z 01E make[3]: *** [Makefile:10598: name-constraints-merge.o] Error 1
+fedora-sanitizers/build	build	2026-09-14T11:53:41.826916Z 00O section_end:1789386821:step_script
+fedora-sanitizers/build	build	2026-09-14T11:53:41.826929Z 00O+[0K[0;33mWARNING: step_script could not run to completion because the timeout was exceeded. For more control over job and script timeouts see: https://docs.gitlab.com/ci/runners/configure_runners/#set-script-and-after_script-timeouts[0;m
+fedora-sanitizers/build	build	2026-09-14T11:53:42.046899Z 00O [31;1mERROR: Job failed: execution took longer than 30m0s seconds[0;m
+fedora-docdist/build	build	2026-09-14T11:23:40.325116Z 00O [0KRunning with gitlab-runner 19.0.1 (c2831b75)[0;m
+fedora-docdist/build	build	2026-09-14T11:23:40.325185Z 00O [0K  on asosedki-beta-runner-project OuuUCGM9h, system ID: s_090c1793d4b4[0;m
+fedora-docdist/build	build	2026-09-14T11:23:40.325210Z 00O [0K  feature flags: FF_NETWORK_PER_BUILD:true[0;m
+fedora-docdist/build	build	2026-09-14T11:23:40.325311Z 00O [0K[36;1mResolving secrets[0;m[0;m
+fedora-docdist/build	build	2026-09-14T11:23:40.326137Z 00O section_start:1789385020:prepare_executor
+fedora-docdist/build	build	2026-09-14T11:23:40.326146Z 00O+[0K[0K[36;1mPreparing the "docker" executor[0;m[0;m
+fedora-docdist/build	build	2026-09-14T11:23:40.644672Z 00O [0KUsing Docker executor with image registry.gitlab.com/gnutls/build-images:buildenv-doc-fedora43 ...[0;m
+fedora-docdist/build	build	2026-09-14T11:23:42.068812Z 00O [0KUsing effective pull policy of [always] for container registry.gitlab.com/gnutls/build-images:buildenv-doc-fedora43[0;m
+fedora-docdist/build	build	2026-09-14T11:23:42.070139Z 00O [0KAuthenticating with credentials from job payload (GitLab Registry)[0;m
+fedora-docdist/build	build	2026-09-14T11:23:42.070154Z 00O [0KPulling docker image registry.gitlab.com/gnutls/build-images:buildenv-doc-fedora43 ...[0;m
+fedora-docdist/build	build	2026-09-14T11:25:41.951458Z 00O [0KUsing docker image sha256:99c168d574753a219bac39c0a852dc7bd2b38aaa9ff9ecf492606d07e0833198 for registry.gitlab.com/gnutls/build-images:buildenv-doc-fedora43 with digest registry.gitlab.com/gnutls/build-images@sha256:d00e66337ab9b7ae2b2887f587b17f333df74fcae06cef2c70f03a6d724417f3 ...[0;m
+fedora-docdist/build	build	2026-09-14T11:25:41.951482Z 00O section_end:1789385141:prepare_executor
+fedora-docdist/build	build	2026-09-14T11:25:41.951484Z 00O+[0Ksection_start:1789385141:prepare_script
+fedora-docdist/build	build	2026-09-14T11:25:41.951668Z 00O+[0K[0K[36;1mPreparing environment[0;m[0;m
+fedora-docdist/build	build	2026-09-14T11:25:41.957832Z 00O [0KUsing effective pull policy of [always] for container sha256:90d3fbef19afada8662f5b44a66c4aecc6d6824f3468bf48b7d9579fdf43c7e7[0;m
+fedora-docdist/build	build	2026-09-14T11:29:11.369689Z 01E error: 574: Cannot understand prototype: 'typedef struct gnutls_pcert_st 	gnutls_pubkey_t pubkey; '
+fedora-docdist/build	build	2026-09-14T11:29:11.323114Z 01O Creating documentation for ../lib/includes/gnutls/abstract.h... Creating documentation for ../lib/includes/gnutls/compat.h... ok
+fedora-docdist/build	build	2026-09-14T11:29:11.458541Z 01E error: 62: Cannot understand prototype: 'typedef struct 	unsigned int record_seq; '
+fedora-docdist/build	build	2026-09-14T11:29:11.413654Z 01O Creating documentation for ../lib/includes/gnutls/dtls.h... Creating documentation for ../lib/includes/gnutls/crypto.h... ok
+fedora-docdist/build	build	2026-09-14T11:29:11.501190Z 01O Creating documentation for ../lib/includes/gnutls/ocsp.h... ok
+fedora-docdist/build	build	2026-09-14T11:41:22.347187Z 01O 2026-09-14 11:41:22,346:common.py:ParseFunctionDeclaration:541:WARNING:Cannot parse args for function in "size_t plain_size) { uint8_t tag[MAX_HASH_SIZE]; int ret; if (unlikely(encr_size < tag_size)) return gnutls_assert_val(GNUTLS_E_DECRYPTION_FAILED
+fedora-docdist/build	build	2026-09-14T11:41:22.347225Z 01O "
+fedora-docdist/build	build	2026-09-14T11:41:22.347624Z 01O 2026-09-14 11:41:22,347:common.py:ParseFunctionDeclaration:541:WARNING:Cannot parse args for function in "ver == NULL)) return 0; return ver->selectable_prf; } inline static int _gnutls_version_has_selectable_sighash(const version_entry_st *ver) { if (unlikely(ver == NULL)) return 0; return ver->selectable_sighash; } inline static int _gnutls_version_has_extensions(const version_entry_st *ver) { if (unlikely(ver == NULL)) return 0; return ver->extensions; } inline static int _gnutls_version_has_explicit_iv(const version_entry_st *ver) { if (unlikely(ver == NULL)) return 0; return ver->explicit_iv; } const mac_entry_st *_gnutls_mac_to_entry(gnutls_mac_algorithm_t c
+fedora-docdist/build	build	2026-09-14T11:41:22.348096Z 01O 2026-09-14 11:41:22,347:common.py:ParseFunctionDeclaration:541:WARNING:Cannot parse args for function in "((uint8_t *)encr) + encr_size, tag, tag_size) != 0) return gnutls_assert_val(GNUTLS_E_DECRYPTION_FAILED
+fedora-docdist/build	build	2026-09-14T11:41:22.348105Z 01O "
+fedora-docdist/build	build	2026-09-14T11:41:22.349807Z 01O unknown:0: warning: Field descriptions for struct padlock_cipher_data are missing in source code comment block.
+fedora-docdist/build	build	2026-09-14T11:41:22.950627Z 01O 2026-09-14 11:41:22,950:common.py:ParseFunctionDeclaration:541:WARNING:Cannot parse args for function in "((uint8_t *)encr) + encr_size, tag, tag_size) != 0) return gnutls_assert_val(GNUTLS_E_DECRYPTION_FAILED
+fedora-docdist/build	build	2026-09-14T11:41:22.950659Z 01O "
+fedora-docdist/build	build	2026-09-14T11:41:22.961573Z 01O ../../lib/dh.c:464: warning: Parameter description for gnutls_dh_params_generate2::dparams is not used from source code comment block.
+fedora-docdist/build	build	2026-09-14T11:41:23.908489Z 01O ../../lib/includes/gnutls/x509.h:137: warning: Value description for gnutls_certificate_import_flags::GNUTLS_X509_CRT_LIST_IMPORT_FAIL_IF_EXCEED is missing in source code comment block.
+fedora-docdist/build	build	2026-09-14T11:41:23.908496Z 01O ../../lib/includes/gnutls/x509.h:137: warning: Value description for gnutls_certificate_import_flags::GNUTLS_X509_CRT_LIST_FAIL_IF_UNSORTED is missing in source code comment block.
+fedora-docdist/build	build	2026-09-14T11:41:23.908498Z 01O ../../lib/includes/gnutls/x509.h:137: warning: Value description for gnutls_certificate_import_flags::GNUTLS_X509_CRT_LIST_SORT is missing in source code comment block.
+fedora-docdist/build	build	2026-09-14T11:41:23.908500Z 01O ../../lib/includes/gnutls/x509.h:137: warning: Value description for gnutls_certificate_import_flags::GNUTLS_X509_CRT_FLAG_IGNORE_SANITY is not used from source code comment block.
+fedora-docdist/build	build	2026-09-14T11:50:52.961517Z 01O \OT1/cmr/bx/n/8 GNUTLS[]-E[]-DECRYPTION[]-FAILED \OT1/cmtt/m/n/8 is returned. S
+fedora-docdist/build	build	2026-09-14T11:50:52.961519Z 01O ince GnuTLS 3.4.0 this function will
+fedora-docdist/build	build	2026-09-14T11:50:52.961519Z 01O 
+fedora-docdist/build	build	2026-09-14T11:50:53.070020Z 01O \OT1/cmr/bx/n/8 DECRYPTION[]-FAILED\OT1/cmtt/m/n/8 . Note that normally the cha
+fedora-docdist/build	build	2026-09-14T11:50:53.070021Z 01O in constructed does not include self
+fedora-docdist/build	build	2026-09-14T11:50:53.070022Z 01O 
+fedora-docdist/build	build	2026-09-14T11:50:53.166385Z 01O x/n/8 GNUTLS[]-E[]-DECRYPTION[]-FAILED
+fedora-docdist/build	build	2026-09-14T11:50:53.166386Z 01O 
+fedora-docdist/build	build	2026-09-14T11:50:53.166386Z 01O Underfull \hbox (badness 10000) in paragraph at lines 21--30
+fedora-docdist/build	build	2026-09-14T11:50:54.877008Z 01O OT1/cmr/bx/n/8 GNUTLS[]-E[]-PK[]-SIG[]-VERIFY[]-FAILED \OT1/cmtt/m/n/8 is
+fedora-docdist/build	build	2026-09-14T11:50:54.877009Z 01O 
+fedora-docdist/build	build	2026-09-14T11:50:54.877010Z 01O Underfull \hbox (badness 10000) in paragraph at lines 30--36
+fedora-docdist/build	build	2026-09-14T11:50:57.639459Z 01O  gnutls[]-error[]-is[]-fatal(). In
+fedora-docdist/build	build	2026-09-14T11:50:57.639460Z 01O 
+fedora-docdist/build	build	2026-09-14T11:50:57.639461Z 01O Underfull \hbox (badness 10000) in paragraph at lines 17--45
+fedora-docdist/build	build	2026-09-14T11:53:40.490716Z 01E /usr/share/sgml/docbook/xsl-ns-stylesheets-1.79.2/epub/bin/lib/docbook.rb:91:in 'DocBook::Epub#render_to_epub': Could not render as .epub to gnutls.epub (cd "/tmp/.epubtmp1789386708.853967" && xsltproc --stringparam chunk.quietly 1 --stringparam callout.graphics.path images/callouts/ --stringparam callout.graphics.number.limit 15 --stringparam callout.graphics.extension .png --stringparam base.dir OEBPS/  --stringparam epub.metainf.dir META-INF/ --stringparam epub.oebps.dir OEBPS/  "/usr/share/sgml/docbook/xsl-ns-stylesheets-1.79.2/epub/docbook.xsl" "/builds/gnutls/gnutls/doc/.collapsed.gnutls.xml") (RuntimeError)
+fedora-docdist/build	build	2026-09-14T11:53:40.490769Z 01E 	from /usr/share/sgml/docbook/xsl-ns-stylesheets-1.79.2/epub/bin/lib/docbook.rb:43:in 'DocBook::Epub#render_to_file'
+fedora-docdist/build	build	2026-09-14T11:53:40.490771Z 01E 	from /usr/share/sgml/docbook/xsl-ns-stylesheets-1.79.2/epub/bin/dbtoepub:75:in 'block in <main>'
+fedora-docdist/build	build	2026-09-14T11:53:40.490772Z 01E 	from /usr/share/sgml/docbook/xsl-ns-stylesheets-1.79.2/epub/bin/dbtoepub:64:in 'Array#each'

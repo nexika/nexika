@@ -708,3 +708,35 @@ def test_the_attempt_cap_can_be_raised(tmp_path, monkeypatch):
                          "test_commands": 0, "permission_denials": 0})
     bench.run_order([("t1", 1, "A")], {"t1": "t1"}, {}, tmp_path, 1, max_attempts=5)
     assert ran == ["t1"]
+
+
+def _paid_run(base, task, cost, attempt_cost=None):
+    d = base / "runs" / runner.run_name(task, "A", 1)
+    d.mkdir(parents=True)
+    (d / "meta.json").write_text(json.dumps({"valid": True, "cost_usd": cost}))
+    if attempt_cost is not None:
+        kept = d / "attempts" / "1"
+        kept.mkdir(parents=True)
+        (kept / "meta.json").write_text(json.dumps({"valid": False, "cost_usd": attempt_cost}))
+
+
+def test_spent_counts_every_attempt(tmp_path):
+    import bench
+    _paid_run(tmp_path, "t1", 0.5, attempt_cost=0.25)
+    _paid_run(tmp_path, "t2", None)
+    assert bench.spent(tmp_path) == pytest.approx(0.75)
+
+
+def test_a_run_that_could_cross_the_total_budget_is_not_started(tmp_path, monkeypatch):
+    """--max-total (#395): a run starts only if what was spent plus its own --budget stays under the cap."""
+    import bench
+    _paid_run(tmp_path, "t0", 8.0)
+    ran = []
+    monkeypatch.setattr(bench.runner, "run_one", lambda task, arm, run, cfg, out: ran.append(task) or
+                        {"valid": True, "result": "success", "cost_usd": 0.6, "wall_s": 0, "files_changed": 0,
+                         "test_commands": 0, "permission_denials": 0})
+    order = [("t1", 1, "A"), ("t2", 1, "A"), ("t3", 1, "A")]
+    stopped = bench.run_order(order, {t: t for t in ("t1", "t2", "t3")}, {"budget": 1.0}, tmp_path, 1,
+                              max_total=10.0)
+    assert ran == ["t1", "t2"] and stopped          # 8 + 0.6 + 0.6 = 9.2; a third could reach 10.2
+    assert not bench.run_order([("t1", 1, "A")], {"t1": "t1"}, {"budget": 1.0}, tmp_path, 1, max_total=10.0)

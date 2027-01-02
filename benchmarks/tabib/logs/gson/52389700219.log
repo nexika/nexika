@@ -1,0 +1,105 @@
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:18.8602752Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/moditect/moditect-maven-plugin/1.3.0.Final/moditect-maven-plugin-1.3.0.Final.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:18.9017634Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/moditect/moditect-maven-plugin/1.3.0.Final/moditect-maven-plugin-1.3.0.Final.jar (49 kB at 1.2 MB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:18.9112988Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:18.9516879Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.pom (4.3 kB at 104 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:18.9545441Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.52.0/error_prone_parent-2.52.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:18.9940490Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.52.0/error_prone_parent-2.52.0.pom (16 kB at 398 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:18.9977198Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.0359047Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.pom (27 kB at 711 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.0410358Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.2552352Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/33.4.3-android/guava-33.4.3-android.pom (8.3 kB at 208 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.2574286Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.3-android/guava-parent-33.4.3-android.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.2980432Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.3-android/guava-parent-33.4.3-android.pom (22 kB at 525 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.3025369Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.3452496Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.pom (3.3 kB at 80 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.3462764Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.3846130Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.pom (1.5 kB at 39 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.3885192Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.4278251Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/3.43.0/checker-qual-3.43.0.pom (2.1 kB at 51 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.4302935Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.36.0/error_prone_annotations-2.36.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.4899699Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.36.0/error_prone_annotations-2.36.0.pom (4.3 kB at 71 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.4921805Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.36.0/error_prone_parent-2.36.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.5327815Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.36.0/error_prone_parent-2.36.0.pom (16 kB at 389 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.5357133Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.5738518Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.pom (5.1 kB at 133 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.5769286Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/auto/value/auto-value-annotations/1.11.0/auto-value-annotations-1.11.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.6171789Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/auto/value/auto-value-annotations/1.11.0/auto-value-annotations-1.11.0.pom (2.7 kB at 69 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.6191849Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/auto/value/auto-value-parent/1.11.0/auto-value-parent-1.11.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.6606257Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/auto/value/auto-value-parent/1.11.0/auto-value-parent-1.11.0.pom (8.3 kB at 203 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.6628747Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.7024231Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.pom (4.3 kB at 109 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.7040831Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.41.0/error_prone_parent-2.41.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.7452077Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_parent/2.41.0/error_prone_parent-2.41.0.pom (16 kB at 388 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.7480039Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.7916628Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.pom (2.4 kB at 54 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:19.7935415Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/ow2/1.5.1/ow2-1.5.1.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.0029477Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.pom (5.4 kB at 136 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.0059826Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.0438836Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.pom (9.8 kB at 250 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.0467925Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.0905867Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.pom (5.6 kB at 129 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.0917230Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.0-android/guava-parent-33.4.0-android.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.1311031Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/33.4.0-android/guava-parent-33.4.0-android.pom (22 kB at 552 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.1344484Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/testparameterinjector/test-parameter-injector/1.25/test-parameter-injector-1.25.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.5320390Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.20/kotlin-stdlib-2.2.20.pom (2.3 kB at 58 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.5350199Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.pom
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.5730089Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.pom (4.9 kB at 126 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.5816259Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.6204885Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar (21 kB at 546 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.6214101Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.6215607Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/truth/truth/1.4.5/truth-1.4.5.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.6222450Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.6663219Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar (3.8 kB at 89 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.6664890Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/guava/33.8.0-jre/guava-33.8.0-jre.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.6702221Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar (385 kB at 7.7 MB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.6703496Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7049946Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1.jar (17 kB at 207 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7051565Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/google/testparameterinjector/test-parameter-injector/1.25/test-parameter-injector-1.25.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7068577Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.jar (126 kB at 1.5 MB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7074629Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.0/snakeyaml-2.0.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7129049Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/guava-testlib/33.8.0-jre/guava-testlib-33.8.0-jre.jar (911 kB at 10 MB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7139932Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/2.2.20/kotlin-reflect-2.2.20.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7148789Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar (11 kB at 120 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7151141Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.2.20/kotlin-stdlib-2.2.20.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7426491Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/google/testparameterinjector/test-parameter-injector/1.25/test-parameter-injector-1.25.jar (140 kB at 1.2 MB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:20.7428894Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1176807Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.6.0/plexus-java-1.6.0.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1542947Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-incremental/1.1/maven-shared-incremental-1.1.jar (14 kB at 347 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1555847Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.17.0/plexus-compiler-manager-2.17.0.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1566578Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.6.0/plexus-java-1.6.0.jar (58 kB at 1.4 MB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1573379Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.17.0/plexus-compiler-javac-2.17.0.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1589518Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-api/2.17.0/plexus-compiler-api-2.17.0.jar (29 kB at 696 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1591841Z [INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.jar
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1598283Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-shared-utils/3.4.2/maven-shared-utils-3.4.2.jar (151 kB at 3.4 MB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1679651Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.28.2/javaparser-core-3.28.2.jar (1.5 MB at 29 MB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1943932Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-manager/2.17.0/plexus-compiler-manager-2.17.0.jar (5.4 kB at 69 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.1969199Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-compiler-javac/2.17.0/plexus-compiler-javac-2.17.0.jar (31 kB at 379 kB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.2005848Z [INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-utils/4.0.3/plexus-utils-4.0.3.jar (193 kB at 2.3 MB/s)
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.2705222Z [INFO] Recompiling the module because of changed source code.
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:24.2769390Z [INFO] Compiling 87 source files with javac [debug deprecation release 8] to target/classes
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2344719Z [INFO] -------------------------------------------------------------
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2345633Z [ERROR] COMPILATION ERROR : 
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2346447Z [INFO] -------------------------------------------------------------
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2348388Z [ERROR] /src/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2350734Z   modifier 'static' is only allowed in constant variable declarations
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2370879Z [INFO] 1 error
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2371631Z [INFO] -------------------------------------------------------------
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2372570Z [INFO] ------------------------------------------------------------------------
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2373394Z [INFO] BUILD FAILURE
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2374669Z [INFO] ------------------------------------------------------------------------
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2382258Z [INFO] Total time:  11.974 s
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2383001Z [INFO] Finished at: 2026-12-28T21:32:26Z
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2384085Z [INFO] ------------------------------------------------------------------------
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2396122Z [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.16.0:compile (default-compile) on project gson: Compilation failure
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2402136Z [ERROR] /src/gson/gson/src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java:[324,41] Illegal static declaration in inner class com.google.gson.internal.bind.MapTypeAdapterFactory.Adapter
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2404702Z [ERROR]   modifier 'static' is only allowed in constant variable declarations
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2405673Z [ERROR] -> [Help 1]
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2406225Z [ERROR] 
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2406974Z [ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2408115Z [ERROR] Re-run Maven using the -X switch to enable full debug logging.
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2408937Z [ERROR] 
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2409878Z [ERROR] For more information about the errors and possible solutions, please read the following articles:
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.2411272Z [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.5064990Z 2026-12-28 21:32:26,506 - root - ERROR - Building fuzzers failed.
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.5066086Z 2026-12-28 21:32:26,506 - root - ERROR - Error building fuzzers for (commit: f82cf8e2d201feb765827e3d45cb47c0280837c6, pr_ref: refs/pull/3247/merge).
+Fuzzing	UNKNOWN STEP	2026-12-28T21:32:26.6497296Z Cleaning up orphan processes

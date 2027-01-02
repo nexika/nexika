@@ -1,0 +1,144 @@
+testwindows	UNKNOWN STEP	2026-12-26T05:54:49.6429108Z > Task :samples:static-server:checkKotlinGradlePluginConfigurationErrors SKIPPED
+testwindows	UNKNOWN STEP	2026-12-26T05:54:49.6429946Z > Task :samples:slack:processTestResources NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:54:49.6430613Z > Task :samples:static-server:processResources NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:54:49.6431429Z > Task :samples:tlssurvey:checkKotlinGradlePluginConfigurationErrors SKIPPED
+testwindows	UNKNOWN STEP	2026-12-26T05:54:49.6432484Z > Task :samples:unixdomainsockets:checkKotlinGradlePluginConfigurationErrors SKIPPED
+testwindows	UNKNOWN STEP	2026-12-26T05:54:49.6433378Z > Task :samples:static-server:processTestResources NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:54:49.6842717Z > Task :samples:unixdomainsockets:processTestResources NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:54:49.6843639Z > Task :samples:unixdomainsockets:processResources NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:55:03.9692354Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:03.9807548Z > Task :mockwebserver3:compileKotlin
+testwindows	UNKNOWN STEP	2026-12-26T05:55:03.9832346Z w: -Xjvm-default is deprecated. Use -jvm-default instead.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:03.9853306Z w: file:///D:/a/okhttp/okhttp/mockwebserver/src/main/kotlin/mockwebserver3/MockResponse.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:03.9857475Z w: file:///D:/a/okhttp/okhttp/mockwebserver/src/main/kotlin/mockwebserver3/MockResponse.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:03.9861773Z w: file:///D:/a/okhttp/okhttp/mockwebserver/src/main/kotlin/mockwebserver3/MockWebServer.kt:18:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:03.9921559Z w: file:///D:/a/okhttp/okhttp/mockwebserver/src/main/kotlin/mockwebserver3/MockWebServer.kt:20:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:04.6787168Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:04.6819459Z > Task :mockwebserver3:compileJava NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:55:04.6829580Z > Task :mockwebserver3:classes UP-TO-DATE
+testwindows	UNKNOWN STEP	2026-12-26T05:55:13.8978704Z > Task :samples:static-server:testClasses UP-TO-DATE
+testwindows	UNKNOWN STEP	2026-12-26T05:55:13.9226182Z > Task :samples:static-server:test NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:55:13.9265776Z > Task :samples:unixdomainsockets:compileKotlin NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.4823125Z warning: [options] source value 8 is obsolete and will be removed in a future release
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.4823782Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.4849635Z warning: [options] target value 8 is obsolete and will be removed in a future release
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.4850406Z > Task :samples:slack:compileJava
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.4886762Z warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.4887525Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.4917467Z 3 warnings
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.4917830Z > Task :samples:slack:classes
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.5834742Z > Task :samples:slack:compileTestJava NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.5873947Z > Task :samples:slack:testClasses UP-TO-DATE
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.5919295Z > Task :samples:slack:test NO-SOURCE
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.6811271Z warning: [options] source value 8 is obsolete and will be removed in a future release
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.6812025Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.6922059Z warning: [options] target value 8 is obsolete and will be removed in a future release
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.6929902Z > Task :samples:unixdomainsockets:compileJava
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.6951093Z warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.6957273Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.6968162Z 3 warnings
+testwindows	UNKNOWN STEP	2026-12-26T05:55:14.6969192Z > Task :samples:unixdomainsockets:classes
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.4691014Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.4691921Z > Task :mockwebserver3-junit4:test
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.4692628Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.4693116Z MockWebServerRuleTest > statementStartsAndStops FAILED
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.4694184Z     java.lang.AssertionError: Gave up waiting for queue to shut down
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.4695682Z         at mockwebserver3.MockWebServer.close(MockWebServer.kt:406)
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.4696898Z         at mockwebserver3.junit4.MockWebServerRule.after(MockWebServerRule.kt:50)
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.4698161Z         at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:59)
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.4699683Z         at mockwebserver3.junit4.MockWebServerRuleTest.statementStartsAndStops(MockWebServerRuleTest.kt:45)
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.8776755Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:21.8779472Z 1 test completed, 1 failed
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0128610Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0286534Z > Task :mockwebserver3-junit4:test FAILED
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0290799Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0293532Z > Task :okhttp-testing-support:compileKotlin
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0298211Z w: -Xjvm-default is deprecated. Use -jvm-default instead.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0312972Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/ConnectionEvent.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0344476Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/ConnectionEvent.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0369074Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/OkHttpClientTestRule.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0401278Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/OkHttpClientTestRule.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0413361Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/RecordingConnectionListener.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0417808Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/RecordingConnectionListener.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0421656Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/TestUtilJvm.kt:92:12 'static fun runFinalization(): Unit' is deprecated. Deprecated in Java.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0424833Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/TestValueFactory.kt:17:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0428896Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/TestValueFactory.kt:19:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0433894Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/internal/concurrent/TaskFaker.kt:18:3 Suppression of error 'CANNOT_OVERRIDE_INVISIBLE_MEMBER' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.0438366Z w: file:///D:/a/okhttp/okhttp/okhttp-testing-support/src/main/kotlin/okhttp3/internal/concurrent/TaskFaker.kt:20:3 Suppression of error 'INVISIBLE_REFERENCE' might compile and work, but the compiler behavior is UNSPECIFIED and WILL NOT BE PRESERVED. Please report your use case to the Kotlin issue tracker instead: https://kotl.in/issue
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9693324Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9694267Z gradle/actions: Writing build results to D:\a\_temp\.gradle-actions\build-results\__run-1798264408791.json
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9695989Z FAILURE: Build failed with an exception.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9696329Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9696742Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9697414Z [Incubating] Problems report is available at: file:///D:/a/okhttp/okhttp/build/reports/problems/problems-report.html
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9698607Z * What went wrong:
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9698814Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9699290Z Execution failed for task ':mockwebserver3-junit4:test'.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9700654Z Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9702011Z > There were failing tests. See the report at: file:///D:/a/okhttp/okhttp/mockwebserver-junit4/build/reports/tests/test/index.html
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9703187Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9703356Z * Try:
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9707105Z > Run with --scan to get full insights from a Build Scan (powered by Develocity).
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9707706Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9707849Z BUILD FAILED in 2m 9s
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9708071Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9709126Z You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9710441Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9711329Z For more on this, please refer to https://docs.gradle.org/9.9.4/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9713294Z 158 actionable tasks: 80 executed, 78 from cache
+testwindows	UNKNOWN STEP	2026-12-26T05:55:22.9713853Z Configuration cache entry stored.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.3523015Z ##[error]Process completed with exit code 1.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.3877513Z Post job cleanup.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.7276128Z In post-action step
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.7288020Z Enhanced Caching: This build is using the proprietary 'gradle-actions-caching' provider for optimized caching support. See https://github.com/gradle/actions/blob/main/DISTRIBUTION.md for terms of use and opt-out instructions.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.8341777Z               (Entry not saved: cache is read-only)
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.8342030Z </pre>
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.8342199Z </details>
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.8342301Z 
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.8342603Z ##[endgroup]
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.8342806Z Completed post-action step
+testwindows	UNKNOWN STEP	2026-12-26T05:55:23.9297102Z Post job cleanup.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:24.0752278Z Post job cleanup.
+testwindows	UNKNOWN STEP	2026-12-26T05:55:24.3173762Z [command]"C:\Program Files\Git\bin\git.exe" version
+testwindows	UNKNOWN STEP	2026-12-26T05:55:24.3578529Z git version 2.56.1.windows.2
+testwindows	UNKNOWN STEP	2026-12-26T05:55:24.3646658Z Temporarily overriding HOME='D:\a\_temp\a87c7844-6627-4a88-af67-550192e427ad' before making global git config changes
+testwindows	UNKNOWN STEP	2026-12-26T05:55:24.3647889Z Adding repository directory to the temporary git global config as a safe directory
+testwindows	UNKNOWN STEP	2026-12-26T05:55:24.3659066Z [command]"C:\Program Files\Git\bin\git.exe" config --global --add safe.directory D:\a\okhttp\okhttp
+testwindows	UNKNOWN STEP	2026-12-26T05:55:24.4027348Z Removing SSH command configuration
+testwindows	UNKNOWN STEP	2026-12-26T05:55:24.4038377Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp core\.sshCommand
+testwindows	UNKNOWN STEP	2026-12-26T05:55:24.4469031Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :\""
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.0213432Z Removing HTTP extra header
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.0224545Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.0591450Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "sh -c \"git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :\""
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.6124275Z Removing includeIf entries pointing to credentials config files
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.6135256Z [command]"C:\Program Files\Git\bin\git.exe" config --local --name-only --get-regexp ^includeIf\.gitdir:
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.6452477Z includeif.gitdir:D:/a/okhttp/okhttp/.git.path
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.6453268Z includeif.gitdir:D:/a/okhttp/okhttp/.git/worktrees/*.path
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.6453986Z includeif.gitdir:/github/workspace/.git.path
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.6455423Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.6489504Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/okhttp/okhttp/.git.path
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.6808490Z D:\a\_temp\git-credentials-d540665b-aa11-4f35-a72f-f4a283197ccb.config
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.6849615Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/okhttp/okhttp/.git.path D\:\\a\\_temp\\git\-credentials\-d540665b\-aa11\-4f35\-a72f\-f4a283197ccb\.config
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.7207894Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:D:/a/okhttp/okhttp/.git/worktrees/*.path
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.7522669Z D:\a\_temp\git-credentials-d540665b-aa11-4f35-a72f-f4a283197ccb.config
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.7561710Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:D:/a/okhttp/okhttp/.git/worktrees/*.path D\:\\a\\_temp\\git\-credentials\-d540665b\-aa11\-4f35\-a72f\-f4a283197ccb\.config
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.7913932Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git.path
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.8226877Z /github/runner_temp/git-credentials-d540665b-aa11-4f35-a72f-f4a283197ccb.config
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.8265460Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-d540665b\-aa11\-4f35\-a72f\-f4a283197ccb\.config
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.8627263Z [command]"C:\Program Files\Git\bin\git.exe" config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.8986577Z /github/runner_temp/git-credentials-d540665b-aa11-4f35-a72f-f4a283197ccb.config
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.9030421Z [command]"C:\Program Files\Git\bin\git.exe" config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-d540665b\-aa11\-4f35\-a72f\-f4a283197ccb\.config
+testwindows	UNKNOWN STEP	2026-12-26T05:55:25.9462503Z [command]"C:\Program Files\Git\bin\git.exe" submodule foreach --recursive "git config --local --show-origin --name-only --get-regexp remote.origin.url"
+testwindows	UNKNOWN STEP	2026-12-26T05:55:26.4980344Z Removing credentials config 'D:\a\_temp\git-credentials-d540665b-aa11-4f35-a72f-f4a283197ccb.config'
+testwindows	UNKNOWN STEP	2026-12-26T05:55:26.5196140Z Cleaning up orphan processes
+
+openjdklatest	annotation	The job has exceeded the maximum execution time of 6h0m0s
+openjdklatest	annotation	The operation was canceled.
+jvm (11)	annotation	The job has exceeded the maximum execution time of 6h0m0s
+jvm (11)	annotation	The operation was canceled.
+jvm (21)	annotation	The job has exceeded the maximum execution time of 6h0m0s
+jvm (21)	annotation	The operation was canceled.
+jvm (17)	annotation	The job has exceeded the maximum execution time of 6h0m0s
+jvm (17)	annotation	The operation was canceled.
+jvm (8)	annotation	The job has exceeded the maximum execution time of 6h0m0s
+jvm (8)	annotation	The operation was canceled.
