@@ -132,15 +132,18 @@ jobs:
           git archive "origin/$BASE" plugins/amin | tar -x -C "$RUNNER_TEMP/amin-base"
           python3 "$RUNNER_TEMP/amin-base/plugins/amin/bin/amin" check-fragment --base "origin/$BASE" --labels "$LABELS"
 
-  # Single required check for branch protection: passes only if every job above passed
-  # (a skipped job, like change notes on push or lawha engine on an unrelated PR, does not fail it).
+  # Single required check for branch protection: passes only if every job above ran and passed.
+  # ci_gate.py lists the jobs that may be skipped (change notes on push, lawha engine on an unrelated PR).
   ci-ok:
     name: CI passed
     if: always()
     needs: [lint, test, validate, changes, lawha-engine, changelog]
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
     steps:
-      - run: |
-          if [ "${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}" = "true" ]; then
-            echo "A required job failed or was cancelled."; exit 1
-          fi
+      - uses: actions/checkout@v7
+      - run: python3 .github/ci_gate.py
+        env:
+          GH_TOKEN: ${{ github.token }}
