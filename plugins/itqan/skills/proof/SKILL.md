@@ -34,6 +34,15 @@ the project directory.
      this project at this commit by itself (shown as "pages on every screen"); a failing one fails
      the proof. Never claim pages were checked when the proof shows no lawha check.
 
+   - Planted bugs, only when the user asks whether the tests are any good (each edit is a full test
+     run). Write a JSON list of about 10 small edits on the changed lines, outside the project:
+     `[{"file": "shop.py", "old": "total >= 100", "new": "total > 100"}]`. Flip a comparison, drop a
+     guard, move a boundary; `old` must occur exactly once. Then run
+     `itqan_planted.py <edits.json> [--tests <test file>...]` from the same folder. It plants each one
+     in a temporary copy, never in the working tree, and the proof shows the count. Read each survivor:
+     say whether a test is missing or the edit changes nothing observable. Give the count with its
+     limits, as printed; never drop an edit because it survived.
+
 3. **Run it.**
    `itqan_proof.py run --review approve --done "<requirement met>" --open "<requirement not met>" --note "<open finding>" --not-checked "<what nobody tried>"`
    Repeat `--done`, `--open`, `--note` and `--not-checked` as needed. Start each note with its severity, as the

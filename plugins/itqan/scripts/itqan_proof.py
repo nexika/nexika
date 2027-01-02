@@ -519,6 +519,29 @@ def record_before(root: Path, paths: list[str], timeout: int) -> int:
     return 0 if run["status"] == "failed" else 1
 
 
+def planted_bugs(root: Path, branch: str) -> dict:
+    """What itqan_planted.py found on this branch: bugs planted in a copy and how many the tests caught.
+    {} when it was not run; "stale" when the code or the tests changed since."""
+    try:
+        data = json.loads((proof_dir(root) / "planted.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    if not isinstance(data, dict) or data.get("schema") != "nexika.itqan.planted/1" \
+            or data.get("branch") != branch:
+        return {}
+    edits, files = data.get("edits"), data.get("files")
+    edits = [e for e in edits if isinstance(e, dict)] if isinstance(edits, list) else []
+    files = files if isinstance(files, dict) else {}
+    results = [e.get("result") for e in edits]
+    return {"caught": results.count("caught"),
+            "total": sum(r in ("caught", "survived", "timeout") for r in results),
+            "timeout": results.count("timeout"), "invalid": results.count("invalid"),
+            "not_run": results.count("not run"),
+            "survived": [{k: str(e.get(k) or "") for k in ("file", "old", "new")}
+                         for e in edits if e.get("result") == "survived"],
+            "stale": any(itqan_before.digest(root / name) != sha for name, sha in files.items())}
+
+
 def lawha_home() -> Path:
     return Path(os.path.expanduser(os.environ.get("LAWHA_HOME") or "~/.claude/nexika/lawha")).resolve()
 
@@ -589,6 +612,7 @@ def make(root: Path, args) -> dict:
             "dirty": bool(_git(root, "status", "--porcelain")), "checks": checks, "review": review,
             "requirements": requirements, "ui": ui, "not_run": not_run,
             "before_after": again, "not_checked": [clean(t) for t in args.not_checked],
+            "planted": planted_bugs(root, branch),
             "summary": {"checks_passed": bool(checks) and all(c["passed"] for c in checks)
                         and not skipped and again.get("verdict") != "still_failing"
                         and ui.get("verdict", "pass") == "pass",
@@ -611,6 +635,17 @@ def _describe_before_after(shown: dict) -> list[str]:
     return out
 
 
+def _describe_planted(planted: dict) -> list[str]:
+    extra = [f"{planted[key]} {word}" for key, word in
+             (("timeout", "timed out"), ("invalid", "invalid"), ("not_run", "not run")) if planted[key]]
+    out = [f"  planted bugs: {planted['caught']} of {planted['total']} caught by the tests"
+           + (f" ({', '.join(extra)})" if extra else "") + "; only the ones Claude picked"]
+    if planted["stale"]:
+        out.append("      the code or tests changed since: this count is for an earlier version")
+    return out + [f"      survived: {one['file']}: {one['old']!r} -> {one['new']!r}"
+                  for one in planted["survived"][:10]]
+
+
 def describe(proof: dict) -> str:
     out = [f"Proof for {proof['project']} ({proof.get('branch') or '-'} at {proof.get('commit') or '-'}"
            f"{', with uncommitted changes' if proof.get('dirty') else ''}), {proof['created']}"]
@@ -630,6 +665,8 @@ def describe(proof: dict) -> str:
         out.append(f"  not run: {item['command']} ({item['kind']}) - {item['reason']}")
     if "before_after" in proof:  # proofs of earlier versions have none
         out += _describe_before_after(proof["before_after"])
+    if proof.get("planted"):
+        out += _describe_planted(proof["planted"])
     ui = proof.get("ui") or {}
     if ui:
         themes = "/".join(ui.get("themes") or [])
