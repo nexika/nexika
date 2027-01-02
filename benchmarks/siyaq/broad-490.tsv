@@ -1,0 +1,105 @@
+# #490: sections siyaq loads for a file, labelled blind by a fresh agent on 2 Jan 2027 (see README.md).
+# Only files where the tried rule changed the result. rule: kept or dropped. useful: does the section help with that file?
+# nexika is this repo at f20ce94. Lines are the section's lines in the doc.
+repo	file	doc	lines	rule	useful	reason
+black	docs/integrations/source_version_control.md	docs/guides/using_black_with_jupyter_notebooks.md	108-122	kept	yes	Same black-jupyter pre-commit hook and version pin
+black	docs/integrations/source_version_control.md	docs/guides/using_black_with_jupyter_notebooks.md	124-135	kept	no	GitHub Actions jupyter option; file only linked
+black	docs/integrations/source_version_control.md	docs/usage_and_configuration/the_basics.md	609-617	dropped	no	Next-steps link only
+black	docs/the_black_code_style/index.md	docs/faq.md	40-48	kept	yes	States style stability promise that this page defines
+black	docs/the_black_code_style/index.md	docs/the_black_code_style/future_style.md	4-77	kept	yes	Explains preview style and yearly promotion under policy
+black	docs/the_black_code_style/index.md	docs/usage_and_configuration/the_basics.md	40-410	dropped	no	CLI options; stability policy only linked in passing
+black	docs/usage_and_configuration/file_collection_and_discovery.md	docs/faq.md	50-54	kept	yes	Says gitignore and exclusions stop files being formatted
+black	docs/usage_and_configuration/file_collection_and_discovery.md	docs/usage_and_configuration/the_basics.md	609-617	dropped	no	One-line next-steps link
+black	docs/usage_and_configuration/the_basics.md	docs/getting_started.md	55-63	dropped	no	Next-steps link only
+black	docs/usage_and_configuration/the_basics.md	docs/usage_and_configuration/black_docker_image.md	30-38	kept	no	Docker usage; basics only linked
+black	docs/usage_and_configuration/the_basics.md	docs/usage_and_configuration/black_docker_image.md	46-54	kept	no	Docker check command; exit codes only linked
+fastify	docs/Guides/Contributing.md	CONTRIBUTING.md	4-11	kept	no	Only links to the informal guide
+fastify	docs/Guides/Contributing.md	docs/Guides/Index.md	4-44	dropped	no	Table of contents entry
+fastify	docs/Guides/Detecting-When-Clients-Abort.md	docs/Guides/Index.md	4-44	dropped	no	Table of contents entry
+fastify	docs/Guides/Detecting-When-Clients-Abort.md	docs/Reference/Hooks.md	290-311	kept	yes	Abort hook behaviour and detection unreliability
+fastify	docs/Guides/Index.md	README.md	221-247	dropped	no	Bare list of documentation links
+fastify	docs/Guides/Index.md	docs/index.md	1-12	kept	no	Top index merely links the guides
+fastify	docs/Guides/Prototype-Poisoning.md	docs/Guides/Index.md	4-44	dropped	no	Table of contents entry
+fastify	docs/Guides/Prototype-Poisoning.md	docs/Reference/Server.md	304-315	kept	yes	Documents proto poisoning option and mitigation
+fastify	docs/Guides/Prototype-Poisoning.md	docs/Reference/Server.md	317-328	kept	yes	Documents constructor poisoning option and secure-json-parse mitigation
+fastify	docs/Guides/Style-Guide.md	docs/Guides/Contributing.md	75-83	kept	no	Says follow the style; only links guide
+fastify	docs/Guides/Style-Guide.md	docs/Guides/Index.md	4-44	dropped	no	Table of contents entry
+fastify	docs/Guides/Testing.md	docs/Guides/Getting-Started.md	555-561	kept	no	Only a pointer to the testing doc
+fastify	docs/Guides/Testing.md	docs/Guides/Write-Plugin.md	56-67	kept	yes	Says tests use node:test and points to plugin testing
+fastify	docs/Guides/Testing.md	docs/Reference/Server.md	1181-2459	dropped	no	Server methods; testing only mentioned in passing
+fastify	docs/Reference/ContentTypeParser.md	docs/Guides/Getting-Started.md	522-543	kept	no	Intro to parsing that just points here
+fastify	docs/Reference/ContentTypeParser.md	docs/Guides/Serverless.md	142-155	kept	no	Serverless workaround; parser doc only linked
+fastify	docs/Reference/ContentTypeParser.md	docs/Reference/Validation-and-Serialization.md	153-724	dropped	yes	Rules on custom content type parsers and body validation
+fastify	docs/Reference/Encapsulation.md	docs/Reference/Errors.md	224-317	dropped	yes	States error handlers are fully encapsulated per plugin context
+fastify	docs/Reference/Encapsulation.md	docs/Reference/Reply.md	148-162	kept	no	Encapsulation only linked in passing
+fastify	docs/Reference/Encapsulation.md	docs/Reference/Request.md	4-101	dropped	no	Encapsulation only linked in a field description
+fastify	docs/Reference/HTTP2.md	README.md	221-247	dropped	no	Bare list of documentation links
+fastify	docs/Reference/HTTP2.md	docs/Reference/Index.md	33-72	dropped	no	Table of contents entry
+fastify	docs/Reference/HTTP2.md	docs/Reference/TypeScript.md	844-1682	kept	yes	HTTP2 server options, secure and insecure examples
+fastify	docs/Reference/LTS.md	CONTRIBUTING.md	44-57	kept	no	Version branches; LTS policy only linked
+fastify	docs/Reference/LTS.md	docs/Reference/Index.md	33-72	dropped	no	Table of contents entry
+fastify	docs/Reference/LTS.md	docs/Reference/Principles.md	66-69	kept	no	One sentence linking to LTS
+fastify	docs/Reference/Lifecycle.md	docs/Guides/Plugins-Guide.md	92-242	kept	no	Decorators guide; lifecycle only linked in passing
+fastify	docs/Reference/Lifecycle.md	docs/Reference/Hooks.md	43-56	dropped	no	Hooks intro; lifecycle only linked
+fastify	docs/Reference/Lifecycle.md	docs/Reference/Logging.md	223-246	kept	no	Custom loggers; lifecycle only linked
+fastify	docs/Reference/Logging.md	docs/Guides/Migration-Guide-V3.md	36-77	dropped	yes	Serializers now receive Fastify Request and Reply objects
+fastify	docs/Reference/Logging.md	docs/Reference/Server.md	503-528	kept	yes	requestIdHeader behaviour and warning bear on request-id logging
+fastify	docs/Reference/Logging.md	docs/Reference/TypeScript.md	844-1682	dropped	no	Logger types; logging doc only linked
+fastify	docs/Reference/Middleware.md	docs/Guides/Recommendations.md	287-309	kept	yes	Advises preferring hooks over middleware for performance
+fastify	docs/Reference/Middleware.md	docs/Reference/Errors.md	319-463	kept	yes	Lists missing-middleware error and its fix
+fastify	docs/Reference/Middleware.md	docs/Reference/Index.md	33-72	dropped	no	Table of contents entry
+fastify	docs/Reference/Type-Providers.md	docs/Guides/Write-Type-Provider.md	4-6	kept	no	Intro line only links to Type Providers
+fastify	docs/Reference/Type-Providers.md	docs/Reference/TypeScript.md	191-469	dropped	yes	Shows type provider packages and usage examples
+fastify	docs/Reference/TypeScript.md	docs/Reference/Decorators.md	349-437	kept	yes	getDecorator and setDecorator typing behaviour that TypeScript documents
+fastify	docs/Reference/TypeScript.md	docs/Reference/Hooks.md	833-882	dropped	no	About hooks; TypeScript augmentation only in passing
+fastify	docs/Reference/TypeScript.md	docs/Reference/Index.md	33-72	dropped	no	Table of contents entry
+nexika	benchmarks/agent/pilot.json	README.md	108-133	dropped	no	Benchmark result summary, not the task list
+nexika	benchmarks/agent/pilot.json	benchmarks/agent/README.md	14-25	kept	yes	Explains how pilot.json tasks were selected and graded
+nexika	benchmarks/hafiz/fixture/data/catalog.tsv	benchmarks/hafiz/README.md	19-52	dropped	yes	Describes the shelf catalog fixture; format must not change
+nexika	benchmarks/hafiz/fixture/data/catalog.tsv	benchmarks/hafiz/fixture/README.md	2-7	kept	yes	States what catalog.tsv is and how it's used
+nexika	benchmarks/haris/baseline.json	README.md	108-133	dropped	no	Published haris results; says nothing about baseline file
+nexika	benchmarks/haris/baseline.json	benchmarks/haris/README.md	179-190	kept	yes	Rules for updating and relabelling baseline.json
+nexika	plugins/amin/CHANGELOG.md	plugins/amin/README.md	21-42	kept	yes	Change notes replace hand edits of CHANGELOG.md
+nexika	plugins/amin/CHANGELOG.md	plugins/amin/README.md	44-76	kept	yes	Explains prepare writes CHANGELOG.md sections from notes
+nexika	plugins/amin/CHANGELOG.md	plugins/amin/README.md	78-92	dropped	no	Only mentions changelog location in passing
+nexika	plugins/lawha/recipes/motion/ActiveMark.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes shared-layout tab mark and motion rules
+nexika	plugins/lawha/recipes/motion/ActiveMark.tsx	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase lists tab mark; build type-checks the recipe
+nexika	plugins/lawha/recipes/motion/CountUp.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes count-up recipe and shared motion rules
+nexika	plugins/lawha/recipes/motion/CountUp.tsx	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase lists count-up; build type-checks the recipe
+nexika	plugins/lawha/recipes/motion/PageTransition.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes page cross-fade recipe and shared motion rules
+nexika	plugins/lawha/recipes/motion/PageTransition.tsx	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase lists page cross-fade; build type-checks it
+nexika	plugins/lawha/recipes/motion/Press.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes press feedback recipe and motion rules
+nexika	plugins/lawha/recipes/motion/Press.tsx	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase lists press feedback; build type-checks it
+nexika	plugins/lawha/recipes/motion/README.md	plugins/lawha/README.md	43-102	dropped	yes	Summarises the motion recipes this README documents
+nexika	plugins/lawha/recipes/motion/README.md	showcases/motion-recipes/README.md	2-12	kept	no	Short showcase overview linking back to this README
+nexika	plugins/lawha/recipes/motion/Reveal.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes entrance recipe and shared motion rules
+nexika	plugins/lawha/recipes/motion/Reveal.tsx	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase lists entrances; build type-checks the recipe
+nexika	plugins/lawha/recipes/motion/Sheet.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes sheet recipe; direction timing, RTL, reduced motion rules
+nexika	plugins/lawha/recipes/motion/Sheet.tsx	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase lists the sheet; build type-checks the recipe
+nexika	plugins/lawha/recipes/motion/Signature.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes signature movements and shared motion rules
+nexika	plugins/lawha/recipes/motion/Signature.tsx	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase lists six signatures; build type-checks them
+nexika	plugins/lawha/recipes/motion/Swap.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes skeleton-to-content recipe and shared motion rules
+nexika	plugins/lawha/recipes/motion/Swap.tsx	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase lists skeleton swap; build type-checks the recipe
+nexika	plugins/lawha/recipes/motion/Toasts.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes toasts recipe and shared motion rules
+nexika	plugins/lawha/recipes/motion/Toasts.tsx	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase lists toasts; build type-checks the recipe
+nexika	plugins/lawha/recipes/motion/tokens.ts	plugins/lawha/README.md	43-102	dropped	yes	Says all recipes are timed by chosen direction
+nexika	plugins/lawha/recipes/motion/tokens.ts	plugins/lawha/recipes/motion/README.md	2-46	kept	yes	Documents the theme variables tokens.ts reads
+nexika	plugins/lawha/recipes/motion/tokens.ts	showcases/motion-recipes/README.md	2-12	kept	yes	Showcase builds and type-checks recipes in real tokens
+nexika	plugins/lawha/recipes/three/FloatingShapes.tsx	plugins/lawha/README.md	43-102	dropped	yes	Names FloatingShapes; Scene3D behaviour and token colours
+nexika	plugins/lawha/recipes/three/FloatingShapes.tsx	plugins/lawha/recipes/motion/README.md	2-46	kept	no	Motion recipe rules; 3D only mentioned briefly
+nexika	plugins/lawha/recipes/three/FloatingShapes.tsx	showcases/three-recipes/README.md	2-15	kept	yes	Describes FloatingShapes behaviour and how to preview
+nexika	plugins/lawha/recipes/three/GradientFlow.tsx	plugins/lawha/README.md	43-102	dropped	yes	Names GradientFlow; Scene3D behaviour and token colours
+nexika	plugins/lawha/recipes/three/GradientFlow.tsx	plugins/lawha/recipes/motion/README.md	2-46	kept	no	Motion recipe rules; 3D only mentioned briefly
+nexika	plugins/lawha/recipes/three/GradientFlow.tsx	showcases/three-recipes/README.md	2-15	kept	yes	Describes GradientFlow veil and how to preview
+nexika	plugins/lawha/recipes/three/README.md	plugins/lawha/README.md	43-102	dropped	yes	Summarises the Three.js recipes and Scene3D guarantees
+nexika	plugins/lawha/recipes/three/README.md	plugins/lawha/recipes/motion/README.md	2-46	kept	no	About motion recipes; only links to three
+nexika	plugins/lawha/recipes/three/README.md	showcases/three-recipes/README.md	2-15	kept	no	Short showcase overview linking back to this README
+nexika	plugins/lawha/recipes/three/Scene3D.tsx	plugins/lawha/README.md	43-102	dropped	yes	Describes Scene3D wrapper's required behaviours
+nexika	plugins/lawha/recipes/three/Scene3D.tsx	plugins/lawha/recipes/motion/README.md	2-46	kept	no	Motion recipe rules; 3D only mentioned briefly
+nexika	plugins/lawha/recipes/three/Scene3D.tsx	showcases/three-recipes/README.md	2-15	kept	yes	Showcase build type-checks the scenes Scene3D wraps
+nexika	plugins/lawha/recipes/three/WaveField.tsx	plugins/lawha/README.md	43-102	dropped	yes	Names WaveField; Scene3D behaviour and token colours
+nexika	plugins/lawha/recipes/three/WaveField.tsx	plugins/lawha/recipes/motion/README.md	2-46	kept	no	Motion recipe rules; 3D only mentioned briefly
+nexika	plugins/lawha/recipes/three/WaveField.tsx	showcases/three-recipes/README.md	2-15	kept	yes	Describes WaveField and how to build and preview it
+nexika	pyproject.toml	plugins/amin/README.md	44-76	kept	yes	Umbrella release writes the root pyproject.toml version
+nexika	pyproject.toml	plugins/amin/README.md	78-92	dropped	no	Generic project detection; marketplace repo ignores root pyproject
+nexika	pyproject.toml	plugins/tabib/README.md	43-51	kept	no	pyproject.toml named only as a dependency manifest
