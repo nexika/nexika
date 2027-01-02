@@ -23,5 +23,12 @@ you skip or weaken a test.
 4. Confirm they fail **for the right reason**: an assertion about the missing behaviour, or
    (in compiled languages) the missing member the plan introduces. A failure for any other
    reason (typo, wrong import, broken fixture) is your bug: fix the test.
+5. Record it for the proof, before any production code changes:
+   `itqan_proof.py before <test file>...` with every test file you added or changed, in one command.
+   The caller gives you the script's folder. It runs only those files with the project's own test
+   command, and takes file paths, never a command. Do not edit the tests after this; if you must,
+   run it again while the change is still unwritten.
 
-Report: the tests added (file and names), the command, and the relevant failure lines.
+Report: the tests added (file and names), the command, the relevant failure lines, and what
+`before` printed. If it refused (this project's test command cannot run only those files) or said the
+tests passed or stopped before any assertion, say so.

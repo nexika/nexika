@@ -60,7 +60,8 @@ read a warning then, so mizan only says so in `/mizan` once the context has pass
 
 When every task in Claude's list is done, the band asks **"Done. Show me the proof?"**. Yes opens
 itqan's proof in the pane: the tests, lint and build checks itqan ran itself, the review verdict
-and the requirement checklist (both marked as reported by Claude). With no proof yet, mizan puts
+and the requirement checklist (both marked as reported by Claude), the new tests before and after the
+change, `UNREVIEWED` when no review was reported, and what nobody checked. With no proof yet, mizan puts
 `/itqan:proof` in the prompt for you to send.
 
 ## How it works
