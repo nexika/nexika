@@ -497,8 +497,9 @@ maintainer chose not to add such a record, so it stays unmeasured.
 
 ## Not measured yet
 
-- **prof and bayan** have no benchmark yet. Their criteria are drafted in #391; prof's test with real
-  learners is #398, and bayan's blind reader test is #461.
+- **prof** has no benchmark yet. Its criteria are drafted in #391, and its test with real learners is #398.
+- **bayan** has a blind reader test ([bayan/README.md](bayan/README.md), #461), but no results yet:
+  the Arabic questions aren't chosen and nobody has voted.
 - **amin's triage** is not measured: amin keeps no record of what triage proposes, and on 29 Dec 2026 the
   maintainer chose not to add one.
 - **barq** was measured only as part of an arm of the agent benchmark (pilot 2), where it did not move
